@@ -173,7 +173,7 @@ body.achse #bar{flex:none}
 .zk-kopf .stern{font-size:22px;padding:0 2px;margin:-4px 0 -4px -4px}
 .zk-text{font-size:13px;line-height:1.3;color:#2a3140;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
 .zk.mitbild img{float:right;width:64px;height:64px;object-fit:cover;border-radius:6px;margin:0 0 2px 6px;order:2;position:absolute;right:6px;top:28px}
-.zk.mitbild .zk-text{margin-right:70px;-webkit-line-clamp:5}
+.zk.mitbild .zk-text{margin-right:70px;-webkit-line-clamp:4}
 .zk-ab{display:flex;gap:4px;margin-top:auto}
 .zk-ab .w-ab,.zk-ab .f-ab{font-size:11px;padding:1px 6px;margin:0;display:inline-block}
 .zk-ab [hidden]{display:none!important}
