@@ -47,6 +47,8 @@ EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
 LANES = {'s': ('S', 'die Schule'), 'v': ('V', 'Vreden, Kreis Borken & die Grenze'),
          'w': ('W', 'deutsche & europäische Geschichte')}
 
+import time
+VERSION = str(int(time.time()))
 src = open(SRC, encoding='utf-8').read()
 
 # --- 1. Kartennummern vergeben -------------------------------------------
@@ -178,6 +180,7 @@ sterneZeigen();ausHash();
 </script>
 </body>
 </html>'''
+index = re.sub(r'(assets/[a-z]+\.(?:js|css))"', r'\1?v=' + VERSION + '"', index)
 open('index.html', 'w', encoding='utf-8').write(index)
 
 liste = f'''<!doctype html>
@@ -221,6 +224,7 @@ liste = f'''<!doctype html>
 <script>renderList();document.getElementById('senden').onclick=sendenOeffnen;</script>
 </body>
 </html>'''
+liste = re.sub(r'(assets/[a-z]+\.(?:js|css))"', r'\1?v=' + VERSION + '"', liste)
 open('karten.html', 'w', encoding='utf-8').write(liste)
 open('assets/karten.js', 'w', encoding='utf-8').write('const CARDS=' + cards_json + ';\n')
 print(len(cards), 'Karten')
