@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sternchen auswerten – Zeitstrahl Georgianum</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/seite.css">
+</head>
+<body class="liste auswertung">
+<div id="bar"><b>Sternchen auswerten</b><a class="btn hell" href="index.html">zur Zeitstrahl-Wand</a></div>
+<main>
+<section class="anleitung">
+<h1>So geht's</h1>
+<ol>
+<li>Kopiere alle Sternchen-Links, die du bekommen hast (aus TaskCards oder aus Mails), in das Feld unten. Mehrere Links dürfen in einem Text stehen, auch mit anderem Text dazwischen.</li>
+<li>Die Seite zählt, wie viele Sternchen jede Karte bekommen hat.</li>
+<li>Lege fest, wie viele Karten auf die Wand sollen, und zeige diese Auswahl auf der Zeitstrahl-Wand.</li>
+</ol>
+<p class="klein">Diese Seite speichert nichts und schickt nichts weg; sie rechnet nur in deinem Browser.</p>
+</section>
+<p id="eigen" class="klein"></p>
+<textarea id="links" placeholder="Sternchen-Links hier einfügen …"></textarea>
+<div class="knoepfe"><button id="los">auswerten</button><button id="meine" class="grau">meine eigenen Sternchen hinzufügen</button></div>
+<div id="ergebnis" hidden>
+<p><b id="n-pers">0</b> Personen haben abgestimmt:</p>
+<div class="personen" id="personen"></div>
+<div class="knoepfe">auf die Wand kommen die besten <input id="top" type="number" min="1" max="160" value="45"> Karten
+<a class="btn" id="wand" href="index.html">diese Auswahl auf der Wand zeigen</a><button id="kopie" class="grau">Liste kopieren</button></div>
+<p class="klein" id="gleich"></p>
+<table><thead><tr><th>Platz</th><th>★</th><th>Karte</th><th>Ereignis</th></tr></thead><tbody id="tab"></tbody></table>
+</div>
+</main>
+<script src="assets/karten.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const byId = Object.fromEntries(CARDS.map(c => [c.id, c]));
+const order = Object.fromEntries(CARDS.map((c, i) => [c.id, i]));
+const spur = { s: 'Schule', v: 'Vreden/Grenze', w: 'Welt' };
+let rang = [];
+
+// eigene Sternchen aus diesem Browser
+let eigene = [];
+try { eigene = JSON.parse(localStorage.getItem('zeitstrahl-sterne') || '[]').filter(id => byId[id]); } catch (e) {}
+$('eigen').textContent = eigene.length ? 'In diesem Browser sind ' + eigene.length + ' eigene Sternchen gespeichert.' : '';
+$('meine').hidden = !eigene.length;
+$('meine').onclick = () => {
+  $('links').value += '\n' + location.href.replace(/[^/]*([?#].*)?$/, '') + 'auswertung.html#name=' + encodeURIComponent('meine Sternchen') + '&s=' + eigene.join(',');
+  auswerten();
+};
+
+// ein Link, der direkt geöffnet wurde, landet gleich im Feld
+if (/[#&]s=/.test(location.hash)) $('links').value = location.href;
+
+function auswerten() {
+  const text = $('links').value;
+  const personen = new Map();
+  const re = /auswertung\.html#name=([^&\s]*)&s=([A-Za-z0-9,\-]*)/g;
+  let m, nr = 0;
+  while ((m = re.exec(text))) {
+    nr++;
+    let name = m[1]; try { name = decodeURIComponent(name); } catch (e) {}
+    if (!name || name === 'ohne Namen') name = 'ohne Namen ' + nr;
+    const ids = [...new Set(m[2].split(',').filter(id => byId[id]))].slice(0, 45);
+    personen.set(name, ids); // gleicher Name zweimal: der spätere Link gilt
+  }
+  const zahl = {}, wer = {};
+  personen.forEach((ids, name) => ids.forEach(id => { zahl[id] = (zahl[id] || 0) + 1; (wer[id] = wer[id] || []).push(name); }));
+  rang = Object.keys(zahl).sort((a, b) => zahl[b] - zahl[a] || order[a] - order[b]);
+  $('n-pers').textContent = personen.size;
+  const p = $('personen'); p.textContent = '';
+  personen.forEach((ids, name) => { const s = document.createElement('span'); s.textContent = name + ' (' + ids.length + ')'; p.append(s); });
+  $('ergebnis').hidden = !personen.size;
+  window.zahl = zahl; window.wer = wer;
+  zeichnen();
+}
+
+function zeichnen() {
+  const top = Math.max(1, +$('top').value || 45);
+  const tab = $('tab'); tab.textContent = '';
+  let platz = 0, vorher = null;
+  rang.forEach((id, i) => {
+    if (zahl[id] !== vorher) { platz = i + 1; vorher = zahl[id]; }
+    const c = byId[id], tr = document.createElement('tr');
+    if (i < top) tr.className = 'drin';
+    if (i === top) tr.classList.add('grenze');
+    const td = t => { const d = document.createElement('td'); d.textContent = t; tr.append(d); return d; };
+    td(platz + '.');
+    td(zahl[id]).className = 'zahl';
+    td(id + ' · ' + spur[c.lane]);
+    const e = td(c.year + ': ' + c.text);
+    const w = document.createElement('div'); w.className = 'wer'; w.textContent = 'von ' + wer[id].join(', '); e.append(w);
+    tab.append(tr);
+  });
+  const auswahl = rang.slice(0, top);
+  $('wand').href = 'index.html#titel=' + encodeURIComponent('die besten ' + auswahl.length + ' nach Sternchen') + '&zeige=' + auswahl.join(',');
+  const grenze = rang[top - 1], nach = rang[top];
+  $('gleich').textContent = (grenze && nach && zahl[grenze] === zahl[nach])
+    ? 'Achtung: An der Grenze haben mehrere Karten gleich viele Sternchen (' + zahl[grenze] + '). Die Auswahl nimmt bei Gleichstand die frühere Karte; bitte die markierte Grenze in der Tabelle prüfen.'
+    : '';
+}
+
+$('los').onclick = auswerten;
+$('top').addEventListener('input', () => rang.length && zeichnen());
+$('kopie').onclick = async () => {
+  const top = Math.max(1, +$('top').value || 45);
+  const t = rang.slice(0, top).map((id, i) => (i + 1) + '. ' + id + ' (' + zahl[id] + ' ★) ' + byId[id].year + ': ' + byId[id].text).join('\n');
+  try { await navigator.clipboard.writeText(t); $('kopie').textContent = 'kopiert'; } catch (e) {}
+};
+if ($('links').value) auswerten();
+</script>
+</body>
+</html>

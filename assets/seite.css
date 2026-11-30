@@ -39,3 +39,40 @@ body.liste{background:#f3eee3;color:#1d2433}
 #dlg .grau{background:#e3e5ea;color:#1d2433}
 #dlg .ok{color:#2f7d32;font-weight:600;min-height:1.4em}
 .grau{background:#e3e5ea !important;color:#1d2433 !important}
+
+/* Sternchen */
+.stern{font:400 30px/1 Inter,sans-serif;padding:4px 8px;margin:0;background:transparent;color:#9aa1ad;border-radius:8px}
+.stern.an{color:#e0a100}
+.wand .e .stern{float:left;font-size:40px;margin:-6px 6px 0 -8px;padding:2px 6px}
+.wand .e.sternkarte{box-shadow:0 0 0 5px #e0a100}
+.wand .e.weg{display:none !important}
+.s-box{display:inline-flex;align-items:center;gap:6px;background:#f3eee3;color:#1d2433;border-radius:10px;padding:4px 6px 4px 10px;font-weight:600}
+.s-box .stern{color:#e0a100;font-size:26px;padding:0 2px}
+#bar button.an{background:#e0a100;color:#1d2433}
+#auswahl{background:#e0a100;color:#1d2433;padding:10px 16px;font-size:16px;font-weight:600;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+#auswahl a{color:#1d2433}
+#s-hinweis{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:20;background:#1d2433;color:#fff;padding:14px 20px;border-radius:12px;font-size:17px;max-width:90vw}
+#s-dlg{border:0;border-radius:16px;padding:0;width:min(640px,94vw);color:#1d2433}
+#s-dlg::backdrop{background:rgba(20,24,33,.6)}
+#s-dlg .in{padding:20px 22px;font-size:16px;line-height:1.45}
+#s-dlg h2{font-family:Oswald,sans-serif;font-weight:600;font-size:26px;margin:0 0 4px}
+#s-dlg input{display:block;width:100%;box-sizing:border-box;font:17px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid #b9b2a3;margin:4px 0 10px}
+#s-dlg textarea{width:100%;box-sizing:border-box;height:110px;font:14px/1.4 Inter,sans-serif;padding:10px;border-radius:10px;border:1px solid #b9b2a3}
+#s-dlg .knoepfe{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+#s-dlg .ok{color:#2f7d32;font-weight:600;min-height:1.4em}
+.klein{font-size:14px;color:#5a6372}
+.row .stern{flex:none;font-size:34px}
+
+/* Auswertung */
+.auswertung textarea{width:100%;box-sizing:border-box;height:180px;font:15px/1.4 Inter,sans-serif;padding:10px;border-radius:10px;border:1px solid #b9b2a3}
+.auswertung .knoepfe{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:12px 0}
+.auswertung input[type=number]{font:17px Inter,sans-serif;padding:10px;width:90px;border-radius:10px;border:1px solid #b9b2a3}
+.auswertung table{width:100%;border-collapse:collapse;background:#fff;border-radius:12px;overflow:hidden;font-size:15px}
+.auswertung th,.auswertung td{padding:8px 10px;border-bottom:1px solid #e6e0d2;text-align:left;vertical-align:top}
+.auswertung tr.drin td{background:#fff6d9}
+.auswertung tr.grenze td{border-top:3px solid #e0a100}
+.auswertung .zahl{font-weight:700;white-space:nowrap}
+.auswertung .wer{font-size:13px;color:#5a6372}
+.personen{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.personen span{background:#fff;border-radius:8px;padding:4px 10px;font-size:14px}
+#auswahl[hidden],#s-hinweis[hidden]{display:none}

@@ -13,3 +13,9 @@ Stand: 30.11.2026. Inhalte teilweise noch ungeprüft, Bildrechte noch ungeklärt
 ## Aktualisieren
 
 `quelle-Main.dc.html` ist der Entwurf aus Claude Design. Neu bauen mit `python3 build.py quelle-Main.dc.html`. Vorhandene Kartennummern bleiben dabei erhalten. Den Link zum TaskCards-Board trägt man in `assets/zuordnen.js` bei `BOARD_URL` ein.
+
+## Sternchen und Auswertung
+
+- Auf der Wand und in der Kartenliste kann jede Person bis zu 45 Karten mit ☆ markieren. Die Sternchen bleiben im eigenen Browser gespeichert.
+- „Sternchen senden“ erzeugt einen Link (`auswertung.html#name=…&s=…`), der auf der Anmerkungsseite oder per Mail weitergegeben wird.
+- `auswertung.html` zählt beliebig viele eingefügte Links zusammen, zeigt eine Rangliste und öffnet die Wand mit nur den besten Karten (`index.html#zeige=…`).

@@ -69,8 +69,10 @@ function renderList() {
         t.append(b, document.createTextNode(c.text));
         const btn = document.createElement('button'); btn.textContent = 'zuordnen';
         btn.onclick = () => openCard(c.id);
+        if (window.sternKnopf) r.append(sternKnopf(c.id));
         r.append(t, btn); list.append(r);
       });
+    if (window.sterneZeigen) sterneZeigen();
     const r = document.createElement('div'); r.className = 'row';
     const t = document.createElement('div'); t.className = 'txt';
     const b = document.createElement('b'); b.textContent = 'NEU – passt zu keiner Karte';

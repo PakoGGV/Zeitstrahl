@@ -97,7 +97,7 @@ for k, v in BLOBS.items():
 assert '/_blob/' not in body, 'neues Bild: in BLOBS eintragen'
 
 cards_json = json.dumps(cards, ensure_ascii=False).replace('<', '\\u003c')
-common = open('assets/zuordnen.html', encoding='utf-8').read()
+common = open('assets/zuordnen.html', encoding='utf-8').read() + open('assets/sterne.html', encoding='utf-8').read()
 
 index = f'''<!doctype html>
 <html lang="de">
@@ -111,23 +111,59 @@ index = f'''<!doctype html>
 </head>
 <body class="wand">
 <div id="bar"><b>zeit- und grenzenlos · Zeitstrahl</b><span class="note">Entwurf, Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</span>
-<button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a><a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a></div>
-<div id="tipp">Tipp: Tippe auf eine Karte, um ihr eine Quelle oder ein Exponat zuzuordnen.</div>
+<button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a><a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a>
+<span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="nurmeine">nur meine Sternchen</button><button id="senden">Sternchen senden</button><a class="btn hell" href="auswertung.html">Auswertung</a></div>
+<div id="auswahl" hidden></div>
+<div id="tipp">Tipp: Tippe auf eine Karte, um ihr eine Quelle oder ein Exponat zuzuordnen. Mit ☆ markierst du bis zu 45 Karten, die für dich zentral sind.</div>
 <div id="wrap"><div id="sizer"><div id="stage">{body}</div></div></div>
 {common}
 <script>const CARDS={cards_json};</script>
 <script src="assets/zuordnen.js"></script>
+<script src="assets/sterne.js"></script>
 <script>
 const W=7240,H=7620,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
-let mode='fit';
-function apply(){{const k=mode==='fit'?Math.min((innerWidth-32)/W,1):1;stage.style.transform='scale('+k+')';sizer.style.width=W*k+'px';sizer.style.height=H*k+'px';}}
+let mode='fit',H2=H;
+const root=stage.firstElementChild;
+function apply(){{const k=mode==='fit'?Math.min((innerWidth-32)/W,1):1;stage.style.transform='scale('+k+')';sizer.style.width=W*k+'px';sizer.style.height=H2*k+'px';}}
 document.getElementById('fit').onclick=()=>{{mode='fit';apply()}};
 document.getElementById('full').onclick=()=>{{mode='full';apply()}};
-addEventListener('resize',apply);apply();
+addEventListener('resize',apply);
 document.querySelectorAll('.e[data-id]').forEach(el=>{{
   const b=document.createElement('span');b.className='kid';b.textContent=el.dataset.id;el.prepend(b);
+  el.prepend(sternKnopf(el.dataset.id));
   el.addEventListener('click',()=>openCard(el.dataset.id));
 }});
+// Filter: nur bestimmte Karten zeigen (eigene Sternchen oder Auswahl aus der Auswertung)
+let filter=null,nurMeine=false;
+function filtern(){{
+  const ids=nurMeine?sterne:filter;
+  document.querySelectorAll('.e[data-id]').forEach(el=>{{
+    el.classList.toggle('weg',!!ids&&!ids.has(el.dataset.id));
+    el.classList.toggle('sternkarte',sterne.has(el.dataset.id));
+  }});
+  root.style.height=ids?'auto':H+'px';
+  H2=ids?root.offsetHeight:H;
+  apply();
+}}
+window.nachSternen=filtern;
+const nb=document.getElementById('nurmeine');
+nb.onclick=()=>{{nurMeine=!nurMeine;nb.classList.toggle('an',nurMeine);nb.textContent=nurMeine?'alle Karten zeigen':'nur meine Sternchen';filtern();}};
+document.getElementById('senden').onclick=sendenOeffnen;
+function ausHash(){{
+  const m=location.hash.match(/zeige=([^&]*)/),box=document.getElementById('auswahl');
+  if(m){{
+    filter=new Set(decodeURIComponent(m[1]).split(',').filter(id=>byId[id]));
+    const t=(location.hash.match(/titel=([^&]*)/)||[])[1];
+    box.textContent='';
+    box.append((t?decodeURIComponent(t)+': ':'Auswahl: ')+filter.size+' Karten');
+    const a=document.createElement('a');a.href='#';a.textContent='alle Karten zeigen';
+    a.onclick=e=>{{e.preventDefault();history.replaceState(null,'',location.pathname);ausHash();}};
+    box.append(a);box.hidden=false;
+  }} else {{ filter=null; box.hidden=true; }}
+  filtern();
+}}
+addEventListener('hashchange',ausHash);
+sterneZeigen();ausHash();
 </script>
 </body>
 </html>'''
@@ -144,7 +180,7 @@ liste = f'''<!doctype html>
 <link rel="stylesheet" href="assets/seite.css">
 </head>
 <body class="liste">
-<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">zur Zeitstrahl-Wand</a></div>
+<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">zur Zeitstrahl-Wand</a><span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="senden">Sternchen senden</button></div>
 <main>
 <section class="anleitung">
 <h1>So geht's</h1>
@@ -154,6 +190,7 @@ liste = f'''<!doctype html>
 <li>Tippe auf <b>zuordnen</b>, kopiere die Vorlage und öffne TaskCards.</li>
 <li>Lege in der Spalte der passenden Epoche eine neue Karte an: Titel = Kartennummer, Foto anhängen, Vorlage einfügen und ausfüllen.</li>
 </ol>
+<p>Außerdem kannst du mit ☆ bis zu 45 Karten markieren, die für dich zentral sind. Mit „Sternchen senden“ gibst du deine Auswahl als Link weiter.</p>
 <p>Passt deine Quelle zu keiner Karte? Dann nimm die Nummer <b>NEU</b> und schreib dazu, welches Ereignis fehlt.</p>
 </section>
 <div class="filter">
@@ -166,7 +203,8 @@ liste = f'''<!doctype html>
 {common}
 <script>const CARDS={cards_json};</script>
 <script src="assets/zuordnen.js"></script>
-<script>renderList();</script>
+<script src="assets/sterne.js"></script>
+<script>renderList();document.getElementById('senden').onclick=sendenOeffnen;</script>
 </body>
 </html>'''
 open('karten.html', 'w', encoding='utf-8').write(liste)
