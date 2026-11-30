@@ -28,6 +28,7 @@ BLOBS = {
     '/_blob/391a7a03cd6fbf4ad282e86afdd53bd5': 'img/hj-heim1946.jpg',
     '/_blob/5681d825e0a447e165a1e67806399597': 'img/luftbild1960.jpg',
     '/_blob/eb3c1cc9ae429821c1202cc37fc45b95': 'img/luftbild1977.jpg',
+    '/_blob/1f2c16f6e85586ac3710ee220a3c838e': 'img/maessen.jpg',
 }
 EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
           '1921–1945', '1945–1965', '1965–2000', '2000 → 2027']
