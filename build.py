@@ -157,7 +157,7 @@ index = f'''<!doctype html>
 <body class="wand">
 <div id="bar"><b>zeit- und grenzenlos · Wand</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a><span class="note">Entwurf, Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</span>
 <button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a><a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a>
-<span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 55</span></span><button id="nurmeine">nur meine Sternchen</button><button id="senden">meine Sternchen</button><span class="s-stand"></span><a class="btn hell" href="auswertung.html">Auswertung</a>
+<button id="senden" class="s-box" title="meine Sternchen: Spitzname und Stand"><span class="stern an">★</span><span class="s-zahl">0 / 55</span><span class="s-stand"></span></button><button id="nurmeine">nur meine Sternchen zeigen</button><a class="btn hell" href="auswertung.html">Auswertung</a>
 <span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span><button id="frei" class="nur-wahl" hidden>nur freie Karten</button></div>
 <div id="auswahl" hidden></div>
 <nav id="material"><span>Material:</span><a href="https://claude.ai/artifact/7UXJfyc9WeGrsRvuawNncC" target="_blank" rel="noopener">Präsentation „350 Jahre Georgianum“</a><a href="https://claude.ai/artifact/9td645GXtb1Y8Rgsokz4aA" target="_blank" rel="noopener">Präsentation „Exponate und Kernaussagen“</a><a href="material/Exponatliste_mit_Fotos.xlsx" download>Exponatliste (Excel)</a></nav>
@@ -204,7 +204,7 @@ window.nachWahl=()=>{{if(nurFrei)filtern();}};
 const fb=document.getElementById('frei');
 if(fb)fb.onclick=()=>{{nurFrei=!nurFrei;fb.classList.toggle('an',nurFrei);fb.textContent=nurFrei?'alle Karten zeigen':'nur freie Karten';filtern();}};
 const nb=document.getElementById('nurmeine');
-nb.onclick=()=>{{nurMeine=!nurMeine;nb.classList.toggle('an',nurMeine);nb.textContent=nurMeine?'alle Karten zeigen':'nur meine Sternchen';filtern();}};
+nb.onclick=()=>{{nurMeine=!nurMeine;nb.classList.toggle('an',nurMeine);nb.textContent=nurMeine?'alle Karten zeigen':'nur meine Sternchen zeigen';filtern();}};
 document.getElementById('senden').onclick=sendenOeffnen;
 function ausHash(){{
   const m=location.hash.match(/zeige=([^&]*)/),box=document.getElementById('auswahl');
@@ -238,7 +238,7 @@ liste = f'''<!doctype html>
 <link rel="stylesheet" href="assets/seite.css">
 </head>
 <body class="liste">
-<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a><span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 55</span></span><button id="senden">meine Sternchen</button><span class="s-stand"></span><span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span></div>
+<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a><button id="senden" class="s-box" title="meine Sternchen: Spitzname und Stand"><span class="stern an">★</span><span class="s-zahl">0 / 55</span><span class="s-stand"></span></button><span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span></div>
 <nav id="material"><span>Material:</span><a href="https://claude.ai/artifact/7UXJfyc9WeGrsRvuawNncC" target="_blank" rel="noopener">Präsentation „350 Jahre Georgianum“</a><a href="https://claude.ai/artifact/9td645GXtb1Y8Rgsokz4aA" target="_blank" rel="noopener">Präsentation „Exponate und Kernaussagen“</a><a href="material/Exponatliste_mit_Fotos.xlsx" download>Exponatliste (Excel)</a></nav>
 <main>
 <section class="anleitung">

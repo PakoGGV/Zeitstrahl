@@ -261,7 +261,7 @@
     ch.onclick = () => { const a = +ch.dataset.von, b = +ch.dataset.bis, rand = (b - a) < 15 ? 2 : 4; fahreZu(a - rand, b + rand); };
   });
   const nb = $('nurmeine');
-  nb.onclick = () => { nurMeine = !nurMeine; nb.classList.toggle('an', nurMeine); nb.textContent = nurMeine ? 'alle Karten zeigen' : 'nur meine Sternchen'; zeichnen(); };
+  nb.onclick = () => { nurMeine = !nurMeine; nb.classList.toggle('an', nurMeine); nb.textContent = nurMeine ? 'alle Karten zeigen' : 'nur meine Sternchen zeigen'; zeichnen(); };
   $('senden').onclick = sendenOeffnen;
   window.nachSternen = zeichnen;
   addEventListener('resize', zeichnen);
