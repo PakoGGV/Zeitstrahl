@@ -33,6 +33,7 @@ BLOBS = {
     '/_blob/a6ce6057988be3945e11ee65f7c524ec': 'img/kollegium1982.jpg',
     '/_blob/2ce313edc1382539b157c282532fb395': 'img/heimatfest1921.jpg',
     '/_blob/54e1ee9b3d868c96c9e0101bf927e748': 'img/antenne1982.jpg',
+    '/_blob/456faa98259646878d2cef029046e340': 'img/tuba1989.jpg',
 }
 EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
           '1921–1945', '1945–1965', '1965–2000', '2000 → 2027']
@@ -114,7 +115,7 @@ index = f'''<!doctype html>
 <script>const CARDS={cards_json};</script>
 <script src="assets/zuordnen.js"></script>
 <script>
-const W=7240,H=6300,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
+const W=7240,H=6600,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
 let mode='fit';
 function apply(){{const k=mode==='fit'?Math.min((innerWidth-32)/W,1):1;stage.style.transform='scale('+k+')';sizer.style.width=W*k+'px';sizer.style.height=H*k+'px';}}
 document.getElementById('fit').onclick=()=>{{mode='fit';apply()}};
