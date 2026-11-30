@@ -1,7 +1,7 @@
 // Zoom-Zeitachse: drei Spuren, Zoom per Mausrad, zwei Fingern oder Knöpfen.
 // Karten werden nach Wichtigkeit platziert (lvl 1 vor 2 vor 3); was keinen Platz hat, wird als „+n“ gezählt.
 (() => {
-  const MIN_Y = 1560, MAX_Y = 2035, MAX_PPY = 700;
+  const MIN_Y = 1630, MAX_Y = 2035, MAX_PPY = 700;
   const LABEL_W = 34, AXIS_H = 80, CW = 236, CH = 110, GAP = 8, ROW_H = CH + 8, STRIP = 24;
   const SPUREN = [{ k: 's', name: 'die Schule', kurz: 'Schule' }, { k: 'v', name: 'Vreden · Grenze', kurz: 'Vreden' }, { k: 'w', name: 'Deutschland · Europa', kurz: 'Europa' }];
   const za = document.getElementById('za');
