@@ -1,12 +1,9 @@
 <div id="s-hinweis" hidden></div>
 <dialog id="s-dlg"><div class="in">
-<h2>Sternchen weitergeben</h2>
-<p>Du hast <b id="s-anzahl">0</b> von 45 Sternchen vergeben. Deine Auswahl steckt in diesem Link. Die Seite selbst speichert nichts für andere.</p>
-<label for="s-name">Dein Name oder Kürzel (freiwillig)</label>
-<input id="s-name" type="text" placeholder="z. B. Pak oder kult">
-<textarea id="s-link" readonly></textarea>
-<div class="knoepfe"><button id="s-copy">Link kopieren</button><a class="btn" href="anmerkungen.html" target="_blank">zur Anmerkungsseite</a><button id="s-close" class="grau">schließen</button></div>
-<p class="ok" id="s-ok"></p>
-<p class="klein">Den Link auf der Anmerkungsseite als neue Karte einfügen oder per Mail an Nils schicken. Du kannst später weitermachen: Deine Sternchen bleiben in diesem Browser gespeichert.</p>
-<button id="s-leeren" class="grau">alle Sternchen wegnehmen</button>
+<h2>meine Sternchen</h2>
+<p>Du hast <b id="s-anzahl">0</b> von 45 Sternchen vergeben. <span id="s-stand"></span></p>
+<label for="s-name">dein Spitzname oder Kürzel (freiwillig, erscheint in der Auswertung)</label>
+<input id="s-name" type="text" maxlength="40" placeholder="z. B. Pak oder kult" autocomplete="off">
+<div class="knoepfe"><button id="s-close">fertig</button><button id="s-leeren" class="grau">alle Sternchen wegnehmen</button></div>
+<p class="klein">Deine Sternchen werden automatisch gespeichert und kommen direkt in die Auswertung. Du kannst jederzeit weitermachen oder Sternchen wieder wegnehmen – gezählt wird immer dein aktueller Stand, einmal pro Gerät.</p>
 </div></dialog>

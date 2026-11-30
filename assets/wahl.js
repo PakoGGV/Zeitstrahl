@@ -1,7 +1,7 @@
 // Kartenwahl: Schülerinnen und Schüler wählen je vier Karten zur Vertiefung.
 // Gespeichert wird in einer Google-Tabelle (Skript: einrichtung/kartenwahl.gs).
-// Hier die Web-App-Adresse des Skripts eintragen; leer = Kartenwahl ausgeschaltet.
-const WAHL_URL = 'https://script.google.com/macros/s/AKfycbzKTRGHspltD8z9wXbYdbPJEnvPUQCO3HO4MA6rSCPvHA2YsUvx--SrDmTfCMbDLBUi/exec';
+// Die Web-App-Adresse steht in assets/skript-url.js.
+const WAHL_URL = SKRIPT_URL;
 
 const WAHL_MAX = 4;
 const W_NAME = 'zeitstrahl-wahl-name', W_KEY = 'zeitstrahl-wahl-schluessel';

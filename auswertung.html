@@ -13,16 +13,14 @@
 <main>
 <section class="anleitung">
 <h1>So geht's</h1>
-<ol>
-<li>Kopiere alle Sternchen-Links, die du bekommen hast (aus TaskCards oder aus Mails), in das Feld unten. Mehrere Links dürfen in einem Text stehen, auch mit anderem Text dazwischen.</li>
-<li>Die Seite zählt, wie viele Sternchen jede Karte bekommen hat.</li>
-<li>Lege fest, wie viele Karten auf die Wand sollen, und zeige diese Auswahl auf der Zeitstrahl-Wand.</li>
-</ol>
-<p class="klein">Diese Seite speichert nichts und schickt nichts weg; sie rechnet nur in deinem Browser.</p>
+<p>Alle Sternchen, die auf der Zeitachse, der Wand oder in der Kartenliste gesetzt werden, kommen automatisch hierher – einmal pro Gerät, immer mit dem aktuellen Stand. Die Seite zählt, wie viele Sternchen jede Karte hat. Lege fest, wie viele Karten auf die Wand sollen, und zeige diese Auswahl an.</p>
+<p class="klein">Einzelne Stimmen kannst du in der Google-Tabelle im Blatt „Sterne“ mit einem x in der letzten Spalte aus der Wertung nehmen.</p>
 </section>
-<p id="eigen" class="klein"></p>
+<div class="knoepfe"><button id="laden">neu laden</button><span id="ladestand" class="klein"></span></div>
+<details class="tc"><summary>ältere Sternchen-Links dazunehmen</summary>
 <textarea id="links" placeholder="Sternchen-Links hier einfügen …"></textarea>
-<div class="knoepfe"><button id="los">auswerten</button><button id="meine" class="grau">meine eigenen Sternchen hinzufügen</button></div>
+<div class="knoepfe"><button id="los">mit auswerten</button></div>
+</details>
 <div id="ergebnis" hidden>
 <p><b id="n-pers">0</b> Personen haben abgestimmt:</p>
 <div class="personen" id="personen"></div>
@@ -33,6 +31,7 @@
 </div>
 </main>
 <script src="assets/karten.js"></script>
+<script src="assets/skript-url.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const byId = Object.fromEntries(CARDS.map(c => [c.id, c]));
@@ -40,15 +39,23 @@ const order = Object.fromEntries(CARDS.map((c, i) => [c.id, i]));
 const spur = { s: 'Schule', v: 'Vreden/Grenze', w: 'Welt' };
 let rang = [];
 
-// eigene Sternchen aus diesem Browser
-let eigene = [];
-try { eigene = JSON.parse(localStorage.getItem('zeitstrahl-sterne') || '[]').filter(id => byId[id]); } catch (e) {}
-$('eigen').textContent = eigene.length ? 'In diesem Browser sind ' + eigene.length + ' eigene Sternchen gespeichert.' : '';
-$('meine').hidden = !eigene.length;
-$('meine').onclick = () => {
-  $('links').value += '\n' + location.href.replace(/[^/]*([?#].*)?$/, '') + 'auswertung.html#name=' + encodeURIComponent('meine Sternchen') + '&s=' + eigene.join(',');
+// Stimmen aus der Google-Tabelle
+let server = [];
+async function laden() {
+  if (!SKRIPT_URL) { $('ladestand').textContent = 'Die Google-Tabelle ist noch nicht verbunden.'; return; }
+  $('ladestand').textContent = 'wird geladen …';
+  try {
+    const r = await fetch(SKRIPT_URL + '?art=sterne', { cache: 'no-store' });
+    const d = await r.json();
+    if (!d.ok || !d.personen) throw new Error('alt');
+    server = d.personen;
+    $('ladestand').textContent = 'Stand: ' + new Date().toLocaleTimeString('de-DE', { hour: '2-digit', minute: '2-digit' }) + ' Uhr';
+  } catch (e) {
+    $('ladestand').textContent = 'Die Stimmen konnten nicht geladen werden. Ist das Google-Skript schon auf dem neuesten Stand?';
+  }
   auswerten();
-};
+}
+$('laden').onclick = laden;
 
 // ein Link, der direkt geöffnet wurde, landet gleich im Feld
 if (/[#&]s=/.test(location.hash)) $('links').value = location.href;
@@ -56,8 +63,13 @@ if (/[#&]s=/.test(location.hash)) $('links').value = location.href;
 function auswerten() {
   const text = $('links').value;
   const personen = new Map();
+  server.forEach((p, i) => {
+    let name = p.name && p.name !== 'ohne Namen' ? p.name : 'ohne Namen ' + (i + 1);
+    while (personen.has(name)) name += '*';
+    personen.set(name, [...new Set(p.ids.filter(id => byId[id]))].slice(0, 45));
+  });
   const re = /auswertung\.html#name=([^&\s]*)&s=([A-Za-z0-9,\-]*)/g;
-  let m, nr = 0;
+  let m, nr = server.length;
   while ((m = re.exec(text))) {
     nr++;
     let name = m[1]; try { name = decodeURIComponent(name); } catch (e) {}
@@ -109,7 +121,7 @@ $('kopie').onclick = async () => {
   const t = rang.slice(0, top).map((id, i) => (i + 1) + '. ' + id + ' (' + zahl[id] + ' ★) ' + byId[id].year + ': ' + byId[id].text).join('\n');
   try { await navigator.clipboard.writeText(t); $('kopie').textContent = 'kopiert'; } catch (e) {}
 };
-if ($('links').value) auswerten();
+laden();
 </script>
 </body>
 </html>

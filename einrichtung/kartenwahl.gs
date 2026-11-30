@@ -2,7 +2,8 @@
  * Kartenwahl für den Zeitstrahl „zeit- und grenzenlos“ – Google Apps Script
  *
  * Speichert, welche Schülerin oder welcher Schüler welche Karte vertieft,
- * und nimmt Fotos von Quellen und Exponaten an (Ordner „Zeitstrahl Fotos“ im Drive).
+ * nimmt Fotos von Quellen und Exponaten an (Ordner „Zeitstrahl Fotos“ im Drive)
+ * und speichert die Sternchen (bis zu 45 zentrale Karten pro Person).
  * Einrichtung: siehe README im Ordner „einrichtung“.
  */
 
@@ -10,12 +11,49 @@ const MAX_PRO_PERSON = 4;   // so viele Karten darf eine Person wählen
 const MAX_PRO_KARTE = 1;    // so viele Personen dürfen dieselbe Karte wählen
 const BLATT = 'Wahl';
 const FOTO_BLATT = 'Fotos';
+const STERN_BLATT = 'Sterne';
+const MAX_STERNE = 45;
 const FOTO_ORDNER = 'Zeitstrahl Fotos';
 const MAX_FOTO_BYTES = 4 * 1024 * 1024;
 
 /** Einmal im Editor ausführen: legt Blatt und Ordner an und fragt die Berechtigungen ab. */
 function einrichten() {
-  blatt_(); fotoBlatt_(); ordner_();
+  blatt_(); fotoBlatt_(); sternBlatt_(); ordner_();
+}
+
+function sternBlatt_() {
+  const ss = SpreadsheetApp.getActiveSpreadsheet();
+  let sh = ss.getSheetByName(STERN_BLATT);
+  if (!sh) {
+    sh = ss.insertSheet(STERN_BLATT);
+    sh.appendRow(['Zeit', 'Name', 'Schlüssel', 'Anzahl', 'Karten', 'nicht werten (x)']);
+    sh.setFrozenRows(1);
+  }
+  return sh;
+}
+
+function sternePersonen_() {
+  const sh = sternBlatt_();
+  const n = sh.getLastRow() - 1;
+  if (n < 1) return [];
+  return sh.getRange(2, 1, n, 6).getValues()
+    .filter(r => r[4] && !String(r[5]).trim())
+    .map(r => ({ name: String(r[1]) || 'ohne Namen', ids: String(r[4]).split(',').filter(Boolean), zeit: r[0] }));
+}
+
+function sterne_(d) {
+  const schluessel = String(d.schluessel || '').slice(0, 64);
+  if (schluessel.length < 12) return antwort_({ ok: false, fehler: 'Ungültiger Schlüssel.' });
+  const name = String(d.name || '').trim().replace(/\s+/g, ' ').slice(0, 40);
+  const ids = [...new Set((Array.isArray(d.ids) ? d.ids : []).map(String).filter(id => /^[SVW]-[0-9a-z]+$/i.test(id)))].slice(0, MAX_STERNE);
+  const sh = sternBlatt_();
+  const n = sh.getLastRow() - 1;
+  const schl = n > 0 ? sh.getRange(2, 3, n, 1).getValues().map(r => String(r[0])) : [];
+  const i = schl.indexOf(schluessel);
+  const zeile = [new Date(), name, schluessel, ids.length, ids.join(',')];
+  if (i >= 0) sh.getRange(i + 2, 1, 1, 5).setValues([zeile]);
+  else sh.appendRow(zeile.concat(['']));
+  return antwort_({ ok: true, anzahl: ids.length });
 }
 
 function fotoBlatt_() {
@@ -73,7 +111,8 @@ function antwort_(obj) {
   return ContentService.createTextOutput(JSON.stringify(obj)).setMimeType(ContentService.MimeType.JSON);
 }
 
-function doGet() {
+function doGet(e) {
+  if (e && e.parameter && e.parameter.art === 'sterne') return antwort_({ ok: true, personen: sternePersonen_() });
   return antwort_({ ok: true, wahl: liste_(), fotos: fotos_(), maxPerson: MAX_PRO_PERSON, maxKarte: MAX_PRO_KARTE });
 }
 
@@ -82,6 +121,7 @@ function doPost(e) {
   lock.waitLock(10000);
   try {
     const d = JSON.parse(e.postData.contents || '{}');
+    if (d.aktion === 'sterne') return sterne_(d);
     const karte = String(d.karte || '').trim().slice(0, 20);
     const name = String(d.name || '').trim().replace(/\s+/g, ' ').slice(0, 40);
     const schluessel = String(d.schluessel || '').slice(0, 64);
