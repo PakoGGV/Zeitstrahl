@@ -23,3 +23,11 @@ Stand: 30.11.2026. Inhalte teilweise noch ungeprüft, Bildrechte noch ungeklärt
 ## Kartenwahl (Vertiefung)
 
 Schülerinnen und Schüler wählen im Kartenfenster je vier Karten; alle sehen auf Wand und Liste „vertieft von …“. Speicher: Google-Tabelle mit Apps Script, Einrichtung in `einrichtung/README.md`. Ohne eingetragene `WAHL_URL` in `assets/wahl.js` ist die Funktion ausgeblendet.
+
+
+## Ansichten (seit 30.11.2026)
+
+- `index.html`: Startseite mit acht Epochen-Kacheln
+- `zeitachse.html`: Zoom-Zeitachse (Mausrad, zwei Finger, + / −). Herausgezoomt erscheinen nur die wichtigsten Ereignisse (Liste KERN1/KERN2 in `build.py`), „+n“ zeigt verdeckte Karten. Adresse merkt den Ausschnitt, z. B. `zeitachse.html#von=1921&bis=1945`.
+- `wand.html`: die große Wand (früher `index.html`), für digitale Wand und Druck
+- `seiten.py` erzeugt Startseite und Zeitachse, wird von `build.py` aufgerufen.

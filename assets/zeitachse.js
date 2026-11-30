@@ -1,0 +1,250 @@
+// Zoom-Zeitachse: drei Spuren, Zoom per Mausrad, zwei Fingern oder Knöpfen.
+// Karten werden nach Wichtigkeit platziert (lvl 1 vor 2 vor 3); was keinen Platz hat, wird als „+n“ gezählt.
+(() => {
+  const MIN_Y = 1630, MAX_Y = 2035, MAX_PPY = 700;
+  const LABEL_W = 34, AXIS_H = 80, CW = 236, CH = 110, GAP = 8, ROW_H = CH + 8, STRIP = 24;
+  const SPUREN = [{ k: 's', name: 'die Schule', kurz: 'Schule' }, { k: 'v', name: 'Vreden · Grenze', kurz: 'Vreden' }, { k: 'w', name: 'Deutschland · Europa', kurz: 'Europa' }];
+  const za = document.getElementById('za');
+  const L = { baender: $('za-baender'), achse: $('za-achse'), spuren: $('za-spuren'), karten: $('za-karten'), marken: $('za-marken') };
+  let left = MIN_Y, ppy = 2, breite = 1000, hoehe = 600;
+  let filter = null, nurMeine = false;
+
+  // ---------- Karten einmal anlegen ----------
+  const els = new Map();
+  CARDS.forEach(c => {
+    const d = document.createElement('div');
+    d.className = 'zk ' + c.lane + (c.open ? ' offen' : '') + (c.img ? ' mitbild' : '');
+    d.dataset.id = c.id;
+    const kopf = document.createElement('div'); kopf.className = 'zk-kopf';
+    kopf.append(sternKnopf(c.id));
+    const j = document.createElement('b'); j.textContent = c.year; kopf.append(j);
+    d.append(kopf);
+    if (c.img) { const im = document.createElement('img'); im.src = c.img; im.alt = c.cap || ''; im.loading = 'lazy'; im.draggable = false; d.append(im); }
+    const t = document.createElement('div'); t.className = 'zk-text'; t.textContent = c.text; d.append(t);
+    const ab = document.createElement('div'); ab.className = 'zk-ab';
+    ab.append(wahlAbzeichen(c.id), fotoAbzeichen(c.id)); d.append(ab);
+    d.addEventListener('click', e => { if (!bewegt) openCard(c.id); });
+    d.hidden = true;
+    L.karten.append(d); els.set(c.id, d);
+  });
+
+  // ---------- Hilfsfunktionen ----------
+  function $(id) { return document.getElementById(id); }
+  const xOf = y => LABEL_W + (y - left) * ppy;
+  const yOf = x => left + (x - LABEL_W) / ppy;
+  const minPpy = () => (breite - LABEL_W) / (MAX_Y - MIN_Y);
+  function klemmen() {
+    ppy = Math.max(minPpy(), Math.min(MAX_PPY, ppy));
+    const sicht = (breite - LABEL_W) / ppy;
+    left = Math.max(MIN_Y, Math.min(MAX_Y - sicht, left));
+  }
+  function bereich(von, bis) { ppy = (breite - LABEL_W) / Math.max(1, bis - von); left = von; klemmen(); zeichnen(); }
+  function zoomUm(px, faktor) { const y = yOf(px); ppy *= faktor; klemmen(); left = y - (px - LABEL_W) / ppy; klemmen(); zeichnen(); }
+  let anim = null;
+  function fahreZu(von, bis) {
+    const a0 = left, b0 = left + (breite - LABEL_W) / ppy, t0 = performance.now(), D = 450;
+    cancelAnimationFrame(anim);
+    const schritt = now => {
+      const t = Math.min(1, (now - t0) / D), e = t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+      bereich(a0 + (von - a0) * e, b0 + (bis - b0) * e);
+      if (t < 1) anim = requestAnimationFrame(schritt);
+    };
+    anim = requestAnimationFrame(schritt);
+  }
+
+  // ---------- Zeichnen ----------
+  let geplant = false;
+  function zeichnen() { if (!geplant) { geplant = true; requestAnimationFrame(() => { geplant = false; layout(); }); } }
+
+  function layout() {
+    breite = za.clientWidth; hoehe = za.clientHeight;
+    klemmen();
+    const rechts = left + (breite - LABEL_W) / ppy;
+    // Zeilen auf die Spuren verteilen
+    const R = Math.max(3, Math.floor((hoehe - AXIS_H - 3 * STRIP - 6) / ROW_H));
+    const rs = R <= 3 ? 1 : Math.max(2, Math.round(R * 0.5)), rv = Math.max(1, Math.floor((R - rs) / 2)), rw = Math.max(1, R - rs - rv);
+    const zeilen = { s: rs, v: rv, w: rw };
+    let top = AXIS_H; const oben = {};
+    SPUREN.forEach(s => { oben[s.k] = top; top += zeilen[s.k] * ROW_H + STRIP; });
+
+    // Epochenbänder
+    L.baender.textContent = '';
+    ZA.epochen.forEach((e, i) => {
+      const x1 = xOf(e.von), x2 = xOf(e.bis);
+      if (x2 < LABEL_W || x1 > breite) return;
+      const b = document.createElement('div'); b.className = 'za-band' + (i % 2 ? ' b2' : '');
+      b.style.left = Math.max(LABEL_W, x1) + 'px'; b.style.width = Math.max(0, Math.min(breite, x2) - Math.max(LABEL_W, x1)) + 'px';
+      const sichtbar = Math.min(breite, x2) - Math.max(LABEL_W, x1);
+      if (sichtbar > 60) {
+        const lab = document.createElement('div'); lab.className = 'za-band-t';
+        lab.innerHTML = '<b></b> <span></span>'; lab.firstChild.textContent = e.k;
+        if (sichtbar > 230) lab.lastChild.textContent = e.t;
+        b.append(lab);
+      }
+      L.baender.append(b);
+    });
+    // Zeitfenster
+    let letzteFahne = -1e9;
+    ZA.fenster.forEach(f => {
+      const x = xOf(f.x); if (x < LABEL_W - 40 || x > breite + 40) return;
+      const platz = x - letzteFahne > (ppy >= 5 ? 130 : 56); if (platz) letzteFahne = x;
+      const w = Math.max(6, ppy * 1.0);
+      const s = document.createElement('div'); s.className = 'za-fenster'; s.style.left = (x - w / 2) + 'px'; s.style.width = w + 'px';
+      if (platz) { const t = document.createElement('div'); t.className = 'za-fenster-t'; t.textContent = (ppy >= 5 ? 'Zeitfenster ' : '') + f.j; s.append(t); }
+      L.baender.append(s);
+    });
+    // Achse mit Jahreszahlen
+    L.achse.textContent = '';
+    const schritte = [1, 2, 5, 10, 20, 25, 50, 100];
+    const step = schritte.find(s => s * ppy >= 64) || 100;
+    for (let y = Math.ceil(left / step) * step; y <= rechts; y += step) {
+      const t = document.createElement('div'); t.className = 'za-tick' + (y % (step * 5) === 0 ? ' gross' : '');
+      t.style.left = xOf(y) + 'px'; t.textContent = y; L.achse.append(t);
+    }
+    // Spuren-Beschriftung und Trennlinien
+    L.spuren.textContent = '';
+    SPUREN.forEach(s => {
+      const d = document.createElement('div'); d.className = 'za-spur ' + s.k;
+      d.style.top = oben[s.k] + 'px'; d.style.height = (zeilen[s.k] * ROW_H + STRIP) + 'px';
+      const n = document.createElement('span'); n.textContent = (zeilen[s.k] * ROW_H + STRIP) < 175 ? s.kurz : s.name; d.append(n); L.spuren.append(d);
+    });
+
+    // Karten platzieren
+    const ids = nurMeine ? sterne : filter;
+    const versteckt = { s: [], v: [], w: [] };
+    const belegt = { s: [], v: [], w: [] };
+    for (const k in belegt) for (let r = 0; r < zeilen[k]; r++) belegt[k].push([]);
+    const sortiert = CARDS.filter(c => !ids || ids.has(c.id)).slice().sort((a, b) => a.lvl - b.lvl || a.x - b.x);
+    const gezeigt = new Set();
+    for (const c of sortiert) {
+      const x = xOf(c.x) - 14;
+      if (x + CW < LABEL_W - 20 || x > breite + 20) continue;
+      const reihen = belegt[c.lane];
+      let r = reihen.findIndex(iv => iv.every(([a, b]) => x + CW + GAP <= a || x >= b + GAP));
+      if (r < 0) { versteckt[c.lane].push(xOf(c.x)); continue; }
+      reihen[r].push([x, x + CW]);
+      const d = els.get(c.id);
+      d.style.transform = `translate(${Math.round(x)}px,${oben[c.lane] + r * ROW_H}px)`;
+      d.classList.toggle('sternkarte', sterne.has(c.id));
+      gezeigt.add(c.id);
+    }
+    els.forEach((d, id) => { d.hidden = !gezeigt.has(id); });
+
+    // „+n“-Marken für verdeckte Karten
+    L.marken.textContent = '';
+    SPUREN.forEach(s => {
+      const xs = versteckt[s.k].sort((a, b) => a - b);
+      let gruppe = [];
+      const raus = () => {
+        if (!gruppe.length) return;
+        const mx = gruppe.reduce((a, b) => a + b, 0) / gruppe.length;
+        const m = document.createElement('button'); m.className = 'za-mehr ' + s.k; m.textContent = '+' + gruppe.length;
+        m.title = gruppe.length + ' weitere Ereignisse – hineinzoomen';
+        m.style.left = Math.max(LABEL_W + 2, Math.min(breite - 50, mx - 20)) + 'px';
+        m.style.top = (oben[s.k] + zeilen[s.k] * ROW_H + 2) + 'px';
+        m.onclick = () => { if (!bewegt) fahreZu(yOf(mx) - (breite - LABEL_W) / ppy / 6, yOf(mx) + (breite - LABEL_W) / ppy / 6); };
+        L.marken.append(m); gruppe = [];
+      };
+      xs.forEach(x => { if (gruppe.length && x - gruppe[0] > 90) raus(); gruppe.push(x); });
+      raus();
+    });
+    // aktive Epoche markieren
+    const mitte = left + (breite - LABEL_W) / ppy / 2;
+    const eng = (breite - LABEL_W) / ppy < 140;
+    document.querySelectorAll('#chips .chip').forEach(ch => ch.classList.toggle('an', eng && mitte >= +ch.dataset.von && mitte < +ch.dataset.bis + (ch.dataset.bis === '2027' ? 20 : 0)));
+    hashMerken();
+  }
+
+  // ---------- Adresse merken (zum Teilen und Zurückkehren) ----------
+  let hashT = null;
+  function hashMerken() {
+    clearTimeout(hashT);
+    hashT = setTimeout(() => {
+      const von = Math.round(left), bis = Math.round(left + (breite - LABEL_W) / ppy);
+      const rest = location.hash.replace(/^#/, '').split('&').filter(p => p && !/^(von|bis)=/.test(p));
+      history.replaceState(null, '', '#' + ['von=' + von, 'bis=' + bis, ...rest].join('&'));
+    }, 300);
+  }
+  function ausHash() {
+    const h = location.hash, g = n => (h.match(new RegExp('[#&]' + n + '=([^&]*)')) || [])[1];
+    const z = g('zeige'), box = $('auswahl');
+    if (z) {
+      filter = new Set(decodeURIComponent(z).split(',').filter(id => byId[id]));
+      const t = g('titel'); box.textContent = (t ? decodeURIComponent(t) + ': ' : 'Auswahl: ') + filter.size + ' Karten ';
+      const a = document.createElement('a'); a.href = '#'; a.textContent = 'alle Karten zeigen';
+      a.onclick = e => { e.preventDefault(); filter = null; box.hidden = true; history.replaceState(null, '', location.pathname); zeichnen(); };
+      box.append(a); box.hidden = false;
+    } else { filter = null; box.hidden = true; }
+    return [g('von'), g('bis')];
+  }
+
+  // ---------- Bedienung ----------
+  let bewegt = false;
+  za.addEventListener('wheel', e => {
+    e.preventDefault();
+    const r = za.getBoundingClientRect(), px = e.clientX - r.left;
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && !e.ctrlKey) { left += e.deltaX / ppy; klemmen(); zeichnen(); return; }
+    const d = e.deltaMode === 1 ? e.deltaY * 30 : e.deltaY;
+    zoomUm(px, Math.exp(-d * (e.ctrlKey ? 0.012 : 0.0018)));
+  }, { passive: false });
+
+  const zeiger = new Map(); let start = null;
+  za.addEventListener('pointerdown', e => {
+    if (e.button !== undefined && e.button > 0) return;
+    zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    bewegt = false;
+    start = { left, ppy, pts: new Map([...zeiger].map(([k, v]) => [k, { ...v }])), sx: e.clientX, sy: e.clientY };
+  });
+  addEventListener('pointermove', e => {
+    if (!zeiger.has(e.pointerId) || !start) return;
+    zeiger.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    const r = za.getBoundingClientRect();
+    const p = [...zeiger.values()];
+    if (p.length === 1) {
+      const dx = e.clientX - start.sx;
+      if (Math.abs(dx) > 6 || Math.abs(e.clientY - start.sy) > 6) bewegt = true;
+      if (bewegt) { left = start.left - dx / ppy; klemmen(); zeichnen(); }
+    } else if (p.length >= 2) {
+      bewegt = true;
+      const s = [...start.pts.values()];
+      if (s.length < 2) { start = { left, ppy, pts: new Map([...zeiger].map(([k, v]) => [k, { ...v }])), sx: e.clientX, sy: e.clientY }; return; }
+      const d0 = Math.hypot(s[0].x - s[1].x, s[0].y - s[1].y) || 1, d1 = Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) || 1;
+      const m0 = (s[0].x + s[1].x) / 2 - r.left, m1 = (p[0].x + p[1].x) / 2 - r.left;
+      const yAnker = start.left + (m0 - LABEL_W) / start.ppy;
+      ppy = start.ppy * d1 / d0; klemmen();
+      left = yAnker - (m1 - LABEL_W) / ppy; klemmen(); zeichnen();
+    }
+  });
+  const ende = e => {
+    zeiger.delete(e.pointerId);
+    if (zeiger.size === 1) { const [k, v] = [...zeiger][0]; start = { left, ppy, pts: new Map([[k, { ...v }]]), sx: v.x, sy: v.y }; }
+    if (!zeiger.size) { start = null; setTimeout(() => { bewegt = false; }, 0); }
+  };
+  addEventListener('pointerup', ende); addEventListener('pointercancel', ende);
+  za.addEventListener('click', e => { if (bewegt) { e.stopPropagation(); e.preventDefault(); } }, true);
+  za.addEventListener('keydown', e => {
+    const mitte = breite / 2;
+    if (e.key === '+' || e.key === '=') zoomUm(mitte, 1.5);
+    else if (e.key === '-') zoomUm(mitte, 1 / 1.5);
+    else if (e.key === 'ArrowRight') { left += 120 / ppy; klemmen(); zeichnen(); }
+    else if (e.key === 'ArrowLeft') { left -= 120 / ppy; klemmen(); zeichnen(); }
+  });
+  $('z-plus').onclick = () => zoomUm(breite / 2, 1.8);
+  $('z-minus').onclick = () => zoomUm(breite / 2, 1 / 1.8);
+  $('z-alles').onclick = () => fahreZu(MIN_Y, MAX_Y);
+  document.querySelectorAll('#chips .chip').forEach(ch => {
+    ch.onclick = () => { const a = +ch.dataset.von, b = +ch.dataset.bis, rand = (b - a) < 15 ? 2 : 4; fahreZu(a - rand, b + rand); };
+  });
+  const nb = $('nurmeine');
+  nb.onclick = () => { nurMeine = !nurMeine; nb.classList.toggle('an', nurMeine); nb.textContent = nurMeine ? 'alle Karten zeigen' : 'nur meine Sternchen'; zeichnen(); };
+  $('senden').onclick = sendenOeffnen;
+  window.nachSternen = zeichnen;
+  addEventListener('resize', zeichnen);
+  addEventListener('hashchange', () => { const [v, b] = ausHash(); if (v && b) bereich(+v, +b); else zeichnen(); });
+
+  // ---------- Start ----------
+  breite = za.clientWidth; hoehe = za.clientHeight;
+  const [von, bis] = ausHash();
+  sterneZeigen();
+  if (von && bis) bereich(+von, +bis); else bereich(MIN_Y, MAX_Y);
+})();

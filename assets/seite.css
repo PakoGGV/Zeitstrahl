@@ -114,3 +114,80 @@ body.liste{background:#f3eee3;color:#1d2433}
 .row .f-ab{font-size:15px}
 details.tc{margin-top:10px}
 details.tc summary{cursor:pointer;font-weight:600;padding:6px 0}
+
+/* ---------- Startseite ---------- */
+body.start{background:#f3eee3;margin:0;font-family:Inter,sans-serif;color:#1d2433}
+.start-kopf{background:#1d2433;color:#fff;padding:28px 24px;display:flex;flex-wrap:wrap;gap:18px;align-items:flex-end;justify-content:space-between}
+.start-kopf h1{font-family:Oswald,sans-serif;font-weight:600;font-size:clamp(36px,6vw,64px);margin:4px 0;color:#e8964f}
+.start-kopf p{margin:0;max-width:720px;font-size:18px;line-height:1.45;opacity:.92}
+.s-ueber{font-size:15px;opacity:.75}
+.btn.gross{font-size:20px;padding:16px 24px;background:#e8964f;color:#1d2433}
+.start-main{padding:10px 20px 40px;max-width:1500px;margin:0 auto}
+.start-main h2{font-family:Oswald,sans-serif;font-weight:600;font-size:26px;margin:24px 0 12px}
+.kacheln{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.kachel{display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;color:#1d2433;box-shadow:0 2px 8px rgba(29,36,51,.12);transition:transform .15s}
+.kachel:hover,.kachel:focus{transform:translateY(-3px)}
+.k-bild{height:170px;background-size:cover;background-position:center;background-color:#d9d2c3}
+.k-text{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.k-jahre{font-family:Oswald,sans-serif;font-size:32px;color:#245382;line-height:1}
+.k-titel{font-weight:700;font-size:19px}
+.k-frage{font-size:16px;line-height:1.4;color:#3a4250;flex:1}
+.k-fuss{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:#5a6372;margin-top:6px}
+.k-fenster{background:#e8964f;color:#1d2433;border-radius:6px;padding:2px 8px;font-weight:600}
+.links-gross{display:flex;flex-wrap:wrap;gap:10px}
+.links-gross .btn{font-size:17px;padding:12px 18px}
+body.start #material{margin-top:18px;border-radius:12px}
+
+/* ---------- Zeitachse ---------- */
+body.achse{margin:0;height:100vh;height:100dvh;display:flex;flex-direction:column;background:#f3eee3;overflow:hidden;font-family:Inter,sans-serif}
+body.achse #bar{flex:none}
+#z-minus,#z-plus{font-size:26px;line-height:1;min-width:52px}
+#chips{flex:none;display:flex;gap:8px;overflow-x:auto;padding:8px 12px;background:#e9e3d6}
+.chip{flex:none;background:#fff;color:#1d2433;border:1px solid #c9c1b0;border-radius:20px;padding:8px 14px;font:600 15px Inter,sans-serif}
+.chip.an{background:#1d2433;color:#fff;border-color:#1d2433}
+#za{position:relative;flex:1;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;outline:none;cursor:grab}
+#za:active{cursor:grabbing}
+#za>div{position:absolute;inset:0;pointer-events:none}
+#za-karten,#za-marken{pointer-events:none}
+.za-band{position:absolute;top:0;bottom:0;background:rgba(255,255,255,.35);border-left:1px solid rgba(29,36,51,.12)}
+.za-band.b2{background:rgba(232,150,79,.08)}
+.za-band-t{display:block;padding:6px 8px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;box-sizing:border-box}
+.za-band-t b{font-family:Oswald,sans-serif;font-size:18px;color:#245382;line-height:1.1}
+.za-band-t span{margin-left:4px}
+.za-band-t span{font-size:13px;color:#3a4250}
+.za-fenster{position:absolute;top:0;bottom:0;background:rgba(232,150,79,.22);border-left:2px solid #e8964f}
+.za-fenster-t{position:absolute;top:32px;left:4px;background:#e8964f;color:#1d2433;font:700 12px Inter,sans-serif;padding:2px 6px;border-radius:5px;white-space:nowrap}
+.za-tick{position:absolute;top:52px;transform:translateX(-50%);font:600 13px Inter,sans-serif;color:#5a6372}
+.za-tick::after{content:"";position:absolute;left:50%;top:18px;height:10px;border-left:1px solid #8a8f99}
+.za-tick.gross{color:#1d2433;font-size:15px}
+.za-spur{position:absolute;left:0;right:0;border-top:2px solid rgba(29,36,51,.18)}
+.za-spur span{position:absolute;left:0;top:0;bottom:0;width:34px;display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;transform:rotate(180deg);font:700 13px Inter,sans-serif;color:#fff;letter-spacing:.03em}
+.za-spur.s span{background:#2c5f8e}.za-spur.v span{background:#c2682a}.za-spur.w span{background:#6f7480}
+.zk{position:absolute;left:0;top:0;width:236px;height:110px;box-sizing:border-box;background:#fff;border-radius:10px;border-left:6px solid #2c5f8e;box-shadow:0 1px 4px rgba(29,36,51,.18);padding:6px 8px 6px 8px;overflow:hidden;pointer-events:auto;cursor:pointer;display:flex;flex-direction:column;gap:2px}
+.zk[hidden]{display:none}
+.zk.v{border-left-color:#c2682a}.zk.w{border-left-color:#6f7480}
+.zk.offen{border-style:dashed;border-width:2px 2px 2px 6px;border-color:#a24b12}
+.zk.sternkarte{box-shadow:0 0 0 3px #e0a100}
+.zk::before{content:"";position:absolute;left:8px;top:-1px;width:12px;height:4px;background:inherit}
+.zk-kopf{display:flex;align-items:center;gap:4px;font:700 14px Inter,sans-serif;color:#1d2433;white-space:nowrap;overflow:hidden}
+.zk-kopf .stern{font-size:22px;padding:0 2px;margin:-4px 0 -4px -4px}
+.zk-text{font-size:13px;line-height:1.3;color:#2a3140;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.zk.mitbild img{float:right;width:64px;height:64px;object-fit:cover;border-radius:6px;margin:0 0 2px 6px;order:2;position:absolute;right:6px;top:28px}
+.zk.mitbild .zk-text{margin-right:70px;-webkit-line-clamp:5}
+.zk-ab{display:flex;gap:4px;margin-top:auto}
+.zk-ab .w-ab,.zk-ab .f-ab{font-size:11px;padding:1px 6px;margin:0;display:inline-block}
+.zk-ab [hidden]{display:none!important}
+.za-mehr{position:absolute;pointer-events:auto;background:#1d2433;color:#fff;border:0;border-radius:14px;padding:3px 10px;font:700 14px Inter,sans-serif;cursor:pointer}
+.za-mehr.v{background:#c2682a}.za-mehr.w{background:#6f7480}.za-mehr.s{background:#2c5f8e}
+#za-hilfe{flex:none;font-size:14px;color:#3a4250;background:#e9e3d6;padding:8px 14px}
+body.achse #auswahl{flex:none}
+@media (max-width:700px){body.achse #bar .btn.hell[href="wand.html"],body.achse #bar #nurmeine{display:none}#za-hilfe{font-size:12px}}
+
+body.achse #bar{gap:8px;padding:8px 12px}
+body.achse #bar .btn,body.achse #bar button{padding:9px 13px;font-size:16px}
+body.achse #bar .s-box{font-size:15px}
+.za-spur span{z-index:2}
+body.achse #bar{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-width:thin}
+body.achse #bar>*{flex:none}
+@media (max-width:700px){#za-hilfe{display:none}body.achse #bar b{display:none}#chips{padding:6px 8px}.chip{padding:6px 10px;font-size:14px}}
+@media (max-height:560px){#za-hilfe{display:none}}

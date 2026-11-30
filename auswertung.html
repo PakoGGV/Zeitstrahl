@@ -9,7 +9,7 @@
 <link rel="stylesheet" href="assets/seite.css">
 </head>
 <body class="liste auswertung">
-<div id="bar"><b>Sternchen auswerten</b><a class="btn hell" href="index.html">zur Zeitstrahl-Wand</a></div>
+<div id="bar"><b>Sternchen auswerten</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a></div>
 <main>
 <section class="anleitung">
 <h1>So geht's</h1>
@@ -27,7 +27,7 @@
 <p><b id="n-pers">0</b> Personen haben abgestimmt:</p>
 <div class="personen" id="personen"></div>
 <div class="knoepfe">auf die Wand kommen die besten <input id="top" type="number" min="1" max="160" value="45"> Karten
-<a class="btn" id="wand" href="index.html">diese Auswahl auf der Wand zeigen</a><button id="kopie" class="grau">Liste kopieren</button></div>
+<a class="btn" id="wand" href="zeitachse.html">diese Auswahl auf der Zeitachse zeigen</a><a class="btn hell" id="wand2" href="wand.html">auf der Wand zeigen</a><button id="kopie" class="grau">Liste kopieren</button></div>
 <p class="klein" id="gleich"></p>
 <table><thead><tr><th>Platz</th><th>★</th><th>Karte</th><th>Ereignis</th></tr></thead><tbody id="tab"></tbody></table>
 </div>
@@ -94,7 +94,8 @@ function zeichnen() {
     tab.append(tr);
   });
   const auswahl = rang.slice(0, top);
-  $('wand').href = 'index.html#titel=' + encodeURIComponent('die besten ' + auswahl.length + ' nach Sternchen') + '&zeige=' + auswahl.join(',');
+  const teil = 'titel=' + encodeURIComponent('die besten ' + auswahl.length + ' nach Sternchen') + '&zeige=' + auswahl.join(',');
+  $('wand').href = 'zeitachse.html#' + teil; $('wand2').href = 'wand.html#' + teil;
   const grenze = rang[top - 1], nach = rang[top];
   $('gleich').textContent = (grenze && nach && zahl[grenze] === zahl[nach])
     ? 'Achtung: An der Grenze haben mehrere Karten gleich viele Sternchen (' + zahl[grenze] + '). Die Auswahl nimmt bei Gleichstand die frühere Karte; bitte die markierte Grenze in der Tabelle prüfen.'

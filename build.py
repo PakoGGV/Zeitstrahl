@@ -3,7 +3,8 @@
 
 1. Vergibt jeder Ereigniskarte (class="e" mit Jahreszahl) eine feste Kartennummer
    (data-id), falls sie noch keine hat, und schreibt sie in die Quelldatei zurück.
-2. Erzeugt index.html (Zeitstrahl-Wand) und karten.html (Kartenliste fürs Handy).
+2. Erzeugt wand.html (große Wand), karten.html (Kartenliste fürs Handy);
+   index.html (Epochen-Übersicht) und zeitachse.html entstehen mit seiten.py.
 
 Aufruf: python3 build.py PFAD/ZU/Main.dc.html
 """
@@ -47,6 +48,27 @@ EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
 LANES = {'s': ('S', 'die Schule'), 'v': ('V', 'Vreden, Kreis Borken & die Grenze'),
          'w': ('W', 'deutsche & europäische Geschichte')}
 
+# Wichtigkeit für die Zoom-Zeitachse: 1 = immer sichtbar, 2 = bei mittlerem Zoom, sonst 3
+KERN1 = set('''S-1677 S-1811 S-1811b S-1822 S-1876 S-1879 S-1921 S-1933 S-1938 S-1938b S-1945 S-1946 S-1952
+S-1968 S-1977b S-xb S-2002b S-2025 S-2027 V-1640 V-1810 V-1815 V-1825 V-1938 V-1945 V-1969 V-1995
+W-1648 W-1803 W-1815 W-1872 W-1919 W-1933 W-1945 W-1949 W-1989 W-2020'''.split())
+KERN2 = set('''S-1677c S-1767 S-1799 S-1811c S-1820 S-1825 S-1827 S-1833 S-1869 S-1898 S-1916 S-1923 S-1924
+S-1936 S-1936b S-1936c S-1940 S-1944 S-1945b S-1948 S-1951 S-1956 S-1965 S-1970 S-1973 S-1981 S-1989
+S-1997 S-2012 S-xd S-2026 S-2027b V-1665 V-1749 V-1765 V-1802 V-1833 V-1857 V-1875 V-1902 V-1920
+V-1926 V-1933 V-1944 V-1952 V-1958 V-1964 V-2017 W-1545 W-1776 W-1806 W-1810b W-1871 W-1908 W-1914
+W-1935 W-1939 W-1955 W-1965 W-1972 W-1992 W-2001 W-2005 W-2018'''.split())
+
+def jahr_zahl(y, cid):
+    '''Ungefähre Jahreszahl (mit Monat als Bruchteil) für die Position auf der Zeitachse.'''
+    m = re.search(r'(\d{1,2})\.(\d{1,2})\.(\d{4})', y)
+    if m: return round(int(m.group(3)) + (int(m.group(2)) - 1) / 12 + int(m.group(1)) / 366, 3)
+    m = re.search(r'(\d{4})', y)
+    if m: return int(m.group(1)) + 0.3
+    if '19. Jh' in y: return 1850
+    if 'heute' in y or '20??' in y: return 2024
+    m = re.search(r'-(\d{4})', cid)
+    return int(m.group(1)) if m else 2000
+
 import time
 VERSION = str(int(time.time()))
 src = open(SRC, encoding='utf-8').read()
@@ -89,12 +111,22 @@ for lm in re.finditer(r'<div class="lane (\w)".*?(?=<div class="lane |\Z)', src,
     cols = re.split(r'<div class="c">', lm.group(0))[1:]
     for ci, col in enumerate(cols):
         for cm in re.finditer(r'<div class="e( q)?" data-id="([^"]+)"[^>]*><b class="y">([^<]*)</b>(.*?)</div>', col, re.S):
-            text = re.sub(r'<span class="(t|pc)">[^<]*</span>', '', cm.group(4))
+            inner = cm.group(4)
+            im = re.search(r'<img[^>]*src="([^"]+)"[^>]*>', inner)
+            pc = re.search(r'<span class="pc">([^<]*)</span>', inner)
+            tg = re.search(r'<span class="t">([^<]*)</span>', inner)
+            text = re.sub(r'<span class="(t|pc)">[^<]*</span>', '', inner)
             text = re.sub(r'<svg.*?</svg>', '', text, flags=re.S)
             text = html.unescape(re.sub(r'<[^>]+>', '', text)).replace('§', '').strip()
-            cards.append({'id': cm.group(2), 'lane': lane, 'laneName': LANES[lane][1],
-                          'epoch': EPOCHS[min(ci, len(EPOCHS) - 1)], 'year': html.unescape(cm.group(3)),
-                          'text': text, 'open': bool(cm.group(1))})
+            yr = html.unescape(cm.group(3))
+            c = {'id': cm.group(2), 'lane': lane, 'laneName': LANES[lane][1],
+                 'epoch': EPOCHS[min(ci, len(EPOCHS) - 1)], 'year': yr,
+                 'text': text, 'open': bool(cm.group(1)), 'x': jahr_zahl(yr, cm.group(2)),
+                 'lvl': 1 if cm.group(2) in KERN1 else 2 if cm.group(2) in KERN2 else 3}
+            if im: c['img'] = BLOBS.get(im.group(1), im.group(1))
+            if pc: c['cap'] = html.unescape(pc.group(1))
+            if tg: c['tag'] = html.unescape(tg.group(1))
+            cards.append(c)
 
 helmet = re.search(r'<helmet>(.*?)</helmet>', src, re.S).group(1)
 body = re.search(r'</helmet>(.*?)</x-dc>', src, re.S).group(1)
@@ -116,7 +148,7 @@ index = f'''<!doctype html>
 <link rel="stylesheet" href="assets/seite.css">
 </head>
 <body class="wand">
-<div id="bar"><b>zeit- und grenzenlos · Zeitstrahl</b><span class="note">Entwurf, Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</span>
+<div id="bar"><b>zeit- und grenzenlos · Wand</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a><span class="note">Entwurf, Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</span>
 <button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a><a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a>
 <span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="nurmeine">nur meine Sternchen</button><button id="senden">Sternchen senden</button><a class="btn hell" href="auswertung.html">Auswertung</a>
 <span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span><button id="frei" class="nur-wahl" hidden>nur freie Karten</button></div>
@@ -183,7 +215,7 @@ sterneZeigen();ausHash();
 </body>
 </html>'''
 index = re.sub(r'(assets/[a-z]+\.(?:js|css))"', r'\1?v=' + VERSION + '"', index)
-open('index.html', 'w', encoding='utf-8').write(index)
+open('wand.html', 'w', encoding='utf-8').write(index)
 
 liste = f'''<!doctype html>
 <html lang="de">
@@ -196,7 +228,7 @@ liste = f'''<!doctype html>
 <link rel="stylesheet" href="assets/seite.css">
 </head>
 <body class="liste">
-<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">zur Zeitstrahl-Wand</a><span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="senden">Sternchen senden</button><span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span></div>
+<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a><span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="senden">Sternchen senden</button><span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span></div>
 <nav id="material"><span>Material:</span><a href="https://claude.ai/artifact/7UXJfyc9WeGrsRvuawNncC" target="_blank" rel="noopener">Präsentation „350 Jahre Georgianum“</a><a href="https://claude.ai/artifact/9td645GXtb1Y8Rgsokz4aA" target="_blank" rel="noopener">Präsentation „Exponate und Kernaussagen“</a><a href="material/Exponatliste_mit_Fotos.xlsx" download>Exponatliste (Excel)</a></nav>
 <main>
 <section class="anleitung">
@@ -204,8 +236,7 @@ liste = f'''<!doctype html>
 <ol>
 <li>Suche die Karte im Zeitstrahl, zu der deine Quelle oder dein Objekt passt. Jede Karte hat eine Nummer, z. B. <b>S-1811</b> (S = Schule, V = Vreden/Grenze, W = Welt).</li>
 <li>Fotografiere die Quelle oder das Objekt: ganz im Bild, scharf, ohne Spiegelung. Bei Objekten einen Maßstab oder ein Lineal daneben legen.</li>
-<li>Tippe auf <b>zuordnen</b>, kopiere die Vorlage und öffne TaskCards.</li>
-<li>Lege in der Spalte der passenden Epoche eine neue Karte an: Titel = Kartennummer, Foto anhängen, Vorlage einfügen und ausfüllen.</li>
+<li>Tippe auf <b>zuordnen</b> und dann auf <b>Foto hinzufügen</b>. Trag deinen Spitznamen ein, schreib, was zu sehen ist und wo das Original liegt, und lade das Foto hoch.</li>
 </ol>
 <p class="nur-wahl" hidden>Zur Vertiefung wählst du vier Karten: Tippe auf <b>zuordnen</b>, trag oben im Fenster deinen Spitznamen ein und tippe auf <b>Karte wählen</b>. Alle sehen dann, wer welche Karte bearbeitet.</p>
 <p>Außerdem kannst du mit ☆ bis zu 45 Karten markieren, die für dich zentral sind. Mit „Sternchen senden“ gibst du deine Auswahl als Link weiter.</p>
@@ -231,3 +262,4 @@ liste = re.sub(r'(assets/[a-z]+\.(?:js|css))"', r'\1?v=' + VERSION + '"', liste)
 open('karten.html', 'w', encoding='utf-8').write(liste)
 open('assets/karten.js', 'w', encoding='utf-8').write('const CARDS=' + cards_json + ';\n')
 print(len(cards), 'Karten')
+import subprocess; subprocess.run([sys.executable, 'seiten.py', VERSION], check=True)
