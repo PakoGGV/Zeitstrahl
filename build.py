@@ -87,7 +87,7 @@ index = f'''<!doctype html>
 </head>
 <body class="wand">
 <div id="bar"><b>zeit- und grenzenlos · Zeitstrahl</b><span class="note">Entwurf, Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</span>
-<button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a></div>
+<button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a><a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a></div>
 <div id="tipp">Tipp: Tippe auf eine Karte, um ihr eine Quelle oder ein Exponat zuzuordnen.</div>
 <div id="wrap"><div id="sizer"><div id="stage">{body}</div></div></div>
 {common}
@@ -146,4 +146,5 @@ liste = f'''<!doctype html>
 </body>
 </html>'''
 open('karten.html', 'w', encoding='utf-8').write(liste)
+open('assets/karten.js', 'w', encoding='utf-8').write('const CARDS=' + cards_json + ';\n')
 print(len(cards), 'Karten')

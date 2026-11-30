@@ -8,6 +8,7 @@ Stand: 30.11.2026. Inhalte teilweise noch ungeprüft, Bildrechte noch ungeklärt
 
 - `index.html`: die Zeitstrahl-Wand. Jede Karte hat eine Kartennummer (S = Schule, V = Vreden/Grenze, W = Welt); antippen öffnet das Zuordnen-Fenster.
 - `karten.html`: alle Karten als Liste fürs Handy, mit Suche und Filter. Hier ordnen die Schülerinnen und Schüler Quellen und Exponate zu: Vorlage kopieren, im TaskCards-Board eine Karte mit Foto anlegen.
+- `anmerkungen.html`: Formular für Anmerkungen von kult und Kollegium (Korrekturen, fehlende Ereignisse, Hinweise auf Quellen). Der Text wird kopiert und im Anmerkungs-Board eingefügt; Link dazu in `anmerkungen.html` bei `ANM_URL`.
 
 ## Aktualisieren
 

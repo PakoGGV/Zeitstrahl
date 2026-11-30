@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Anmerkungen zum Zeitstrahl – Georgianum</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/seite.css">
+<style>
+.form{background:#fff;border-radius:14px;padding:18px 20px;margin-top:16px}
+.form label{display:block;font-weight:600;font-size:16px;margin:16px 0 6px}
+.form label:first-child{margin-top:0}
+.form input,.form select,.form textarea{width:100%;box-sizing:border-box;font:17px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid #b9b2a3;background:#fff}
+.form textarea{height:150px;line-height:1.4}
+.arten{display:flex;flex-wrap:wrap;gap:8px}
+.arten label{margin:0;font-weight:400;display:flex;align-items:center;gap:8px;background:#f3eee3;border-radius:10px;padding:10px 14px;cursor:pointer}
+.arten input{width:auto}
+#karteText{background:#f3eee3;border-radius:10px;padding:10px 12px;margin-top:8px;font-size:15px;line-height:1.35}
+#karteText:empty{display:none}
+.knoepfe{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+#ok{color:#2f7d32;font-weight:600;margin-top:10px;min-height:1.4em}
+#warn{color:#a24b12;font-weight:600}
+.klein{font-size:14px;color:#5a6372}
+</style>
+</head>
+<body class="liste">
+<div id="bar"><b>Anmerkungen zum Zeitstrahl</b><a class="btn hell" href="index.html">zur Zeitstrahl-Wand</a></div>
+<main>
+<section class="anleitung">
+<h1>Ihre Anmerkung hilft uns</h1>
+<p>Der Zeitstrahl für die Ausstellung „zeit- und grenzenlos – 350 Jahre Georgianum“ ist ein Entwurf. Wir freuen uns über Korrekturen, fehlende Ereignisse und Hinweise auf Quellen.</p>
+<ol>
+<li>Formular ausfüllen.</li>
+<li><b>kopieren und Board öffnen</b> antippen.</li>
+<li>Im TaskCards-Board in der passenden Spalte eine neue Karte anlegen und den Text einfügen.</li>
+</ol>
+</section>
+
+<div class="form">
+<label>Was möchten Sie anmerken?</label>
+<div class="arten">
+<label><input type="radio" name="art" value="Korrektur" checked> Korrektur zu einer Karte</label>
+<label><input type="radio" name="art" value="fehlendes Ereignis"> fehlendes Ereignis</label>
+<label><input type="radio" name="art" value="Hinweis auf Quelle oder Exponat"> Hinweis auf Quelle oder Exponat</label>
+<label><input type="radio" name="art" value="sonstige Anmerkung"> sonstige Anmerkung</label>
+</div>
+
+<label for="karte">Zu welcher Karte?</label>
+<select id="karte"><option value="">keine bestimmte Karte</option></select>
+<div id="karteText"></div>
+
+<label for="jahr">Jahr oder Datum (bei fehlendem Ereignis)</label>
+<input id="jahr" placeholder="z. B. 1926">
+
+<label for="text">Ihre Anmerkung</label>
+<textarea id="text" placeholder="Was stimmt nicht, was fehlt, was sollte ergänzt werden?"></textarea>
+
+<label for="beleg">Beleg oder Quelle (falls bekannt)</label>
+<input id="beleg" placeholder="z. B. Stadtarchiv, Buch mit Seitenzahl, Zeitzeuge">
+
+<label for="name">Name</label>
+<input id="name" autocomplete="name">
+
+<label for="von">Einrichtung</label>
+<select id="von">
+<option>kult Westmünsterland</option>
+<option>Kollegium Georgianum</option>
+<option>Schülerin oder Schüler</option>
+<option>Stadtarchiv / Heimatverein</option>
+<option>sonstige</option>
+</select>
+
+<div class="knoepfe">
+<button id="los">kopieren und Board öffnen</button>
+<button class="grau" id="nur">nur kopieren</button>
+</div>
+<div id="ok"></div>
+<p class="klein">Ihr Text wird nur in die Zwischenablage kopiert; diese Seite speichert nichts. Sichtbar wird die Anmerkung erst, wenn Sie sie im TaskCards-Board einfügen. Alle mit dem Link zum Board können sie lesen.</p>
+</div>
+</main>
+<script src="assets/karten.js"></script>
+<script>
+// Link zum TaskCards-Board für Anmerkungen (mit Schreibrecht)
+const ANM_URL = '';
+
+const $ = id => document.getElementById(id);
+const sel = $('karte');
+let ep = null, grp = null;
+CARDS.forEach(c => {
+  if (c.epoch !== ep) { grp = document.createElement('optgroup'); grp.label = c.epoch; sel.append(grp); ep = c.epoch; }
+  const o = document.createElement('option');
+  o.value = c.id;
+  o.textContent = c.id + ' · ' + c.year + ' · ' + c.text.slice(0, 60) + (c.text.length > 60 ? ' …' : '');
+  grp.append(o);
+});
+const byId = Object.fromEntries(CARDS.map(c => [c.id, c]));
+const show = () => { const c = byId[sel.value]; $('karteText').textContent = c ? c.year + ': ' + c.text : ''; };
+sel.addEventListener('change', show);
+const pre = new URLSearchParams(location.search).get('karte');
+if (pre && byId[pre]) { sel.value = pre; show(); }
+
+function textBauen() {
+  const art = document.querySelector('input[name=art]:checked').value;
+  const c = byId[sel.value];
+  const z = ['Anmerkung: ' + art];
+  if (c) z.push('Karte: ' + c.id + ' (' + c.year + ')');
+  if ($('jahr').value.trim()) z.push('Jahr/Datum: ' + $('jahr').value.trim());
+  z.push('', $('text').value.trim());
+  if ($('beleg').value.trim()) z.push('', 'Beleg: ' + $('beleg').value.trim());
+  z.push('', 'Von: ' + ($('name').value.trim() || 'ohne Namen') + ', ' + $('von').value);
+  return { titel: (c ? c.id + ' – ' : '') + art, text: z.join('\n') };
+}
+async function kopieren() {
+  if (!$('text').value.trim()) { $('ok').innerHTML = '<span id="warn">Bitte schreiben Sie zuerst Ihre Anmerkung.</span>'; return false; }
+  const t = textBauen();
+  const all = t.titel + '\n\n' + t.text;
+  try { await navigator.clipboard.writeText(all); }
+  catch (e) { const a = document.createElement('textarea'); a.value = all; document.body.append(a); a.select(); document.execCommand('copy'); a.remove(); }
+  $('ok').textContent = 'Kopiert. Im Board eine neue Karte anlegen und den Text einfügen (Titel = erste Zeile).';
+  return true;
+}
+$('nur').onclick = kopieren;
+$('los').onclick = async () => {
+  if (!(await kopieren())) return;
+  if (ANM_URL) window.open(ANM_URL, '_blank', 'noopener');
+  else $('ok').textContent += ' Der Link zum Anmerkungs-Board folgt noch.';
+};
+</script>
+</body>
+</html>

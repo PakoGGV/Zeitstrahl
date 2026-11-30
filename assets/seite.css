@@ -38,3 +38,4 @@ body.liste{background:#f3eee3;color:#1d2433}
 #dlg .knoepfe{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
 #dlg .grau{background:#e3e5ea;color:#1d2433}
 #dlg .ok{color:#2f7d32;font-weight:600;min-height:1.4em}
+.grau{background:#e3e5ea !important;color:#1d2433 !important}

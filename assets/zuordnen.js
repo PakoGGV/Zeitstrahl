@@ -31,6 +31,7 @@ function openCard(id) {
   const b = $('d-board');
   if (BOARD_URL) { b.href = BOARD_URL; b.style.display = ''; }
   else { b.removeAttribute('href'); b.style.display = 'none'; $('d-ok').textContent = 'Der Link zum TaskCards-Board folgt noch.'; }
+  $('d-anm').href = 'anmerkungen.html?karte=' + encodeURIComponent(c.id === 'NEU' ? '' : c.id);
   $('dlg').showModal();
 }
 
