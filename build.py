@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Baut die GitHub-Seiten aus der Design-Datei Main.dc.html.
+
+1. Vergibt jeder Ereigniskarte (class="e" mit Jahreszahl) eine feste Kartennummer
+   (data-id), falls sie noch keine hat, und schreibt sie in die Quelldatei zurück.
+2. Erzeugt index.html (Zeitstrahl-Wand) und karten.html (Kartenliste fürs Handy).
+
+Aufruf: python3 build.py PFAD/ZU/Main.dc.html
+"""
+import html, json, re, sys
+
+SRC = sys.argv[1]
+BLOBS = {
+    '/_blob/662726c6ebafb7d81f1f7d424ae64a77': 'img/stadtbrand1811.jpg',
+    '/_blob/2b5c03c605c4768afc3f45bf10bd6f02': 'img/rektoratschule1822.jpg',
+}
+EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
+          '1921–1945', '1945–1965', '1965–2000', '2000 → 2027']
+LANES = {'s': ('S', 'die Schule'), 'v': ('V', 'Vreden, Kreis Borken & die Grenze'),
+         'w': ('W', 'deutsche & europäische Geschichte')}
+
+src = open(SRC, encoding='utf-8').read()
+
+# --- 1. Kartennummern vergeben -------------------------------------------
+used = set(re.findall(r'data-id="([^"]+)"', src))
+out, pos = [], 0
+lane = None
+card_re = re.compile(r'<div class="lane (\w)"|<div class="e( q)?"( data-id="[^"]*")?')
+for m in card_re.finditer(src):
+    if m.group(1):
+        lane = m.group(1)
+        continue
+    if m.group(3) or lane not in LANES:
+        continue
+    # Jahr aus dem folgenden <b class="y">…</b>
+    rest = src[m.end():m.end() + 400]
+    ym = re.match(r'[^>]*><b class="y">([^<]*)</b>', rest)
+    if not ym:
+        continue
+    yr = re.search(r'(\d{4})', ym.group(1))
+    base = LANES[lane][0] + '-' + (yr.group(1) if yr else 'x')
+    cid, n = base, 1
+    while cid in used:
+        n += 1
+        cid = base + 'abcdefghij'[n - 1]
+    used.add(cid)
+    out.append(src[pos:m.end()] + f' data-id="{cid}"')
+    pos = m.end()
+out.append(src[pos:])
+src = ''.join(out)
+open(SRC, 'w', encoding='utf-8').write(src)
+
+# --- 2. Karten einsammeln ------------------------------------------------
+cards = []
+for lm in re.finditer(r'<div class="lane (\w)".*?(?=<div class="lane |\Z)', src, re.S):
+    lane = lm.group(1)
+    if lane not in LANES:
+        continue
+    cols = re.split(r'<div class="c">', lm.group(0))[1:]
+    for ci, col in enumerate(cols):
+        for cm in re.finditer(r'<div class="e( q)?" data-id="([^"]+)"[^>]*><b class="y">([^<]*)</b>(.*?)</div>', col, re.S):
+            text = re.sub(r'<span class="t">[^<]*</span>', '', cm.group(4))
+            text = re.sub(r'<svg.*?</svg>', '', text, flags=re.S)
+            text = html.unescape(re.sub(r'<[^>]+>', '', text)).replace('§', '').strip()
+            cards.append({'id': cm.group(2), 'lane': lane, 'laneName': LANES[lane][1],
+                          'epoch': EPOCHS[min(ci, len(EPOCHS) - 1)], 'year': html.unescape(cm.group(3)),
+                          'text': text, 'open': bool(cm.group(1))})
+
+helmet = re.search(r'<helmet>(.*?)</helmet>', src, re.S).group(1)
+body = re.search(r'</helmet>(.*?)</x-dc>', src, re.S).group(1)
+for k, v in BLOBS.items():
+    body = body.replace(k, v)
+assert '/_blob/' not in body, 'neues Bild: in BLOBS eintragen'
+
+cards_json = json.dumps(cards, ensure_ascii=False).replace('<', '\\u003c')
+common = open('assets/zuordnen.html', encoding='utf-8').read()
+
+index = f'''<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Zeitstrahl „zeit- und grenzenlos“ – 350 Jahre Georgianum (Entwurf)</title>
+{helmet}
+<link rel="stylesheet" href="assets/seite.css">
+</head>
+<body class="wand">
+<div id="bar"><b>zeit- und grenzenlos · Zeitstrahl</b><span class="note">Entwurf, Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</span>
+<button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a></div>
+<div id="tipp">Tipp: Tippe auf eine Karte, um ihr eine Quelle oder ein Exponat zuzuordnen.</div>
+<div id="wrap"><div id="sizer"><div id="stage">{body}</div></div></div>
+{common}
+<script>const CARDS={cards_json};</script>
+<script src="assets/zuordnen.js"></script>
+<script>
+const W=7240,H=4400,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
+let mode='fit';
+function apply(){{const k=mode==='fit'?Math.min((innerWidth-32)/W,1):1;stage.style.transform='scale('+k+')';sizer.style.width=W*k+'px';sizer.style.height=H*k+'px';}}
+document.getElementById('fit').onclick=()=>{{mode='fit';apply()}};
+document.getElementById('full').onclick=()=>{{mode='full';apply()}};
+addEventListener('resize',apply);apply();
+document.querySelectorAll('.e[data-id]').forEach(el=>{{
+  const b=document.createElement('span');b.className='kid';b.textContent=el.dataset.id;el.prepend(b);
+  el.addEventListener('click',()=>openCard(el.dataset.id));
+}});
+</script>
+</body>
+</html>'''
+open('index.html', 'w', encoding='utf-8').write(index)
+
+liste = f'''<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quellen zuordnen – Zeitstrahl Georgianum</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/seite.css">
+</head>
+<body class="liste">
+<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">zur Zeitstrahl-Wand</a></div>
+<main>
+<section class="anleitung">
+<h1>So geht's</h1>
+<ol>
+<li>Suche die Karte im Zeitstrahl, zu der deine Quelle oder dein Objekt passt. Jede Karte hat eine Nummer, z. B. <b>S-1811</b> (S = Schule, V = Vreden/Grenze, W = Welt).</li>
+<li>Fotografiere die Quelle oder das Objekt: ganz im Bild, scharf, ohne Spiegelung. Bei Objekten einen Maßstab oder ein Lineal daneben legen.</li>
+<li>Tippe auf <b>zuordnen</b>, kopiere die Vorlage und öffne TaskCards.</li>
+<li>Lege in der Spalte der passenden Epoche eine neue Karte an: Titel = Kartennummer, Foto anhängen, Vorlage einfügen und ausfüllen.</li>
+</ol>
+<p>Passt deine Quelle zu keiner Karte? Dann nimm die Nummer <b>NEU</b> und schreib dazu, welches Ereignis fehlt.</p>
+</section>
+<div class="filter">
+<input id="q" type="search" placeholder="suchen, z. B. Stadtbrand oder 1938">
+<select id="ep"><option value="">alle Epochen</option></select>
+<select id="ln"><option value="">alle Spuren</option><option value="s">die Schule</option><option value="v">Vreden &amp; Grenze</option><option value="w">deutsche &amp; europäische Geschichte</option></select>
+</div>
+<div id="list"></div>
+</main>
+{common}
+<script>const CARDS={cards_json};</script>
+<script src="assets/zuordnen.js"></script>
+<script>renderList();</script>
+</body>
+</html>'''
+open('karten.html', 'w', encoding='utf-8').write(liste)
+print(len(cards), 'Karten')

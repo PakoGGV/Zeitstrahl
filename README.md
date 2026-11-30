@@ -3,3 +3,12 @@
 Entwurf für die Zeitstrahl-Wand der Ausstellung „zeit- und grenzenlos – 350 Jahre Georgianum“ im kult Vreden (Eröffnung 12.11.2027).
 
 Stand: 30.11.2026. Inhalte teilweise noch ungeprüft, Bildrechte noch ungeklärt.
+
+## Seiten
+
+- `index.html`: die Zeitstrahl-Wand. Jede Karte hat eine Kartennummer (S = Schule, V = Vreden/Grenze, W = Welt); antippen öffnet das Zuordnen-Fenster.
+- `karten.html`: alle Karten als Liste fürs Handy, mit Suche und Filter. Hier ordnen die Schülerinnen und Schüler Quellen und Exponate zu: Vorlage kopieren, im TaskCards-Board eine Karte mit Foto anlegen.
+
+## Aktualisieren
+
+`quelle-Main.dc.html` ist der Entwurf aus Claude Design. Neu bauen mit `python3 build.py quelle-Main.dc.html`. Vorhandene Kartennummern bleiben dabei erhalten. Den Link zum TaskCards-Board trägt man in `assets/zuordnen.js` bei `BOARD_URL` ein.

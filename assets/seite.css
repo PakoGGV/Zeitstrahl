@@ -1,0 +1,40 @@
+html,body{margin:0;background:#2b2f38;font-family:Inter,sans-serif}
+#bar{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:10px 16px;background:#1d2433;color:#fff;font-size:15px}
+#bar b{font-family:Oswald,sans-serif;font-size:18px;font-weight:600}
+#bar .note{opacity:.85}
+button,.btn{font:600 17px Inter,sans-serif;padding:12px 18px;border-radius:10px;border:0;background:#2c5f8e;color:#fff;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.hell,#bar button{background:#f3eee3;color:#1d2433}
+#tipp{background:#efe6d3;color:#1d2433;padding:8px 16px;font-size:15px}
+#wrap{overflow:auto;padding:16px}
+#stage{transform-origin:0 0}
+.wand .e[data-id]{cursor:pointer;position:relative}
+.wand .e[data-id]:hover{outline:4px solid #e8964f}
+.kid{float:right;margin:0 0 4px 8px;font:600 13px Inter,sans-serif;background:#1d2433;color:#fff;border-radius:5px;padding:1px 6px}
+
+/* Kartenliste */
+body.liste{background:#f3eee3;color:#1d2433}
+.liste main{max-width:820px;margin:0 auto;padding:16px}
+.anleitung{background:#fff;border-radius:14px;padding:6px 20px 14px;font-size:17px;line-height:1.45}
+.anleitung h1{font-family:Oswald,sans-serif;font-weight:600;font-size:28px}
+.filter{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.filter input,.filter select{font:17px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid #b9b2a3;flex:1 1 200px;background:#fff}
+.ep{font-family:Oswald,sans-serif;font-size:24px;margin:22px 0 8px}
+.row{display:flex;gap:12px;align-items:flex-start;background:#fff;border-radius:12px;padding:12px 14px;margin-bottom:8px;border-left:8px solid #2c5f8e}
+.row.v{border-left-color:#d9782a}.row.w{border-left-color:#7d8696}
+.row .txt{flex:1;font-size:16px;line-height:1.35}
+.row .txt b{font-family:Oswald,sans-serif;font-size:19px;font-weight:600;display:block}
+.row .nr{font:600 14px Inter,sans-serif;background:#1d2433;color:#fff;border-radius:5px;padding:2px 7px;margin-right:6px}
+.row button{flex:none}
+
+/* Zuordnen-Fenster */
+#dlg{border:0;border-radius:16px;padding:0;width:min(640px,94vw);max-height:92vh;color:#1d2433}
+#dlg::backdrop{background:rgba(20,24,33,.6)}
+#dlg .in{padding:20px 22px}
+#dlg h2{font-family:Oswald,sans-serif;font-weight:600;font-size:26px;margin:0 0 4px}
+#dlg .meta{font-size:14px;color:#5a6372;margin-bottom:10px}
+#dlg .karte{background:#f3eee3;border-radius:10px;padding:10px 12px;font-size:16px;line-height:1.35}
+#dlg ol{font-size:16px;line-height:1.45;padding-left:22px}
+#dlg textarea{width:100%;box-sizing:border-box;height:220px;font:15px/1.4 Inter,sans-serif;padding:10px;border-radius:10px;border:1px solid #b9b2a3}
+#dlg .knoepfe{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+#dlg .grau{background:#e3e5ea;color:#1d2433}
+#dlg .ok{color:#2f7d32;font-weight:600;min-height:1.4em}
