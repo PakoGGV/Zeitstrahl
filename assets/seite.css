@@ -76,3 +76,17 @@ body.liste{background:#f3eee3;color:#1d2433}
 .personen{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
 .personen span{background:#fff;border-radius:8px;padding:4px 10px;font-size:14px}
 #auswahl[hidden],#s-hinweis[hidden]{display:none}
+
+/* Kartenwahl */
+#w-box{background:#e4f1e4;border-radius:10px;padding:4px 14px 10px;margin:12px 0}
+#dlg h3{font-family:Oswald,sans-serif;font-weight:600;font-size:20px;margin:12px 0 4px}
+#w-box input{display:block;width:100%;box-sizing:border-box;font:17px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid #b9b2a3;margin:4px 0 6px}
+#w-box .knoepfe{margin-top:6px}
+#w-box [hidden]{display:none !important}
+.w-fehler{color:#a2311a;font-weight:600;min-height:1.2em;margin:6px 0 0}
+.w-ab{display:block;clear:both;margin-top:8px;background:#2f7d32;color:#fff;border-radius:6px;padding:4px 10px;font:600 20px Inter,sans-serif}
+.w-ab.meins{background:#1d2433}
+.w-ab[hidden]{display:none}
+.row .w-ab{font-size:15px;display:inline-block}
+.w-box2{display:inline-flex;align-items:center;gap:6px;background:#2f7d32;color:#fff;border-radius:10px;padding:8px 12px;font-weight:600}
+.nur-wahl[hidden]{display:none !important}

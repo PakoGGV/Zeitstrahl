@@ -1,7 +1,15 @@
 <dialog id="dlg"><div class="in">
-<h2>Karte <span id="d-id"></span> zuordnen</h2>
+<h2>Karte <span id="d-id"></span></h2>
 <div class="meta" id="d-meta"></div>
 <div class="karte" id="d-text"></div>
+<div id="w-box" hidden>
+<h3>diese Karte vertiefen</h3>
+<p id="w-status"></p>
+<div id="w-namefeld"><label for="w-name">Vorname und Kurs, z. B. Lea (Q1)</label><input id="w-name" type="text" maxlength="40" autocomplete="off"></div>
+<div class="knoepfe"><button id="w-waehlen">Karte wählen</button><button id="w-zurueck" class="grau">Karte zurückgeben</button></div>
+<p class="w-fehler" id="w-fehler"></p>
+</div>
+<h3>Quelle oder Exponat zuordnen</h3>
 <ol>
 <li>Foto von der Quelle oder dem Objekt machen.</li>
 <li><b>Vorlage kopieren</b> antippen.</li>

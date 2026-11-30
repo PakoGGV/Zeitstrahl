@@ -19,3 +19,7 @@ Stand: 30.11.2026. Inhalte teilweise noch ungeprüft, Bildrechte noch ungeklärt
 - Auf der Wand und in der Kartenliste kann jede Person bis zu 45 Karten mit ☆ markieren. Die Sternchen bleiben im eigenen Browser gespeichert.
 - „Sternchen senden“ erzeugt einen Link (`auswertung.html#name=…&s=…`), der auf der Anmerkungsseite oder per Mail weitergegeben wird.
 - `auswertung.html` zählt beliebig viele eingefügte Links zusammen, zeigt eine Rangliste und öffnet die Wand mit nur den besten Karten (`index.html#zeige=…`).
+
+## Kartenwahl (Vertiefung)
+
+Schülerinnen und Schüler wählen im Kartenfenster je vier Karten; alle sehen auf Wand und Liste „vertieft von …“. Speicher: Google-Tabelle mit Apps Script, Einrichtung in `einrichtung/README.md`. Ohne eingetragene `WAHL_URL` in `assets/wahl.js` ist die Funktion ausgeblendet.

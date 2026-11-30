@@ -112,14 +112,16 @@ index = f'''<!doctype html>
 <body class="wand">
 <div id="bar"><b>zeit- und grenzenlos · Zeitstrahl</b><span class="note">Entwurf, Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</span>
 <button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a><a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a>
-<span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="nurmeine">nur meine Sternchen</button><button id="senden">Sternchen senden</button><a class="btn hell" href="auswertung.html">Auswertung</a></div>
+<span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="nurmeine">nur meine Sternchen</button><button id="senden">Sternchen senden</button><a class="btn hell" href="auswertung.html">Auswertung</a>
+<span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span><button id="frei" class="nur-wahl" hidden>nur freie Karten</button></div>
 <div id="auswahl" hidden></div>
-<div id="tipp">Tipp: Tippe auf eine Karte, um ihr eine Quelle oder ein Exponat zuzuordnen. Mit ☆ markierst du bis zu 45 Karten, die für dich zentral sind.</div>
+<div id="tipp">Tipp: Tippe auf eine Karte, um ihr eine Quelle oder ein Exponat zuzuordnen. Mit ☆ markierst du bis zu 45 Karten, die für dich zentral sind.<span class="nur-wahl" hidden> In dem Fenster kannst du außerdem vier Karten zur Vertiefung wählen.</span></div>
 <div id="wrap"><div id="sizer"><div id="stage">{body}</div></div></div>
 {common}
 <script>const CARDS={cards_json};</script>
 <script src="assets/zuordnen.js"></script>
 <script src="assets/sterne.js"></script>
+<script src="assets/wahl.js"></script>
 <script>
 const W=7240,H=7620,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
 let mode='fit',H2=H;
@@ -131,21 +133,26 @@ addEventListener('resize',apply);
 document.querySelectorAll('.e[data-id]').forEach(el=>{{
   const b=document.createElement('span');b.className='kid';b.textContent=el.dataset.id;el.prepend(b);
   el.prepend(sternKnopf(el.dataset.id));
+  el.append(wahlAbzeichen(el.dataset.id));
   el.addEventListener('click',()=>openCard(el.dataset.id));
 }});
 // Filter: nur bestimmte Karten zeigen (eigene Sternchen oder Auswahl aus der Auswertung)
-let filter=null,nurMeine=false;
+let filter=null,nurMeine=false,nurFrei=false;
 function filtern(){{
   const ids=nurMeine?sterne:filter;
   document.querySelectorAll('.e[data-id]').forEach(el=>{{
-    el.classList.toggle('weg',!!ids&&!ids.has(el.dataset.id));
+    el.classList.toggle('weg',(!!ids&&!ids.has(el.dataset.id))||(nurFrei&&wahlVon(el.dataset.id).length>0));
     el.classList.toggle('sternkarte',sterne.has(el.dataset.id));
   }});
-  root.style.height=ids?'auto':H+'px';
-  H2=ids?root.offsetHeight:H;
+  const klein=!!ids||nurFrei;
+  root.style.height=klein?'auto':H+'px';
+  H2=klein?root.offsetHeight:H;
   apply();
 }}
 window.nachSternen=filtern;
+window.nachWahl=()=>{{if(nurFrei)filtern();}};
+const fb=document.getElementById('frei');
+if(fb)fb.onclick=()=>{{nurFrei=!nurFrei;fb.classList.toggle('an',nurFrei);fb.textContent=nurFrei?'alle Karten zeigen':'nur freie Karten';filtern();}};
 const nb=document.getElementById('nurmeine');
 nb.onclick=()=>{{nurMeine=!nurMeine;nb.classList.toggle('an',nurMeine);nb.textContent=nurMeine?'alle Karten zeigen':'nur meine Sternchen';filtern();}};
 document.getElementById('senden').onclick=sendenOeffnen;
@@ -180,7 +187,7 @@ liste = f'''<!doctype html>
 <link rel="stylesheet" href="assets/seite.css">
 </head>
 <body class="liste">
-<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">zur Zeitstrahl-Wand</a><span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="senden">Sternchen senden</button></div>
+<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">zur Zeitstrahl-Wand</a><span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="senden">Sternchen senden</button><span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span></div>
 <main>
 <section class="anleitung">
 <h1>So geht's</h1>
@@ -190,6 +197,7 @@ liste = f'''<!doctype html>
 <li>Tippe auf <b>zuordnen</b>, kopiere die Vorlage und öffne TaskCards.</li>
 <li>Lege in der Spalte der passenden Epoche eine neue Karte an: Titel = Kartennummer, Foto anhängen, Vorlage einfügen und ausfüllen.</li>
 </ol>
+<p class="nur-wahl" hidden>Zur Vertiefung wählst du vier Karten: Tippe auf <b>zuordnen</b>, trag oben im Fenster deinen Vornamen und Kurs ein und tippe auf <b>Karte wählen</b>. Alle sehen dann, wer welche Karte bearbeitet.</p>
 <p>Außerdem kannst du mit ☆ bis zu 45 Karten markieren, die für dich zentral sind. Mit „Sternchen senden“ gibst du deine Auswahl als Link weiter.</p>
 <p>Passt deine Quelle zu keiner Karte? Dann nimm die Nummer <b>NEU</b> und schreib dazu, welches Ereignis fehlt.</p>
 </section>
@@ -197,6 +205,7 @@ liste = f'''<!doctype html>
 <input id="q" type="search" placeholder="suchen, z. B. Stadtbrand oder 1938">
 <select id="ep"><option value="">alle Epochen</option></select>
 <select id="ln"><option value="">alle Spuren</option><option value="s">die Schule</option><option value="v">Vreden &amp; Grenze</option><option value="w">deutsche &amp; europäische Geschichte</option></select>
+<select id="wf" class="nur-wahl" hidden><option value="">vergebene und freie Karten</option><option value="frei">nur freie Karten</option><option value="meine">nur meine Vertiefung</option><option value="vergeben">nur vergebene Karten</option></select>
 </div>
 <div id="list"></div>
 </main>
@@ -204,6 +213,7 @@ liste = f'''<!doctype html>
 <script>const CARDS={cards_json};</script>
 <script src="assets/zuordnen.js"></script>
 <script src="assets/sterne.js"></script>
+<script src="assets/wahl.js"></script>
 <script>renderList();document.getElementById('senden').onclick=sendenOeffnen;</script>
 </body>
 </html>'''

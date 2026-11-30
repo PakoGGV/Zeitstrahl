@@ -32,6 +32,7 @@ function openCard(id) {
   if (BOARD_URL) { b.href = BOARD_URL; b.style.display = ''; }
   else { b.removeAttribute('href'); b.style.display = 'none'; $('d-ok').textContent = 'Der Link zum TaskCards-Board folgt noch.'; }
   $('d-anm').href = 'anmerkungen.html?karte=' + encodeURIComponent(c.id === 'NEU' ? '' : c.id);
+  if (window.wahlDialog) { wahlDialog(c.id); if (window.wahlLaden) wahlLaden(); }
   $('dlg').showModal();
 }
 
@@ -52,9 +53,15 @@ function renderList() {
   byId.NEU = neu;
   const draw = () => {
     const q = $('q').value.trim().toLowerCase(), e = ep.value, l = $('ln').value;
+    const wf = $('wf') ? $('wf').value : '';
+    const wOk = c => {
+      if (!wf || !window.wahlVon) return true;
+      const v = wahlVon(c.id), mein = v.some(w => wNorm(w.name) === wNorm(wName()));
+      return wf === 'frei' ? !v.length : wf === 'meine' ? mein : v.length > 0;
+    };
     const list = $('list'); list.textContent = '';
     let last = null;
-    CARDS.filter(c => (!e || c.epoch === e) && (!l || c.lane === l) &&
+    CARDS.filter(c => (!e || c.epoch === e) && (!l || c.lane === l) && wOk(c) &&
       (!q || (c.id + ' ' + c.year + ' ' + c.text).toLowerCase().includes(q)))
       .sort((a, b) => EPOCHS_ORDER(a) - EPOCHS_ORDER(b))
       .forEach(c => {
@@ -69,10 +76,12 @@ function renderList() {
         t.append(b, document.createTextNode(c.text));
         const btn = document.createElement('button'); btn.textContent = 'zuordnen';
         btn.onclick = () => openCard(c.id);
+        if (window.wahlAbzeichen) t.append(wahlAbzeichen(c.id));
         if (window.sternKnopf) r.append(sternKnopf(c.id));
         r.append(t, btn); list.append(r);
       });
     if (window.sterneZeigen) sterneZeigen();
+    if (window.wahlZeigen) wahlZeigen(true);
     const r = document.createElement('div'); r.className = 'row';
     const t = document.createElement('div'); t.className = 'txt';
     const b = document.createElement('b'); b.textContent = 'NEU – passt zu keiner Karte';
@@ -82,6 +91,7 @@ function renderList() {
   };
   const order = [...new Set(CARDS.map(c => c.epoch))];
   window.EPOCHS_ORDER = c => order.indexOf(c.epoch) * 10 + ({ s: 0, v: 1, w: 2 })[c.lane];
-  ['q', 'ep', 'ln'].forEach(i => $(i).addEventListener('input', draw));
+  ['q', 'ep', 'ln', 'wf'].forEach(i => $(i) && $(i).addEventListener('input', draw));
+  window.nachWahl = () => { if ($('wf') && $('wf').value) draw(); };
   draw();
 }
