@@ -66,7 +66,7 @@ function auswerten() {
   server.forEach((p, i) => {
     let name = p.name && p.name !== 'ohne Namen' ? p.name : 'ohne Namen ' + (i + 1);
     while (personen.has(name)) name += '*';
-    personen.set(name, [...new Set(p.ids.filter(id => byId[id]))].slice(0, 45));
+    personen.set(name, [...new Set(p.ids.filter(id => byId[id]))].slice(0, 55));
   });
   const re = /auswertung\.html#name=([^&\s]*)&s=([A-Za-z0-9,\-]*)/g;
   let m, nr = server.length;
@@ -74,7 +74,7 @@ function auswerten() {
     nr++;
     let name = m[1]; try { name = decodeURIComponent(name); } catch (e) {}
     if (!name || name === 'ohne Namen') name = 'ohne Namen ' + nr;
-    const ids = [...new Set(m[2].split(',').filter(id => byId[id]))].slice(0, 45);
+    const ids = [...new Set(m[2].split(',').filter(id => byId[id]))].slice(0, 55);
     personen.set(name, ids); // gleicher Name zweimal: der spätere Link gilt
   }
   const zahl = {}, wer = {};

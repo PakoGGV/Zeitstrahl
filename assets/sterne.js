@@ -1,6 +1,6 @@
-// Sternchen vergeben: jede Person darf bis zu 45 Karten als zentral markieren.
+// Sternchen vergeben: jede Person darf bis zu 55 Karten als zentral markieren.
 // Die Sternchen bleiben im eigenen Browser gespeichert und werden als Link weitergegeben.
-const STERN_MAX = 45;
+const STERN_MAX = 55;
 const STERN_KEY = 'zeitstrahl-sterne';
 
 let sterne = new Set();

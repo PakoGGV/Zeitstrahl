@@ -91,7 +91,7 @@ meta = json.dumps({'epochen': [{'k': k, 'von': a, 'bis': b, 't': t} for k, a, b,
 achse = KOPF.format(titel='Zeitachse – zeit- und grenzenlos', v=VERSION) + f'''<body class="achse">
 <div id="bar"><a class="btn hell" href="index.html">‹ Übersicht</a><b>Zeitachse</b>
 <button id="z-minus" aria-label="herauszoomen">−</button><button id="z-plus" aria-label="hineinzoomen">+</button><button id="z-alles">ganze Zeit</button>
-<span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="nurmeine">nur meine Sternchen</button><button id="senden">meine Sternchen</button><span class="s-stand"></span>
+<span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 55</span></span><button id="nurmeine">nur meine Sternchen</button><button id="senden">meine Sternchen</button><span class="s-stand"></span>
 <span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span>
 <a class="btn hell" href="wand.html">Wand</a><a class="btn hell" href="karten.html">Kartenliste</a></div>
 <div id="chips">{chips}</div>

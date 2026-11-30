@@ -3,7 +3,7 @@
  *
  * Speichert, welche Schülerin oder welcher Schüler welche Karte vertieft,
  * nimmt Fotos von Quellen und Exponaten an (Ordner „Zeitstrahl Fotos“ im Drive)
- * und speichert die Sternchen (bis zu 45 zentrale Karten pro Person).
+ * und speichert die Sternchen (bis zu 55 zentrale Karten pro Person).
  * Einrichtung: siehe README im Ordner „einrichtung“.
  */
 
@@ -12,7 +12,7 @@ const MAX_PRO_KARTE = 1;    // so viele Personen dürfen dieselbe Karte wählen
 const BLATT = 'Wahl';
 const FOTO_BLATT = 'Fotos';
 const STERN_BLATT = 'Sterne';
-const MAX_STERNE = 45;
+const MAX_STERNE = 55;
 const FOTO_ORDNER = 'Zeitstrahl Fotos';
 const MAX_FOTO_BYTES = 4 * 1024 * 1024;
 

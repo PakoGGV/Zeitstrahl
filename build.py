@@ -49,10 +49,10 @@ LANES = {'s': ('S', 'die Schule'), 'v': ('V', 'Vreden, Kreis Borken & die Grenze
          'w': ('W', 'deutsche & europäische Geschichte')}
 
 # Wichtigkeit für die Zoom-Zeitachse: 1 = immer sichtbar, 2 = bei mittlerem Zoom, sonst 3
-KERN1 = set('''S-1677 S-1811 S-1811b S-1822 S-1876 S-1879 S-1921 S-1933 S-1938 S-1938b S-1945 S-1946 S-1952
+KERN1 = set('''S-1569 S-1677 S-1811 S-1811b S-1822 S-1876 S-1879 S-1921 S-1933 S-1938 S-1938b S-1945 S-1946 S-1952
 S-1968 S-1977b S-xb S-2002b S-2014 S-2025 S-2027 V-1640 V-1810 V-1815 V-1825 V-1938 V-1945 V-1969 V-1995
 W-1648 W-1803 W-1815 W-1872 W-1919 W-1933 W-1945 W-1949 W-1989 W-2020'''.split())
-KERN2 = set('''S-1569 S-1817 S-1844 S-1900 S-1970b S-1677c S-1767 S-1799 S-1811c S-1820 S-1825 S-1827 S-1833 S-1869 S-1898 S-1916 S-1923 S-1924
+KERN2 = set('''S-1817 S-1844 S-1900 S-1970b S-1677c S-1767 S-1799 S-1811c S-1820 S-1825 S-1827 S-1833 S-1869 S-1898 S-1916 S-1923 S-1924
 S-1936 S-1936b S-1936c S-1940 S-1944 S-1945b S-1948 S-1951 S-1956 S-1965 S-1970 S-1973 S-1981 S-1989
 S-1997 S-2012 S-xd S-2026 S-2027b V-1665 V-1749 V-1765 V-1802 V-1833 V-1857 V-1875 V-1902 V-1920
 V-1926 V-1933 V-1944 V-1952 V-1958 V-1964 V-2017 W-1545 W-1776 W-1806 W-1810b W-1871 W-1908 W-1914
@@ -157,11 +157,11 @@ index = f'''<!doctype html>
 <body class="wand">
 <div id="bar"><b>zeit- und grenzenlos · Wand</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a><span class="note">Entwurf, Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</span>
 <button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a><a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a>
-<span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="nurmeine">nur meine Sternchen</button><button id="senden">meine Sternchen</button><span class="s-stand"></span><a class="btn hell" href="auswertung.html">Auswertung</a>
+<span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 55</span></span><button id="nurmeine">nur meine Sternchen</button><button id="senden">meine Sternchen</button><span class="s-stand"></span><a class="btn hell" href="auswertung.html">Auswertung</a>
 <span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span><button id="frei" class="nur-wahl" hidden>nur freie Karten</button></div>
 <div id="auswahl" hidden></div>
 <nav id="material"><span>Material:</span><a href="https://claude.ai/artifact/7UXJfyc9WeGrsRvuawNncC" target="_blank" rel="noopener">Präsentation „350 Jahre Georgianum“</a><a href="https://claude.ai/artifact/9td645GXtb1Y8Rgsokz4aA" target="_blank" rel="noopener">Präsentation „Exponate und Kernaussagen“</a><a href="material/Exponatliste_mit_Fotos.xlsx" download>Exponatliste (Excel)</a></nav>
-<div id="tipp">Tipp: Tippe auf eine Karte, um ihr eine Quelle oder ein Exponat zuzuordnen. Mit ☆ markierst du bis zu 45 Karten, die für dich zentral sind.<span class="nur-wahl" hidden> In dem Fenster kannst du außerdem vier Karten zur Vertiefung wählen.</span></div>
+<div id="tipp">Tipp: Tippe auf eine Karte, um ihr eine Quelle oder ein Exponat zuzuordnen. Mit ☆ markierst du bis zu 55 Karten, die für dich zentral sind.<span class="nur-wahl" hidden> In dem Fenster kannst du außerdem vier Karten zur Vertiefung wählen.</span></div>
 <div id="wrap"><div id="sizer"><div id="stage">{body}</div></div></div>
 {common}
 <script>const CARDS={cards_json};</script>
@@ -238,7 +238,7 @@ liste = f'''<!doctype html>
 <link rel="stylesheet" href="assets/seite.css">
 </head>
 <body class="liste">
-<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a><span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 45</span></span><button id="senden">meine Sternchen</button><span class="s-stand"></span><span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span></div>
+<div id="bar"><b>Quellen und Exponate zuordnen</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a><span class="s-box"><span class="stern an">★</span><span class="s-zahl">0 / 55</span></span><button id="senden">meine Sternchen</button><span class="s-stand"></span><span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span></div>
 <nav id="material"><span>Material:</span><a href="https://claude.ai/artifact/7UXJfyc9WeGrsRvuawNncC" target="_blank" rel="noopener">Präsentation „350 Jahre Georgianum“</a><a href="https://claude.ai/artifact/9td645GXtb1Y8Rgsokz4aA" target="_blank" rel="noopener">Präsentation „Exponate und Kernaussagen“</a><a href="material/Exponatliste_mit_Fotos.xlsx" download>Exponatliste (Excel)</a></nav>
 <main>
 <section class="anleitung">
@@ -249,7 +249,7 @@ liste = f'''<!doctype html>
 <li>Tippe auf <b>zuordnen</b> und dann auf <b>Foto hinzufügen</b>. Trag deinen Spitznamen ein, schreib, was zu sehen ist und wo das Original liegt, und lade das Foto hoch.</li>
 </ol>
 <p class="nur-wahl" hidden>Zur Vertiefung wählst du vier Karten: Tippe auf <b>zuordnen</b>, trag oben im Fenster deinen Spitznamen ein und tippe auf <b>Karte wählen</b>. Alle sehen dann, wer welche Karte bearbeitet.</p>
-<p>Außerdem kannst du mit ☆ bis zu 45 Karten markieren, die für dich zentral sind. Mit „Sternchen senden“ gibst du deine Auswahl als Link weiter.</p>
+<p>Außerdem kannst du mit ☆ bis zu 55 Karten markieren, die für dich zentral sind. Deine Sternchen werden automatisch gespeichert und kommen direkt in die Auswertung.</p>
 <p>Passt deine Quelle zu keiner Karte? Dann nimm die Nummer <b>NEU</b> und schreib dazu, welches Ereignis fehlt.</p>
 </section>
 <div class="filter">
