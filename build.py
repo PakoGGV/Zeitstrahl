@@ -33,6 +33,7 @@ BLOBS = {
     '/_blob/a6ce6057988be3945e11ee65f7c524ec': 'img/kollegium1982.jpg',
     '/_blob/2ce313edc1382539b157c282532fb395': 'img/heimatfest1921.jpg',
     '/_blob/54e1ee9b3d868c96c9e0101bf927e748': 'img/antenne1982.jpg',
+    '/_blob/9ccc8e2e2e024ac04a5d85e92828b83b': 'img/terhalle.jpg',
     '/_blob/456faa98259646878d2cef029046e340': 'img/tuba1989.jpg',
     '/_blob/73f244a90aaf84c92dab77453026934d': 'img/pogo1994.jpg',
     '/_blob/c97120c02c4939dead6e312631d59f7f': 'img/lookin1980.jpg',
@@ -117,7 +118,7 @@ index = f'''<!doctype html>
 <script>const CARDS={cards_json};</script>
 <script src="assets/zuordnen.js"></script>
 <script>
-const W=7240,H=7360,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
+const W=7240,H=7620,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
 let mode='fit';
 function apply(){{const k=mode==='fit'?Math.min((innerWidth-32)/W,1):1;stage.style.transform='scale('+k+')';sizer.style.width=W*k+'px';sizer.style.height=H*k+'px';}}
 document.getElementById('fit').onclick=()=>{{mode='fit';apply()}};
