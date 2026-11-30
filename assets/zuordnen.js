@@ -1,6 +1,6 @@
 // Link zum TaskCards-Board, in das die Schülerinnen und Schüler Fotos hochladen.
 // Hier eintragen (Link mit Schreibrecht), dann neu hochladen.
-const BOARD_URL = '';
+const BOARD_URL = 'https://www.taskcards.de/#/board/984a409c-800f-4f74-992d-33ae856f0736/view?token=547de1ca-930f-470f-9768-6b7fcd944e5f';
 
 const byId = Object.fromEntries(CARDS.map(c => [c.id, c]));
 const $ = id => document.getElementById(id);
