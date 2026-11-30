@@ -84,6 +84,12 @@
       }
       L.baender.append(b);
     });
+    // blasse Spurfarben, unter den Karten
+    SPUREN.forEach(sp => {
+      const t = document.createElement('div'); t.className = 'za-spurfarbe ' + sp.k;
+      t.style.top = oben[sp.k] + 'px'; t.style.height = (zeilen[sp.k] * ROW_H + STRIP) + 'px';
+      L.baender.append(t);
+    });
     // Zeitfenster
     let letzteFahne = -1e9;
     ZA.fenster.forEach(f => {

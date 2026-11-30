@@ -212,3 +212,11 @@ body.achse #bar>*{flex:none}
 .leg small{color:#5a6372;font-size:14px}
 @media (max-width:700px){.teilknopf span{display:none}.teilknopf{padding:4px 6px}}
 .links-gross .btn.hell{background:#fff;border:1px solid #c9c1b0;color:#1d2433}
+
+/* blasse Spurfarben auf der Zeitachse */
+.za-spurfarbe{position:absolute;left:34px;right:0}
+.za-spurfarbe.s{background:rgba(44,95,142,.13)}
+.za-spurfarbe.v{background:rgba(194,104,42,.10)}
+.za-spurfarbe.w{background:rgba(111,116,128,.11)}
+.za-band{background:rgba(255,255,255,.18)}
+.za-band.b2{background:rgba(255,255,255,0)}
