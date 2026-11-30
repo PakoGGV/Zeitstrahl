@@ -91,3 +91,8 @@ W-1810 fenster grenze
 W-1945 fenster
 W-1992 grenze
 S-2014 haus
+S-1569 vitrine
+S-1817 vitrine spuren
+S-1844 vitrine grenze
+S-1900 k1900 vitrine
+S-1970b vitrine
