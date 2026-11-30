@@ -25,6 +25,8 @@ function openCard(id) {
   $('d-id2').textContent = c.id;
   $('d-meta').textContent = 'Epoche ' + c.epoch + ' · Spur: ' + c.laneName + (c.open ? ' · Karte noch ungeprüft' : '');
   $('d-text').textContent = c.year + ': ' + c.text;
+  const dt = $('d-teile');
+  if (dt) { dt.textContent = ''; if (window.teilSymbole && c.teile) { c.teile.forEach(k => { const i = teilIcon(k, 26); const n = document.createElement('span'); n.textContent = TEILE_DEF[k].name; i.append(n); dt.append(i); }); } dt.hidden = !(c.teile && c.teile.length); }
   $('d-ep').textContent = c.epoch;
   $('d-vorlage').value = vorlage(c);
   $('d-ok').textContent = '';
@@ -54,6 +56,7 @@ function renderList() {
   const draw = () => {
     const q = $('q').value.trim().toLowerCase(), e = ep.value, l = $('ln').value;
     const wf = $('wf') ? $('wf').value : '';
+    const tf = $('tf') ? $('tf').value : '';
     const wOk = c => {
       if (!wf || !window.wahlVon) return true;
       const v = wahlVon(c.id), mein = v.some(w => wNorm(w.name) === wNorm(wName()));
@@ -61,7 +64,7 @@ function renderList() {
     };
     const list = $('list'); list.textContent = '';
     let last = null;
-    CARDS.filter(c => (!e || c.epoch === e) && (!l || c.lane === l) && wOk(c) &&
+    CARDS.filter(c => (!e || c.epoch === e) && (!l || c.lane === l) && wOk(c) && (!tf || (c.teile || []).includes(tf)) &&
       (!q || (c.id + ' ' + c.year + ' ' + c.text).toLowerCase().includes(q)))
       .sort((a, b) => EPOCHS_ORDER(a) - EPOCHS_ORDER(b))
       .forEach(c => {
@@ -73,6 +76,7 @@ function renderList() {
         const b = document.createElement('b');
         const n = document.createElement('span'); n.className = 'nr'; n.textContent = c.id;
         b.append(n, document.createTextNode(c.year));
+        if (window.teilSymbole) { const ts = teilSymbole(c, 22); if (ts) b.append(ts); }
         t.append(b, document.createTextNode(c.text));
         const btn = document.createElement('button'); btn.textContent = 'zuordnen';
         btn.onclick = () => openCard(c.id);
@@ -92,7 +96,8 @@ function renderList() {
   };
   const order = [...new Set(CARDS.map(c => c.epoch))];
   window.EPOCHS_ORDER = c => order.indexOf(c.epoch) * 10 + ({ s: 0, v: 1, w: 2 })[c.lane];
-  ['q', 'ep', 'ln', 'wf'].forEach(i => $(i) && $(i).addEventListener('input', draw));
+  if ($('tf') && typeof TEILE_REIHE !== 'undefined') TEILE_REIHE.forEach(k => { const o = document.createElement('option'); o.value = k; o.textContent = TEILE_DEF[k].name; $('tf').append(o); });
+  ['q', 'ep', 'ln', 'wf', 'tf'].forEach(i => $(i) && $(i).addEventListener('input', draw));
   window.nachWahl = () => { if ($('wf') && $('wf').value) draw(); };
   draw();
 }

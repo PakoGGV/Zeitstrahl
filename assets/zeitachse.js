@@ -7,7 +7,7 @@
   const za = document.getElementById('za');
   const L = { baender: $('za-baender'), achse: $('za-achse'), spuren: $('za-spuren'), karten: $('za-karten'), marken: $('za-marken') };
   let left = MIN_Y, ppy = 2, breite = 1000, hoehe = 600;
-  let filter = null, nurMeine = false;
+  let filter = null, nurMeine = false, teil = '';
 
   // ---------- Karten einmal anlegen ----------
   const els = new Map();
@@ -18,6 +18,7 @@
     const kopf = document.createElement('div'); kopf.className = 'zk-kopf';
     kopf.append(sternKnopf(c.id));
     const j = document.createElement('b'); j.textContent = c.year; kopf.append(j);
+    const ts = teilSymbole(c, 18); if (ts) kopf.append(ts);
     d.append(kopf);
     if (c.img) { const im = document.createElement('img'); im.src = c.img; im.alt = c.cap || ''; im.loading = 'lazy'; im.draggable = false; d.append(im); }
     const t = document.createElement('div'); t.className = 'zk-text'; t.textContent = c.text; d.append(t);
@@ -114,7 +115,7 @@
     const versteckt = { s: [], v: [], w: [] };
     const belegt = { s: [], v: [], w: [] };
     for (const k in belegt) for (let r = 0; r < zeilen[k]; r++) belegt[k].push([]);
-    const sortiert = CARDS.filter(c => !ids || ids.has(c.id)).slice().sort((a, b) => a.lvl - b.lvl || a.x - b.x);
+    const sortiert = CARDS.filter(c => (!ids || ids.has(c.id)) && (!teil || (c.teile || []).includes(teil))).slice().sort((a, b) => a.lvl - b.lvl || a.x - b.x);
     const gezeigt = new Set();
     for (const c of sortiert) {
       const x = xOf(c.x) - 14;
@@ -161,12 +162,13 @@
     clearTimeout(hashT);
     hashT = setTimeout(() => {
       const von = Math.round(left), bis = Math.round(left + (breite - LABEL_W) / ppy);
-      const rest = location.hash.replace(/^#/, '').split('&').filter(p => p && !/^(von|bis)=/.test(p));
-      history.replaceState(null, '', '#' + ['von=' + von, 'bis=' + bis, ...rest].join('&'));
+      const rest = location.hash.replace(/^#/, '').split('&').filter(p => p && !/^(von|bis|teil)=/.test(p));
+      history.replaceState(null, '', '#' + ['von=' + von, 'bis=' + bis, ...(teil ? ['teil=' + teil] : []), ...rest].join('&'));
     }, 300);
   }
   function ausHash() {
     const h = location.hash, g = n => (h.match(new RegExp('[#&]' + n + '=([^&]*)')) || [])[1];
+    const tg = g('teil'); teil = tg && TEILE_DEF[tg] ? tg : ''; teileKnoepfe();
     const z = g('zeige'), box = $('auswahl');
     if (z) {
       filter = new Set(decodeURIComponent(z).split(',').filter(id => byId[id]));
@@ -176,6 +178,23 @@
       box.append(a); box.hidden = false;
     } else { filter = null; box.hidden = true; }
     return [g('von'), g('bis')];
+  }
+
+  // ---------- Ausstellungsteile als Filter ----------
+  const tl = $('teileleiste');
+  function teileKnoepfe() {
+    if (!tl) return;
+    tl.querySelectorAll('button').forEach(b => b.classList.toggle('an', b.dataset.teil === teil));
+  }
+  if (tl) {
+    const lab = document.createElement('span'); lab.textContent = 'Ausstellungsteile:'; tl.append(lab);
+    TEILE_REIHE.forEach(k => {
+      const b = document.createElement('button'); b.className = 'teilknopf'; b.dataset.teil = k;
+      b.append(teilIcon(k, 22)); const n = document.createElement('span'); n.textContent = TEILE_DEF[k].name.split(':')[0]; b.append(n);
+      b.title = TEILE_DEF[k].name + ' – nur diese Karten zeigen';
+      b.onclick = () => { teil = teil === k ? '' : k; teileKnoepfe(); zeichnen(); };
+      tl.append(b);
+    });
   }
 
   // ---------- Bedienung ----------

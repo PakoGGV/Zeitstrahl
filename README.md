@@ -31,3 +31,7 @@ Schülerinnen und Schüler wählen im Kartenfenster je vier Karten; alle sehen a
 - `zeitachse.html`: Zoom-Zeitachse (Mausrad, zwei Finger, + / −). Herausgezoomt erscheinen nur die wichtigsten Ereignisse (Liste KERN1/KERN2 in `build.py`), „+n“ zeigt verdeckte Karten. Adresse merkt den Ausschnitt, z. B. `zeitachse.html#von=1921&bis=1945`.
 - `wand.html`: die große Wand (früher `index.html`), für digitale Wand und Druck
 - `seiten.py` erzeugt Startseite und Zeitachse, wird von `build.py` aufgerufen.
+
+## Ausstellungsteile (Symbole)
+
+Die Zuordnung der Karten zu den Ausstellungsteilen steht in `ausstellungsteile.txt` (eine Zeile pro Karte). Symbole nach der Bildsprache der Präsentation „350 Jahre Georgianum“, ergänzt um Klassenzimmer 1900/1980er, Vitrinen und Namenspatron Georg (`assets/teile.js`). Filter: `zeitachse.html#teil=grenze`.

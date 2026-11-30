@@ -191,3 +191,24 @@ body.achse #bar{flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;scrollbar-wi
 body.achse #bar>*{flex:none}
 @media (max-width:700px){#za-hilfe{display:none}body.achse #bar b{display:none}#chips{padding:6px 8px}.chip{padding:6px 10px;font-size:14px}}
 @media (max-height:560px){#za-hilfe{display:none}}
+
+/* Ausstellungsteile */
+.teile{display:inline-flex;gap:2px;margin-left:auto;align-items:center;flex:none}
+.teil-ic{display:inline-flex;align-items:center;gap:6px}
+.teil-ic svg{display:block}
+.zk-kopf .teile{margin-left:auto}
+.wand .e .teile{float:right;margin:0 0 4px 6px}
+.wand .e .teile svg{width:30px;height:30px}
+.row b .teile{margin-left:8px;vertical-align:middle}
+.d-teile{display:flex;flex-wrap:wrap;gap:8px 14px;margin:8px 0;font-size:15px;font-weight:600}
+#teileleiste{flex:none;display:flex;gap:6px;overflow-x:auto;padding:6px 12px;background:#f3eee3;border-bottom:1px solid #ddd5c4;align-items:center;white-space:nowrap}
+#teileleiste>span{font-size:14px;font-weight:600;color:#3a4250;margin-right:4px}
+.teilknopf{flex:none;display:inline-flex;align-items:center;gap:6px;background:#fff;color:#1d2433;border:1px solid #c9c1b0;border-radius:18px;padding:4px 10px 4px 6px;font:600 14px Inter,sans-serif}
+.teilknopf.an{background:#1d2433;color:#fff;border-color:#1d2433}
+.teilknopf.an svg{background:#fff;border-radius:4px}
+.legende{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.leg{display:flex;align-items:center;gap:12px;background:#fff;border-radius:12px;padding:10px 14px;text-decoration:none;color:#1d2433;box-shadow:0 1px 4px rgba(29,36,51,.1)}
+.leg>span{display:flex;flex-direction:column}
+.leg small{color:#5a6372;font-size:14px}
+@media (max-width:700px){.teilknopf span{display:none}.teilknopf{padding:4px 6px}}
+.links-gross .btn.hell{background:#fff;border:1px solid #c9c1b0;color:#1d2433}

@@ -1,0 +1,92 @@
+# Zuordnung der Karten zu den Ausstellungsteilen (Symbole)
+# Pro Zeile: Kartennummer, dann die Teile, durch Leerzeichen getrennt.
+# Teile: fenster (Zeitfenster), haus (Gebäude & Umzüge), grenze (Grenzgeschichten), klo (Klohäuschen),
+#        spuren (Kritzelwand), erzaehlen (Erinnern: Ehemalige erzählen, Leseecke),
+#        k1900 (Klassenzimmer um 1900), k1980 (Klassenzimmer frühe 1980er), vitrine (Vitrinen), georg (Namenspatron Georg)
+S-1677 fenster vitrine georg
+S-1677b fenster georg
+S-1677c fenster haus klo
+S-1681 haus
+S-1759 vitrine
+S-1767 vitrine grenze
+S-1811 fenster haus
+S-1811b fenster
+S-1811c fenster haus grenze
+S-1820 haus
+S-1822 haus
+S-1825 vitrine grenze
+S-1833 grenze
+S-1863 vitrine
+S-1869 vitrine
+S-1873 vitrine k1900
+S-1898 k1900
+S-1905 vitrine georg
+S-x spuren k1900
+S-1921 fenster erzaehlen
+S-1923 fenster
+S-1924 fenster
+S-1936b fenster
+S-1936c fenster
+S-1938 fenster
+S-1938b fenster
+S-1938c fenster
+S-1940 haus
+S-1944 vitrine
+S-1945 fenster haus
+S-1945b fenster haus
+S-1946 fenster haus
+S-1947 fenster erzaehlen
+S-1951 haus
+S-1952 haus
+S-1961 spuren
+S-1961b erzaehlen grenze
+S-1968 erzaehlen
+S-1969 erzaehlen
+S-1971 erzaehlen
+S-1973 erzaehlen
+S-1974 erzaehlen
+S-1977 erzaehlen
+S-1977b haus
+S-1980 k1980 spuren
+S-1980b k1980 erzaehlen
+S-1982 k1980
+S-1982b k1980 erzaehlen
+S-1989 grenze
+S-1989b erzaehlen
+S-1992 erzaehlen
+S-1994 erzaehlen
+S-1997 haus
+S-2002b haus
+S-2012 haus
+S-xc grenze
+S-2025 haus
+V-1640 haus grenze
+V-1665 grenze
+V-1749 grenze
+V-1765 grenze
+V-1804 grenze
+V-1810 fenster grenze
+V-1810b fenster haus
+V-1825 grenze
+V-1833 grenze
+V-1857 haus
+V-1875 grenze
+V-1920 fenster
+V-1922 grenze
+V-1926 erzaehlen
+V-1930 grenze
+V-1938 fenster
+V-1940 grenze
+V-1942 grenze
+V-1944 grenze haus
+V-1945 fenster haus
+V-1945b fenster grenze
+V-1958 grenze
+V-1962 grenze
+V-1995 grenze
+V-2002 grenze
+V-x grenze
+W-1648 grenze
+W-1810 fenster grenze
+W-1945 fenster
+W-1992 grenze

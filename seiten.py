@@ -54,6 +54,9 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <main class="start-main">
 <h2>acht Epochen – tippe eine an</h2>
 <div class="kacheln">{''.join(kacheln)}</div>
+<h2>Ausstellungsteile – wo findet man was im Raum?</h2>
+<p class="klein">Die Symbole stehen auch auf den Karten. Tippe ein Symbol an, um alle passenden Ereignisse auf der Zeitachse zu sehen.</p>
+<div class="legende" id="legende"></div>
 <h2>weitere Ansichten</h2>
 <div class="links-gross">
 <a class="btn hell" href="wand.html">große Wand (alle Karten, zum Drucken)</a>
@@ -64,6 +67,19 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 {MATERIAL}
 <p class="klein">Entwurf: Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</p>
 </main>
+<script>const CARDS={cards_json};</script>
+<script src="assets/teile.js?v={VERSION}"></script>
+<script>
+const lg = document.getElementById('legende');
+TEILE_REIHE.forEach(k => {{
+  const n = CARDS.filter(c => (c.teile || []).includes(k)).length;
+  const a = document.createElement('a'); a.className = 'leg'; a.href = 'zeitachse.html#teil=' + k;
+  a.append(teilIcon(k, 40));
+  const t = document.createElement('span'); t.innerHTML = '<b></b><small></small>';
+  t.firstChild.textContent = TEILE_DEF[k].name; t.lastChild.textContent = n + (n === 1 ? ' Ereignis' : ' Ereignisse');
+  a.append(t); lg.append(a);
+}});
+</script>
 </body>
 </html>'''
 open('index.html', 'w', encoding='utf-8').write(index)
@@ -79,6 +95,7 @@ achse = KOPF.format(titel='Zeitachse – zeit- und grenzenlos', v=VERSION) + f''
 <span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span>
 <a class="btn hell" href="wand.html">Wand</a><a class="btn hell" href="karten.html">Kartenliste</a></div>
 <div id="chips">{chips}</div>
+<div id="teileleiste"></div>
 <div id="auswahl" hidden></div>
 <div id="za" tabindex="0" aria-label="Zeitachse, zum Zoomen Mausrad, zwei Finger oder Plus und Minus">
 <div id="za-baender"></div><div id="za-achse"></div><div id="za-karten"></div><div id="za-marken"></div><div id="za-spuren"></div>
@@ -86,6 +103,7 @@ achse = KOPF.format(titel='Zeitachse – zeit- und grenzenlos', v=VERSION) + f''
 <div id="za-hilfe">zoomen: zwei Finger, Mausrad oder + / − · verschieben: ziehen · Karte antippen für Details, Fotos und Kartenwahl · Herausgezoomt siehst du nur die wichtigsten Ereignisse; <b>+3</b> heißt: hier liegen drei weitere.</div>
 {common}
 <script>const CARDS={cards_json};const ZA={meta};</script>
+<script src="assets/teile.js?v={VERSION}"></script>
 <script src="assets/zuordnen.js?v={VERSION}"></script>
 <script src="assets/sterne.js?v={VERSION}"></script>
 <script src="assets/wahl.js?v={VERSION}"></script>

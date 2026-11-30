@@ -58,6 +58,12 @@ S-1997 S-2012 S-xd S-2026 S-2027b V-1665 V-1749 V-1765 V-1802 V-1833 V-1857 V-18
 V-1926 V-1933 V-1944 V-1952 V-1958 V-1964 V-2017 W-1545 W-1776 W-1806 W-1810b W-1871 W-1908 W-1914
 W-1935 W-1939 W-1955 W-1965 W-1972 W-1992 W-2001 W-2005 W-2018'''.split())
 
+TEILE = {}
+for zeile in open('ausstellungsteile.txt', encoding='utf-8'):
+    if zeile.strip() and not zeile.startswith('#'):
+        teil = zeile.split()
+        TEILE[teil[0]] = teil[1:]
+
 def jahr_zahl(y, cid):
     '''Ungefähre Jahreszahl (mit Monat als Bruchteil) für die Position auf der Zeitachse.'''
     m = re.search(r'(\d{1,2})\.(\d{1,2})\.(\d{4})', y)
@@ -123,6 +129,7 @@ for lm in re.finditer(r'<div class="lane (\w)".*?(?=<div class="lane |\Z)', src,
                  'epoch': EPOCHS[min(ci, len(EPOCHS) - 1)], 'year': yr,
                  'text': text, 'open': bool(cm.group(1)), 'x': jahr_zahl(yr, cm.group(2)),
                  'lvl': 1 if cm.group(2) in KERN1 else 2 if cm.group(2) in KERN2 else 3}
+            if c['id'] in TEILE: c['teile'] = TEILE[c['id']]
             if im: c['img'] = BLOBS.get(im.group(1), im.group(1))
             if pc: c['cap'] = html.unescape(pc.group(1))
             if tg: c['tag'] = html.unescape(tg.group(1))
@@ -158,6 +165,7 @@ index = f'''<!doctype html>
 <div id="wrap"><div id="sizer"><div id="stage">{body}</div></div></div>
 {common}
 <script>const CARDS={cards_json};</script>
+<script src="assets/teile.js"></script>
 <script src="assets/zuordnen.js"></script>
 <script src="assets/sterne.js"></script>
 <script src="assets/wahl.js"></script>
@@ -172,6 +180,7 @@ addEventListener('resize',apply);
 document.querySelectorAll('.e[data-id]').forEach(el=>{{
   const b=document.createElement('span');b.className='kid';b.textContent=el.dataset.id;el.prepend(b);
   el.prepend(sternKnopf(el.dataset.id));
+  const ts=teilSymbole(byId[el.dataset.id]);if(ts)el.prepend(ts);
   el.append(wahlAbzeichen(el.dataset.id));
   el.append(fotoAbzeichen(el.dataset.id));
   el.addEventListener('click',()=>openCard(el.dataset.id));
@@ -246,12 +255,14 @@ liste = f'''<!doctype html>
 <input id="q" type="search" placeholder="suchen, z. B. Stadtbrand oder 1938">
 <select id="ep"><option value="">alle Epochen</option></select>
 <select id="ln"><option value="">alle Spuren</option><option value="s">die Schule</option><option value="v">Vreden &amp; Grenze</option><option value="w">deutsche &amp; europäische Geschichte</option></select>
+<select id="tf"><option value="">alle Ausstellungsteile</option></select>
 <select id="wf" class="nur-wahl" hidden><option value="">vergebene und freie Karten</option><option value="frei">nur freie Karten</option><option value="meine">nur meine Vertiefung</option><option value="vergeben">nur vergebene Karten</option></select>
 </div>
 <div id="list"></div>
 </main>
 {common}
 <script>const CARDS={cards_json};</script>
+<script src="assets/teile.js"></script>
 <script src="assets/zuordnen.js"></script>
 <script src="assets/sterne.js"></script>
 <script src="assets/wahl.js"></script>
