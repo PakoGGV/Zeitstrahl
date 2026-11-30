@@ -48,10 +48,16 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <header class="start-kopf">
 <div><div class="s-ueber">Zeitstrahl zur Ausstellung im kult Vreden · Entwurf</div>
 <h1>zeit- und grenzenlos</h1>
-<p>350 Jahre Gymnasium Georgianum: die Schule, Vreden und die Grenze, deutsche und europäische Geschichte – von 1677 bis heute.</p></div>
+<p>350 Jahre Gymnasium Georgianum: die Schule, Vreden, der Kreis Borken und die Grenze, deutsche und europäische Geschichte – von 1677 bis heute.</p></div>
 <a class="btn gross" href="zeitachse.html">ganze Zeitachse öffnen</a>
 </header>
 <main class="start-main">
+<h2>drei Ebenen</h2>
+<div class="ebenen">
+<div class="ebene s"><span><img src="img/ebenen/georg.svg" alt=""><img src="img/ebenen/ggv.svg" alt=""></span><b>die Schule</b></div>
+<div class="ebene v"><span><img src="img/ebenen/vreden.svg" alt=""><img src="img/ebenen/kreis.svg" alt=""></span><b>Vreden · Kreis Borken · Grenze</b></div>
+<div class="ebene w"><span><img src="img/ebenen/de.svg" alt=""><img src="img/ebenen/eu.svg" alt=""></span><b>Deutschland · Europa</b></div>
+</div>
 <h2>acht Epochen – tippe eine an</h2>
 <div class="kacheln">{''.join(kacheln)}</div>
 <h2>Ausstellungsteile – wo findet man was im Raum?</h2>
@@ -69,6 +75,7 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 </main>
 <script>const CARDS={cards_json};</script>
 <script src="assets/teile.js?v={VERSION}"></script>
+<script src="assets/ebenen.js?v={VERSION}"></script>
 <script>
 const lg = document.getElementById('legende');
 TEILE_REIHE.forEach(k => {{
@@ -104,6 +111,7 @@ achse = KOPF.format(titel='Zeitachse – zeit- und grenzenlos', v=VERSION) + f''
 {common}
 <script>const CARDS={cards_json};const ZA={meta};</script>
 <script src="assets/teile.js?v={VERSION}"></script>
+<script src="assets/ebenen.js?v={VERSION}"></script>
 <script src="assets/zuordnen.js?v={VERSION}"></script>
 <script src="assets/skript-url.js?v={VERSION}"></script>
 <script src="assets/sterne.js?v={VERSION}"></script>

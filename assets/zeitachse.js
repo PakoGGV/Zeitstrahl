@@ -2,8 +2,8 @@
 // Karten werden nach Wichtigkeit platziert (lvl 1 vor 2 vor 3); was keinen Platz hat, wird als „+n“ gezählt.
 (() => {
   const MIN_Y = 1630, MAX_Y = 2035, MAX_PPY = 700;
-  const LABEL_W = 34, AXIS_H = 80, CW = 236, CH = 110, GAP = 8, ROW_H = CH + 8, STRIP = 24;
-  const SPUREN = [{ k: 's', name: 'die Schule', kurz: 'Schule' }, { k: 'v', name: 'Vreden · Grenze', kurz: 'Vreden' }, { k: 'w', name: 'Deutschland · Europa', kurz: 'Europa' }];
+  let LABEL_W = 74; const AXIS_H = 80, CW = 236, CH = 110, GAP = 8, ROW_H = CH + 8, STRIP = 24;
+  const SPUREN = [{ k: 's', name: 'die Schule', kurz: 'Schule' }, { k: 'v', name: 'Vreden · Kreis Borken · Grenze', mittel: 'Vreden · Kreis Borken', kurz: 'Vreden' }, { k: 'w', name: 'Deutschland · Europa', kurz: 'Europa' }];
   const za = document.getElementById('za');
   const L = { baender: $('za-baender'), achse: $('za-achse'), spuren: $('za-spuren'), karten: $('za-karten'), marken: $('za-marken') };
   let left = MIN_Y, ppy = 2, breite = 1000, hoehe = 600;
@@ -58,7 +58,7 @@
   function zeichnen() { if (!geplant) { geplant = true; requestAnimationFrame(() => { geplant = false; layout(); }); } }
 
   function layout() {
-    breite = za.clientWidth; hoehe = za.clientHeight;
+    breite = za.clientWidth; hoehe = za.clientHeight; LABEL_W = breite < 700 ? 58 : 74; za.style.setProperty('--label-w', LABEL_W + 'px');
     klemmen();
     const rechts = left + (breite - LABEL_W) / ppy;
     // Zeilen auf die Spuren verteilen
@@ -113,7 +113,13 @@
     SPUREN.forEach(s => {
       const d = document.createElement('div'); d.className = 'za-spur ' + s.k;
       d.style.top = oben[s.k] + 'px'; d.style.height = (zeilen[s.k] * ROW_H + STRIP) + 'px';
-      const n = document.createElement('span'); n.textContent = (zeilen[s.k] * ROW_H + STRIP) < 175 ? s.kurz : s.name; d.append(n); L.spuren.append(d);
+      const h = zeilen[s.k] * ROW_H + STRIP, n = document.createElement('span');
+      const sym = (typeof EBENEN_SYM !== 'undefined' ? EBENEN_SYM[s.k] : []);
+      const box = document.createElement('div'); box.className = 'za-sym';
+      sym.forEach(y => { const i = document.createElement('img'); i.src = 'img/ebenen/' + y.k + '.svg'; i.alt = y.t; i.title = y.t; box.append(i); });
+      const platz = h - 20, b = document.createElement('b');
+      b.textContent = [s.name, s.mittel, s.kurz].find(t => t && t.length * 7.4 <= platz) || s.kurz;
+      b.title = s.name; n.append(box, b); d.append(n); L.spuren.append(d);
     });
 
     // Karten platzieren
