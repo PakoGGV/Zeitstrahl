@@ -1,12 +1,12 @@
 // Kartenwahl: Schülerinnen und Schüler wählen je vier Karten zur Vertiefung.
 // Gespeichert wird in einer Google-Tabelle (Skript: einrichtung/kartenwahl.gs).
 // Hier die Web-App-Adresse des Skripts eintragen; leer = Kartenwahl ausgeschaltet.
-const WAHL_URL = '';
+const WAHL_URL = 'https://script.google.com/macros/s/AKfycbxgHiZPXAqeCPxJf0e8C6cnJUBU7bVtvNuACJVwp7yuM_9j3qx2klnDiu-Z9sJvf0kJ/exec';
 
 const WAHL_MAX = 4;
 const W_NAME = 'zeitstrahl-wahl-name', W_KEY = 'zeitstrahl-wahl-schluessel';
 let wahl = [];               // [{karte, name}]
-let wahlGeladen = false;
+let wahlGeladen = false, wahlFehler = '';
 let aktuelleKarte = null;
 let wahlPosts = 0, wahlPostLaeuft = false;   // verhindert, dass ein alter Stand einen neuen überschreibt
 
@@ -29,10 +29,15 @@ async function wahlLaden() {
   if (!WAHL_URL) return;
   try {
     const vorher = wahlPosts;
-    const r = await fetch(WAHL_URL, { cache: 'no-store' });
+    const ab = new AbortController(); const t = setTimeout(() => ab.abort(), 20000);
+    const r = await fetch(WAHL_URL, { cache: 'no-store', signal: ab.signal });
+    clearTimeout(t);
     const d = await r.json();
-    if (d.ok && !wahlPostLaeuft && vorher === wahlPosts) { wahl = d.wahl; wahlGeladen = true; wahlZeigen(); }
-  } catch (e) { /* offline: alten Stand behalten */ }
+    if (d.ok && !wahlPostLaeuft && vorher === wahlPosts) { wahl = d.wahl; wahlGeladen = true; wahlFehler = ''; wahlZeigen(); }
+  } catch (e) {
+    // alten Stand behalten; nur melden, wenn noch nie etwas geladen wurde
+    if (!wahlGeladen) { wahlFehler = 'Die Kartenwahl ist gerade nicht erreichbar. Bitte später noch einmal versuchen.'; wahlZeigen(true); }
+  }
 }
 
 async function wahlSenden(aktion, karte, name) {
@@ -76,7 +81,7 @@ function wahlDialog(id) {
   box.hidden = false;
   const v = wahlVon(id), ich = wName(), meins = v.some(w => wNorm(w.name) === wNorm(ich));
   const status = document.getElementById('w-status');
-  if (!wahlGeladen) status.textContent = 'Stand wird geladen …';
+  if (!wahlGeladen) status.textContent = wahlFehler || 'Stand wird geladen …';
   else if (meins) status.textContent = 'Du hast diese Karte gewählt.' + (v.length > 1 ? ' Außerdem: ' + v.filter(w => wNorm(w.name) !== wNorm(ich)).map(w => w.name).join(', ') : '');
   else if (v.length) status.textContent = 'Diese Karte ist schon vergeben an ' + v.map(w => w.name).join(', ') + '.';
   else status.textContent = 'Diese Karte ist noch frei.' + (ich ? ' Du hast ' + meineWahl().length + ' von ' + WAHL_MAX + ' Karten gewählt.' : '');
