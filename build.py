@@ -20,6 +20,14 @@ BLOBS = {
     '/_blob/4728005991b2cf90e1d3d312c524b8b3': 'img/schulbank.jpg',
     '/_blob/f708ac61009ac3be43cef730fa155565': 'img/apple-iie.jpg',
     '/_blob/b2c5b98fe68b7486deabadd69ff0fad7': 'img/zeller-chronik.jpg',
+    '/_blob/854d25065b692da0491741b3da79414d': 'img/martialis1769.jpg',
+    '/_blob/ec03a48c6720a768b5fcd94bf33ace22': 'img/disputation1767.jpg',
+    '/_blob/0c304f87952874829c0776565505de5e': 'img/amtsblatt1820.jpg',
+    '/_blob/d08eb24cc1446c5ba0119e4750180717': 'img/jahresbericht1870.jpg',
+    '/_blob/f6aeae1057c93c182b6b9553f2c50962': 'img/klassenfoto1898.jpg',
+    '/_blob/391a7a03cd6fbf4ad282e86afdd53bd5': 'img/hj-heim1946.jpg',
+    '/_blob/5681d825e0a447e165a1e67806399597': 'img/luftbild1960.jpg',
+    '/_blob/eb3c1cc9ae429821c1202cc37fc45b95': 'img/luftbild1977.jpg',
 }
 EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
           '1921–1945', '1945–1965', '1965–2000', '2000 → 2027']
@@ -101,7 +109,7 @@ index = f'''<!doctype html>
 <script>const CARDS={cards_json};</script>
 <script src="assets/zuordnen.js"></script>
 <script>
-const W=7240,H=5320,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
+const W=7240,H=5500,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
 let mode='fit';
 function apply(){{const k=mode==='fit'?Math.min((innerWidth-32)/W,1):1;stage.style.transform='scale('+k+')';sizer.style.width=W*k+'px';sizer.style.height=H*k+'px';}}
 document.getElementById('fit').onclick=()=>{{mode='fit';apply()}};
