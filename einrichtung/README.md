@@ -16,4 +16,4 @@ Die Wahl der Vertiefungskarten wird in einer Google-Tabelle gespeichert. Die Tab
 - Das Blatt „Wahl“ entsteht bei der ersten Wahl. Eine Zeile löschen = Karte wieder frei.
 - Eine Zeile von Hand ergänzen geht auch: Spalte B Kartennummer (z. B. S-1811), Spalte C Name; Spalte D leer lassen (dann kann nur die Lehrkraft die Karte zurückgeben).
 - Grenzen ändern: oben im Skript `MAX_PRO_PERSON` und `MAX_PRO_KARTE`, danach Bereitstellen → Bereitstellungen verwalten → Bearbeiten → Version „Neue Version“ → Bereitstellen. Die URL bleibt gleich. `MAX_PRO_PERSON` steht zusätzlich in `assets/wahl.js` (`WAHL_MAX`) für die Anzeige.
-- Auf der Seite erscheinen die Namen öffentlich: nur Vorname und Kurs verwenden.
+- Auf der Seite erscheinen die Namen öffentlich; die Schülerinnen und Schüler nutzen Spitznamen.

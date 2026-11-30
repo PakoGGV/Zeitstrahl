@@ -197,7 +197,7 @@ liste = f'''<!doctype html>
 <li>Tippe auf <b>zuordnen</b>, kopiere die Vorlage und öffne TaskCards.</li>
 <li>Lege in der Spalte der passenden Epoche eine neue Karte an: Titel = Kartennummer, Foto anhängen, Vorlage einfügen und ausfüllen.</li>
 </ol>
-<p class="nur-wahl" hidden>Zur Vertiefung wählst du vier Karten: Tippe auf <b>zuordnen</b>, trag oben im Fenster deinen Vornamen und Kurs ein und tippe auf <b>Karte wählen</b>. Alle sehen dann, wer welche Karte bearbeitet.</p>
+<p class="nur-wahl" hidden>Zur Vertiefung wählst du vier Karten: Tippe auf <b>zuordnen</b>, trag oben im Fenster deinen Spitznamen ein und tippe auf <b>Karte wählen</b>. Alle sehen dann, wer welche Karte bearbeitet.</p>
 <p>Außerdem kannst du mit ☆ bis zu 45 Karten markieren, die für dich zentral sind. Mit „Sternchen senden“ gibst du deine Auswahl als Link weiter.</p>
 <p>Passt deine Quelle zu keiner Karte? Dann nimm die Nummer <b>NEU</b> und schreib dazu, welches Ereignis fehlt.</p>
 </section>

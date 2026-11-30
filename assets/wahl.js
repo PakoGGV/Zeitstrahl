@@ -93,7 +93,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const fehler = t => { document.getElementById('w-fehler').textContent = t || ''; };
   document.getElementById('w-waehlen').onclick = async () => {
     const name = document.getElementById('w-name').value.trim().replace(/\s+/g, ' ');
-    if (name.length < 2) { fehler('Bitte trag deinen Vornamen und deinen Kurs ein.'); return; }
+    if (name.length < 2) { fehler('Bitte trag deinen Spitznamen ein.'); return; }
     fehler('wird gespeichert …');
     try {
       const d = await wahlSenden('waehlen', aktuelleKarte, name);

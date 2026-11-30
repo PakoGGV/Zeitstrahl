@@ -52,14 +52,14 @@ function doPost(e) {
     const name = String(d.name || '').trim().replace(/\s+/g, ' ').slice(0, 40);
     const schluessel = String(d.schluessel || '').slice(0, 64);
     if (!/^[SVW]-[0-9a-z]+$/i.test(karte)) return antwort_({ ok: false, fehler: 'Unbekannte Karte.' });
-    if (!name || schluessel.length < 12) return antwort_({ ok: false, fehler: 'Bitte einen Namen eingeben.' });
+    if (!name || schluessel.length < 12) return antwort_({ ok: false, fehler: 'Bitte einen Spitznamen eingeben.' });
     const alle = zeilen_();
 
     if (d.aktion === 'waehlen') {
       if (alle.some(z => z.karte === karte && norm_(z.name) === norm_(name)))
         return antwort_({ ok: true, wahl: liste_() });
       const fremd = alle.find(z => norm_(z.name) === norm_(name) && z.schluessel !== schluessel);
-      if (fremd) return antwort_({ ok: false, fehler: 'Diesen Namen benutzt schon jemand an einem anderen Gerät. Bitte Namen ergänzen, z. B. mit Kurs oder Anfangsbuchstaben.' });
+      if (fremd) return antwort_({ ok: false, fehler: 'Diesen Spitznamen benutzt schon jemand an einem anderen Gerät. Bitte einen anderen wählen.' });
       if (alle.filter(z => norm_(z.name) === norm_(name)).length >= MAX_PRO_PERSON)
         return antwort_({ ok: false, fehler: 'Du hast schon ' + MAX_PRO_PERSON + ' Karten gewählt. Gib erst eine zurück.' });
       if (alle.filter(z => z.karte === karte).length >= MAX_PRO_KARTE)
