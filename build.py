@@ -141,6 +141,7 @@ document.querySelectorAll('.e[data-id]').forEach(el=>{{
   const b=document.createElement('span');b.className='kid';b.textContent=el.dataset.id;el.prepend(b);
   el.prepend(sternKnopf(el.dataset.id));
   el.append(wahlAbzeichen(el.dataset.id));
+  el.append(fotoAbzeichen(el.dataset.id));
   el.addEventListener('click',()=>openCard(el.dataset.id));
 }});
 // Filter: nur bestimmte Karten zeigen (eigene Sternchen oder Auswahl aus der Auswertung)

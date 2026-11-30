@@ -77,6 +77,7 @@ function renderList() {
         const btn = document.createElement('button'); btn.textContent = 'zuordnen';
         btn.onclick = () => openCard(c.id);
         if (window.wahlAbzeichen) t.append(wahlAbzeichen(c.id));
+        if (window.fotoAbzeichen) t.append(fotoAbzeichen(c.id));
         if (window.sternKnopf) r.append(sternKnopf(c.id));
         r.append(t, btn); list.append(r);
       });

@@ -6,6 +6,7 @@ const WAHL_URL = 'https://script.google.com/macros/s/AKfycbzKTRGHspltD8z9wXbYdbP
 const WAHL_MAX = 4;
 const W_NAME = 'zeitstrahl-wahl-name', W_KEY = 'zeitstrahl-wahl-schluessel';
 let wahl = [];               // [{karte, name}]
+let fotos = [];              // [{karte, name, was, wo, id}]
 let wahlGeladen = false, wahlFehler = '';
 let aktuelleKarte = null;
 let wahlPosts = 0, wahlPostLaeuft = false;   // verhindert, dass ein alter Stand einen neuen überschreibt
@@ -33,7 +34,7 @@ async function wahlLaden() {
     const r = await fetch(WAHL_URL, { cache: 'no-store', signal: ab.signal });
     clearTimeout(t);
     const d = await r.json();
-    if (d.ok && !wahlPostLaeuft && vorher === wahlPosts) { wahl = d.wahl; wahlGeladen = true; wahlFehler = ''; wahlZeigen(); }
+    if (d.ok && !wahlPostLaeuft && vorher === wahlPosts) { wahl = d.wahl; if (d.fotos) fotos = d.fotos; wahlGeladen = true; wahlFehler = ''; wahlZeigen(); }
   } catch (e) {
     // alten Stand behalten; nur melden, wenn noch nie etwas geladen wurde
     if (!wahlGeladen) { wahlFehler = 'Die Kartenwahl ist gerade nicht erreichbar. Bitte später noch einmal versuchen.'; wahlZeigen(true); }
@@ -46,6 +47,7 @@ async function wahlSenden(aktion, karte, name) {
     const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion, karte, name, schluessel: wSchluessel() }) });
     const d = await r.json();
     if (d.wahl) { wahl = d.wahl; wahlGeladen = true; }
+    if (d.fotos) fotos = d.fotos;
     return d;
   } finally {
     wahlPosts++; wahlPostLaeuft = false;
@@ -61,10 +63,46 @@ function wahlZeigen(still) {
     el.hidden = !v.length;
     el.classList.toggle('meins', v.some(w => wNorm(w.name) === wNorm(wName())));
   });
+  document.querySelectorAll('[data-fotos]').forEach(el => {
+    const n = fotos.filter(f => f.karte === el.dataset.fotos).length;
+    el.textContent = n === 1 ? '1 Foto' : n + ' Fotos';
+    el.hidden = !n;
+  });
   document.querySelectorAll('.w-zahl').forEach(z => { z.textContent = meineWahl().length + ' / ' + WAHL_MAX; });
   const dlg = document.getElementById('dlg');
   if (aktuelleKarte && dlg && dlg.open) wahlDialog(aktuelleKarte);
   if (!still && window.nachWahl) window.nachWahl();
+}
+
+function fotoAbzeichen(id) {
+  const s = document.createElement('span');
+  s.className = 'f-ab'; s.dataset.fotos = id; s.hidden = true;
+  return s;
+}
+const fotoBild = (id, w) => 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(id) + '&sz=w' + (w || 600);
+function fotoListe(id) {
+  const l = document.getElementById('f-liste'); if (!l) return;
+  l.textContent = '';
+  fotos.filter(f => f.karte === id).forEach(f => {
+    const fig = document.createElement('figure');
+    const a = document.createElement('a'); a.href = fotoBild(f.id, 2000); a.target = '_blank'; a.rel = 'noopener';
+    const img = document.createElement('img'); img.src = fotoBild(f.id, 600); img.alt = f.was || 'Foto'; img.loading = 'lazy';
+    a.append(img);
+    const cap = document.createElement('figcaption');
+    cap.textContent = [f.was, f.wo ? 'Original: ' + f.wo : '', 'von ' + f.name].filter(Boolean).join(' · ');
+    fig.append(a, cap); l.append(fig);
+  });
+}
+async function bildVerkleinern(datei, max) {
+  const url = URL.createObjectURL(datei);
+  try {
+    const img = await new Promise((ok, err) => { const i = new Image(); i.onload = () => ok(i); i.onerror = err; i.src = url; });
+    const k = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
+    const c = document.createElement('canvas');
+    c.width = Math.round(img.naturalWidth * k); c.height = Math.round(img.naturalHeight * k);
+    c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
+    return c.toDataURL('image/jpeg', 0.85);
+  } finally { URL.revokeObjectURL(url); }
 }
 
 function wahlAbzeichen(id) {
@@ -77,6 +115,8 @@ function wahlDialog(id) {
   const box = document.getElementById('w-box');
   if (!box) return;
   aktuelleKarte = id;
+  const fb = document.getElementById('f-box');
+  if (fb) { fb.hidden = !WAHL_URL; fotoListe(id); }
   if (!WAHL_URL || id === 'NEU') { box.hidden = true; return; }
   box.hidden = false;
   const v = wahlVon(id), ich = wName(), meins = v.some(w => wNorm(w.name) === wNorm(ich));
@@ -114,7 +154,43 @@ document.addEventListener('DOMContentLoaded', () => {
     } catch (e) { fehler('Keine Verbindung. Bitte später noch einmal versuchen.'); }
   };
   const dlg = document.getElementById('dlg');
-  dlg.addEventListener('close', () => fehler(''));
+  dlg.addEventListener('close', () => { fehler(''); fotoZuruecksetzen(); });
+
+  // Foto hochladen
+  let bild = null;
+  const ff = t => { document.getElementById('f-fehler').textContent = t || ''; };
+  function fotoZuruecksetzen() { bild = null; document.getElementById('f-form').hidden = true; document.getElementById('f-datei').value = ''; ff(''); }
+  document.getElementById('f-datei').addEventListener('change', async e => {
+    const datei = e.target.files[0]; if (!datei) return;
+    ff('Foto wird vorbereitet …');
+    try {
+      bild = await bildVerkleinern(datei, 1600);
+      document.getElementById('f-vorschau').src = bild;
+      document.getElementById('f-name').value = wName();
+      document.getElementById('f-was').value = ''; document.getElementById('f-wo').value = '';
+      document.getElementById('f-form').hidden = false; ff('');
+    } catch (err) { ff('Dieses Bild kann nicht gelesen werden. Bitte ein JPG oder PNG wählen.'); }
+  });
+  document.getElementById('f-abbruch').onclick = fotoZuruecksetzen;
+  document.getElementById('f-senden').onclick = async () => {
+    const name = document.getElementById('f-name').value.trim().replace(/\s+/g, ' ');
+    const was = document.getElementById('f-was').value.trim();
+    if (name.length < 2) { ff('Bitte trag deinen Spitznamen ein.'); return; }
+    if (was.length < 3) { ff('Bitte schreib kurz, was auf dem Foto zu sehen ist.'); return; }
+    if (!bild) { ff('Bitte zuerst ein Foto auswählen.'); return; }
+    const k = document.getElementById('f-senden'); k.disabled = true; ff('Foto wird hochgeladen …');
+    try {
+      const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion: 'foto', karte: aktuelleKarte, name, was, wo: document.getElementById('f-wo').value.trim(), bild, schluessel: wSchluessel() }) });
+      const d = await r.json();
+      if (d.ok) {
+        if (d.fotos) fotos = d.fotos;
+        if (!wName()) wSpeicher(W_NAME, name);
+        fotoZuruecksetzen(); ff('Danke! Das Foto ist gespeichert.');
+        fotoListe(aktuelleKarte); wahlZeigen(true);
+      } else ff(d.fehler || 'Das hat nicht geklappt.');
+    } catch (err) { ff('Keine Verbindung. Bitte später noch einmal versuchen.'); }
+    k.disabled = false;
+  };
   wahlLaden();
   setInterval(() => { if (!document.hidden) wahlLaden(); }, 30000);
 });

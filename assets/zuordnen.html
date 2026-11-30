@@ -9,7 +9,21 @@
 <div class="knoepfe"><button id="w-waehlen">Karte wählen</button><button id="w-zurueck" class="grau">Karte zurückgeben</button></div>
 <p class="w-fehler" id="w-fehler"></p>
 </div>
-<h3>Quelle oder Exponat zuordnen</h3>
+<div id="f-box" hidden>
+<h3>Fotos zu dieser Karte</h3>
+<div id="f-liste" class="f-liste"></div>
+<label for="f-datei" class="btn f-waehlen">Foto hinzufügen</label>
+<input id="f-datei" type="file" accept="image/*" hidden>
+<div id="f-form" hidden>
+<img id="f-vorschau" alt="Vorschau">
+<label for="f-name">dein Spitzname</label><input id="f-name" type="text" maxlength="40" autocomplete="off">
+<label for="f-was">Was ist zu sehen? (Quelle, Exponat, Datum)</label><textarea id="f-was" maxlength="500"></textarea>
+<label for="f-wo">Wo liegt das Original? (Besitzer, Archiv)</label><input id="f-wo" type="text" maxlength="300" autocomplete="off">
+<div class="knoepfe"><button id="f-senden">Foto hochladen</button><button id="f-abbruch" class="grau">abbrechen</button></div>
+</div>
+<p class="w-fehler" id="f-fehler"></p>
+</div>
+<details class="tc"><summary>oder über TaskCards zuordnen</summary>
 <ol>
 <li>Foto von der Quelle oder dem Objekt machen.</li>
 <li><b>Vorlage kopieren</b> antippen.</li>
@@ -21,6 +35,8 @@
 <div class="knoepfe">
 <button id="d-copy">Vorlage kopieren</button>
 <a class="btn" id="d-board" target="_blank" rel="noopener">TaskCards öffnen</a>
+</div></details>
+<div class="knoepfe">
 <a class="btn grau" id="d-anm" href="anmerkungen.html">Korrektur melden</a>
 <button class="grau" id="d-close">schließen</button>
 </div>
