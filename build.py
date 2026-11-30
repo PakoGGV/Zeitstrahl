@@ -13,6 +13,13 @@ SRC = sys.argv[1]
 BLOBS = {
     '/_blob/662726c6ebafb7d81f1f7d424ae64a77': 'img/stadtbrand1811.jpg',
     '/_blob/2b5c03c605c4768afc3f45bf10bd6f02': 'img/rektoratschule1822.jpg',
+    '/_blob/617bb68bde143ce32e9190ecafe1a5da': 'img/glocke1863.jpg',
+    '/_blob/d3c852b5d97688bd2f39079a57e10941': 'img/fahne1905.jpg',
+    '/_blob/01a391aba303a897d4a8daa39937efe0': 'img/vallauri-progymnasium.jpg',
+    '/_blob/857030291c669c5aed3d214db4c3ef19': 'img/matthisson-kritzeleien.jpg',
+    '/_blob/4728005991b2cf90e1d3d312c524b8b3': 'img/schulbank.jpg',
+    '/_blob/f708ac61009ac3be43cef730fa155565': 'img/apple-iie.jpg',
+    '/_blob/b2c5b98fe68b7486deabadd69ff0fad7': 'img/zeller-chronik.jpg',
 }
 EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
           '1921–1945', '1945–1965', '1965–2000', '2000 → 2027']
@@ -59,7 +66,7 @@ for lm in re.finditer(r'<div class="lane (\w)".*?(?=<div class="lane |\Z)', src,
     cols = re.split(r'<div class="c">', lm.group(0))[1:]
     for ci, col in enumerate(cols):
         for cm in re.finditer(r'<div class="e( q)?" data-id="([^"]+)"[^>]*><b class="y">([^<]*)</b>(.*?)</div>', col, re.S):
-            text = re.sub(r'<span class="t">[^<]*</span>', '', cm.group(4))
+            text = re.sub(r'<span class="(t|pc)">[^<]*</span>', '', cm.group(4))
             text = re.sub(r'<svg.*?</svg>', '', text, flags=re.S)
             text = html.unescape(re.sub(r'<[^>]+>', '', text)).replace('§', '').strip()
             cards.append({'id': cm.group(2), 'lane': lane, 'laneName': LANES[lane][1],
@@ -94,7 +101,7 @@ index = f'''<!doctype html>
 <script>const CARDS={cards_json};</script>
 <script src="assets/zuordnen.js"></script>
 <script>
-const W=7240,H=4400,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
+const W=7240,H=5320,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
 let mode='fit';
 function apply(){{const k=mode==='fit'?Math.min((innerWidth-32)/W,1):1;stage.style.transform='scale('+k+')';sizer.style.width=W*k+'px';sizer.style.height=H*k+'px';}}
 document.getElementById('fit').onclick=()=>{{mode='fit';apply()}};
