@@ -131,7 +131,9 @@
           "name": "Dr. Heinrich Pennekamp",
           "rolle": "Schulleiter; geboren 1889 in Selm, 1923–1934 Leiter der Rektoratschule Selm. Dienstantritt 4.9.1935 (Terhechte), die Festschrift 1977 nennt den 1.9.1935. Ab 1.5.1937 NSDAP-Mitglied. Zu seiner Rolle in der NS-Zeit siehe die Karten 1935–1948.",
           "beleg": "Terhalle (1977), S. 33; Terhechte (2008), S. 688–694",
-          "unsicher": "Datum des Dienstantritts widersprüchlich"
+          "unsicher": "Datum des Dienstantritts widersprüchlich",
+          "bild": "img/pennekamp.jpg",
+          "bildquelle": "Stadtarchiv Vreden, abgebildet bei Terhechte (2008), S. 689, Abb. 3 (Rechte klären)"
         },
         {
           "zeit": "1946–1948",
@@ -145,7 +147,9 @@
           "name": "Dr. Heinrich Pennekamp",
           "rolle": "wieder Schulleiter nach Ratsbeschluss vom 11.10.1948",
           "beleg": "Terhechte (2008), S. 720; Terhalle (1977), S. 36",
-          "unsicher": ""
+          "unsicher": "",
+          "bild": "img/pennekamp.jpg",
+          "bildquelle": "Stadtarchiv Vreden, abgebildet bei Terhechte (2008), S. 689, Abb. 3 (Rechte klären)"
         },
         {
           "zeit": "1956–1981",
