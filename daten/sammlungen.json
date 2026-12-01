@@ -256,6 +256,14 @@
         },
         {
           "zeit": "um 1900",
+          "titel": "die Welt an der Wand: Wandkarte Asien",
+          "text": "Eine Schulwandkarte Asiens aus Leipzig (Kartographische Verlagsanstalt Georg Lang, Druck Eduard Gaebler). Sie zeigt nicht nur Gebirge und Meere, sondern auch die Welt aus der Sicht des Kaiserreichs: deutsche Dampferlinien in Rot, die Bagdadbahn als „Projekt“ und in einer Nebenkarte die Kiautschou-Bucht mit dem „Deutschen Pachtgebiet“ in China. Die alten Klebestreifen zeigen, wie lange die Karte im Unterricht gebraucht wurde.",
+          "bild": "img/wandkarte-asien.jpg",
+          "quelle": "Exponatliste, Zeile 40. Datierung aus dem Karteninhalt erschlossen: frühestens 1898 (Kiautschou deutsch), vermutlich 1899–1905; nicht durch Akten belegt. Ob die Karte schon um 1900 an der Rektoratschule hing, ist offen.",
+          "exponat": "Exponatliste, Zeile 40 (Schulwandkarte Asien)"
+        },
+        {
+          "zeit": "um 1900",
           "titel": "Schulbank und Stehpult",
           "text": "Möbel aus dem Schulbesitz für das Klassenzimmer um 1900.",
           "bild": "img/schulbank.jpg",
@@ -293,6 +301,14 @@
           "text": "Im leeren HJ-Heim fehlten Bänke; im Winter trugen die Kinder Holzschuhe.",
           "bild": "img/hj-heim1946.jpg",
           "quelle": "Terhalle (1977), S. 34–35; Foto: Terhalle (1977)"
+        },
+        {
+          "zeit": "2. Hälfte 20. Jh. (?)",
+          "titel": "Film ab: der Siemens-Projektor",
+          "text": "Ein Filmprojektor von Siemens mit grünem Transportkoffer. Bevor es Videorekorder und Beamer gab, wurden Unterrichtsfilme so gezeigt: Film einlegen, Raum verdunkeln, Projektor anwerfen.",
+          "bild": "img/projektor-siemens.jpg",
+          "quelle": "Exponatliste, Zeile 23. Modell, Filmformat (vermutlich 16 mm) und Baujahr sind noch nicht bestimmt; das Typenschild ist noch zu fotografieren.",
+          "exponat": "Exponatliste, Zeile 23 (Siemens-Filmprojektor mit Koffer)"
         },
         {
           "zeit": "1980er",
