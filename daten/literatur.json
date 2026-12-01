@@ -1,0 +1,206 @@
+{
+  "stand": "2026-12-01",
+  "hinweis": "Zitierweise: Nachname, Vorname: Titel. Untertitel, Ort Jahr. Bei Aufsätzen: in: Herausgeber (Hg.), Titel, Ort Jahr, S. x–y. Status: vorhanden = liegt im Projekt oder in der Schule vor; gesucht = für die Arbeit wichtig, noch zu beschaffen; zu prüfen = bibliographische Angaben noch unsicher.",
+  "gruppen": [
+    {
+      "titel": "Quellen und Darstellungen zur Schule",
+      "eintraege": [
+        {
+          "id": "groeteken1922",
+          "kurz": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
+          "zitat": "Groeteken, F. A.: Geschichte des Gymnasiums Georgianum und des Franziskanerklosters, des Progymnasiums und der Rektoratschule zu Vreden, 2., vermehrte Aufl., Vreden 1922 (1. Aufl. 1911).",
+          "status": "vorhanden",
+          "standort": "Schule (Original); im Projekt fotografiert: S. 2–50, 55, Anhang Nr. 1 und 9",
+          "notiz": "Wichtigste ältere Darstellung, aus den Akten des Stadtarchivs gearbeitet. Quellenkritik: S. 20 f. antijüdische Klischees, Vorwort 1922 national gefärbt. Vorname des Autors noch ergänzen."
+        },
+        {
+          "id": "terhalle1977",
+          "kurz": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
+          "zitat": "Terhalle, Hermann: 300 Jahre Gymnasium Georgianum, in: Festschrift 1677–1977 [genauen Titel und Herausgeber ergänzen], Vreden 1977, S. 16–42.",
+          "status": "vorhanden",
+          "standort": "Schule; Scans im Projekt",
+          "notiz": "Stützt sich vor allem auf Groeteken und für 1939–1946 auf Pennekamp (1952)."
+        },
+        {
+          "id": "terhechte2002",
+          "kurz": "Terhechte: Berichte aus dem Leben unserer Schule im Dritten Reich (2002)",
+          "zitat": "Terhechte, Hans: Berichte aus dem Leben unserer Schule im Dritten Reich, in: [Jubiläumsschrift 325 Jahre Gymnasium Georgianum, genauen Titel ergänzen], Vreden 2002, S. 157–186.",
+          "status": "vorhanden",
+          "standort": "Schule",
+          "notiz": "Mit Hinweisen von Aloys Terbille. Wichtigste Darstellung zur NS-Zeit an der Schule; beruht teils auf Erinnerungsberichten. Nennt Archivalien (Bundesarchiv, Landesarchiv NRW, Stadtarchiv)."
+        },
+        {
+          "id": "jub2002",
+          "kurz": "Jubiläumsschrift 325 Jahre Gymnasium Georgianum (2002)",
+          "zitat": "[Titel, Herausgeber ergänzen]: Jubiläumsschrift zum 325-jährigen Bestehen des Gymnasiums Georgianum, Vreden 2002.",
+          "status": "zu prüfen",
+          "standort": "Schule",
+          "notiz": "S. 152 Text von Theodor Vollmer zu Dr. Hermann Terhalle. Seiten zu 1977–2002 noch nicht ausgewertet."
+        },
+        {
+          "id": "kleinreesink1971",
+          "kurz": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)",
+          "zitat": "Klein-Reesink, Norbert: Zur Geschichte des Gymnasiums, in: Festschrift zur Wiedersehensfeier der Ehemaligen und Freunde des Georgianums zu Vreden, Vreden 1971 [Seiten ergänzen].",
+          "status": "vorhanden",
+          "standort": "Schule",
+          "notiz": "Autor war Abiturient 1968. Datiert den Frieden von Lunéville falsch auf 1802."
+        },
+        {
+          "id": "zeller",
+          "kurz": "Zeller: Chronik des Progymnasiums / Gymnasiums Georgianum 1961–1970, Bd. I",
+          "zitat": "Zeller, Karl (Zusammenstellung): Chronik des Progymnasiums / Gymnasiums Georgianum Vreden 1961–1970, Bd. I (Fotochronik, ungedruckt).",
+          "status": "vorhanden",
+          "standort": "Schule (weitere Bände im Regal)",
+          "notiz": "Fotos, eingeklebte Zeitungsartikel. Rechte bei der Familie Zeller klären."
+        },
+        {
+          "id": "terhalle1990",
+          "kurz": "Terhalle: Vreden an der Jahrtausendwende (1990)",
+          "zitat": "Terhalle, Hermann: Vreden an der Jahrtausendwende, Vreden 1990 [Reihe und Verlag ergänzen].",
+          "status": "zu prüfen",
+          "standort": "Scan S. 324 f. im Projekt",
+          "notiz": "Kapitel 8.6.3 „Das Gymnasium Georgianum“, S. 324 f., Abb. 244. Titel nach Dateiname und Anm. 26 der Jubiläumsschrift; bitte am Buch bestätigen."
+        },
+        {
+          "id": "pennekamp1952",
+          "kurz": "Pennekamp: Im Strudel des Zeitgeschehens (1952)",
+          "zitat": "Pennekamp, Heinrich: Im Strudel des Zeitgeschehens, in: Vredener Festbuch 1952, Vreden 1952, S. 116–128.",
+          "status": "gesucht",
+          "standort": "kommt später zu Nils Pakeiser; auch Stadtarchiv / Heimatverein",
+          "notiz": "Bericht des damaligen Schulleiters über die Kriegszeit; Quellenkritik nötig (Selbstdarstellung)."
+        },
+        {
+          "id": "terhalle_glocke",
+          "kurz": "Terhalle: Die Glocke des Gymnasiums Georgianum",
+          "zitat": "Terhalle, Hermann: Die Glocke des Gymnasiums Georgianum in Vreden, in: [Band des Heimatvereins zu den Vredener Glocken, Titel und Jahr ergänzen], S. 156.",
+          "status": "gesucht",
+          "standort": "Heimatverein",
+          "notiz": "Wichtig für das Exponat Glocke 1863."
+        },
+        {
+          "id": "doku1977",
+          "kurz": "300 Jahre Gymnasium Georgianum: Dokumentation (1977)",
+          "zitat": "300 Jahre Gymnasium Georgianum. Dokumentation über die Jubiläumsfeierlichkeiten, Vreden 1977 (27 S.).",
+          "status": "gesucht",
+          "standort": "Deutsche Nationalbibliothek; vielleicht Schule",
+          "notiz": ""
+        }
+      ]
+    },
+    {
+      "titel": "Vreden, Kreis Borken und die Grenze",
+      "eintraege": [
+        {
+          "id": "terhalle1984",
+          "kurz": "Terhalle: Die Geschichte der Vredener Judengemeinde (1984)",
+          "zitat": "Terhalle, Hermann: Die Geschichte der Vredener Judengemeinde von der zweiten Hälfte des 17. Jahrhunderts bis zu ihrem Untergang, in: ders. (Hg.), Studien zur Geschichte der Juden im Kreis Borken (Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde 26), Vreden 1984, S. 57–119.",
+          "status": "gesucht",
+          "standort": "kommt später zu Nils Pakeiser; auch Stadtarchiv / Heimatverein",
+          "link": "https://www.riga-komitee.eu/en/mitgliedsstaedte/hinzugekommenen-mitgliedsstaedte/vreden",
+          "notiz": "Für die Karten 1938 wichtig. Angaben nach der Seite des Riga-Komitees; am Buch prüfen."
+        },
+        {
+          "id": "hoeting2008",
+          "kurz": "Höting/Sodmann (Hg.): Tausend Jahre. Vreden 1933–1945 (2008)",
+          "zitat": "Höting, Ingeborg / Sodmann, Timothy (Hg.): Tausend Jahre. Vreden 1933–1945, 3 Bde. (Westmünsterland. Quellen und Studien 15), Vreden 2008.",
+          "status": "vorhanden",
+          "standort": "liegt bei Nils Pakeiser vor (Auswertung beginnt)",
+          "notiz": "Darin u. a. Höting, Ingeborg / Robers, Bernhard: Jüdische Familien in Vreden bis 1942, S. 1125–1486. Wichtigste Literatur für die NS-Zeit in Vreden."
+        },
+        {
+          "id": "hoetingrobers2008",
+          "kurz": "Höting/Robers: Jüdische Familien in Vreden bis 1942 (2008)",
+          "zitat": "Höting, Ingeborg / Robers, Bernhard: Jüdische Familien in Vreden bis 1942, in: Höting, Ingeborg / Sodmann, Timothy (Hg.), Tausend Jahre. Vreden 1933–1945 (Westmünsterland. Quellen und Studien 15), Vreden 2008, S. 1125–1486.",
+          "status": "vorhanden",
+          "standort": "liegt bei Nils Pakeiser vor (Auswertung beginnt)",
+          "notiz": "Für Heinz Mogendorff, Fritz Mogendorff, Bernhard Herz und weitere jüdische Schülerinnen und Schüler."
+        },
+        {
+          "id": "bierhaus1988",
+          "kurz": "Bierhaus (Hg.): „Es ist nicht leicht, darüber zu sprechen“ (1988)",
+          "zitat": "Bierhaus, August (Hg.): „Es ist nicht leicht, darüber zu sprechen“. Der Novemberpogrom 1938 im Kreis Borken (Schriftenreihe des Kreises Borken 9), Borken 1988.",
+          "status": "gesucht",
+          "standort": "Kreisarchiv Borken, Fernleihe",
+          "notiz": "Darin Terhalle, „Die ganze Welt war auf einmal verschlossen“, S. 124 ff., und Tenbrock, „Verarbeitung und Verdrängung“."
+        },
+        {
+          "id": "lahrkamp1986",
+          "kurz": "Lahrkamp: Zur Auseinandersetzung zwischen katholischer Kirche und Nationalsozialismus im Münsterland (1986)",
+          "zitat": "Lahrkamp, Beatrix: Zur Auseinandersetzung zwischen katholischer Kirche und Nationalsozialismus im Münsterland. Eine Analyse kirchlicher Erlebnisberichte, in: Westfälische Zeitschrift 136 (1986), S. 111–177.",
+          "status": "vorhanden",
+          "standort": "online",
+          "link": "https://www.lwl.org/westfaelische-geschichte/txt/wz-9337.pdf",
+          "notiz": "Zu Kaplan Dr. Leo Grüner S. 158 und 174 (noch selbst prüfen)."
+        },
+        {
+          "id": "buenermann1970",
+          "kurz": "Bünermann: Die Gemeinden des ersten Neugliederungsprogramms in Nordrhein-Westfalen (1970)",
+          "zitat": "Bünermann, Martin: Die Gemeinden des ersten Neugliederungsprogramms in Nordrhein-Westfalen, Köln 1970.",
+          "status": "zu prüfen",
+          "standort": "",
+          "notiz": "Nur indirekt über Wikipedia benutzt."
+        }
+      ]
+    },
+    {
+      "titel": "Handbücher und Überblicke",
+      "eintraege": [
+        {
+          "id": "herrlitz",
+          "kurz": "Herrlitz/Hopf/Titze: Deutsche Schulgeschichte von 1800 bis zur Gegenwart",
+          "zitat": "Herrlitz, Hans-Georg / Hopf, Wulf / Titze, Hartmut: Deutsche Schulgeschichte von 1800 bis zur Gegenwart. Eine Einführung, Königstein/Ts. 1981 (weitere Auflagen Weinheim/München; neueste Auflage beim Ausleihen notieren).",
+          "status": "gesucht",
+          "standort": "Schulbibliothek? Stadtbücherei, Fernleihe",
+          "notiz": "Für die Politik-Spur (preußische Reformen, Kulturkampf, Weimar, NS, Bildungsexpansion)."
+        },
+        {
+          "id": "kraul1984",
+          "kurz": "Kraul: Das deutsche Gymnasium 1780–1980 (1984)",
+          "zitat": "Kraul, Margret: Das deutsche Gymnasium 1780–1980 (Neue Historische Bibliothek), Frankfurt am Main 1984.",
+          "status": "gesucht",
+          "standort": "Fernleihe",
+          "notiz": "Knapper Überblick über die Geschichte des Gymnasiums."
+        },
+        {
+          "id": "jeismann1996",
+          "kurz": "Jeismann: Das preußische Gymnasium in Staat und Gesellschaft",
+          "zitat": "Jeismann, Karl-Ernst: Das preußische Gymnasium in Staat und Gesellschaft, 2 Bde. (Industrielle Welt 15 und 56), Stuttgart 1996.",
+          "status": "gesucht",
+          "standort": "Fernleihe (ULB Münster)",
+          "notiz": "Für Progymnasium, Lehrerprüfung, Abitur im 19. Jahrhundert."
+        },
+        {
+          "id": "ditt2015",
+          "kurz": "Ditt u. a. (Hg.): Westfalen in der Moderne 1815–2015 (2015)",
+          "zitat": "Ditt, Karl u. a. (Hg.): Westfalen in der Moderne 1815–2015. Geschichte einer Region, Münster 2015.",
+          "status": "gesucht",
+          "standort": "Stadtbücherei, Fernleihe",
+          "notiz": "Für die Vreden-/Westfalen-Spur ab 1815."
+        }
+      ]
+    },
+    {
+      "titel": "Gedruckte Quellen und Online-Quellen (Auswahl)",
+      "eintraege": [
+        {
+          "id": "ghdi",
+          "kurz": "German History in Documents and Images (GHDI)",
+          "zitat": "German Historical Institute Washington (Hg.): German History in Documents and Images, online.",
+          "status": "vorhanden",
+          "standort": "online",
+          "link": "https://germanhistorydocs.org/de/",
+          "notiz": "Quellentexte zu Schulaufsichtsgesetz 1872, Klostergesetz 1875, Berufsbeamtengesetz 1933, Entnazifizierung."
+        },
+        {
+          "id": "lwl_portal",
+          "kurz": "LWL: Internet-Portal Westfälische Geschichte",
+          "zitat": "LWL-Institut für westfälische Regionalgeschichte (Hg.): Internet-Portal „Westfälische Geschichte“, online.",
+          "status": "vorhanden",
+          "standort": "online",
+          "link": "https://www.lwl.org/westfaelische-geschichte/",
+          "notiz": "Mit Volltexten der Westfälischen Zeitschrift."
+        }
+      ]
+    }
+  ]
+}

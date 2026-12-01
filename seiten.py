@@ -44,6 +44,8 @@ for i, (k, a, b, t, f, fe, img) in enumerate(EPOCHEN):
 <div class="k-text"><div class="k-jahre">{esc(k)}</div><div class="k-titel">{esc(t)}</div><div class="k-frage">{esc(f)}</div>
 <div class="k-fuss"><span>{n} Ereignisse</span>{f'<span class="k-fenster">{esc(fe)}</span>' if fe else ''}</div></div></a>''')
 
+SAMMLUNGEN = json.load(open('daten/sammlungen.json', encoding='utf-8'))['sammlungen']
+SAMMEL = ''.join(f'<a class="sammel-k" href="sammlung.html#{x["key"]}"><span class="sammel-ic" data-k="{x["key"]}"></span><b>{esc(x["titel"])}</b></a>' for x in SAMMLUNGEN)
 index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VERSION) + f'''<body class="start">
 <header class="start-kopf">
 <div><div class="s-ueber">Zeitstrahl zur Ausstellung im kult Vreden · Entwurf</div>
@@ -60,6 +62,8 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 </div>
 <h2>acht Epochen – tippe eine an</h2>
 <div class="kacheln">{''.join(kacheln)}</div>
+<h2>Sammlungen – mit einem Klick</h2>
+<div class="sammel">{SAMMEL}</div>
 <h2>Ausstellungsteile – wo findet man was im Raum?</h2>
 <p class="klein">Die Symbole stehen auch auf den Karten. Tippe ein Symbol an, um alle passenden Ereignisse auf der Zeitachse zu sehen.</p>
 <div class="legende" id="legende"></div>
@@ -69,6 +73,8 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <a class="btn hell" href="karten.html">Kartenliste fürs Handy</a>
 <a class="btn hell" href="auswertung.html">Sternchen auswerten</a>
 <a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a>
+<a class="btn hell" href="literatur.html">Literatur und Quellen</a>
+<a class="btn hell" href="redaktion.html">Redaktion</a>
 </div>
 {MATERIAL}
 <p class="klein">Entwurf: Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</p>
@@ -100,14 +106,14 @@ achse = KOPF.format(titel='Zeitachse – zeit- und grenzenlos', v=VERSION) + f''
 <button id="z-minus" aria-label="herauszoomen">−</button><button id="z-plus" aria-label="hineinzoomen">+</button><button id="z-alles">ganze Zeit</button>
 <button id="senden" class="s-box" title="meine Sternchen: Spitzname und Stand"><span class="stern an">★</span><span class="s-zahl">0 / 55</span><span class="s-stand"></span></button><button id="nurmeine">nur meine Sternchen zeigen</button>
 <span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span>
-<a class="btn hell" href="wand.html">Wand</a><a class="btn hell" href="karten.html">Kartenliste</a></div>
+<a class="btn hell" href="wand.html">Wand</a><a class="btn hell" href="karten.html">Kartenliste</a><a class="btn hell" href="sammlung.html">Sammlungen</a></div>
 <div id="chips">{chips}</div>
 <div id="teileleiste"></div>
 <div id="auswahl" hidden></div>
 <div id="za" tabindex="0" aria-label="Zeitachse, zum Zoomen Mausrad, zwei Finger oder Plus und Minus">
 <div id="za-baender"></div><div id="za-achse"></div><div id="za-karten"></div><div id="za-marken"></div><div id="za-spuren"></div>
 </div>
-<div id="za-hilfe">zoomen: zwei Finger, Mausrad oder + / − · verschieben: ziehen · Karte antippen für Details, Fotos und Kartenwahl · Herausgezoomt siehst du nur die wichtigsten Ereignisse; <b>+3</b> heißt: hier liegen drei weitere.</div>
+<div id="za-hilfe">zoomen: zwei Finger, Mausrad oder + / − · verschieben: ziehen · Karte antippen für historischen Kontext, Fotos und Kartenwahl · Herausgezoomt siehst du nur die wichtigsten Ereignisse; <b>+3</b> heißt: hier liegen drei weitere.</div>
 {common}
 <script>const CARDS={cards_json};const ZA={meta};</script>
 <script src="assets/teile.js?v={VERSION}"></script>
@@ -116,8 +122,12 @@ achse = KOPF.format(titel='Zeitachse – zeit- und grenzenlos', v=VERSION) + f''
 <script src="assets/skript-url.js?v={VERSION}"></script>
 <script src="assets/sterne.js?v={VERSION}"></script>
 <script src="assets/wahl.js?v={VERSION}"></script>
+<script src="assets/kontext.js?v={VERSION}"></script>
 <script src="assets/zeitachse.js?v={VERSION}"></script>
 </body>
 </html>'''
 open('zeitachse.html', 'w', encoding='utf-8').write(achse)
+for name in ('literatur', 'sammlung', 'redaktion'):
+    t = open(f'vorlagen/{name}.html', encoding='utf-8').read().replace('{V}', VERSION).replace('{CARDS}', cards_json)
+    open(f'{name}.html', 'w', encoding='utf-8').write(t)
 print('Startseite und Zeitachse erzeugt')

@@ -1,0 +1,362 @@
+{
+  "stand": "2026-12-01",
+  "autor": "Claude (KI-Entwurf)",
+  "pruefhinweis": "Seitenangaben zu Groeteken (1922), Terhalle (1977) und Terhechte (2002) stammen aus den Auswertungsnotizen im Projekt (Schulgeschichte, Arbeitsfassung vom 21.9.2026; Rechercheaufträge vom 30.11.2026). Am gedruckten Original sind sie noch nicht gegengeprüft. Online-Belege wurden am 1.12.2026 aufgerufen.",
+  "karten": {
+    "S-1677": {
+      "text": "Die Gründung gehört in die Zeit der katholischen Reform nach dem Konzil von Trient. Fürstbischof Christoph Bernhard von Galen (reg. 1650–1678) setzte im Fürstbistum Münster die Rekatholisierung durch. Vreden lag unmittelbar an der Grenze zur calvinistisch geprägten Republik der Niederlande; Terhalle beschreibt den Plan, die Stadt zu einem „Missionszentrum“ für die niederländischen Grenzgebiete auszubauen [1]. Die Schule gehörte der Stadt, die Lehrer stellte der Franziskanerorden; ähnliche Franziskanergymnasien waren zuvor etwa in Attendorn (1639), Dorsten (1642) und Rheine (1658) entstanden [1]. Die Urkunde richtet sich ausdrücklich auch an „die näheren Nachbarn“ [1]. Den Namenspatron belegt die Klosterchronik: Eröffnung im Herbst 1677 „sub Patrocinio St. Georgii“ [2].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 16–18, 41"},
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 17"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Den lateinischen Wortlaut der Urkunde gibt Terhalle nur in Auszügen wieder; das Original (oder eine Edition) ist noch zu suchen."
+    },
+    "S-1811": {
+      "text": "Der Brand traf eine Stadt, die kurz zuvor französisch geworden war (Senatsbeschluss vom 13.12.1810) [2]. Groeteken nennt 311 zerstörte Häuser, drei Viertel der Stadt; Ursache sei das Flachsrösten im Haus Enxing am Wassermühlentor gewesen. Pater Michael Nolten und zwei weitere Menschen starben, Nolten beim Versuch, „Papiere“ zu retten [1]. Terhalle spricht dagegen von rund 200 Häusern [2]. Weil die französische Verwaltung die Feuerversicherungen aufgehoben hatte, war an einen Wiederaufbau der Schule nicht zu denken [2].",
+      "belege": [
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 32"},
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 23–24"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Die Zahl der zerstörten Häuser weicht zwischen den Darstellungen ab (311 bzw. rund 200). Groeteken hat nach eigener Angabe aus den Akten des Stadtarchivs gearbeitet; eine Bestätigung dort steht aus."
+    },
+    "S-1811b": {
+      "text": "Mit der Aufhebung der Klöster setzte die französische Verwaltung die Säkularisation auch im neu angegliederten Gebiet durch. Das Dekret vom 14.11.1811 wurde am 2.12.1811 in Münster veröffentlicht; die Vredener Franziskaner gingen zunächst nach Rheine, dessen Kloster ebenfalls aufgehoben wurde [1]. Pension erhielten nur zwei Patres und ein Laienbruder, die übrigen galten als „Ausländer“ [1]. Ganz endete der Unterricht nicht: Die früheren Patres Theodebert Georgi (bis 1814) und Matthias Merkel unterrichteten die letzten Schüler weiter; ein Bericht der Stadt vom 23.1.1815 nennt noch elf Schüler [1][2].",
+      "belege": [
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 33–34"},
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 23–24"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Den Wortlaut des Dekrets haben wir noch nicht eingesehen. Den Bericht von 1815 zitiert Groeteken nach Stadtarchiv Vreden, Tit. 7 Sect. 4a."
+    },
+    "S-1822": {
+      "text": "Nach dem Übergang an Preußen baute die Stadt die Schule neu auf. Eine Kabinettsordre vom 20.1.1820 überließ ihr den Platz der Franziskanerkirche unentgeltlich für ein Schulhaus; seit dem 31.8.1820 gab es jährlich 400 Taler aus dem Münsterischen Studienfonds [1]. Das Haus von 1822 wurde aus den Steinen der Klosterkirche gebaut, hatte vier Klassenzimmer und ein Lehrmittelzimmer und kostete 1831 Taler [1]. Es stand an der Georgskirche und ist auf dem Foto „Blick vom Markt zur St. Georgskirche“ zu sehen [2]. Am 21.3.1945 wurde es durch einen Luftangriff zerstört [3].",
+      "belege": [
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 35–37"},
+        {"zitat": "Terhalle: Vreden an der Jahrtausendwende (1990)", "seite": "S. 324 f., Abb. 244"},
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 34"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Ein Gutachten von 1941 (nach der Jubiläumsschrift 2002) spricht von fünf Klassenräumen. Vermutlich wurde das Lehrmittelzimmer später Klassenraum; das ist nicht belegt (Bauakten im Stadtarchiv prüfen)."
+    },
+    "S-1876": {
+      "text": "Im Kulturkampf hatte Preußen die Aufsicht über alle Schulen allein dem Staat übertragen (Schulaufsichtsgesetz vom 11.3.1872) [3]. Um einen Staatszuschuss von 7500 Mark zu erhalten, bot die Stadt an, die Schule „paritätisch“ für beide Konfessionen zu führen und auf das Recht zur Ernennung des Rektors zu verzichten; Kultusminister Falk lehnte am 19.8.1876 trotzdem ab [1][2]. 1876 hatte die Schule 70, 1878 noch 36 Schüler; 1877 konnten 19 Familien das Schulgeld von 90 Mark nicht zahlen [1]. Am 1.10.1878 endete das Progymnasium; Terhalle nennt die Anordnung, es in eine Mittelschule umzuwandeln, „das endgültige Todesurteil“ [2].",
+      "belege": [
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 40–45"},
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 31"},
+        {"zitat": "Gesetz betreffend die Beaufsichtigung des Unterrichts- und Erziehungswesens (11.3.1872), German History in Documents and Images", "seite": "", "link": "https://germanhistorydocs.org/de/reichsgruendung-bismarcks-deutschland-1866-1890/gesetz-betreffend-die-beaufsichtigung-des-unterrichts-und-erziehungswesens-11-maerz-1872"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Die Seitenangabe zu Groeteken umfasst den ganzen Abschnitt zum Niedergang; die genauen Seiten der einzelnen Zahlen sind noch nachzutragen."
+    },
+    "S-1879": {
+      "text": "Der Kirchenvorstand verweigerte am 6.2.1879 die Gelder für eine Mittelschule, weil er eine Schule erhalten wollte, die den Übergang zu einem Vollgymnasium offenhielt [2]. Der Priester Josef Degener konnte wegen der Kulturkampfgesetze keine Seelsorgestelle antreten [2]. Im Herbst 1879 begann er mit acht Jungen eine private kirchliche Rektoratschule, im Oktober kam ein neunter hinzu; 1880 wurden 16 Schüler genehmigt [1]. Auf ihn folgte Friedrich Tenhagen, Hilfslehrer seit 1881 und Rektor von 1893 bis 1903 [1]. Aus dieser Rektoratschule ist das heutige Georgianum hervorgegangen.",
+      "belege": [
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 46–48"},
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 31"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Degener hat eigene Aufzeichnungen über die ersten 14 Jahre der Rektoratschule hinterlassen (nach Groeteken); ihr Verbleib ist unbekannt."
+    },
+    "S-1921": {
+      "text": "Die Weimarer Verfassung bestimmte 1919, dass das mittlere und höhere Schulwesen auf einer für alle gemeinsamen Grundschule aufbaut (Art. 146) [3]. In Vreden kam der Anstoß zum Ausbau aus der Bürgerschaft: Im Dezember 1920 sprachen sich Stadtverordnete, Kirchenvorstand, christliche Gewerkschaften, Beamtenverein und Handwerk für eine öffentliche höhere Stadtschule aus [1][2]. Seit dem 1.4.1921 war die Schule städtisch; die Satzung öffnete sie für Mädchen, die meist in getrennten Klassen nach dem Lehrplan des Lyzeums lernten [1]. 1924 hatte die Schule erstmals über 100 Schülerinnen und Schüler, davon 51 Mädchen [1]. Noch 1953 heißt es, die Koedukation sei „allein wegen der notwendigen Schülerzahl“ erforderlich [1].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 32–33, 36"},
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 48–50"},
+        {"zitat": "Deutsches Historisches Museum: Ausstellungskatalog „Grundrechte“, Weimarer Republik – Bildung und Schule (Art. 144, 146 WRV)", "seite": "S. 40–43", "link": "https://www.dhm.de/archiv/ausstellungen/grundrechte/katalog/40-43.pdf"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Ab wann Jungen und Mädchen durchgehend gemeinsam unterrichtet wurden, ist offen (Frage für den Projektkurs)."
+    },
+    "S-1933": {
+      "text": "Das „Gesetz zur Wiederherstellung des Berufsbeamtentums“ vom 7.4.1933 erlaubte es, politisch missliebige und jüdische Beamte zu entlassen; die Verfügungen mussten bis zum 30.9.1933 zugestellt werden [2]. Am Georgianum traf es Konrektor Dr. Theodor Böcker, der am 20.9.1933 entlassen wurde [1]. Nach der Darstellung in der Jubiläumsschrift 2002 war er in der Zentrumspartei aktiv; denunziert hatten ihn Vredener, teils über Schülerinnen und Schüler [1].",
+      "belege": [
+        {"zitat": "Terhechte: Berichte aus dem Leben unserer Schule im Dritten Reich (2002)", "seite": "S. 157–186 (genaue Seite nachtragen)"},
+        {"zitat": "Gesetz zur Wiederherstellung des Berufsbeamtentums (7.4.1933), German History in Documents and Images", "seite": "§§ 2–4, 7", "link": "https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/gesetz-zur-wiederherstellung-des-berufsbeamtentums-7-april-1933"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Böckers Funktion in der Zentrumspartei und die Umstände der Denunziation sind nur aus der Jubiläumsschrift bekannt. Seine Personalakte liegt laut Jubiläumsschrift im Landesarchiv NRW, Abt. Westfalen; sie ist noch nicht eingesehen."
+    },
+    "S-1938": {
+      "text": "Terhechte berichtet, ein Lehrer habe 1938 den jüdischen Schüler Heinz Mogendorff an die Linde auf dem Schulhof binden lassen, die als „Judasbaum“ bezeichnet wurde; jeder Mitschüler habe ihn schlagen müssen. Den jüdischen Schüler Bernhard Herz hätten Mitschüler unter Wasser gedrückt, bis er bewusstlos war; er wurde später im Holocaust ermordet [1]. Zu den jüdischen Familien in Vreden bis 1942 gibt es eine ausführliche Untersuchung, die wir noch nicht eingesehen haben [2].",
+      "belege": [
+        {"zitat": "Terhechte: Berichte aus dem Leben unserer Schule im Dritten Reich (2002)", "seite": "S. 181 f."},
+        {"zitat": "Höting/Robers: Jüdische Familien in Vreden bis 1942 (2008)", "seite": "S. 1125–1486"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Die Darstellung beruht auf späteren Berichten von Zeitzeugen; zeitgenössische Akten sind bisher nicht bekannt. Lebensdaten und Schicksal von Bernhard Herz sind mit dem Gedenkbuch des Bundesarchivs und Höting/Robers (2008) zu prüfen. Namen der Täter werden auf dem Zeitstrahl nicht genannt."
+    },
+    "S-1938b": {
+      "text": "Der Novemberpogrom 1938 wurde von der NS-Führung gesteuert, auch wenn das Regime ihn als „Empörung des deutschen Volkes“ ausgab [2]. In Vreden wurde die Synagoge zerstört; bei jüdischen Familien wurden Fenster eingeschlagen, Wohnungen und Geschäfte verwüstet [3]. Nach Terhechte führte die Schule am 10.11.1938 auf Anordnung des Schulleiters ihre Schüler im geschlossenen Zug zur Synagoge, wo sie bei der Zerstörung halfen; die Volksschule habe sich geweigert [1]. Zum Pogrom in Vreden gab es 1948 ein Strafverfahren in Münster; die Akte liegt im Landesarchiv NRW (Staatsanwaltschaft Münster 313) [1].",
+      "belege": [
+        {"zitat": "Terhechte: Berichte aus dem Leben unserer Schule im Dritten Reich (2002)", "seite": "S. 179 f."},
+        {"zitat": "Deutsches Historisches Museum, LeMO: Novemberpogrom 1938", "seite": "", "link": "https://www.dhm.de/lemo/kapitel/ns-regime/ausgrenzung-und-verfolgung/novemberpogrom-1938"},
+        {"zitat": "Stadt Vreden: Gedenkfeier Novemberpogrom (Pressemitteilung, 2023)", "seite": "", "link": "https://www.vreden.de/de/nachrichten/2023-04/gedenkfeier-novemberpogrom"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Die Angaben zur Schule stammen aus Erinnerungsberichten, die Terhechte 2002 zusammengetragen hat. Die Prozessakte von 1948 ist noch nicht ausgewertet; sie könnte den Ablauf bestätigen oder korrigieren."
+    },
+    "S-1945": {
+      "text": "Beim Luftangriff auf Vreden am 21.3.1945 wurde das Schulhaus von 1822 an der Georgskirche zerstört, ebenso beide Kirchen und rund 40 % der Häuser der Stadt [1]. Nach Terhechte rettete der Schulleiter Schulchronik und Prüfungsarbeiten in einer Kiste [2]; die Chronik liegt heute im Stadtarchiv Vreden [2]. Schon im Herbst 1944 war der Unterricht eingestellt worden; die letzten Klassen wurden „bis auf weiteres in die Ferien geschickt“ [1].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 34"},
+        {"zitat": "Terhechte: Berichte aus dem Leben unserer Schule im Dritten Reich (2002)", "seite": "S. 157–186, Anm. 14 (genaue Seite nachtragen)"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "In der Festschrift 1977 steht auf S. 27 „Bombardierung 1948“; das ist ein Druckfehler. Opfer- und Zerstörungszahlen bitte mit Stadtarchiv und Höting/Sodmann (2008) abgleichen."
+    },
+    "S-1946": {
+      "text": "Vreden lag in der britischen Besatzungszone. Wer im öffentlichen Dienst arbeiten wollte, musste einen Fragebogen der Militärregierung ausfüllen und wurde überprüft [3]. Am 10.10.1945 beschloss der Rat, die Schule im unfertigen früheren HJ-Heim an der Zwillbrocker Straße fortzuführen; am 1.7.1946 wurde sie wiedereröffnet [1]. Weil die Briten den bisherigen Schulleiter als belastet ansahen, leitete die Lehrerin Ehrenfriede Melcop die Schule eine Zeit lang; erst am 11.10.1948 stimmte der Rat seiner Wiedereinsetzung zu [2]. Die Festschrift 1977 erwähnt diese Unterbrechung nicht [1]. Ein Foto des Kollegiums von 1947 zeigt fünf Lehrkräfte, darunter zwei Frauen [4].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 34"},
+        {"zitat": "Terhechte: Berichte aus dem Leben unserer Schule im Dritten Reich (2002)", "seite": "S. 157–186 (genaue Seite nachtragen)"},
+        {"zitat": "German History in Documents and Images: Fragebogen zur Entnazifizierung (1946)", "seite": "", "link": "https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946"},
+        {"zitat": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)", "seite": "Foto „Lehrer-Kollegium 1947“"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Die Entnazifizierungsakte (Landesarchiv NRW, NW 1037-B-IV 2697) ist noch nicht eingesehen. Ob Ehrenfriede Melcop offiziell oder kommissarisch leitete, ist offen."
+    },
+    "S-1952": {
+      "text": "Die Schule wurde nicht am alten Ort an der Georgskirche wieder aufgebaut, sondern am Stadtrand an der Zwillbrocker Straße neu errichtet. Pläne für einen Neubau gab es nach der Jubiläumsschrift schon 1941 [2]. Den Wettbewerb gewannen die Architekten Felix Ganteführer und Fritz Hannes; der Entwurf wurde auf der ersten Schulausstellung in Düsseldorf als Musterschulbau gezeigt und von vornherein für ein neunklassiges Vollgymnasium geplant [1]. Erster Spatenstich war am 19.1.1951 [3], bezogen wurde der Bau 1952 [2], eingesegnet 1958 durch Weihbischof Heinrich Tenhumberg, einen gebürtigen Vredener [1]. 1952 hatte die Schule sechs Klassen (Sexta bis Untersekunda) mit 182 Schülerinnen und Schülern [3].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 35–38"},
+        {"zitat": "Terhechte: Berichte aus dem Leben unserer Schule im Dritten Reich (2002)", "seite": "S. 184"},
+        {"zitat": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)", "seite": ""}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Die Angabe auf der Karte zu den Fredeburger Richtlinien (1954) ist im Projekt noch nicht belegt. Klein-Reesink (1971) hat keine Seitenzählung im Projekt-Scan; Seiten beim Original ergänzen."
+    },
+    "S-1968": {
+      "text": "Nach dem Ausbau zur Vollanstalt (Urkunde 1965) konnte man in Vreden erstmals das Abitur ablegen; bis dahin mussten Schülerinnen und Schüler dafür an eine andere Schule wechseln [1]. 1968 bestanden vier Oberprimaner die Prüfung [1][2]. Danach fuhren sie mit der Kutsche zum Rathaus und trugen sich ins Goldene Buch der Stadt ein [2]. Terhalle ordnet den Ausbau in die Bildungsexpansion der 1960er Jahre ein, in der Georg Picht vor einer „Bildungskatastrophe“ warnte [1].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 39–40"},
+        {"zitat": "Zeller: Chronik des Progymnasiums / Gymnasiums Georgianum 1961–1970, Bd. I", "seite": "Abiturientia 1968"},
+        {"zitat": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)", "seite": ""}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Für das Datum nennen die Quellen den 29.5.1968 (Terhalle), den 30.5.1968 (Zeller) und den 28.5.1968 (Klein-Reesink, selbst Abiturient). Vermutlich fielen Prüfung, Zeugnis und Feier auf verschiedene Tage; das ist noch nicht belegt. Die Namen der vier Abiturienten stehen in der Zeller-Chronik; auf dem Zeitstrahl werden sie erst nach ihrer Zustimmung genannt."
+    },
+    "S-1977b": {
+      "text": "1977, im Jahr des 300-jährigen Bestehens, hatte das Georgianum 930 Schülerinnen und Schüler und 53 Abiturientinnen und Abiturienten [1]. Zum Vergleich: 1952 waren es 182, 1970/71 569 Schülerinnen und Schüler [2]. Fahrschülerinnen und Fahrschüler kamen aus Stadtlohn, Südlohn und Oeding; zeitweise wurden vier Sexten pro Jahr gebildet [1]. Der Erweiterungsbau war fertig, für den das frühere HJ-Heim abgerissen worden war, und die reformierte Oberstufe mit Grund- und Leistungskursen war eingeführt [1].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 34, 39–40"},
+        {"zitat": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)", "seite": ""}
+      ],
+      "lage": "gesichert",
+      "hinweis": ""
+    },
+    "S-xb": {
+      "text": "Nach einem Text in der Jubiläumsschrift 2002 führte Schulleiter Dr. Hermann Terhalle (1981–1997) einen bilingualen Zweig gegen Widerstand aus Elternschaft und Kollegium ein [1].",
+      "belege": [
+        {"zitat": "Jubiläumsschrift 325 Jahre Gymnasium Georgianum (2002)", "seite": "S. 152 (Text: Theodor Vollmer)"}
+      ],
+      "lage": "unsicher",
+      "hinweis": "Beginn, Fächerfolge (Erdkunde ab Klasse 7, später Politik und Geschichte) und das erste bilinguale Abitur 2005 sind im Projekt noch nicht schriftlich belegt. Gesucht: Konferenzbeschlüsse, Jahrbücher, Schulprogramm."
+    },
+    "S-2002b": {
+      "text": "Nach der Schulbroschüre „Einblicke“ beschloss der Rat der Stadt Vreden 2002 einen Umbau in drei Stufen mit Foyer, Lernzentrum mit Computern und Schülerbibliothek, Küche und Mensa sowie größeren Klassenräumen im ältesten Gebäudeteil [1].",
+      "belege": [
+        {"zitat": "Einblicke 2002–2005 (Schulbroschüre)", "seite": "Seite nachtragen"}
+      ],
+      "lage": "unsicher",
+      "hinweis": "Genauer Titel, Herausgeber und Jahr der Broschüre fehlen noch; der Ratsbeschluss von 2002 und die Angabe „7500 m Kabel“ (2004) sind im Ratsprotokoll bzw. in der Broschüre zu prüfen."
+    },
+    "S-2014": {
+      "text": "Mit dem Glasdach wurde der offene Innenhof zu einem überdachten Atrium, das für Pausen, Feiern, Theater und Konzerte genutzt wird [1]. Entworfen wurde es vom Büro Bock Neuhaus Partner aus Coesfeld [2].",
+      "belege": [
+        {"zitat": "Schul-Leben (Schulzeitschrift des Georgianums)", "seite": "Ausgabe und Seite nachtragen"},
+        {"zitat": "Bock Neuhaus Partner: Projektseite Neublock", "seite": "", "link": "https://www.bock-neuhaus-partner.com/neublock/"}
+      ],
+      "lage": "unsicher",
+      "hinweis": "Die Projektseite des Architekturbüros konnten wir noch nicht abrufen. Fläche (rund 700 m²) und genaues Datum der Fertigstellung sind noch zu belegen (Bauakte, Ratsprotokoll, Presse)."
+    },
+    "S-2025": {
+      "text": "Die Stadt Vreden hat den Neubau einer Dreifachsporthalle am Gymnasium Georgianum 2024 und 2025 in zahlreichen Losen europaweit ausgeschrieben, unter anderem für Photovoltaik und Erdsondenbohrungen [1].",
+      "belege": [
+        {"zitat": "Tenders Electronic Daily (TED): Neubau einer 3-fach-Sporthalle am Gymnasium Georgianum Vreden – Erdsondenbohrungen", "seite": "", "link": "https://op.europa.eu/en/web/public-procurement/procurement-details/-/procurement/ff41aed9-3831-49a2-b825-04398f15afe3"},
+        {"zitat": "Tenders Electronic Daily (TED): Neubau einer 3-fach-Sporthalle … – Photovoltaikanlage", "seite": "", "link": "https://ted.europa.eu/de/notice/606786-2024/pdf"}
+      ],
+      "lage": "unsicher",
+      "hinweis": "Grundsteinlegung mit Zeitkapsel (Februar 2025), Einweihung am 11.9.2026, Mensa mit 300 Plätzen, Fläche und Architekturbüro sind im Projekt noch nicht belegt (Pressemitteilung der Stadt, Schulhomepage)."
+    },
+    "S-2027": {
+      "text": "Nordrhein-Westfalen ist an den Gymnasien zum neunjährigen Bildungsgang (G9) zurückgekehrt. Nach dem letzten großen G8-Jahrgang 2025 gab es 2026 an den meisten Gymnasien keinen regulären Abiturjahrgang; 2027 legt der erste G9-Jahrgang das Abitur ab [1].",
+      "belege": [
+        {"zitat": "Ministerium für Schule und Bildung NRW: Nach Rückkehr von G8 zu G9 … (Pressemitteilung, 24.9.2026)", "seite": "", "link": "https://www.schulministerium.nrw/presse/pressemitteilungen/nach-rueckkehr-von-g8-zu-g9-nordrhein-westfalen-bestehen-rund-27000"}
+      ],
+      "lage": "gesichert",
+      "hinweis": ""
+    },
+    "V-1640": {
+      "text": "Kurfürst Ferdinand von Bayern, zugleich Fürstbischof von Münster, genehmigte die Gründung des Franziskanerklosters am 20.7.1640 in Bonn; formell gegründet wurde es am 4.7.1641 durch P. Jakob Markfort, wegen der hessischen Besatzung aber erst 1644 bezogen [1]. Für den Bau 1646 wurden Spenden von Katholiken in holländischen Städten gesammelt; 1647 halfen junge Leute aus Vreden, Groenlo, Winterswijk und „Hoxberg“ mit [1]. Schon vor 1640 wollte der Rat mit den Franziskanern ein Gymnasium gründen; 1647 scheiterte der Plan am Geld [1][2].",
+      "belege": [
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "Abschnitt Franziskanerkloster; Anhang Nr. 1 (Genehmigung 20.7.1640)"},
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 17"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Seitenzahlen bei Groeteken für die Klostergeschichte nachtragen (S. 2–14 noch nicht vollständig fotografiert)."
+    },
+    "V-1810": {
+      "text": "Am 13.12.1810 beschloss der französische Senat, große Teile Nordwestdeutschlands dem Kaiserreich einzugliedern; das Königreich Holland war bereits im Juli 1810 an Frankreich gefallen [2]. Vreden, seit 1802/03 Teil des Fürstentums Salm, wurde damit französisch, zunächst im Departement Ober-Yssel, später im Departement der Lippe [1]. Für kurze Zeit lagen Vreden und das niederländische Hinterland im selben Staat [1].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 23–24"},
+        {"zitat": "GenWiki: Grafschaft Horstmar (Online-Nachschlagewerk)", "seite": "", "link": "https://wiki.genealogy.net/Grafschaft_Horstmar"},
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 33"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Groeteken nennt den 28.2.1811 als Datum, an dem die Ämter Ahaus und Bocholt an Frankreich fielen; das ist mit dem Senatsbeschluss vom 13.12.1810 abzugleichen (vermutlich Beschluss und tatsächliche Übernahme). Das GenWiki ist nur ein Hilfsbeleg und sollte durch Fachliteratur ersetzt werden."
+    },
+    "V-1815": {
+      "text": "Mit einer Verordnung vom 30.4.1815 gliederte der preußische König seinen Staat in zehn Provinzen und schuf damit die Provinz Westfalen; der Wiener Kongress bestätigte die Gebietsgewinne [2]. 1816 kam Vreden zum neuen Kreis Ahaus [1]. Für die Schule bedeutete das: preußische Schulaufsicht, staatlich geprüfte Lehrer und ab 1820 ein Zuschuss aus dem Münsterischen Studienfonds [1][3].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 24"},
+        {"zitat": "LWL: Zeitleiste – Wichtige Daten und Fakten der Geschichte Westfalens", "seite": "", "link": "https://www.lwl.org/pressemitteilungen/daten/anlagen/012000/12377.pdf"},
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 35"}
+      ],
+      "lage": "gesichert",
+      "hinweis": ""
+    },
+    "V-1825": {
+      "text": "Das Vereinigte Königreich der Niederlande unter Wilhelm I. wollte die Ausbildung katholischer Priester staatlich kontrollieren. Nach Terhalle schloss ein Gesetz vom 14.8.1825 alle vom staatlichen Collegium philosophicum aus, die nach dem 1. Oktober noch eine Schule im Ausland besuchten; daraufhin „verließen alle Holländer Vreden“ [1]. Am 29.3.1833 durften sie zurückkehren, elf meldeten sich sofort [2]; danach stellten Niederländer oft mehr als die Hälfte der Schüler [1].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 29"},
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 35–40 (genaue Seite nachtragen)"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Das niederländische Gesetz selbst ist noch nicht eingesehen; Datum, Rechtsform und Wortlaut sollten in niederländischen Quellen (Staatsblad 1825) geprüft werden. Die „Vertheilung der Prämien“ von 1825 im Schulbesitz zeigt die niederländischen Schüler kurz vor dem Verbot."
+    },
+    "V-1938": {
+      "text": "In der Pogromnacht wurde die Vredener Synagoge zerstört; bei jüdischen Bewohnerinnen und Bewohnern wurden Fenster eingeschlagen, Wohnungen und Geschäfte verwüstet [1]. Seit 2000 erinnert eine Gedenkstätte an der Twicklerstraße an 23 jüdische Opfer aus Vreden [2]. Kaplan Dr. Leo Grüner kritisierte 1938 öffentlich die Entrechtung der Juden und den Pogrom und wurde von der Gestapo überwacht; verhaftet wurde er nach den bisher geprüften Belegen am 17.2.1941 wegen einer anderen Predigt [3].",
+      "belege": [
+        {"zitat": "Stadt Vreden: Gedenkfeier Novemberpogrom (Pressemitteilung, 2023)", "seite": "", "link": "https://www.vreden.de/de/nachrichten/2023-04/gedenkfeier-novemberpogrom"},
+        {"zitat": "Riga-Komitee: Mitgliedsstadt Vreden", "seite": "", "link": "https://www.riga-komitee.eu/en/mitgliedsstaedte/hinzugekommenen-mitgliedsstaedte/vreden"},
+        {"zitat": "Lahrkamp: Zur Auseinandersetzung zwischen katholischer Kirche und Nationalsozialismus im Münsterland (1986)", "seite": "S. 158, 174", "link": "https://www.lwl.org/westfaelische-geschichte/txt/wz-9337.pdf"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Die Karte sagt, Grüner sei für eine Predigt gegen den Pogrom ins Gefängnis gekommen. Nach Lahrkamp (zitiert nach dem Wikipedia-Artikel Vreden; Original noch prüfen) wurde er 1941 wegen einer anderen Predigt verhaftet. Die Kartenformulierung sollte korrigiert werden. Für den Todesfall, den die Karte nennt, liegt im Projekt noch kein Beleg vor (Höting/Robers 2008; Prozessakte 1948)."
+    },
+    "V-1945": {
+      "text": "Beim Luftangriff vom 21.3.1945 starben nach Terhalle 200 Menschen; 40 % der Häuser wurden zerstört, darunter beide Kirchen und das Schulhaus von 1822. Am 31.3.1945 rückten britische Truppen ein [1].",
+      "belege": [
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 34"}
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Bisher nur ein Beleg. Abgleich mit Stadtarchiv und Höting/Sodmann (Hg.), Tausend Jahre. Vreden 1933–1945 (2008) empfohlen."
+    },
+    "V-1969": {
+      "text": "Zum 1.7.1969 wurden die Gemeinde Ammeloe und die Stadt Vreden zur neuen Stadt Vreden zusammengeschlossen [1]. Mit dem Münster/Hamm-Gesetz vom 9.7.1974 wurde der Kreis Ahaus aufgelöst; seit dem 1.1.1975 gehört Vreden zum Kreis Borken [2].",
+      "belege": [
+        {"zitat": "Bünermann: Die Gemeinden des ersten Neugliederungsprogramms in Nordrhein-Westfalen (1970)", "seite": "S. 95 (zitiert nach Wikipedia: Vreden)"},
+        {"zitat": "Gesetz zur Neugliederung der Gemeinden und Kreise des Neugliederungsraumes Münster/Hamm vom 9.7.1974, recht.nrw.de", "seite": "", "link": "https://recht.nrw.de/lrgv/gesetz/01012000-gesetz-zur-neugliederung-der-gemeinden-und-kreise-des-neugliederungsraumes-3/"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Den Beleg zu 1969 haben wir nur indirekt (über Wikipedia) geprüft; das Neugliederungsgesetz von 1969 selbst noch nachschlagen."
+    },
+    "V-1995": {
+      "text": "Am 26.3.1995 setzten Deutschland, die Niederlande und fünf weitere Staaten das Schengener Durchführungsübereinkommen in Kraft; die Personenkontrollen an den Binnengrenzen zwischen diesen Staaten entfielen [1]. Vorübergehende Kontrollen sind seitdem in Ausnahmefällen wieder möglich; Deutschland hat solche Kontrollen in den letzten Jahren eingeführt [2].",
+      "belege": [
+        {"zitat": "Bundesregierung: Erklärungen zum Inkrafttreten des Schengener Abkommens (26.3.1995)", "seite": "", "link": "https://www.bundesregierung.de/breg-de/suche/erklaerungen-zum-inkrafttreten-des-schengener-abkommens-790628"},
+        {"zitat": "Bundeszentrale für politische Bildung: 40 Jahre Schengener Abkommen", "seite": "", "link": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/563068/40-jahre-schengener-abkommen/"}
+      ],
+      "lage": "gesichert",
+      "hinweis": ""
+    },
+    "W-1648": {
+      "text": "Der Westfälische Friede bestand aus Verträgen, die 1648 in Münster und Osnabrück geschlossen wurden. Im Frieden von Münster erkannte Spanien die Vereinigten Niederlande an; sie schieden aus dem Heiligen Römischen Reich aus [1][2]. Die Grenze zwischen dem Fürstbistum Münster und den niederländischen Provinzen wurde damit zur Staatsgrenze. Vertraglich festgelegt und mit Grenzsteinen markiert wurde sie im Abschnitt bei Vreden erst 1765/66 (Burloer Konvention) [3].",
+      "belege": [
+        {"zitat": "German History in Documents and Images: Westfälischer Friede – Beeidigung des Friedensvertrags von Münster (1648)", "seite": "", "link": "https://germanhistorydocs.org/de/von-den-reformationen-bis-zum-dreissigjaehrigen-krieg-1500-1648/westfaelischer-friede-beeidigung-des-friedensvertrags-von-muenster-1648"},
+        {"zitat": "Jorio: Westfälischer Frieden, in: Historisches Lexikon der Schweiz", "seite": "", "link": "https://hls-dhs-dss.ch/de/articles/008908/"},
+        {"zitat": "Wikipedia: Burloer Konvention", "seite": "", "link": "https://de.wikipedia.org/wiki/Burloer_Konvention"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Für die Burloer Konvention liegt bisher nur ein Lexikonartikel vor; Fachliteratur ergänzen."
+    },
+    "W-1803": {
+      "text": "Nach dem Frieden von Lunéville (9.2.1801) wurden die Fürsten, die links des Rheins Land an Frankreich verloren hatten, vor allem mit geistlichen Herrschaften entschädigt. Der Hauptschluss der außerordentlichen Reichsdeputation vom 25.2.1803 löste dafür die geistlichen Staaten auf, auch das Fürstbistum Münster [1][2]. Das Amt Ahaus mit Vreden fiel an die Fürsten von Salm, die es am 22.10.1802 in Besitz nahmen [3]. Am 2.7.1803 beschloss die neue Regierung, die Franziskanerklöster bestehen zu lassen; nach Terhalle auch, weil sonst die Schule neu hätte finanziert werden müssen [3][4].",
+      "belege": [
+        {"zitat": "Jorio: Reichsdeputationshauptschluss, in: Historisches Lexikon der Schweiz", "seite": "", "link": "https://hls-dhs-dss.ch/de/articles/017222/"},
+        {"zitat": "Hauptschluß der außerordentlichen Reichsdeputation vom 25.2.1803 (Quellentext, e-archiv.li)", "seite": "", "link": "https://e-archiv.li/files/1803_02_25_reichsdeputationshauptschluss.pdf"},
+        {"zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)", "seite": "S. 30–31"},
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 22–23"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Groeteken datiert den Frieden von Lunéville falsch auf 1802 (richtig: 9.2.1801)."
+    },
+    "W-1815": {
+      "text": "Nach den Befreiungskriegen ordnete der Wiener Kongress die Landkarte Europas neu. Preußen erhielt große Teile Westfalens und des Rheinlands; mit der Verordnung vom 30.4.1815 entstand die Provinz Westfalen mit der Hauptstadt Münster [1].",
+      "belege": [
+        {"zitat": "LWL: Zeitleiste – Wichtige Daten und Fakten der Geschichte Westfalens", "seite": "", "link": "https://www.lwl.org/pressemitteilungen/daten/anlagen/012000/12377.pdf"}
+      ],
+      "lage": "gesichert",
+      "hinweis": ""
+    },
+    "W-1872": {
+      "text": "Im Kulturkampf kämpfte der preußische Staat gegen den Einfluss der katholischen Kirche. Das Schulaufsichtsgesetz vom 11.3.1872 übertrug die Aufsicht über alle öffentlichen und privaten Schulen allein dem Staat [1]. Die Maigesetze von 1873 regelten Ausbildung und Anstellung der Geistlichen; das Gesetz vom 31.5.1875 löste die katholischen Orden in Preußen weitgehend auf [2][3]. In Vreden verhinderte der Kulturkampf die Anstellung des Priesters Josef Degener – der daraufhin 1879 die Rektoratschule gründete [4].",
+      "belege": [
+        {"zitat": "Gesetz betreffend die Beaufsichtigung des Unterrichts- und Erziehungswesens (11.3.1872), German History in Documents and Images", "seite": "§ 1", "link": "https://germanhistorydocs.org/de/reichsgruendung-bismarcks-deutschland-1866-1890/gesetz-betreffend-die-beaufsichtigung-des-unterrichts-und-erziehungswesens-11-maerz-1872"},
+        {"zitat": "Kulturkampf-Gesetzgebung (31.5.1875), German History in Documents and Images", "seite": "", "link": "https://germanhistorydocs.org/de/reichsgruendung-bismarcks-deutschland-1866-1890/kulturkampf-gesetzgebung-31-mai-1875"},
+        {"zitat": "Wikipedia (engl.): Falk Laws", "seite": "", "link": "https://en.wikipedia.org/wiki/Falk_Laws"},
+        {"zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)", "seite": "S. 31"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Für die Maigesetze bisher nur ein Lexikonartikel; durch ein Handbuch ersetzen (z. B. Herrlitz u. a., Deutsche Schulgeschichte)."
+    },
+    "W-1919": {
+      "text": "Die Weimarer Verfassung vom 11.8.1919 stellte das gesamte Schulwesen unter die Aufsicht des Staates (Art. 144) und bestimmte, dass das mittlere und höhere Schulwesen auf einer für alle gemeinsamen Grundschule aufbaut (Art. 146) [1]. Das Grundschulgesetz vom 28.4.1920 (RGBl. S. 851) setzte das um: Alle Kinder besuchen vier Jahre die gemeinsame Grundschule, die privaten Vorschulen werden aufgehoben [2][3].",
+      "belege": [
+        {"zitat": "Deutsches Historisches Museum: Ausstellungskatalog „Grundrechte“, Weimarer Republik – Bildung und Schule", "seite": "S. 40–43", "link": "https://www.dhm.de/archiv/ausstellungen/grundrechte/katalog/40-43.pdf"},
+        {"zitat": "German History in Documents and Images: Volksschulen (1911–1941), Kurzbeschreibung", "seite": "", "link": "https://germanhistorydocs.org/de/die-weimarer-republik-1918-1933/volksschulen-1911-1941.pdf"},
+        {"zitat": "Gesetz, betreffend die Grundschulen und Aufhebung der Vorschulen, vom 28.4.1920, RGBl. 1920, S. 851", "seite": "§ 1"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Den Gesetzestext von 1920 selbst noch verlinken (Reichsgesetzblatt digital, ALEX der Österreichischen Nationalbibliothek)."
+    },
+    "W-1933": {
+      "text": "Mit dem „Gesetz zur Wiederherstellung des Berufsbeamtentums“ vom 7.4.1933 leitete das NS-Regime eine Säuberung des öffentlichen Dienstes ein. Beamte „nicht arischer Abstammung“ und Beamte, die nicht „rückhaltlos“ für den nationalen Staat eintraten, konnten entlassen werden; das galt auch für Lehrkräfte an öffentlichen Schulen [1][2].",
+      "belege": [
+        {"zitat": "Gesetz zur Wiederherstellung des Berufsbeamtentums (7.4.1933), German History in Documents and Images", "seite": "§§ 3–4", "link": "https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/gesetz-zur-wiederherstellung-des-berufsbeamtentums-7-april-1933"},
+        {"zitat": "Bundesarchiv: 7. April 1933 – Gesetz zur Wiederherstellung des Berufsbeamtentums", "seite": "", "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/geschichtsgalerien/7-april-1933-gesetz-zur-wiederherstellung-des-berufsbeamtentums/"}
+      ],
+      "lage": "gesichert",
+      "hinweis": ""
+    },
+    "W-1945": {
+      "text": "Vreden lag in der britischen Besatzungszone. Die Alliierten überprüften mit Fragebogen, wer in Verwaltung und Schule weiterarbeiten durfte (Entnazifizierung), und setzten auf Umerziehung zur Demokratie (re-education) [1][2]. Am 23.8.1946 löste die britische Militärregierung die preußischen Provinzen in ihrer Zone auf und gründete mit der Verordnung Nr. 46 das Land Nordrhein-Westfalen [3].",
+      "belege": [
+        {"zitat": "Benz: Demokratisierung durch Entnazifizierung und Erziehung, Bundeszentrale für politische Bildung", "seite": "", "link": "https://www.bpb.de/shop/zeitschriften/izpb/deutschland-1945-1949-259/10067/demokratisierung-durch-entnazifizierung-und-erziehung/"},
+        {"zitat": "German History in Documents and Images: Fragebogen zur Entnazifizierung (1946)", "seite": "", "link": "https://germanhistorydocs.org/de/die-besatzungszeit-und-die-entstehung-zweier-staaten-1945-1961/fragebogen-zur-entnazifizierung-1946"},
+        {"zitat": "Land NRW: Geschichte des Landes Nordrhein-Westfalen", "seite": "", "link": "https://www.land.nrw/geschichte-des-landes-nordrhein-westfalen"}
+      ],
+      "lage": "gesichert",
+      "hinweis": ""
+    },
+    "W-1949": {
+      "text": "Das Grundgesetz vom 23.5.1949 stellt das gesamte Schulwesen unter die Aufsicht des Staates (Art. 7 Abs. 1) [1]. Da das Grundgesetz dem Bund keine Gesetzgebung für das Schulwesen zuweist, liegt sie bei den Ländern (Art. 70) [2]; für das Georgianum ist deshalb das Land Nordrhein-Westfalen zuständig, Schulträger ist die Stadt Vreden.",
+      "belege": [
+        {"zitat": "Grundgesetz, Art. 7 (gesetze-im-internet.de)", "seite": "", "link": "https://www.gesetze-im-internet.de/gg/art_7.html"},
+        {"zitat": "Grundgesetz, Art. 70 (gesetze-im-internet.de)", "seite": "", "link": "https://www.gesetze-im-internet.de/gg/art_70.html"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Dass die Stadt Vreden Schulträger ist, ergibt sich aus dem Namen „Städtisches Gymnasium“ und den Bauausschreibungen der Stadt; einen ausdrücklichen Beleg (Schulgesetz NRW, § 78) bei Bedarf ergänzen."
+    },
+    "W-1989": {
+      "text": "Am 9.11.1989 öffnete die DDR-Führung nach massenhaften Protesten und Ausreisen die Grenzübergänge in Berlin [1]. Am 3.10.1990 wurde der Beitritt der DDR zum Geltungsbereich des Grundgesetzes wirksam [2].",
+      "belege": [
+        {"zitat": "Bundeszentrale für politische Bildung: Deutschland-Chronik, 9. November 1989", "seite": "", "link": "https://www.bpb.de/themen/zeit-kulturgeschichte/deutschland-chronik/132175/9-november-1989/"},
+        {"zitat": "Bundeszentrale für politische Bildung: Deutschland-Chronik, 3. Oktober 1990", "seite": "", "link": "https://www.bpb.de/geschichte/zeitgeschichte/deutschland-chronik/132226/3-oktober-1990"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Wie das Georgianum die Ereignisse erlebt hat, ist noch offen (Schülerzeitungen, Zeitzeugen)."
+    },
+    "W-2020": {
+      "text": "Wegen der Corona-Pandemie stellte die Landesregierung den Unterricht an allen Schulen in Nordrhein-Westfalen ab dem 16.3.2020 ein, zunächst bis zum Ende der Osterferien [1]. Ab dem 20.4.2020 wurden die weiterführenden Schulen schrittweise wieder geöffnet [2].",
+      "belege": [
+        {"zitat": "Land NRW: Ministerin Gebauer – Die landesweite Einstellung des Unterrichtsbetriebs … (Pressemitteilung, 13.3.2020)", "seite": "", "link": "https://www.land.nrw/pressemitteilung/ministerin-gebauer-die-landesweite-einstellung-des-unterrichtsbetriebs-ist-eine"},
+        {"zitat": "Ministerium für Schule und Bildung NRW: Besondere Leistungen in besonderen Zeiten (Schule NRW)", "seite": "", "link": "https://www.schulministerium.nrw/titelthema-besondere-leistungen-besonderen-zeiten"}
+      ],
+      "lage": "gesichert",
+      "hinweis": "Wie der Distanzunterricht am Georgianum organisiert war, ist noch nicht dokumentiert (Elternbriefe, Schulmails, Zeitzeugen)."
+    }
+  }
+}

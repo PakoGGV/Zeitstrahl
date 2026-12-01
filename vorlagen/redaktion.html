@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Redaktion – Zeitstrahl Georgianum</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/seite.css?v={V}">
+</head>
+<body class="liste redaktion">
+<div id="bar"><a class="btn hell" href="index.html">‹ Übersicht</a><b>Redaktion</b><span id="r-wer" class="note"></span><button id="r-ab" hidden>abmelden</button></div>
+<main>
+<form id="r-login" class="anleitung r-login">
+<h1>anmelden</h1>
+<p>Nur für die Redaktion: Hier werden Kontexttexte, Literatur und Fotos geprüft und freigegeben.</p>
+<label for="r-nutzer">Benutzername</label><input id="r-nutzer" autocomplete="username">
+<label for="r-kennwort">Kennwort</label><input id="r-kennwort" type="password" autocomplete="current-password">
+<div class="knoepfe"><button type="submit">anmelden</button></div>
+<p class="w-fehler" id="r-lmeld"></p>
+</form>
+<div id="r-app" hidden>
+<nav class="s-reiter r-reiter"><a href="#kontext" class="s-tab" data-t="kontext">Kontext</a><a href="#literatur" class="s-tab" data-t="literatur">Literatur</a><a href="#fotos" class="s-tab" data-t="fotos">Fotos</a></nav>
+<div id="r-inhalt"></div>
+</div>
+</main>
+<script>const CARDS={CARDS};</script>
+<script src="assets/skript-url.js?v={V}"></script>
+<script src="assets/redaktion.js?v={V}"></script>
+</body>
+</html>

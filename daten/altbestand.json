@@ -1,0 +1,381 @@
+{
+ "stand": "2026-12-01",
+ "quelle": "Abgabeliste Stadtarchiv Georgianum (Inventar des Altbestands durch Schülerinnen und Schüler, Stand 2026). Die Begründungen sind Vorschläge; Stempel, Vermerke und Herkunft am Buch prüfen.",
+ "titel": [
+  {
+   "nr": 305,
+   "zitat": "Makó, Paul (1723-1793): Kurze Einleitung in die Mathematik, Wien 1771",
+   "warum": "Mathematiklehrbuch aus der Zeit der Fürstenberg’schen Schulreform (1776), die Mathematik am Gymnasium stärkte.",
+   "karten": [
+    "W-1776",
+    "S-1799"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 305",
+   "ppn": ""
+  },
+  {
+   "nr": 307,
+   "zitat": "o. V.: Lehrbuch (Geometrie), Würzburg (?) 1795",
+   "warum": "Geometrielehrbuch aus den 1790er Jahren; 1799 gab es in Vreden erstmals Preise auch für Mathematik.",
+   "karten": [
+    "S-1799"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 307",
+   "ppn": ""
+  },
+  {
+   "nr": 108,
+   "zitat": "Schelle, Karl Gottlob: Welche alte klassische Autoren, wie, in welcher Folge und Verbindung mit andern Studien soll man sie auf Schulen lesen? : Als sicherer Weg das Studium der klassischen Literatur und klassischen Cultur zu befördern, Leipzig 1804",
+   "warum": "Programmschrift zum Lektürekanon des Gymnasiums um 1800: Welche antiken Autoren in welcher Reihenfolge?",
+   "karten": [
+    "S-1820b"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Vorschlag: Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 108",
+   "ppn": "150657419X"
+  },
+  {
+   "nr": 187,
+   "zitat": "Nepos, Cornelius; Staveren, Augustinus van; Bardili, Wilhelm Heinrich (Hrsg.): Cornelii Nepotis quae exstant, Stuttgart 1820",
+   "warum": "Cornelius Nepos war 1826/27 Lektüre der Sexta (Stundenplan nach Terhalle 1977, S. 26, 28).",
+   "karten": [
+    "S-1820b"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "für die Ausstellung zurückbehalten oder als Leihgabe vormerken",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 187",
+   "ppn": "1953632270"
+  },
+  {
+   "nr": 177,
+   "zitat": "Caesar, Gaius Iulius: C. Iulii Caesaris Commentarii de bello Gallico, Hannover 1844",
+   "warum": "Caesar war 1826/27 Lektüre der Quinta.",
+   "karten": [
+    "S-1820b"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "für die Ausstellung zurückbehalten oder als Leihgabe vormerken",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 177",
+   "ppn": ""
+  },
+  {
+   "nr": 104,
+   "zitat": "Livius, Titus; Stroth, Friedrich Andreas; Döring, Friedrich Wilhelm (Hrsg.): Titi Livii Patavini operum omnium volumen, Gotha 1806",
+   "warum": "Livius war 1826/27 Lektüre der Quarta; im Bestand liegen mehrere Bände dieser Ausgabe (1801–1819).",
+   "karten": [
+    "S-1820b"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "einen Band als Leihgabe vormerken",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 104",
+   "ppn": "249998688"
+  },
+  {
+   "nr": 179,
+   "zitat": "Ovidius Naso, Publius: Fabulae ex Ovidii libris Metamorphoseon selectae, Düsseldorf 1819",
+   "warum": "Ovid war 1826/27 Lektüre der Quarta; Schulauswahl aus den Metamorphosen.",
+   "karten": [
+    "S-1820b"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "als Leihgabe vormerken",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 179",
+   "ppn": "1861415508"
+  },
+  {
+   "nr": 189,
+   "zitat": "Buttmann, Philipp (1764-1829): Ausführliche griechische Sprachlehre, Berlin 1819",
+   "warum": "Griechisch kam nach Terhalle mit dem Lehrer Koop um 1820 nach Vreden; Griechischgrammatik aus genau dieser Zeit.",
+   "karten": [
+    "S-1820b"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 189",
+   "ppn": "147530253"
+  },
+  {
+   "nr": 113,
+   "zitat": "Ruddiman, Thomas (1674-1757); Stallbaum, Gottfried (Hrsg.): Thomae Ruddimanni Institutiones grammaticae Latinae, Leipzig 1823",
+   "warum": "Lateinische Schulgrammatik aus der Gründungszeit des Progymnasiums.",
+   "karten": [
+    "S-1820b"
+   ],
+   "sammlung": null,
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 113",
+   "ppn": "1090969589"
+  },
+  {
+   "nr": 308,
+   "zitat": "Türk, Wilhelm von (1774-1846): Leitfaden zur Behandlung des Unterrichts in der Formen- und Größen-Lehre, Berlin 1820",
+   "warum": "Rechen- und Geometriedidaktik nach Pestalozzi aus der Zeit der preußischen Reform.",
+   "karten": [
+    "S-1820b"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 308",
+   "ppn": ""
+  },
+  {
+   "nr": 81,
+   "zitat": "Budde, Franz (Hrsg., 1797-1833): Chrestomathie zur Geschichte der deutschen Sprache und Poesie für die obern Klassen der Gymnasien, Münster 1830",
+   "warum": "Lesebuch für die oberen Gymnasialklassen aus Münster, also aus der eigenen Provinz.",
+   "karten": [
+    "S-1820b",
+    "W-1825"
+   ],
+   "sammlung": null,
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 81",
+   "ppn": "355755718"
+  },
+  {
+   "nr": 186,
+   "zitat": "Kärcher, Ernst Friedrich (1789-1855): Kleines deutsch-lateinisches Wörterbuch für Anfänger, Karlsruhe 1824",
+   "warum": "Wohl das „Lateinwörterbuch (1824)“ der Karte zur Lehrerbibliothek; Wachssiegel als Spur von Besitz und Herkunft.",
+   "karten": [
+    "S-1817"
+   ],
+   "sammlung": "spuren",
+   "verbleib": "Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 186",
+   "ppn": "1356640893"
+  },
+  {
+   "nr": 301,
+   "zitat": "Lipsius, Justus: Iusti Lipsi Politicorum (libri sex), o. O. 1613 (?)",
+   "warum": "Ein weiterer Band des Justus Lipsius. Gehört er zur Schenkung von 1844 (Exponat Lipsius Bd. 4, Antwerpen 1637)? Vermerk und Stempel prüfen.",
+   "karten": [
+    "S-1844"
+   ],
+   "sammlung": null,
+   "verbleib": "Vorschlag: Schule – FS Geschichte",
+   "empfehlung": "nicht abgeben, bevor der Vermerk geprüft ist",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 301",
+   "ppn": ""
+  },
+  {
+   "nr": 221,
+   "zitat": "Hiecke, Robert Heinrich (1805-1861): Der deutsche Unterricht auf deutschen Gymnasien : ein pädagogischer Versuch, Leipzig 1872",
+   "warum": "Klassische Schrift zum Deutschunterricht am Gymnasium (Erstausgabe 1842), hier in der Auflage von 1872.",
+   "karten": [
+    "S-1869"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Vorschlag: Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 221",
+   "ppn": "240510542"
+  },
+  {
+   "nr": 181,
+   "zitat": "Caesar, Gaius Iulius; Hinzpeter, Friedrich Wilhelm (Hrsg.): C. Iulii Caesaris commentarii de bello Gallico : mit Anmerkungen für Schüler der mittleren Classen, Bielefeld u. Leipzig 1877",
+   "warum": "Typische Klassenlektüre im Kaiserreich: Caesar-Schulausgabe „für Schüler der mittleren Classen“.",
+   "karten": [
+    "S-1900"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 181",
+   "ppn": "1841220655"
+  },
+  {
+   "nr": 119,
+   "zitat": "Dettweiler, Peter (1856-1907): Didaktik und Methodik des lateinischen Unterrichts (Handbuch der Erziehungs- und Unterrichtslehre, Bd. 3), München 1906",
+   "warum": "Lehrerhandbuch: So sollte Latein um 1900 unterrichtet werden.",
+   "karten": [
+    "S-1900"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 119",
+   "ppn": "1074363353"
+  },
+  {
+   "nr": 27,
+   "zitat": "Overberg, Bernhard Heinrich (1754-1826); Dingelstad, Hermann (Bearb.): Biblische Geschichte für katholische Volksschulen : bearbeitet nach B. Overbergs Geschichte des Alten und Neuen Testamentes, Münster i. W. 1907",
+   "warum": "Bernhard Overberg prägte das Schulwesen im Münsterland; schon 1799 wurde in Vreden nach Overbergs Katechismus und biblischer Geschichte unterrichtet (Terhalle 1977, S. 20–21).",
+   "karten": [
+    "S-1799"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Vorschlag: Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 27",
+   "ppn": "1940348366"
+  },
+  {
+   "nr": 284,
+   "zitat": "Fischbach, Gustave (1847-1897): Die Belagerung und das Bombardement von Straßburg : der Krieg von 1870/71, Straßburg 1871",
+   "warum": "Zeitgenössische Darstellung des Krieges 1870/71, im Jahr der Reichsgründung gedruckt.",
+   "karten": [
+    "W-1871"
+   ],
+   "sammlung": null,
+   "verbleib": "Vorschlag: Schule – FS Geschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 284",
+   "ppn": "604291248"
+  },
+  {
+   "nr": 296,
+   "zitat": "anonym (aus dem Engl. von einem katholischen Pfarrer): Vater Oswald, oder der Protestantismus in seiner Auflösung, Aachen 1855",
+   "warum": "Konfessionelle Streitschrift aus dem katholischen Milieu vor dem Kulturkampf.",
+   "karten": [
+    "W-1872"
+   ],
+   "sammlung": null,
+   "verbleib": "Vorschlag: Schule – FS Geschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 296",
+   "ppn": "39191149X"
+  },
+  {
+   "nr": 306,
+   "zitat": "Rütjes, Heinrich Gisbert (1811-1886): Triumph der wahren Kirche : eine Gegengabe gegen die dritte Auflage des \"Duisburger Katechismus der Unterscheidungslehren\", Emmerich 1858",
+   "warum": "Katholische Gegenschrift gegen einen evangelischen Katechismus, gedruckt in Emmerich: Konfessionsstreit am Niederrhein vor dem Kulturkampf.",
+   "karten": [
+    "W-1872"
+   ],
+   "sammlung": null,
+   "verbleib": "Vorschlag: Schule – FS Geschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 306",
+   "ppn": "1568115113"
+  },
+  {
+   "nr": 48,
+   "zitat": "Bartsch, Karl (1832-1888); Boor, Helmut de (Bearb.): Das Nibelungenlied (Deutsche Klassiker des Mittelalters, 3), Leipzig 1940",
+   "warum": "Schulausgabe aus der NS-Zeit. Vorwort, Kommentar und Stempel auf NS-Ideologie prüfen.",
+   "karten": [
+    "S-1940"
+   ],
+   "sammlung": null,
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "vor der Abgabe prüfen",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 48",
+   "ppn": "134594029"
+  },
+  {
+   "nr": 47,
+   "zitat": "Goethe, Johann Wolfgang von; Reh, Hans (Hrsg.): Goethes Faust, Teil 1, nebst Urfaust, Langensalza 1937",
+   "warum": "Volksausgabe aus der NS-Zeit (Lehrerbibliothek). Vorwort und Erläuterungen auf NS-Ideologie prüfen.",
+   "karten": [
+    "S-1940"
+   ],
+   "sammlung": null,
+   "verbleib": "Schule – Lehrerbibliothek FS Deutsch",
+   "empfehlung": "vor der Abgabe prüfen",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 47",
+   "ppn": "271452552"
+  },
+  {
+   "nr": 210,
+   "zitat": "Klute, Fritz (Hrsg.); Vosseler, Paul; Lichtenecker, Norbert; Machatschek, Fritz: Handbuch der geographischen Wissenschaft: Mitteleuropa außer Deutsches Reich, Osteuropa in Natur, Kultur und Wirtschaft, Potsdam 1932-1935",
+   "warum": "Geographisches Handbuch der 1930er Jahre; Darstellung der Nachbarländer und „Mitteleuropas“ prüfen.",
+   "karten": [
+    "S-1940"
+   ],
+   "sammlung": null,
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "vor der Abgabe prüfen",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 210",
+   "ppn": "032275676"
+  },
+  {
+   "nr": 133,
+   "zitat": "Wissmann, Friedrich: Via nova : lateinisches Übungsbuch für die Grammatikstunden neben der Lektüre, Braunschweig, Berlin, Hamburg 1949",
+   "warum": "Lateinbuch des Neuanfangs nach dem Krieg (1949).",
+   "karten": [
+    "S-1948"
+   ],
+   "sammlung": "unterricht",
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 133",
+   "ppn": "179753002"
+  },
+  {
+   "nr": 185,
+   "zitat": "Nolte, Johann Friedrich (1694-1754) (?): Lexicon Latinae linguae antibarbarum, Venedig 1743",
+   "warum": "Eines der ältesten Bücher des Bestands (1743). Ob Bücher von vor 1811 den Brand überstanden haben oder später in die Schule kamen, ist offen: Stempel, Exlibris, Vermerke prüfen.",
+   "karten": [
+    "S-1811"
+   ],
+   "sammlung": null,
+   "verbleib": "Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 185",
+   "ppn": "1111831017"
+  },
+  {
+   "nr": 167,
+   "zitat": "Fabricius, Johann Albert; Ernesti, Johann August (Hrsg.): Io. Alb. Fabricii Bibliotheca Latina, Leipzig 1773",
+   "warum": "Gelehrtes Nachschlagewerk von 1773 aus der Zeit des Franziskanergymnasiums; Herkunft wie Nr. 185 prüfen.",
+   "karten": [
+    "S-1811"
+   ],
+   "sammlung": null,
+   "verbleib": "Stadtarchiv",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 167",
+   "ppn": "329684124"
+  },
+  {
+   "nr": 93,
+   "zitat": "Schiller, Friedrich (1759-1805): F. v. Schillers sämmtliche Werke : Geschichte des Abfalls der vereinigten Niederlande von der spanischen Regierung, Karlsruhe (Carlsruhe) 1815",
+   "warum": "Schillers „Abfall der vereinigten Niederlande“ (Ausgabe 1815): der niederländische Aufstand, der 1648 zur Unabhängigkeit führte.",
+   "karten": [
+    "W-1648"
+   ],
+   "sammlung": null,
+   "verbleib": "Vorschlag: Schule – FS Geschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 93",
+   "ppn": "496750283"
+  },
+  {
+   "nr": 89,
+   "zitat": "Goethe, Johann Wolfgang von (1749-1832): Goethes sämmtliche Werke, Stuttgart 1874",
+   "warum": "Goethe-Band mit Notizen eines Schülers.",
+   "karten": [],
+   "sammlung": "spuren",
+   "verbleib": "Vorschlag: Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 89",
+   "ppn": "1490415815"
+  },
+  {
+   "nr": 161,
+   "zitat": "Vergilius Maro, Publius: P. Vergilius (Werkausgabe), o. O. o. J.",
+   "warum": "Vergil-Ausgabe mit Notizen hinten im Buch.",
+   "karten": [],
+   "sammlung": "spuren",
+   "verbleib": "Vorschlag: Schule – Ausstellung Schulgeschichte",
+   "empfehlung": "",
+   "quelle": "Abgabeliste Stadtarchiv (Inventar des Altbestands, 2026), Nr. 161",
+   "ppn": ""
+  }
+ ]
+}

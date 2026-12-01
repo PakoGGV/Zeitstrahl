@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Literatur und Quellen – Zeitstrahl Georgianum</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/seite.css?v=1796109436">
+</head>
+<body class="liste">
+<div id="bar"><a class="btn hell" href="index.html">‹ Übersicht</a><b>Literatur und Quellen</b><a class="btn hell" href="zeitachse.html">Zeitachse</a><a class="btn hell" href="sammlung.html">Sammlungen</a></div>
+<main>
+<div class="anleitung">
+<h1>Literatur und Quellen</h1>
+<p>Auf diese Titel stützen sich die Texte zum historischen Kontext. Bitte zitiert so: <b>Nachname, Vorname: Titel. Untertitel, Ort Jahr, S. x–y.</b> Bei Aufsätzen: <b>in: Herausgeber (Hg.), Titel, Ort Jahr, S. x–y.</b></p>
+<p>Ihr kennt einen Titel, der fehlt, oder habt Seiten abfotografiert? Unten eintragen. Scans sieht nur die Redaktion; sie werden nicht veröffentlicht.</p>
+</div>
+<div class="filter"><input id="lq" type="search" placeholder="suchen: Autor, Titel, Stichwort"><select id="ls"><option value="">alle</option><option value="vorhanden">vorhanden</option><option value="gesucht">gesucht</option><option value="zu prüfen">zu prüfen</option></select></div>
+<div id="lit"></div>
+<section class="lit-neu">
+<h2>Titel vorschlagen</h2>
+<form id="lf">
+<label for="l-name">dein Name</label><input id="l-name" maxlength="40" autocomplete="off">
+<label for="l-zitat">vollständige Angabe (Autor, Titel, Ort, Jahr, bei Aufsätzen auch Sammelband und Seiten)</label><textarea id="l-zitat" maxlength="800"></textarea>
+<label for="l-kurz">Kurztitel (z. B. „Terhalle: 300 Jahre Gymnasium Georgianum (1977)“)</label><input id="l-kurz" maxlength="120">
+<label for="l-art">Art</label><select id="l-art"><option>Darstellung (Buch, Aufsatz)</option><option>gedruckte Quelle</option><option>Archivalie</option><option>Zeitung</option><option>Online-Quelle</option><option>Zeitzeugenbericht</option></select>
+<label for="l-link">Link (falls online)</label><input id="l-link" type="url" maxlength="500">
+<label for="l-standort">Wo liegt der Titel? (Schule, Stadtarchiv, Bibliothek, privat)</label><input id="l-standort" maxlength="300">
+<label for="l-notiz">Wofür ist er wichtig? (Karten, Themen, Seiten)</label><textarea id="l-notiz" class="kurz" maxlength="1000"></textarea>
+<label for="l-datei">Scan oder Foto von Seiten (PDF, JPG, PNG, höchstens 15 MB) – optional</label><input id="l-datei" type="file" accept="application/pdf,image/jpeg,image/png">
+<div class="knoepfe"><button type="submit" id="l-senden">vorschlagen</button></div>
+<p class="w-fehler" id="l-meld"></p>
+</form>
+</section>
+</main>
+<script src="assets/skript-url.js?v=1796109436"></script>
+<script src="assets/literatur.js?v=1796109436"></script>
+</body>
+</html>

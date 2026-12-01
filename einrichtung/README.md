@@ -17,3 +17,19 @@ Die Wahl der Vertiefungskarten wird in einer Google-Tabelle gespeichert. Die Tab
 - Eine Zeile von Hand ergänzen geht auch: Spalte B Kartennummer (z. B. S-1811), Spalte C Name; Spalte D leer lassen (dann kann nur die Lehrkraft die Karte zurückgeben).
 - Grenzen ändern: oben im Skript `MAX_PRO_PERSON` und `MAX_PRO_KARTE`, danach Bereitstellen → Bereitstellungen verwalten → Bearbeiten → Version „Neue Version“ → Bereitstellen. Die URL bleibt gleich. `MAX_PRO_PERSON` steht zusätzlich in `assets/wahl.js` (`WAHL_MAX`) für die Anzeige.
 - Auf der Seite erscheinen die Namen öffentlich; die Schülerinnen und Schüler nutzen Spitznamen.
+
+## Neue Version mit Kontext, Literatur, Sammlungen und Redaktion (Dezember 2026)
+
+1. In der Google-Tabelle: Erweiterungen → Apps Script. Den ganzen Code löschen und den neuen Inhalt von `kartenwahl.gs` einfügen, speichern.
+2. Links auf das Zahnrad **Projekteinstellungen** → ganz unten **Skripteigenschaften** → **Skripteigenschaft hinzufügen**:
+   - `REDAKTION_NUTZER` = Benutzername der Redaktion
+   - `REDAKTION_KENNWORT` = Kennwort der Redaktion
+   Benutzername und Kennwort stehen damit nur im Skriptprojekt, nicht im öffentlichen Code.
+3. Oben in der Funktionsauswahl `einrichten` wählen und **Ausführen**. Es entstehen die Blätter „Kontext“ und „Literatur“ und der Drive-Ordner „Zeitstrahl Literatur“ (bleibt privat). Im Protokoll steht „Redaktionszugang ist eingerichtet.“
+4. **Bereitstellen → Bereitstellungen verwalten → Stift → Version: Neue Version → Bereitstellen.** Die Web-App-Adresse bleibt gleich.
+
+Im Alltag:
+- Blatt „Kontext“: jede Zeile ein Vorschlag oder eine Freigabe. Auf der Seite erscheint je Karte der zuletzt freigegebene Text.
+- Blatt „Literatur“: Vorschläge für die Literaturliste; Scans liegen im privaten Ordner „Zeitstrahl Literatur“.
+- Blatt „Fotos“: Spalte H „x“ blendet ein Foto aus (geht auch über die Redaktionsseite).
+- Nach acht Fehlversuchen ist die Anmeldung 15 Minuten gesperrt.

@@ -170,8 +170,9 @@ index = f'''<!doctype html>
 <script src="assets/skript-url.js"></script>
 <script src="assets/sterne.js"></script>
 <script src="assets/wahl.js"></script>
+<script src="assets/kontext.js"></script>
 <script>
-const W=7240,H=7800,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
+const W=7240,H=7900,stage=document.getElementById('stage'),sizer=document.getElementById('sizer');
 let mode='fit',H2=H;
 const root=stage.firstElementChild;
 function apply(){{const k=mode==='fit'?Math.min((innerWidth-32)/W,1):1;stage.style.transform='scale('+k+')';sizer.style.width=W*k+'px';sizer.style.height=H2*k+'px';}}
@@ -268,6 +269,7 @@ liste = f'''<!doctype html>
 <script src="assets/skript-url.js"></script>
 <script src="assets/sterne.js"></script>
 <script src="assets/wahl.js"></script>
+<script src="assets/kontext.js"></script>
 <script>renderList();document.getElementById('senden').onclick=sendenOeffnen;</script>
 </body>
 </html>'''

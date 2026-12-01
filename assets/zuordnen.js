@@ -35,6 +35,7 @@ function openCard(id) {
   else { b.removeAttribute('href'); b.style.display = 'none'; $('d-ok').textContent = 'Der Link zum TaskCards-Board folgt noch.'; }
   $('d-anm').href = 'anmerkungen.html?karte=' + encodeURIComponent(c.id === 'NEU' ? '' : c.id);
   if (window.wahlDialog) { wahlDialog(c.id); if (window.wahlLaden) wahlLaden(); }
+  if (window.kontextZeigen) kontextZeigen(c.id);
   $('dlg').showModal();
 }
 
