@@ -1,355 +1,393 @@
 {
- "stand": "2026-12-01",
- "sammlungen": [
-  {
-   "key": "schulleiter",
-   "titel": "die Schulleiter",
-   "symbol": "leitung",
-   "einleitung": "Wer hat die Schule geleitet? Die Liste ist ein Entwurf aus den Darstellungen von Groeteken (1922), Terhalle (1977) und der Jubiläumsschrift 2002. Lücken und unsichere Jahreszahlen sind gekennzeichnet. Ergänzungen bitte mit Beleg.",
-   "personen": [
+  "stand": "2026-12-01",
+  "sammlungen": [
     {
-     "zeit": "1677–1811",
-     "name": "Präfekten aus dem Franziskanerorden",
-     "rolle": "Leitung durch den „Pater Praefectus“, daneben weitere Patres als Lehrer",
-     "beleg": "Groeteken (1922), S. 17–19",
-     "unsicher": "Eine vollständige Liste der Präfekten fehlt; Groeteken nennt S. 19 die Lehrer von 1776 bis 1805."
+      "key": "schulleiter",
+      "titel": "die Schulleiter",
+      "symbol": "leitung",
+      "einleitung": "Wer hat die Schule geleitet? Die Liste ist ein Entwurf aus den Darstellungen von Groeteken (1922), Terhalle (1977) und der Jubiläumsschrift 2002. Lücken und unsichere Jahreszahlen sind gekennzeichnet. Ergänzungen bitte mit Beleg.",
+      "personen": [
+        {
+          "zeit": "1677–1811",
+          "name": "Präfekten aus dem Franziskanerorden",
+          "rolle": "Leitung durch den „Pater Praefectus“, daneben weitere Patres als Lehrer",
+          "beleg": "Groeteken (1922), S. 17–19",
+          "unsicher": "Eine vollständige Liste der Präfekten fehlt; Groeteken nennt S. 19 die Lehrer von 1776 bis 1805."
+        },
+        {
+          "zeit": "um 1758",
+          "name": "P. Meletius Froitzheim",
+          "rolle": "Präfekt; sein handschriftlicher Band mit Deklamationen (255 S.) überstand den Brand 1811",
+          "beleg": "Groeteken (1922), S. 17–27 (genaue Seite nachtragen)",
+          "unsicher": "Amtszeit unbekannt."
+        },
+        {
+          "zeit": "1811–1815",
+          "name": "P. Theodebert Georgi und Matthias Merkel",
+          "rolle": "ehemalige Franziskaner; unterrichten nach der Aufhebung die letzten Schüler weiter (Georgi bis 1814)",
+          "beleg": "Groeteken (1922), S. 33–34; Terhalle (1977), S. 23–24",
+          "unsicher": "keine formelle Schulleitung"
+        },
+        {
+          "zeit": "1815–1820",
+          "name": "Matthias Merkel",
+          "rolle": "unterrichtet ab Dezember 1815 allein; 1820 Titel Professor, † 20.1.1837",
+          "beleg": "Groeteken (1922), S. 35, 43",
+          "unsicher": ""
+        },
+        {
+          "zeit": "1820–1839",
+          "name": "Schulvorstand",
+          "rolle": "kein Rektor; der Schulvorstand ersetzt die Leitung. Lehrer u. a. Merkel, Oldenkott, Koop, Wesselmann",
+          "beleg": "Groeteken (1922), S. 35–40",
+          "unsicher": ""
+        },
+        {
+          "zeit": "ab 1839",
+          "name": "Offenberg",
+          "rolle": "Rektor des Progymnasiums",
+          "beleg": "Groeteken (1922), S. 35–45 (genaue Seite nachtragen)",
+          "unsicher": "Vorname und Ende der Amtszeit fehlen; Groeteken nennt die Rektoren mit „u. a.“, die Liste ist vielleicht unvollständig."
+        },
+        {
+          "zeit": "ab 1851",
+          "name": "Busch",
+          "rolle": "Rektor",
+          "beleg": "Groeteken (1922)",
+          "unsicher": "Vorname und Amtszeit unsicher"
+        },
+        {
+          "zeit": "ab 1856",
+          "name": "Erdmann",
+          "rolle": "Rektor",
+          "beleg": "Groeteken (1922)",
+          "unsicher": "Vorname und Amtszeit unsicher"
+        },
+        {
+          "zeit": "1860–1872",
+          "name": "Faber",
+          "rolle": "Rektor, auch Schriftsteller; erteilt 1869 freiwilligen Englischunterricht",
+          "beleg": "Groeteken (1922)",
+          "unsicher": "Vorname fehlt"
+        },
+        {
+          "zeit": "bis 1878",
+          "name": "Mues",
+          "rolle": "letzter Rektor des Progymnasiums; klagt erfolgreich, die Stadt zahlt 945 Mark Schadenersatz",
+          "beleg": "Groeteken (1922), S. 41–45",
+          "unsicher": "Beginn der Amtszeit (1872?) und Vorname fehlen"
+        },
+        {
+          "zeit": "1879–1893",
+          "name": "Josef Degener",
+          "rolle": "Priester; gründet die private kirchliche Rektoratschule",
+          "beleg": "Groeteken (1922), S. 46–48; Terhalle (1977), S. 31",
+          "unsicher": ""
+        },
+        {
+          "zeit": "1893–1903",
+          "name": "Friedrich Tenhagen",
+          "rolle": "Kaplan und Heimatforscher; seit 1881 Hilfslehrer",
+          "beleg": "Groeteken (1922), S. 46–48; Terhalle (1977), S. 31",
+          "unsicher": ""
+        },
+        {
+          "zeit": "1903–1907",
+          "name": "Te Pass",
+          "rolle": "Rektor der Rektoratschule",
+          "beleg": "Groeteken (1922), S. 46–48",
+          "unsicher": "Vorname fehlt"
+        },
+        {
+          "zeit": "1908–1918",
+          "name": "Hüging",
+          "rolle": "Rektor; die Schule kommt in den städtischen Etat",
+          "beleg": "Groeteken (1922), S. 46–48",
+          "unsicher": "Vorname fehlt"
+        },
+        {
+          "zeit": "1918–1923?",
+          "name": "Karl Brüggemeier",
+          "rolle": "Rektor; ab 1921 Leiter der öffentlichen höheren Stadtschule",
+          "beleg": "Groeteken (1922), S. 48",
+          "unsicher": "Ende der Amtszeit nur erschlossen (Nachfolger ab 1923)"
+        },
+        {
+          "zeit": "1923–1935",
+          "name": "Bernhard Sonntag",
+          "rolle": "Rektor der höheren Stadtschule; Priester, geboren 1874 in Borken; stirbt im Amt",
+          "beleg": "Terhechte (2008), S. 679 f.",
+          "unsicher": "Todesdatum noch ergänzen"
+        },
+        {
+          "zeit": "1934/35",
+          "name": "Heinrich Sutor",
+          "rolle": "Lehrer; leitet die Schule nach Sonntags Tod kurz stellvertretend, nach eigener Angabe 1934/35 kommissarisch",
+          "beleg": "Terhechte (2008), S. 679 f., 699",
+          "unsicher": "Dauer offen; Angabe beruht teils auf Sutors Erklärung von 1947"
+        },
+        {
+          "zeit": "1935–1946",
+          "name": "Dr. Heinrich Pennekamp",
+          "rolle": "Schulleiter; Dienstantritt 4.9.1935 (Terhechte 2002 und 2008), die Festschrift 1977 nennt den 1.9.1935. Ab 1.5.1937 NSDAP-Mitglied. Zu seiner Rolle in der NS-Zeit siehe die Karten 1935–1948.",
+          "beleg": "Terhalle (1977), S. 33; Terhechte (2008), S. 688, 693",
+          "unsicher": "Datum des Dienstantritts widersprüchlich"
+        },
+        {
+          "zeit": "1946–1948",
+          "name": "Ehrenfriede Melcop",
+          "rolle": "Lehrerin; leitet die Schule nach der Wiedereröffnung, weil die Briten den bisherigen Schulleiter als belastet ansehen",
+          "beleg": "Terhechte (2008), S. 685, 719",
+          "unsicher": "Ob offiziell oder kommissarisch, ist offen."
+        },
+        {
+          "zeit": "1948–1956",
+          "name": "Dr. Heinrich Pennekamp",
+          "rolle": "wieder Schulleiter nach Ratsbeschluss vom 11.10.1948",
+          "beleg": "Terhechte (2008), S. 720; Terhalle (1977), S. 36",
+          "unsicher": ""
+        },
+        {
+          "zeit": "1956–1981",
+          "name": "Hermann Maessen",
+          "rolle": "Oberstudiendirektor; unter ihm wird die Schule 1965 Vollgymnasium",
+          "beleg": "Terhalle (1977), S. 36–38; Jubiläumsschrift 2002 (Schulchronik)",
+          "unsicher": "",
+          "bild": "img/maessen.jpg",
+          "bildquelle": "Foto aus dem Nachruf (Herkunft und Rechte klären)"
+        },
+        {
+          "zeit": "1981–1997",
+          "name": "Dr. Hermann Terhalle",
+          "rolle": "seit 1968 Lehrer in Vreden; Historiker der Schule und der Stadt",
+          "beleg": "Jubiläumsschrift 2002, S. 152",
+          "unsicher": "",
+          "bild": "img/terhalle.jpg",
+          "bildquelle": "Jubiläumsschrift 2002 (Rechte klären)"
+        },
+        {
+          "zeit": "1997–2017",
+          "name": "Bernd Telgmann",
+          "rolle": "Oberstudiendirektor; bis Februar 2017",
+          "beleg": "Jubiläumsschrift 2002, S. 152 (Beginn); Ende nach der Zeitstrahl-Karte S-xd",
+          "unsicher": "Ende im Februar 2017 noch ohne schriftlichen Beleg im Projekt"
+        },
+        {
+          "zeit": "2017–2022",
+          "name": "Dr. Jürgen Klomfaß",
+          "rolle": "Abiturient des Georgianums 1991; kommissarisch ab Februar 2017, ernannt im August 2017; wechselt am 1.8.2022 zur Bezirksregierung",
+          "beleg": "Zeitstrahl-Karte S-xd (Quelle nachtragen)",
+          "unsicher": "schriftlicher Beleg fehlt noch"
+        },
+        {
+          "zeit": "seit 2022",
+          "name": "Andreas Kottemölle",
+          "rolle": "kommissarisch ab 1.8.2022, Schulleiter seit 3.5.2023",
+          "beleg": "Zeitstrahl-Karte S-xd (Quelle nachtragen)",
+          "unsicher": "schriftlicher Beleg fehlt noch"
+        }
+      ]
     },
     {
-     "zeit": "um 1758",
-     "name": "P. Meletius Froitzheim",
-     "rolle": "Präfekt; sein handschriftlicher Band mit Deklamationen (255 S.) überstand den Brand 1811",
-     "beleg": "Groeteken (1922), S. 17–27 (genaue Seite nachtragen)",
-     "unsicher": "Amtszeit unbekannt."
+      "key": "unterricht",
+      "titel": "Blick in den Unterricht",
+      "symbol": "unterricht",
+      "einleitung": "Wie hat sich Unterricht in 350 Jahren verändert? Lehrer, Methoden, Medien, Räume – in Bildern, Quellen und Exponaten.",
+      "eintraege": [
+        {
+          "zeit": "1767",
+          "titel": "Disputation: gelehrter Streit auf Latein",
+          "text": "Ein Schüler verteidigte öffentlich eine These, ein anderer griff sie an. Erhalten ist das Titelblatt einer Disputationsschrift.",
+          "bild": "img/disputation1767.jpg",
+          "quelle": "Disputationsschrift vom 14.9.1767, Landesmuseum Münster; abgebildet in Terhalle (1977); Erläuterung: Terhalle (1977), S. 19–20"
+        },
+        {
+          "zeit": "1769",
+          "titel": "Schultheater „Martialis“",
+          "text": "51 Mitspieler, davon 15 aus Holland, eingeübt von Musik- und Tanzmeister Balthasar Soentgen.",
+          "bild": "img/martialis1769.jpg",
+          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Zahlen nach Groeteken (1922), S. 27"
+        },
+        {
+          "zeit": "1810",
+          "titel": "die „logische Tabelle“",
+          "text": "Schulrat Krogmann schlug vor, zu jedem Thema eine Tabelle vor die Schüler zu legen, damit sie „den Zusammenhang, die Haupt- und Unterfragen“ erkennen – eine frühe Form des Tafelbilds.",
+          "quelle": "Terhalle (1977), S. 23"
+        },
+        {
+          "zeit": "1817",
+          "titel": "aus der Lehrerbibliothek",
+          "text": "Ein Physik- und Mathematikbuch von 1817 mit dem Stempel „Vreden / Höh. Stadtsch. / Lehrerbibl.“.",
+          "exponat": "Exponatliste, Zeile 16 (Hoffmann, Gießen 1817)",
+          "quelle": "Exponatliste (Stand 23.11.2026)"
+        },
+        {
+          "zeit": "1825",
+          "titel": "Preise für die Besten",
+          "text": "Die „Vertheilung der Prämien“ von 1825 nennt die Fächer der preußischen Reform: Deutsch, Geschichte der Griechen und Römer, Geographie, Naturlehre, Schönschreiben …",
+          "exponat": "Handschrift im Schulbesitz (noch nicht in der Exponatliste)",
+          "quelle": "Auswertung im Projekt (Rechercheaufträge, 30.11.2026)"
+        },
+        {
+          "zeit": "1862",
+          "titel": "ein Schulbuch des Progymnasiums",
+          "text": "Lateinische Grammatik von Vallauri mit dem Stempel „Kön. Preuß. Progymnasium zu Vreden“.",
+          "bild": "img/vallauri-progymnasium.jpg",
+          "exponat": "Exponatliste, Zeile 14",
+          "quelle": "Exponat im Schulbesitz; Foto: Projekt"
+        },
+        {
+          "zeit": "1870/71",
+          "titel": "Stundenverteilung",
+          "text": "Der gedruckte Jahresbericht zeigt, welches Fach wie viele Stunden hatte, und zählt die Schüler nach Konfessionen.",
+          "bild": "img/jahresbericht1870.jpg",
+          "quelle": "Jahresbericht des Progymnasiums 1870/71 (nach Groeteken 1922, S. 41 f.); Original suchen"
+        },
+        {
+          "zeit": "1898/99",
+          "titel": "Klassenfoto der Rektoratschule",
+          "text": "Nur Jungen, alle mit Schülermütze – Vorbild für das Klassenzimmer um 1900.",
+          "bild": "img/klassenfoto1898.jpg",
+          "quelle": "Terhalle (1977), Abb. 10"
+        },
+        {
+          "zeit": "um 1900",
+          "titel": "Schulbank und Stehpult",
+          "text": "Möbel aus dem Schulbesitz für das Klassenzimmer um 1900.",
+          "bild": "img/schulbank.jpg",
+          "exponat": "Exponatliste, Zeile 17 (Stehpult) und Schulbank",
+          "quelle": "Exponatliste (Stand 23.11.2026); Datierung unsicher"
+        },
+        {
+          "zeit": "1936",
+          "titel": "ein Prüfungsaufsatz über Wilhelm Tell",
+          "text": "Am 13.1.1936 schrieb der jüdische Obertertianer Fritz Mogendorff seinen Prüfungsaufsatz: Wie lässt Schiller seinen Tell nicht als Meuchelmörder erscheinen? Er bekam „gut“. Heute liest man den Aufsatz auch als Hinweis auf die Lage seiner eigenen Familie.",
+          "quelle": "Terhechte (2008), S. 696–698, Abb. 4",
+          "exponat": "Abgangszeugnis vom 26.3.1936, Privatbesitz in Vreden – als Leihgabe anfragen"
+        },
+        {
+          "zeit": "1937–1939",
+          "titel": "Prüfungsthemen werden politisch",
+          "text": "1937: Geländespiele im Jungvolk – alle drei Prüflinge fallen später im Krieg. 1938: „Das Leben, ein Kampf (Nachgewiesen am Leben des Führers)“. 1939 streicht der auswärtige Prüfungsleiter alle Vorschläge und setzt „Der Vierjahresplan und ich“ fest. In Biologie lässt er die „Nürnberger Gesetze“ referieren.",
+          "quelle": "Terhechte (2008), S. 703–706, nach den Prüfungsprotokollen im Stadtarchiv Vreden"
+        },
+        {
+          "zeit": "Februar 1945",
+          "titel": "Unterricht im Luftschutzkeller",
+          "text": "Wegen der Tiefflieger wird oft den ganzen Vormittag im Keller einer Nachbarin unterrichtet: wenig Licht, keine Heizung, keine Tische – die Schülerinnen und Schüler sitzen auf Bänken, Brettern und Kisten. Im Schulhaus selbst wohnen bis zum 2. Februar zwangsverpflichtete niederländische Schanzarbeiter.",
+          "quelle": "Schulchronik der Höheren Stadtschule (Stadtarchiv Vreden), zitiert bei Terhechte (2008), S. 718; Höting (2008), S. 946"
+        },
+        {
+          "zeit": "1946",
+          "titel": "Unterricht im Stehen",
+          "text": "Im leeren HJ-Heim fehlten Bänke; im Winter trugen die Kinder Holzschuhe.",
+          "bild": "img/hj-heim1946.jpg",
+          "quelle": "Terhalle (1977), S. 34–35; Foto: Terhalle (1977)"
+        },
+        {
+          "zeit": "1980er",
+          "titel": "der erste Computer",
+          "text": "Ein Apple IIe mit Diskettenlaufwerk aus dem Schulbesitz.",
+          "bild": "img/apple-iie.jpg",
+          "exponat": "Exponatliste (Apple IIe)",
+          "quelle": "Exponat im Schulbesitz; Anschaffungsjahr noch belegen"
+        }
+      ]
     },
     {
-     "zeit": "1811–1815",
-     "name": "P. Theodebert Georgi und Matthias Merkel",
-     "rolle": "ehemalige Franziskaner; unterrichten nach der Aufhebung die letzten Schüler weiter (Georgi bis 1814)",
-     "beleg": "Groeteken (1922), S. 33–34; Terhalle (1977), S. 23–24",
-     "unsicher": "keine formelle Schulleitung"
+      "key": "feiern",
+      "titel": "Georgianum feiert",
+      "symbol": "feiern",
+      "einleitung": "Preisverteilungen, Heimatfeste, Abiturfeiern, Jubiläen – und viele Schulfeste. Hier kommen die Fotos hinein. Bitte immer dazuschreiben, woher das Foto stammt.",
+      "eintraege": [
+        {
+          "zeit": "1799",
+          "titel": "Preisverteilung",
+          "text": "„Goldene Bücher“ als Prämien, gestiftet von der Stadt; bei Gleichstand entschied das Los.",
+          "quelle": "Groeteken (1922), S. 17–27 (genaue Seite nachtragen); Terhalle (1977), S. 20–21"
+        },
+        {
+          "zeit": "1824",
+          "titel": "Schlussprüfung mit Scheibenschießen",
+          "text": "Zur Schlussprüfung gab es Scheibenschießen, eine Preisverteilung und Haydns „Sieben Worte“.",
+          "quelle": "Groeteken (1922), S. 35–40 (genaue Seite nachtragen)"
+        },
+        {
+          "zeit": "1921",
+          "titel": "erstes Heimatfest der Ehemaligen",
+          "text": "Über 100 beim Festessen, rund 200 beim Kommers; die Glocke der Rektoratschule rief zum Festzug.",
+          "bild": "img/heimatfest1921.jpg",
+          "quelle": "Foto A. Kleyboldt, Ahaus; Bericht im „Vredener Anzeiger“ vom 1.9.1921 nach Groeteken (1922), S. 49–50"
+        },
+        {
+          "zeit": "1936–1943",
+          "titel": "Feiern im Gleichschritt",
+          "text": "Ab 30.1.1936 darf die Schule die Fahne des Jungvolks hissen. Ein Trommler- und Pfeiferkorps aus HJ-Mitgliedern begleitet die NS-Feiern; 1943 feiert die Schule den 10. Jahrestag der „Machtergreifung“.",
+          "quelle": "Terhechte (2008), S. 692 f., 702 f."
+        },
+        {
+          "zeit": "1952",
+          "titel": "Einzug ins neue Schulgebäude",
+          "text": "Nach wochenlangen Proben singt der Schulchor „Land des Glaubens, deutsches Land“, ein Schüler trägt ein Gedicht von Ernst von Wildenbruch vor. Terhechte fragt, was dabei verschwiegen wurde.",
+          "quelle": "Terhechte (2008), S. 719 f."
+        },
+        {
+          "zeit": "8.9.1965",
+          "titel": "Erhebungsfeier",
+          "text": "Schule und Stadt feiern den Ausbau zum Vollgymnasium.",
+          "quelle": "Terhalle (1977), S. 40; Zeitungsartikel in der Zeller-Chronik"
+        },
+        {
+          "zeit": "1968–1970",
+          "titel": "Abitur mit Kutsche",
+          "text": "Mit der Kutsche zum Rathaus, Eintrag ins Goldene Buch, 1970 ein „Festball“.",
+          "bild": "img/zeller-chronik.jpg",
+          "quelle": "Zeller-Chronik 1961–1970, Bd. I"
+        }
+      ]
     },
     {
-     "zeit": "1815–1820",
-     "name": "Matthias Merkel",
-     "rolle": "unterrichtet ab Dezember 1815 allein; 1820 Titel Professor, † 20.1.1837",
-     "beleg": "Groeteken (1922), S. 35, 43",
-     "unsicher": ""
+      "key": "spuren",
+      "titel": "Schmierereien und Spuren",
+      "symbol": "spuren",
+      "einleitung": "Kritzeleien in Büchern, auf Tischen, Etuis und Heften: Spuren von Schülerinnen und Schülern aus 350 Jahren. Bitte bei jedem Foto angeben, wo das Original ist.",
+      "eintraege": [
+        {
+          "zeit": "nach 1831",
+          "titel": "Gesichter im Gedichtband",
+          "text": "Bleistiftzeichnungen in einem Matthisson-Gedichtband aus dem Schulbesitz.",
+          "bild": "img/matthisson-kritzeleien.jpg",
+          "exponat": "Exponatliste (Matthisson)",
+          "quelle": "Exponat im Schulbesitz; Datierung der Zeichnungen unsicher"
+        },
+        {
+          "zeit": "1842",
+          "titel": "eine Notiz am Rand",
+          "text": "Handschriftlich in Groetekens Buch: „Carl Hecking sen., geb. 1827, erhielt 1842 das erste Praemium, nämlich ein Buch, Die liebende Waise“.",
+          "quelle": "Schulexemplar Groeteken (1922), S. 44 (Lesung unsicher)"
+        },
+        {
+          "zeit": "unbekannt",
+          "titel": "Kritzeleien auf dem Stehpult",
+          "text": "„H.T.“, ein Herz, ein grüner Strich und geritzte Schrift auf der Pultplatte.",
+          "exponat": "Exponatliste, Zeile 17",
+          "quelle": "Exponatliste (Stand 23.11.2026)"
+        }
+      ]
     },
     {
-     "zeit": "1820–1839",
-     "name": "Schulvorstand",
-     "rolle": "kein Rektor; der Schulvorstand ersetzt die Leitung. Lehrer u. a. Merkel, Oldenkott, Koop, Wesselmann",
-     "beleg": "Groeteken (1922), S. 35–40",
-     "unsicher": ""
-    },
-    {
-     "zeit": "ab 1839",
-     "name": "Offenberg",
-     "rolle": "Rektor des Progymnasiums",
-     "beleg": "Groeteken (1922), S. 35–45 (genaue Seite nachtragen)",
-     "unsicher": "Vorname und Ende der Amtszeit fehlen; Groeteken nennt die Rektoren mit „u. a.“, die Liste ist vielleicht unvollständig."
-    },
-    {
-     "zeit": "ab 1851",
-     "name": "Busch",
-     "rolle": "Rektor",
-     "beleg": "Groeteken (1922)",
-     "unsicher": "Vorname und Amtszeit unsicher"
-    },
-    {
-     "zeit": "ab 1856",
-     "name": "Erdmann",
-     "rolle": "Rektor",
-     "beleg": "Groeteken (1922)",
-     "unsicher": "Vorname und Amtszeit unsicher"
-    },
-    {
-     "zeit": "1860–1872",
-     "name": "Faber",
-     "rolle": "Rektor, auch Schriftsteller; erteilt 1869 freiwilligen Englischunterricht",
-     "beleg": "Groeteken (1922)",
-     "unsicher": "Vorname fehlt"
-    },
-    {
-     "zeit": "bis 1878",
-     "name": "Mues",
-     "rolle": "letzter Rektor des Progymnasiums; klagt erfolgreich, die Stadt zahlt 945 Mark Schadenersatz",
-     "beleg": "Groeteken (1922), S. 41–45",
-     "unsicher": "Beginn der Amtszeit (1872?) und Vorname fehlen"
-    },
-    {
-     "zeit": "1879–1893",
-     "name": "Josef Degener",
-     "rolle": "Priester; gründet die private kirchliche Rektoratschule",
-     "beleg": "Groeteken (1922), S. 46–48; Terhalle (1977), S. 31",
-     "unsicher": ""
-    },
-    {
-     "zeit": "1893–1903",
-     "name": "Friedrich Tenhagen",
-     "rolle": "Kaplan und Heimatforscher; seit 1881 Hilfslehrer",
-     "beleg": "Groeteken (1922), S. 46–48; Terhalle (1977), S. 31",
-     "unsicher": ""
-    },
-    {
-     "zeit": "1903–1907",
-     "name": "Te Pass",
-     "rolle": "Rektor der Rektoratschule",
-     "beleg": "Groeteken (1922), S. 46–48",
-     "unsicher": "Vorname fehlt"
-    },
-    {
-     "zeit": "1908–1918",
-     "name": "Hüging",
-     "rolle": "Rektor; die Schule kommt in den städtischen Etat",
-     "beleg": "Groeteken (1922), S. 46–48",
-     "unsicher": "Vorname fehlt"
-    },
-    {
-     "zeit": "1918–1923?",
-     "name": "Karl Brüggemeier",
-     "rolle": "Rektor; ab 1921 Leiter der öffentlichen höheren Stadtschule",
-     "beleg": "Groeteken (1922), S. 48",
-     "unsicher": "Ende der Amtszeit nur erschlossen (Nachfolger ab 1923)"
-    },
-    {
-     "zeit": "1923–1935",
-     "name": "Sonntag",
-     "rolle": "Rektor der höheren Stadtschule",
-     "beleg": "Terhechte (2002), S. 157–186",
-     "unsicher": "Vorname fehlt"
-    },
-    {
-     "zeit": "1935–1946",
-     "name": "Dr. Heinrich Pennekamp",
-     "rolle": "Schulleiter; Dienstantritt 1.9.1935 (Festschrift 1977) bzw. 4.9.1935 (Jubiläumsschrift 2002). Zu seiner Rolle in der NS-Zeit siehe die Vertiefung NS-Zeit.",
-     "beleg": "Terhalle (1977), S. 33; Terhechte (2002)",
-     "unsicher": "Datum des Dienstantritts widersprüchlich"
-    },
-    {
-     "zeit": "1946–1948",
-     "name": "Ehrenfriede Melcop",
-     "rolle": "Lehrerin; leitet die Schule nach der Wiedereröffnung, weil die Briten den bisherigen Schulleiter als belastet ansehen",
-     "beleg": "Terhechte (2002)",
-     "unsicher": "Ob offiziell oder kommissarisch, ist offen."
-    },
-    {
-     "zeit": "1948–1956",
-     "name": "Dr. Heinrich Pennekamp",
-     "rolle": "wieder Schulleiter nach Ratsbeschluss vom 11.10.1948",
-     "beleg": "Terhechte (2002); Terhalle (1977), S. 36",
-     "unsicher": ""
-    },
-    {
-     "zeit": "1956–1981",
-     "name": "Hermann Maessen",
-     "rolle": "Oberstudiendirektor; unter ihm wird die Schule 1965 Vollgymnasium",
-     "beleg": "Terhalle (1977), S. 36–38; Jubiläumsschrift 2002 (Schulchronik)",
-     "unsicher": "",
-     "bild": "img/maessen.jpg",
-     "bildquelle": "Foto aus dem Nachruf (Herkunft und Rechte klären)"
-    },
-    {
-     "zeit": "1981–1997",
-     "name": "Dr. Hermann Terhalle",
-     "rolle": "seit 1968 Lehrer in Vreden; Historiker der Schule und der Stadt",
-     "beleg": "Jubiläumsschrift 2002, S. 152",
-     "unsicher": "",
-     "bild": "img/terhalle.jpg",
-     "bildquelle": "Jubiläumsschrift 2002 (Rechte klären)"
-    },
-    {
-     "zeit": "1997–2017",
-     "name": "Bernd Telgmann",
-     "rolle": "Oberstudiendirektor; bis Februar 2017",
-     "beleg": "Jubiläumsschrift 2002, S. 152 (Beginn); Ende nach der Zeitstrahl-Karte S-xd",
-     "unsicher": "Ende im Februar 2017 noch ohne schriftlichen Beleg im Projekt"
-    },
-    {
-     "zeit": "2017–2022",
-     "name": "Dr. Jürgen Klomfaß",
-     "rolle": "Abiturient des Georgianums 1991; kommissarisch ab Februar 2017, ernannt im August 2017; wechselt am 1.8.2022 zur Bezirksregierung",
-     "beleg": "Zeitstrahl-Karte S-xd (Quelle nachtragen)",
-     "unsicher": "schriftlicher Beleg fehlt noch"
-    },
-    {
-     "zeit": "seit 2022",
-     "name": "Andreas Kottemölle",
-     "rolle": "kommissarisch ab 1.8.2022, Schulleiter seit 3.5.2023",
-     "beleg": "Zeitstrahl-Karte S-xd (Quelle nachtragen)",
-     "unsicher": "schriftlicher Beleg fehlt noch"
+      "key": "toiletten",
+      "titel": "Toiletten",
+      "symbol": "klo",
+      "einleitung": "Eine Sammlung von Schultoiletten aus verschiedenen Zeiten – auch jenseits der Grenze. Bitte bei jedem Foto Ort, Jahr und Fotografin oder Fotografen angeben.",
+      "eintraege": [
+        {
+          "zeit": "um 1810",
+          "titel": "„die Abtritte mangeln noch immer“",
+          "text": "Die Schule im Kloster hatte drei Klassenzimmer – und keine Toiletten.",
+          "quelle": "Terhalle (1977), S. 23"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "key": "unterricht",
-   "titel": "Blick in den Unterricht",
-   "symbol": "unterricht",
-   "einleitung": "Wie hat sich Unterricht in 350 Jahren verändert? Lehrer, Methoden, Medien, Räume – in Bildern, Quellen und Exponaten.",
-   "eintraege": [
-    {
-     "zeit": "1767",
-     "titel": "Disputation: gelehrter Streit auf Latein",
-     "text": "Ein Schüler verteidigte öffentlich eine These, ein anderer griff sie an. Erhalten ist das Titelblatt einer Disputationsschrift.",
-     "bild": "img/disputation1767.jpg",
-     "quelle": "Disputationsschrift vom 14.9.1767, Landesmuseum Münster; abgebildet in Terhalle (1977); Erläuterung: Terhalle (1977), S. 19–20"
-    },
-    {
-     "zeit": "1769",
-     "titel": "Schultheater „Martialis“",
-     "text": "51 Mitspieler, davon 15 aus Holland, eingeübt von Musik- und Tanzmeister Balthasar Soentgen.",
-     "bild": "img/martialis1769.jpg",
-     "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Zahlen nach Groeteken (1922), S. 27"
-    },
-    {
-     "zeit": "1810",
-     "titel": "die „logische Tabelle“",
-     "text": "Schulrat Krogmann schlug vor, zu jedem Thema eine Tabelle vor die Schüler zu legen, damit sie „den Zusammenhang, die Haupt- und Unterfragen“ erkennen – eine frühe Form des Tafelbilds.",
-     "quelle": "Terhalle (1977), S. 23"
-    },
-    {
-     "zeit": "1817",
-     "titel": "aus der Lehrerbibliothek",
-     "text": "Ein Physik- und Mathematikbuch von 1817 mit dem Stempel „Vreden / Höh. Stadtsch. / Lehrerbibl.“.",
-     "exponat": "Exponatliste, Zeile 16 (Hoffmann, Gießen 1817)",
-     "quelle": "Exponatliste (Stand 23.11.2026)"
-    },
-    {
-     "zeit": "1825",
-     "titel": "Preise für die Besten",
-     "text": "Die „Vertheilung der Prämien“ von 1825 nennt die Fächer der preußischen Reform: Deutsch, Geschichte der Griechen und Römer, Geographie, Naturlehre, Schönschreiben …",
-     "exponat": "Handschrift im Schulbesitz (noch nicht in der Exponatliste)",
-     "quelle": "Auswertung im Projekt (Rechercheaufträge, 30.11.2026)"
-    },
-    {
-     "zeit": "1862",
-     "titel": "ein Schulbuch des Progymnasiums",
-     "text": "Lateinische Grammatik von Vallauri mit dem Stempel „Kön. Preuß. Progymnasium zu Vreden“.",
-     "bild": "img/vallauri-progymnasium.jpg",
-     "exponat": "Exponatliste, Zeile 14",
-     "quelle": "Exponat im Schulbesitz; Foto: Projekt"
-    },
-    {
-     "zeit": "1870/71",
-     "titel": "Stundenverteilung",
-     "text": "Der gedruckte Jahresbericht zeigt, welches Fach wie viele Stunden hatte, und zählt die Schüler nach Konfessionen.",
-     "bild": "img/jahresbericht1870.jpg",
-     "quelle": "Jahresbericht des Progymnasiums 1870/71 (nach Groeteken 1922, S. 41 f.); Original suchen"
-    },
-    {
-     "zeit": "1898/99",
-     "titel": "Klassenfoto der Rektoratschule",
-     "text": "Nur Jungen, alle mit Schülermütze – Vorbild für das Klassenzimmer um 1900.",
-     "bild": "img/klassenfoto1898.jpg",
-     "quelle": "Terhalle (1977), Abb. 10"
-    },
-    {
-     "zeit": "um 1900",
-     "titel": "Schulbank und Stehpult",
-     "text": "Möbel aus dem Schulbesitz für das Klassenzimmer um 1900.",
-     "bild": "img/schulbank.jpg",
-     "exponat": "Exponatliste, Zeile 17 (Stehpult) und Schulbank",
-     "quelle": "Exponatliste (Stand 23.11.2026); Datierung unsicher"
-    },
-    {
-     "zeit": "1946",
-     "titel": "Unterricht im Stehen",
-     "text": "Im leeren HJ-Heim fehlten Bänke; im Winter trugen die Kinder Holzschuhe.",
-     "bild": "img/hj-heim1946.jpg",
-     "quelle": "Terhalle (1977), S. 34–35; Foto: Terhalle (1977)"
-    },
-    {
-     "zeit": "1980er",
-     "titel": "der erste Computer",
-     "text": "Ein Apple IIe mit Diskettenlaufwerk aus dem Schulbesitz.",
-     "bild": "img/apple-iie.jpg",
-     "exponat": "Exponatliste (Apple IIe)",
-     "quelle": "Exponat im Schulbesitz; Anschaffungsjahr noch belegen"
-    }
-   ]
-  },
-  {
-   "key": "feiern",
-   "titel": "Georgianum feiert",
-   "symbol": "feiern",
-   "einleitung": "Preisverteilungen, Heimatfeste, Abiturfeiern, Jubiläen – und viele Schulfeste. Hier kommen die Fotos hinein. Bitte immer dazuschreiben, woher das Foto stammt.",
-   "eintraege": [
-    {
-     "zeit": "1799",
-     "titel": "Preisverteilung",
-     "text": "„Goldene Bücher“ als Prämien, gestiftet von der Stadt; bei Gleichstand entschied das Los.",
-     "quelle": "Groeteken (1922), S. 17–27 (genaue Seite nachtragen); Terhalle (1977), S. 20–21"
-    },
-    {
-     "zeit": "1824",
-     "titel": "Schlussprüfung mit Scheibenschießen",
-     "text": "Zur Schlussprüfung gab es Scheibenschießen, eine Preisverteilung und Haydns „Sieben Worte“.",
-     "quelle": "Groeteken (1922), S. 35–40 (genaue Seite nachtragen)"
-    },
-    {
-     "zeit": "1921",
-     "titel": "erstes Heimatfest der Ehemaligen",
-     "text": "Über 100 beim Festessen, rund 200 beim Kommers; die Glocke der Rektoratschule rief zum Festzug.",
-     "bild": "img/heimatfest1921.jpg",
-     "quelle": "Foto A. Kleyboldt, Ahaus; Bericht im „Vredener Anzeiger“ vom 1.9.1921 nach Groeteken (1922), S. 49–50"
-    },
-    {
-     "zeit": "8.9.1965",
-     "titel": "Erhebungsfeier",
-     "text": "Schule und Stadt feiern den Ausbau zum Vollgymnasium.",
-     "quelle": "Terhalle (1977), S. 40; Zeitungsartikel in der Zeller-Chronik"
-    },
-    {
-     "zeit": "1968–1970",
-     "titel": "Abitur mit Kutsche",
-     "text": "Mit der Kutsche zum Rathaus, Eintrag ins Goldene Buch, 1970 ein „Festball“.",
-     "bild": "img/zeller-chronik.jpg",
-     "quelle": "Zeller-Chronik 1961–1970, Bd. I"
-    }
-   ]
-  },
-  {
-   "key": "spuren",
-   "titel": "Schmierereien und Spuren",
-   "symbol": "spuren",
-   "einleitung": "Kritzeleien in Büchern, auf Tischen, Etuis und Heften: Spuren von Schülerinnen und Schülern aus 350 Jahren. Bitte bei jedem Foto angeben, wo das Original ist.",
-   "eintraege": [
-    {
-     "zeit": "nach 1831",
-     "titel": "Gesichter im Gedichtband",
-     "text": "Bleistiftzeichnungen in einem Matthisson-Gedichtband aus dem Schulbesitz.",
-     "bild": "img/matthisson-kritzeleien.jpg",
-     "exponat": "Exponatliste (Matthisson)",
-     "quelle": "Exponat im Schulbesitz; Datierung der Zeichnungen unsicher"
-    },
-    {
-     "zeit": "1842",
-     "titel": "eine Notiz am Rand",
-     "text": "Handschriftlich in Groetekens Buch: „Carl Hecking sen., geb. 1827, erhielt 1842 das erste Praemium, nämlich ein Buch, Die liebende Waise“.",
-     "quelle": "Schulexemplar Groeteken (1922), S. 44 (Lesung unsicher)"
-    },
-    {
-     "zeit": "unbekannt",
-     "titel": "Kritzeleien auf dem Stehpult",
-     "text": "„H.T.“, ein Herz, ein grüner Strich und geritzte Schrift auf der Pultplatte.",
-     "exponat": "Exponatliste, Zeile 17",
-     "quelle": "Exponatliste (Stand 23.11.2026)"
-    }
-   ]
-  },
-  {
-   "key": "toiletten",
-   "titel": "Toiletten",
-   "symbol": "klo",
-   "einleitung": "Eine Sammlung von Schultoiletten aus verschiedenen Zeiten – auch jenseits der Grenze. Bitte bei jedem Foto Ort, Jahr und Fotografin oder Fotografen angeben.",
-   "eintraege": [
-    {
-     "zeit": "um 1810",
-     "titel": "„die Abtritte mangeln noch immer“",
-     "text": "Die Schule im Kloster hatte drei Klassenzimmer – und keine Toiletten.",
-     "quelle": "Terhalle (1977), S. 23"
-    }
-   ]
-  }
- ]
+  ]
 }
