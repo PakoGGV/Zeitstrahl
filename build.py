@@ -42,6 +42,7 @@ BLOBS = {
     '/_blob/456faa98259646878d2cef029046e340': 'img/tuba1989.jpg',
     '/_blob/73f244a90aaf84c92dab77453026934d': 'img/pogo1994.jpg',
     '/_blob/c97120c02c4939dead6e312631d59f7f': 'img/lookin1980.jpg',
+    '/_blob/a97fe7f81993aa6f719fcd13087faacb': 'img/kirchturmblick1971.jpg',
 }
 EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
           '1921–1945', '1945–1965', '1965–2000', '2000 → 2027']
