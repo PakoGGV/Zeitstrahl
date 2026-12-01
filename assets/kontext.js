@@ -1,13 +1,13 @@
 // Historischer Kontext zu den Karten: freigegebene Texte (Google-Tabelle),
 // sonst KI-Entwürfe aus daten/kontext.json. Vorschläge gehen an die Redaktion.
 (function () {
-  let ENTW = null, LIT = null, ALT = null, SERVER = null, laden = null;
+  let ENTW = null, LIT = null, SERVER = null, laden = null;
   const json = u => fetch(u, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
   window.kontextDaten = function (neu) {
     if (laden && !neu) return laden;
     const url = (typeof SKRIPT_URL !== 'undefined' && SKRIPT_URL) ? SKRIPT_URL + '?art=kontext' : '';
-    laden = Promise.all([json('daten/kontext.json'), json('daten/literatur.json'), json('daten/altbestand.json'), url ? json(url) : null])
-      .then(([k, l, a, s]) => { ENTW = k; LIT = l; ALT = a; SERVER = s && s.ok && s.frei ? s : null; return { ENTW, LIT, ALT, SERVER }; });
+    laden = Promise.all([json('daten/kontext.json'), json('daten/literatur.json'), url ? json(url) : null])
+      .then(([k, l, s]) => { ENTW = k; LIT = l; SERVER = s && s.ok && s.frei ? s : null; return { ENTW, LIT, SERVER }; });
     return laden;
   };
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -35,7 +35,7 @@
   function aktuell(id) {
     if (SERVER && SERVER.frei && SERVER.frei[id]) {
       const f = SERVER.frei[id];
-      return { text: f.text, belege: f.belege || [], lage: f.lage, hinweis: f.hinweis, frei: true, datum: f.datum };
+      return { text: f.text, belege: f.belege || [], frei: true, datum: f.datum };
     }
     if (ENTW && ENTW.karten && ENTW.karten[id]) return Object.assign({ frei: false }, ENTW.karten[id]);
     return null;
@@ -59,13 +59,11 @@
     const k = aktuell(id);
     if (k) {
       const kopf = el('div', 'k-kopf');
-      kopf.append(el('span', 'k-status ' + (k.frei ? 'frei' : 'entwurf'), k.frei ? 'freigegeben' + (k.datum ? ' am ' + datum(k.datum) : '') : 'Entwurf – noch nicht geprüft und freigegeben'));
-      const lage = k.lage || 'unsicher';
-      kopf.append(el('span', 'k-lage ' + (lage === 'gesichert' ? 'gut' : lage === 'unsicher' ? 'schlecht' : 'mittel'), 'Quellenlage: ' + lage));
+      kopf.append(el('span', 'k-status ' + (k.frei ? 'frei' : 'entwurf'), k.frei ? 'freigegeben' + (k.datum ? ' am ' + datum(k.datum) : '') : 'Entwurf'));
       inhalt.append(kopf);
       const p = el('p', 'kx-text'); textMitBelegen(p, k.text); inhalt.append(p);
       if (k.belege && k.belege.length) {
-        inhalt.append(el('div', 'k-zw', 'Belege'));
+        inhalt.append(el('div', 'k-zw', 'Quellen und Literatur zum Weiterlesen'));
         const ol = el('ol', 'k-belege');
         k.belege.forEach(b => {
           const li = el('li');
@@ -77,22 +75,11 @@
         });
         inhalt.append(ol);
       } else inhalt.append(el('p', 'k-warn', 'Ohne Beleg – dieser Text darf so nicht stehen bleiben.'));
-      if (k.hinweis) { const h = el('p', 'k-hinweis'); h.append(el('b', '', 'unsicher oder offen: ')); h.append(k.hinweis); inhalt.append(h); }
-      if (!k.frei && ENTW && ENTW.pruefhinweis) inhalt.append(el('p', 'k-pruef', ENTW.autor + ', Stand ' + datum(ENTW.stand) + '. ' + ENTW.pruefhinweis));
     } else {
       inhalt.append(el('p', 'k-leer', 'Zu dieser Karte gibt es noch keinen historischen Kontext. Schreib einen Vorschlag – immer mit Beleg.'));
     }
     const offen = SERVER && SERVER.offen && SERVER.offen[id];
     if (offen) inhalt.append(el('p', 'k-offen', offen === 1 ? 'Ein Vorschlag wartet auf die Freigabe.' : offen + ' Vorschläge warten auf die Freigabe.'));
-
-    // passende Bücher aus dem Altbestand
-    const buecher = ALT ? ALT.titel.filter(t => (t.karten || []).includes(id)) : [];
-    if (buecher.length) {
-      const d = el('details', 'k-alt'); d.append(el('summary', '', 'passende Bücher aus dem Altbestand (' + buecher.length + ')'));
-      const ul = el('ul');
-      buecher.forEach(b => { const li = el('li'); li.append(el('b', '', b.zitat)); li.append(el('span', '', ' – ' + b.warum)); li.append(el('span', 'k-voll', 'Quelle: ' + b.quelle + (b.verbleib ? ' · Verbleib laut Liste: ' + b.verbleib : '') + (b.empfehlung ? ' · Empfehlung: ' + b.empfehlung : ''))); ul.append(li); });
-      d.append(ul); inhalt.append(d);
-    }
 
     const kn = el('div', 'knoepfe');
     const bUeb = el('button', '', k ? 'Kontext überarbeiten' : 'Kontext vorschlagen');
@@ -126,10 +113,10 @@
     const liste = el('div', 'k-bl'); f.append(liste);
     (k && k.belege && k.belege.length ? k.belege : [null]).forEach(b => liste.append(belegZeile(b)));
     const plus = el('button', 'grau', '+ weiterer Beleg'); plus.type = 'button'; plus.onclick = () => liste.append(belegZeile(null)); f.append(plus);
-    const lage = lab('Quellenlage', el('select'));
+    const lage = lab('Quellenlage (nur für die Redaktion)', el('select'));
     ['gesichert', 'teilweise unsicher', 'unsicher'].forEach(v => { const o = el('option', '', v); o.value = v; lage.append(o); });
     lage.value = k && k.lage ? k.lage : 'teilweise unsicher';
-    const hinweis = lab('unsicher oder offen', el('textarea')); hinweis.className = 'kurz'; hinweis.value = k && k.hinweis ? k.hinweis : '';
+    const hinweis = lab('unsicher oder offen (nur für die Redaktion, wird nicht veröffentlicht)', el('textarea')); hinweis.className = 'kurz'; hinweis.value = k && k.hinweis ? k.hinweis : '';
     const kn = el('div', 'knoepfe');
     const senden = el('button', '', 'Vorschlag einreichen'); senden.type = 'submit';
     const ab = el('button', 'grau', 'abbrechen'); ab.type = 'button'; ab.onclick = () => f.remove();

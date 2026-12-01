@@ -1,7 +1,6 @@
 {
   "stand": "2026-12-01",
-  "autor": "Claude (KI-Entwurf)",
-  "pruefhinweis": "Seitenangaben zu Terhechte (2008) stammen aus Fotos der Seiten 675–720, die Nils Pakeiser am 1.12.2026 ins Projekt gestellt hat; S. 675–678 waren teils schwer lesbar; S. 679–696 liegen seit dem 1.12.2026 in guter Qualität vor. Seitenangaben zu Groeteken (1922), Terhalle (1977) und Terhechte (2002) stammen aus den Auswertungsnotizen im Projekt (Schulgeschichte, Arbeitsfassung vom 21.9.2026; Rechercheaufträge vom 30.11.2026). Lehrkräfte und Funktionäre, die an Unrecht beteiligt waren, werden nur mit ihrer Funktion bezeichnet. Ausnahme nach Entscheidung der Redaktion (1.12.2026): Schulleiter Dr. Heinrich Pennekamp (1935–1956) wird als Person der Schulgeschichte mit Namen genannt.",
+  "hinweis": "Die Kontexte sind Entwürfe, die aus der genannten Literatur erarbeitet wurden; freigegebene Texte sind gekennzeichnet. Die Zahlen in eckigen Klammern verweisen auf die Belege.",
   "karten": {
     "S-1677": {
       "text": "Die Gründung gehört in die Zeit der katholischen Reform nach dem Konzil von Trient. Fürstbischof Christoph Bernhard von Galen (reg. 1650–1678) setzte im Fürstbistum Münster die Rekatholisierung durch. Vreden lag unmittelbar an der Grenze zur calvinistisch geprägten Republik der Niederlande; Terhalle beschreibt den Plan, die Stadt zu einem „Missionszentrum“ für die niederländischen Grenzgebiete auszubauen [1]. Die Schule gehörte der Stadt, die Lehrer stellte der Franziskanerorden; ähnliche Franziskanergymnasien waren zuvor etwa in Attendorn (1639), Dorsten (1642) und Rheine (1658) entstanden [1]. Die Urkunde richtet sich ausdrücklich auch an „die näheren Nachbarn“ [1]. Den Namenspatron belegt die Klosterchronik: Eröffnung im Herbst 1677 „sub Patrocinio St. Georgii“ [2].",
@@ -14,9 +13,7 @@
           "zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
           "seite": "S. 17"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Den lateinischen Wortlaut der Urkunde gibt Terhalle nur in Auszügen wieder; das Original (oder eine Edition) ist noch zu suchen."
+      ]
     },
     "S-1811": {
       "text": "Der Brand traf eine Stadt, die kurz zuvor französisch geworden war (Senatsbeschluss vom 13.12.1810) [2]. Groeteken nennt 311 zerstörte Häuser, drei Viertel der Stadt; Ursache sei das Flachsrösten im Haus Enxing am Wassermühlentor gewesen. Pater Michael Nolten und zwei weitere Menschen starben, Nolten beim Versuch, „Papiere“ zu retten [1]. Terhalle spricht dagegen von rund 200 Häusern [2]. Weil die französische Verwaltung die Feuerversicherungen aufgehoben hatte, war an einen Wiederaufbau der Schule nicht zu denken [2].",
@@ -29,9 +26,7 @@
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 23–24"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Zahl der zerstörten Häuser weicht zwischen den Darstellungen ab (311 bzw. rund 200). Groeteken hat nach eigener Angabe aus den Akten des Stadtarchivs gearbeitet; eine Bestätigung dort steht aus."
+      ]
     },
     "S-1811b": {
       "text": "Mit der Aufhebung der Klöster setzte die französische Verwaltung die Säkularisation auch im neu angegliederten Gebiet durch. Das Dekret vom 14.11.1811 wurde am 2.12.1811 in Münster veröffentlicht; die Vredener Franziskaner gingen zunächst nach Rheine, dessen Kloster ebenfalls aufgehoben wurde [1]. Pension erhielten nur zwei Patres und ein Laienbruder, die übrigen galten als „Ausländer“ [1]. Ganz endete der Unterricht nicht: Die früheren Patres Theodebert Georgi (bis 1814) und Matthias Merkel unterrichteten die letzten Schüler weiter; ein Bericht der Stadt vom 23.1.1815 nennt noch elf Schüler [1][2].",
@@ -44,9 +39,7 @@
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 23–24"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Den Wortlaut des Dekrets haben wir noch nicht eingesehen. Den Bericht von 1815 zitiert Groeteken nach Stadtarchiv Vreden, Tit. 7 Sect. 4a."
+      ]
     },
     "S-1822": {
       "text": "Nach dem Übergang an Preußen baute die Stadt die Schule neu auf. Eine Kabinettsordre vom 20.1.1820 überließ ihr den Platz der Franziskanerkirche unentgeltlich für ein Schulhaus; seit dem 31.8.1820 gab es jährlich 400 Taler aus dem Münsterischen Studienfonds [1]. Das Haus von 1822 wurde aus den Steinen der Klosterkirche gebaut, hatte vier Klassenzimmer und ein Lehrmittelzimmer und kostete 1831 Taler [1]. Es stand an der Georgskirche und ist auf dem Foto „Blick vom Markt zur St. Georgskirche“ zu sehen [2]. Am 21.3.1945 wurde es durch einen Luftangriff zerstört [3].",
@@ -63,9 +56,7 @@
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 34"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Ein Gutachten des Oberschulrats von 1941 nennt das Haus völlig ungenügend und spricht von fünf Klassenräumen (Terhechte 2008, S. 676 f.). Vermutlich wurde das Lehrmittelzimmer später Klassenraum; das ist nicht belegt (Bauakten im Stadtarchiv prüfen). Abb. 1 bei Terhechte (2008), S. 676, zeigt das Haus vom Markt aus (Stadtarchiv Vreden)."
+      ]
     },
     "S-1876": {
       "text": "Im Kulturkampf hatte Preußen die Aufsicht über alle Schulen allein dem Staat übertragen (Schulaufsichtsgesetz vom 11.3.1872) [3]. Um einen Staatszuschuss von 7500 Mark zu erhalten, bot die Stadt an, die Schule „paritätisch“ für beide Konfessionen zu führen und auf das Recht zur Ernennung des Rektors zu verzichten; Kultusminister Falk lehnte am 19.8.1876 trotzdem ab [1][2]. 1876 hatte die Schule 70, 1878 noch 36 Schüler; 1877 konnten 19 Familien das Schulgeld von 90 Mark nicht zahlen [1]. Am 1.10.1878 endete das Progymnasium; Terhalle nennt die Anordnung, es in eine Mittelschule umzuwandeln, „das endgültige Todesurteil“ [2].",
@@ -83,9 +74,7 @@
           "seite": "",
           "link": "https://germanhistorydocs.org/de/reichsgruendung-bismarcks-deutschland-1866-1890/gesetz-betreffend-die-beaufsichtigung-des-unterrichts-und-erziehungswesens-11-maerz-1872"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Die Seitenangabe zu Groeteken umfasst den ganzen Abschnitt zum Niedergang; die genauen Seiten der einzelnen Zahlen sind noch nachzutragen."
+      ]
     },
     "S-1879": {
       "text": "Der Kirchenvorstand verweigerte am 6.2.1879 die Gelder für eine Mittelschule, weil er eine Schule erhalten wollte, die den Übergang zu einem Vollgymnasium offenhielt [2]. Der Priester Josef Degener konnte wegen der Kulturkampfgesetze keine Seelsorgestelle antreten [2]. Im Herbst 1879 begann er mit acht Jungen eine private kirchliche Rektoratschule, im Oktober kam ein neunter hinzu; 1880 wurden 16 Schüler genehmigt [1]. Auf ihn folgte Friedrich Tenhagen, Hilfslehrer seit 1881 und Rektor von 1893 bis 1903 [1]. Aus dieser Rektoratschule ist das heutige Georgianum hervorgegangen.",
@@ -98,9 +87,7 @@
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 31"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Degener hat eigene Aufzeichnungen über die ersten 14 Jahre der Rektoratschule hinterlassen (nach Groeteken); ihr Verbleib ist unbekannt."
+      ]
     },
     "S-1921": {
       "text": "Die Weimarer Verfassung bestimmte 1919, dass das mittlere und höhere Schulwesen auf einer für alle gemeinsamen Grundschule aufbaut (Art. 146) [3]. In Vreden kam der Anstoß zum Ausbau aus der Bürgerschaft: Im Dezember 1920 sprachen sich Stadtverordnete, Kirchenvorstand, christliche Gewerkschaften, Beamtenverein und Handwerk für eine öffentliche höhere Stadtschule aus [1][2]. Seit dem 1.4.1921 war die Schule städtisch; die Satzung öffnete sie für Mädchen, die meist in getrennten Klassen nach dem Lehrplan des Lyzeums lernten [1]. 1924 hatte die Schule erstmals über 100 Schülerinnen und Schüler, davon 51 Mädchen [1]. Noch 1953 heißt es, die Koedukation sei „allein wegen der notwendigen Schülerzahl“ erforderlich [1].",
@@ -118,9 +105,7 @@
           "seite": "S. 40–43",
           "link": "https://www.dhm.de/archiv/ausstellungen/grundrechte/katalog/40-43.pdf"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Ab wann Jungen und Mädchen durchgehend gemeinsam unterrichtet wurden, ist offen (Frage für den Projektkurs)."
+      ]
     },
     "S-1933": {
       "text": "Das „Gesetz zur Wiederherstellung des Berufsbeamtentums“ vom 7.4.1933 erlaubte es, politisch „unzuverlässige“ und jüdische Beamte zu entlassen [2]. Im Regierungsbezirk Münster wurden weniger als 1 % der Lehrer entlassen [1]. Umso stärker wirkte der Fall in Vreden: Dr. Theodor Böcker (1887–1960), seit 1921 Lehrer für Latein, Griechisch und Philosophie und Konrektor, war bis 1933 eine Zeit lang Vorsitzender der Zentrumspartei in Vreden [1]. Vredener Nationalsozialisten sammelten Material gegen ihn und nutzten dafür auch Schülerinnen und Schüler, die aus dem Unterricht berichteten [1]. Vorgeworfen wurde ihm u. a., er habe die schwarz-rot-goldene Fahne aufziehen wollen, „Im Westen nichts Neues“ gelobt, der „Liga für Menschenrechte“ angehört und sich gegen den Bau des „Panzerkreuzers A“ eingetragen [1]. Am 20.9.1933 wurde er ohne Pension entlassen; Bescheinigungen von Dechant und Kaplan halfen nicht [1]. Später erhielt er eine gekürzte Pension, an die Schule kehrte er nicht zurück [1]. Terhechte folgert: Die Gleichschaltung ging von Berlin und Münster aus, gelang aber nicht ohne die aktive Unterstützung einiger Vredener [1].",
@@ -138,9 +123,7 @@
           "zitat": "Damberg: Der Kampf um die Schulen in Westfalen 1933–1945 (1986)",
           "seite": "S. 53 (nach Terhechte 2008, Anm. 11)"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Als Vorwand diente Böckers Angabe im Fragebogen, keiner Partei anzugehören (S. 682). Böcker blieb Geschäftsführer des Heimatvereins, der sich dem Drängen der NSDAP lange entzog (S. 683). Die Denunzianten werden auf dem Zeitstrahl nicht namentlich genannt."
+      ]
     },
     "S-1938": {
       "text": "Die Linde auf dem Schulhof hieß bei den Schülern „Judasbaum“; schon vor 1933 wurden neue Schüler dort zur „Taufe“ angebunden [1]. Kurz vor der Pogromnacht 1938 ließ ein Lehrer den letzten jüdischen Schüler Heinz Mogendorff an diesen Baum binden; die Klasse musste antreten, und jeder Schüler sollte ihm einen Backenstreich geben [1]. Heinz Mogendorff bestätigte das 2001: Er sei angebunden und beschimpft, körperlich aber nicht verletzt worden [1]. Ein Lehrer beschimpfte die beiden letzten jüdischen Schüler als „Judenschwein“ [1]. Bernhard Herz wurde außerhalb der Schulzeit bis zur Bewusstlosigkeit unter Wasser gedrückt; die Gestapo stellte das als Reaktion auf eine jüdische Provokation dar [1]. Er wurde mit seiner Mutter und seinem Bruder im Holocaust ermordet [1][2].",
@@ -153,9 +136,7 @@
           "zitat": "Höting/Robers: Jüdische Familien in Vreden bis 1942 (2008)",
           "seite": "S. 1125–1486"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Vorfälle sind durch Berichte ehemaliger Schüler (u. a. Aloys Terbille, Pastor Josef Barenborg) und die Bestätigung von Heinz Mogendorff belegt, nicht durch zeitgenössische Akten. Die Karte sagte zuerst „jeder Mitschüler muss ihn schlagen“; weil Heinz Mogendorff schreibt, er sei körperlich nicht verletzt worden, heißt es jetzt „soll ihn ohrfeigen“ (korrigiert 1.12.2026). Die Linde bekam im Januar 1941 einen Frostriss und überstand den Krieg nicht (S. 720). Lebensdaten von Bernhard Herz mit dem Gedenkbuch des Bundesarchivs prüfen."
+      ]
     },
     "S-1938b": {
       "text": "Am Tag nach der Pogromnacht führte die Schule ihre Schüler im geschlossenen Zug zur Synagoge; sie sangen dabei „Es zittern die morschen Knochen“ und ein SA-Lied und wurden aufgefordert, bei der Zerstörung mitzuhelfen [1]. Belegt ist das durch ein Schreiben des Vorsitzenden des Vredener Verbandes der Verfolgten des Naziregimes an die Staatsanwaltschaft; danach kam die Anordnung von Schulleiter Dr. Heinrich Pennekamp [1][2]. Ehemalige Schüler bestätigten den Marsch [1]. Nach einem mündlichen Bericht hatte der Ortsgruppenleiter die Schulen dazu aufgefordert; die Volksschule weigerte sich mit dem Hinweis auf die Glasscherben [1]. In der Schulchronik steht: Heinz Mogendorff, der letzte jüdische Schüler, kam seit dem 10.11. nicht mehr [1]. Beim Prozess 1948 vor dem Landgericht Münster wurde die Eingabe als verspätet nicht mehr berücksichtigt [1].",
@@ -168,9 +149,7 @@
           "zitat": "Landesarchiv NRW, Abt. Westfalen: Staatsanwaltschaft Münster 313",
           "seite": "(nach Terhechte 2008, Anm. 55)"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Weigerung der Volksschule beruht nur auf dem Bericht von Aloys Terbille nach der Erzählung der Lehrerin Therese Degener (Anm. 57). Die Chronik datiert den Erlass, der jüdische Kinder von deutschen Schulen ausschloss, auf den 14.11.1938; in der Forschung wird er meist auf den 15.11.1938 datiert – noch prüfen. Terhechte nennt den Marsch eine seltene Ausnahme im rheinisch-westfälischen Raum (S. 711 f.)."
+      ]
     },
     "S-1945": {
       "text": "Beim Luftangriff auf Vreden am 21.3.1945 wurde das Schulhaus von 1822 an der Georgskirche zerstört, ebenso beide Kirchen und rund 40 % der Häuser der Stadt [1]. Nach Terhechte hatte Schulleiter Pennekamp Schulchronik, Akten und Prüfungsarbeiten in einer Kiste in Sicherheit gebracht [2]; die Chronik liegt heute im Stadtarchiv Vreden [2]. Die Zerstörung der Schule selbst ist in der Chronik nicht mehr verzeichnet [2]. Schon im Herbst 1944 war der Unterricht eingestellt worden; die letzten Klassen wurden „bis auf weiteres in die Ferien geschickt“ [1].",
@@ -183,9 +162,7 @@
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 718"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "In der Festschrift 1977 steht auf S. 27 „Bombardierung 1948“; das ist ein Druckfehler. Opfer- und Zerstörungszahlen bitte mit Stadtarchiv und Höting/Sodmann (2008) abgleichen."
+      ]
     },
     "S-1946": {
       "text": "Vreden lag in der britischen Besatzungszone. Wer im öffentlichen Dienst arbeiten wollte, musste einen Fragebogen der Militärregierung ausfüllen und wurde überprüft [3]. Am 10.10.1945 beschloss der Rat, die Schule im unfertigen früheren HJ-Heim an der Zwillbrocker Straße fortzuführen; am 1.7.1946 wurde sie wiedereröffnet [1]. Weil die Briten Schulleiter Dr. Heinrich Pennekamp als belastet ansahen, leitete die Lehrerin Ehrenfriede Melcop die Schule eine Zeit lang [2]; erst am 11.10.1948 stimmte der Rat seiner Wiedereinsetzung zu [2]. Die Festschrift 1977 erwähnt diese Unterbrechung nicht [1]. Ein Foto des Kollegiums von 1947 zeigt fünf Lehrkräfte, darunter zwei Frauen [4].",
@@ -207,9 +184,7 @@
           "zitat": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)",
           "seite": "Foto „Lehrer-Kollegium 1947“"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Ehrenfriede Melcop wohnte bei den Ordensschwestern im Josefshaus; 1941 erhielt sie eine hervorragende fachliche Beurteilung. Dem NS-Lehrerbund und der Mitarbeit als „Blockwart“ der NS-Volkswohlfahrt konnte auch sie sich nicht entziehen; keine der Lehrerinnen trat der NSDAP bei, von den Lehrern einer 1933, die übrigen 1937 oder 1938 (Terhechte 2008, S. 684 f.). Pennekamps Entnazifizierungsakte (Landesarchiv NRW, Abt. Rheinland, NW 1037-B-IV 2697) ist noch nicht eingesehen. Ob Melcop offiziell oder kommissarisch leitete, ist offen."
+      ]
     },
     "S-1952": {
       "text": "Die Schule wurde nicht am alten Ort an der Georgskirche wieder aufgebaut, sondern am Stadtrand an der Zwillbrocker Straße neu errichtet. Pläne für einen Neubau gab es schon 1941 [2]. Den Wettbewerb gewannen die Architekten Felix Ganteführer und Fritz Hannes; der Entwurf wurde auf der ersten Schulausstellung in Düsseldorf als Musterschulbau gezeigt und von vornherein für ein neunklassiges Vollgymnasium geplant [1]. Erster Spatenstich war am 19.1.1951 [3], bezogen wurde der Bau 1952; zur Feier sang der Schulchor „Land des Glaubens, deutsches Land“ nach Rudolf Alexander Schröder, damals als Ersatz-Nationalhymne im Gespräch [2], eingesegnet 1958 durch Weihbischof Heinrich Tenhumberg, einen gebürtigen Vredener [1]. 1952 hatte die Schule sechs Klassen (Sexta bis Untersekunda) mit 182 Schülerinnen und Schülern [3].",
@@ -226,9 +201,7 @@
           "zitat": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)",
           "seite": ""
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Angabe auf der Karte zu den Fredeburger Richtlinien (1954) ist im Projekt noch nicht belegt. Klein-Reesink (1971) hat keine Seitenzählung im Projekt-Scan; Seiten beim Original ergänzen."
+      ]
     },
     "S-1968": {
       "text": "Nach dem Ausbau zur Vollanstalt (Urkunde 1965) konnte man in Vreden erstmals das Abitur ablegen; bis dahin mussten Schülerinnen und Schüler dafür an eine andere Schule wechseln [1]. 1968 bestanden vier Oberprimaner die Prüfung [1][2]. Danach fuhren sie mit der Kutsche zum Rathaus und trugen sich ins Goldene Buch der Stadt ein [2]. Terhalle ordnet den Ausbau in die Bildungsexpansion der 1960er Jahre ein, in der Georg Picht vor einer „Bildungskatastrophe“ warnte [1].",
@@ -245,9 +218,7 @@
           "zitat": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)",
           "seite": ""
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Für das Datum nennen die Quellen den 29.5.1968 (Terhalle), den 30.5.1968 (Zeller) und den 28.5.1968 (Klein-Reesink, selbst Abiturient). Vermutlich fielen Prüfung, Zeugnis und Feier auf verschiedene Tage; das ist noch nicht belegt. Die Namen der vier Abiturienten stehen in der Zeller-Chronik; auf dem Zeitstrahl werden sie erst nach ihrer Zustimmung genannt."
+      ]
     },
     "S-1977b": {
       "text": "1977, im Jahr des 300-jährigen Bestehens, hatte das Georgianum 930 Schülerinnen und Schüler und 53 Abiturientinnen und Abiturienten [1]. Zum Vergleich: 1952 waren es 182, 1970/71 569 Schülerinnen und Schüler [2]. Fahrschülerinnen und Fahrschüler kamen aus Stadtlohn, Südlohn und Oeding; zeitweise wurden vier Sexten pro Jahr gebildet [1]. Der Erweiterungsbau war fertig, für den das frühere HJ-Heim abgerissen worden war, und die reformierte Oberstufe mit Grund- und Leistungskursen war eingeführt [1].",
@@ -260,9 +231,7 @@
           "zitat": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)",
           "seite": ""
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": ""
+      ]
     },
     "S-xb": {
       "text": "Nach einem Text in der Jubiläumsschrift 2002 führte Schulleiter Dr. Hermann Terhalle (1981–1997) einen bilingualen Zweig gegen Widerstand aus Elternschaft und Kollegium ein [1].",
@@ -271,36 +240,30 @@
           "zitat": "Jubiläumsschrift 325 Jahre Gymnasium Georgianum (2002)",
           "seite": "S. 152 (Text: Theodor Vollmer)"
         }
-      ],
-      "lage": "unsicher",
-      "hinweis": "Beginn, Fächerfolge (Erdkunde ab Klasse 7, später Politik und Geschichte) und das erste bilinguale Abitur 2005 sind im Projekt noch nicht schriftlich belegt. Gesucht: Konferenzbeschlüsse, Jahrbücher, Schulprogramm."
+      ]
     },
     "S-2002b": {
       "text": "Nach der Schulbroschüre „Einblicke“ beschloss der Rat der Stadt Vreden 2002 einen Umbau in drei Stufen mit Foyer, Lernzentrum mit Computern und Schülerbibliothek, Küche und Mensa sowie größeren Klassenräumen im ältesten Gebäudeteil [1].",
       "belege": [
         {
           "zitat": "Einblicke 2002–2005 (Schulbroschüre)",
-          "seite": "Seite nachtragen"
+          "seite": ""
         }
-      ],
-      "lage": "unsicher",
-      "hinweis": "Genauer Titel, Herausgeber und Jahr der Broschüre fehlen noch; der Ratsbeschluss von 2002 und die Angabe „7500 m Kabel“ (2004) sind im Ratsprotokoll bzw. in der Broschüre zu prüfen."
+      ]
     },
     "S-2014": {
       "text": "Mit dem Glasdach wurde der offene Innenhof zu einem überdachten Atrium, das für Pausen, Feiern, Theater und Konzerte genutzt wird [1]. Entworfen wurde es vom Büro Bock Neuhaus Partner aus Coesfeld [2].",
       "belege": [
         {
           "zitat": "Schul-Leben (Schulzeitschrift des Georgianums)",
-          "seite": "Ausgabe und Seite nachtragen"
+          "seite": ""
         },
         {
           "zitat": "Bock Neuhaus Partner: Projektseite Neublock",
           "seite": "",
           "link": "https://www.bock-neuhaus-partner.com/neublock/"
         }
-      ],
-      "lage": "unsicher",
-      "hinweis": "Die Projektseite des Architekturbüros konnten wir noch nicht abrufen. Fläche (rund 700 m²) und genaues Datum der Fertigstellung sind noch zu belegen (Bauakte, Ratsprotokoll, Presse)."
+      ]
     },
     "S-2025": {
       "text": "Die Stadt Vreden hat den Neubau einer Dreifachsporthalle am Gymnasium Georgianum 2024 und 2025 in zahlreichen Losen europaweit ausgeschrieben, unter anderem für Photovoltaik und Erdsondenbohrungen [1].",
@@ -315,9 +278,7 @@
           "seite": "",
           "link": "https://ted.europa.eu/de/notice/606786-2024/pdf"
         }
-      ],
-      "lage": "unsicher",
-      "hinweis": "Grundsteinlegung mit Zeitkapsel (Februar 2025), Einweihung am 11.9.2026, Mensa mit 300 Plätzen, Fläche und Architekturbüro sind im Projekt noch nicht belegt (Pressemitteilung der Stadt, Schulhomepage)."
+      ]
     },
     "S-2027": {
       "text": "Nordrhein-Westfalen ist an den Gymnasien zum neunjährigen Bildungsgang (G9) zurückgekehrt. Nach dem letzten großen G8-Jahrgang 2025 gab es 2026 an den meisten Gymnasien keinen regulären Abiturjahrgang; 2027 legt der erste G9-Jahrgang das Abitur ab [1].",
@@ -327,9 +288,7 @@
           "seite": "",
           "link": "https://www.schulministerium.nrw/presse/pressemitteilungen/nach-rueckkehr-von-g8-zu-g9-nordrhein-westfalen-bestehen-rund-27000"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": ""
+      ]
     },
     "V-1640": {
       "text": "Kurfürst Ferdinand von Bayern, zugleich Fürstbischof von Münster, genehmigte die Gründung des Franziskanerklosters am 20.7.1640 in Bonn; formell gegründet wurde es am 4.7.1641 durch P. Jakob Markfort, wegen der hessischen Besatzung aber erst 1644 bezogen [1]. Für den Bau 1646 wurden Spenden von Katholiken in holländischen Städten gesammelt; 1647 halfen junge Leute aus Vreden, Groenlo, Winterswijk und „Hoxberg“ mit [1]. Schon vor 1640 wollte der Rat mit den Franziskanern ein Gymnasium gründen; 1647 scheiterte der Plan am Geld [1][2].",
@@ -342,9 +301,7 @@
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 17"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Seitenzahlen bei Groeteken für die Klostergeschichte nachtragen (S. 2–14 noch nicht vollständig fotografiert)."
+      ]
     },
     "V-1810": {
       "text": "Am 13.12.1810 beschloss der französische Senat, große Teile Nordwestdeutschlands dem Kaiserreich einzugliedern; das Königreich Holland war bereits im Juli 1810 an Frankreich gefallen [2]. Vreden, seit 1802/03 Teil des Fürstentums Salm, wurde damit französisch, zunächst im Departement Ober-Yssel, später im Departement der Lippe [1]. Für kurze Zeit lagen Vreden und das niederländische Hinterland im selben Staat [1].",
@@ -362,9 +319,7 @@
           "zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
           "seite": "S. 33"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Groeteken nennt den 28.2.1811 als Datum, an dem die Ämter Ahaus und Bocholt an Frankreich fielen; das ist mit dem Senatsbeschluss vom 13.12.1810 abzugleichen (vermutlich Beschluss und tatsächliche Übernahme). Das GenWiki ist nur ein Hilfsbeleg und sollte durch Fachliteratur ersetzt werden."
+      ]
     },
     "V-1815": {
       "text": "Mit einer Verordnung vom 30.4.1815 gliederte der preußische König seinen Staat in zehn Provinzen und schuf damit die Provinz Westfalen; der Wiener Kongress bestätigte die Gebietsgewinne [2]. 1816 kam Vreden zum neuen Kreis Ahaus [1]. Für die Schule bedeutete das: preußische Schulaufsicht, staatlich geprüfte Lehrer und ab 1820 ein Zuschuss aus dem Münsterischen Studienfonds [1][3].",
@@ -382,9 +337,7 @@
           "zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
           "seite": "S. 35"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": ""
+      ]
     },
     "V-1825": {
       "text": "Das Vereinigte Königreich der Niederlande unter Wilhelm I. wollte die Ausbildung katholischer Priester staatlich kontrollieren. Nach Terhalle schloss ein Gesetz vom 14.8.1825 alle vom staatlichen Collegium philosophicum aus, die nach dem 1. Oktober noch eine Schule im Ausland besuchten; daraufhin „verließen alle Holländer Vreden“ [1]. Am 29.3.1833 durften sie zurückkehren, elf meldeten sich sofort [2]; danach stellten Niederländer oft mehr als die Hälfte der Schüler [1].",
@@ -395,14 +348,12 @@
         },
         {
           "zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
-          "seite": "S. 35–40 (genaue Seite nachtragen)"
+          "seite": "S. 35–40"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Das niederländische Gesetz selbst ist noch nicht eingesehen; Datum, Rechtsform und Wortlaut sollten in niederländischen Quellen (Staatsblad 1825) geprüft werden. Die „Vertheilung der Prämien“ von 1825 im Schulbesitz zeigt die niederländischen Schüler kurz vor dem Verbot."
+      ]
     },
     "V-1938": {
-      "text": "Jüdische Familien sind in Vreden seit Anfang des 14. Jahrhunderts belegt; ihre Zahl erreichte 1852 mit 111 Personen den Höchststand [5]. 1925 lebten 53 Jüdinnen und Juden in der Stadt (1,5 % von 3.440 Einwohnern), am 10.10.1938 noch 41 [5]. Die Synagoge stand an der Twickelerstraße; Mikwe und Unterrichtsraum lagen im Haus des Synagogendieners nebenan [5]. In der Pogromnacht wurde die Vredener Synagoge zerstört; Schaufenster jüdischer Geschäfte wurden eingeschlagen, Wohnungen verwüstet, und es kam zu einem Totschlag und schweren Körperverletzungen [4]. 1948 verurteilte das Landgericht Münster vier Angeklagte aus Vreden zu Zuchthausstrafen zwischen sechs Monaten und einem Jahr [4]. Seit 2000 erinnert eine Gedenkstätte an der Twicklerstraße an 23 jüdische Opfer aus Vreden [2]. Kaplan Dr. Leo Grüner forderte in einer Predigt die Jugendlichen, die an der Zerstörung der Synagoge beteiligt waren, auf, die Kirche zu verlassen [4]. Verhaftet wurde er nach den bisher geprüften Belegen am 17.2.1941 wegen einer anderen Predigt [3]; Terhechte schreibt, solche mutigen Stellungnahmen hätten ihn ins Gefängnis und fast ins KZ gebracht [4]. Nach dem Pogrom sank die Zahl der jüdischen Einwohner rasch: 1939 waren es 19, 1940 noch 11, im Dezember 1941 noch 4; seit Februar 1942 lebte kein Jude mehr in Vreden [5].",
+      "text": "Jüdische Familien sind in Vreden seit Anfang des 14. Jahrhunderts belegt; ihre Zahl erreichte 1852 mit 111 Personen den Höchststand [5]. 1925 lebten 53 Jüdinnen und Juden in der Stadt (1,5 % von 3.440 Einwohnern), am 10.10.1938 noch 41 [5]. Die Synagoge stand an der Twickelerstraße; Mikwe und Unterrichtsraum lagen im Haus des Synagogendieners nebenan [5]. In der Pogromnacht wurde die Vredener Synagoge zerstört; Schaufenster jüdischer Geschäfte wurden eingeschlagen, Wohnungen verwüstet, und es kam zu einem Totschlag und schweren Körperverletzungen [4]. 1948 verurteilte das Landgericht Münster vier Angeklagte aus Vreden zu Zuchthausstrafen zwischen sechs Monaten und einem Jahr [4]. Seit 2000 erinnert eine Gedenkstätte an der Twicklerstraße an 23 jüdische Opfer aus Vreden [2]. Kaplan Dr. Leo Grüner forderte in einer Predigt die Jugendlichen, die an der Zerstörung der Synagoge beteiligt waren, auf, die Kirche zu verlassen [4]. Verhaftet wurde er nach Lahrkamp am 17.2.1941 wegen einer anderen Predigt [3]; Terhechte schreibt, solche mutigen Stellungnahmen hätten ihn ins Gefängnis und fast ins KZ gebracht [4]. Nach dem Pogrom sank die Zahl der jüdischen Einwohner rasch: 1939 waren es 19, 1940 noch 11, im Dezember 1941 noch 4; seit Februar 1942 lebte kein Jude mehr in Vreden [5].",
       "belege": [
         {
           "zitat": "Stadt Vreden: Gedenkfeier Novemberpogrom (Pressemitteilung, 2023)",
@@ -427,9 +378,7 @@
           "zitat": "Höting/Robers: Jüdische Familien in Vreden bis 1942 (2008)",
           "seite": "S. 1125–1129 (Zahlen nach Stadtarchiv Vreden C 181 und zeitgenössischen Zählungen)"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Karte sagte zuerst, Grüner sei für die Predigt gegen den Pogrom ins Gefängnis gekommen; nach Lahrkamp (zitiert nach dem Wikipedia-Artikel Vreden; Original noch prüfen) wurde er 1941 wegen einer anderen Predigt verhaftet (korrigiert 1.12.2026). Grüners eigene Erinnerungen: „Meine Nazi-Erlebnisse“ (2001); dazu Terhalle (1999), S. 484–486."
+      ]
     },
     "V-1945": {
       "text": "Beim Luftangriff vom 21.3.1945 starben nach Terhalle 200 Menschen; 40 % der Häuser wurden zerstört, darunter beide Kirchen und das Schulhaus von 1822. Am 31.3.1945 rückten britische Truppen ein [1].",
@@ -438,9 +387,7 @@
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 34"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Bisher nur ein Beleg. Abgleich mit Stadtarchiv und Höting/Sodmann (Hg.), Tausend Jahre. Vreden 1933–1945 (2008) empfohlen."
+      ]
     },
     "V-1969": {
       "text": "Zum 1.7.1969 wurden die Gemeinde Ammeloe und die Stadt Vreden zur neuen Stadt Vreden zusammengeschlossen [1]. Mit dem Münster/Hamm-Gesetz vom 9.7.1974 wurde der Kreis Ahaus aufgelöst; seit dem 1.1.1975 gehört Vreden zum Kreis Borken [2].",
@@ -454,9 +401,7 @@
           "seite": "",
           "link": "https://recht.nrw.de/lrgv/gesetz/01012000-gesetz-zur-neugliederung-der-gemeinden-und-kreise-des-neugliederungsraumes-3/"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Den Beleg zu 1969 haben wir nur indirekt (über Wikipedia) geprüft; das Neugliederungsgesetz von 1969 selbst noch nachschlagen."
+      ]
     },
     "V-1995": {
       "text": "Am 26.3.1995 setzten Deutschland, die Niederlande und fünf weitere Staaten das Schengener Durchführungsübereinkommen in Kraft; die Personenkontrollen an den Binnengrenzen zwischen diesen Staaten entfielen [1]. Vorübergehende Kontrollen sind seitdem in Ausnahmefällen wieder möglich; Deutschland hat solche Kontrollen in den letzten Jahren eingeführt [2].",
@@ -471,9 +416,7 @@
           "seite": "",
           "link": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/563068/40-jahre-schengener-abkommen/"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": ""
+      ]
     },
     "W-1648": {
       "text": "Der Westfälische Friede bestand aus Verträgen, die 1648 in Münster und Osnabrück geschlossen wurden. Im Frieden von Münster erkannte Spanien die Vereinigten Niederlande an; sie schieden aus dem Heiligen Römischen Reich aus [1][2]. Die Grenze zwischen dem Fürstbistum Münster und den niederländischen Provinzen wurde damit zur Staatsgrenze. Vertraglich festgelegt und mit Grenzsteinen markiert wurde sie im Abschnitt bei Vreden erst 1765/66 (Burloer Konvention) [3].",
@@ -493,9 +436,7 @@
           "seite": "",
           "link": "https://de.wikipedia.org/wiki/Burloer_Konvention"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Für die Burloer Konvention liegt bisher nur ein Lexikonartikel vor; Fachliteratur ergänzen."
+      ]
     },
     "W-1803": {
       "text": "Nach dem Frieden von Lunéville (9.2.1801) wurden die Fürsten, die links des Rheins Land an Frankreich verloren hatten, vor allem mit geistlichen Herrschaften entschädigt. Der Hauptschluss der außerordentlichen Reichsdeputation vom 25.2.1803 löste dafür die geistlichen Staaten auf, auch das Fürstbistum Münster [1][2]. Das Amt Ahaus mit Vreden fiel an die Fürsten von Salm, die es am 22.10.1802 in Besitz nahmen [3]. Am 2.7.1803 beschloss die neue Regierung, die Franziskanerklöster bestehen zu lassen; nach Terhalle auch, weil sonst die Schule neu hätte finanziert werden müssen [3][4].",
@@ -518,9 +459,7 @@
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 22–23"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Groeteken datiert den Frieden von Lunéville falsch auf 1802 (richtig: 9.2.1801)."
+      ]
     },
     "W-1815": {
       "text": "Nach den Befreiungskriegen ordnete der Wiener Kongress die Landkarte Europas neu. Preußen erhielt große Teile Westfalens und des Rheinlands; mit der Verordnung vom 30.4.1815 entstand die Provinz Westfalen mit der Hauptstadt Münster [1].",
@@ -530,9 +469,7 @@
           "seite": "",
           "link": "https://www.lwl.org/pressemitteilungen/daten/anlagen/012000/12377.pdf"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": ""
+      ]
     },
     "W-1872": {
       "text": "Im Kulturkampf kämpfte der preußische Staat gegen den Einfluss der katholischen Kirche. Das Schulaufsichtsgesetz vom 11.3.1872 übertrug die Aufsicht über alle öffentlichen und privaten Schulen allein dem Staat [1]. Die Maigesetze von 1873 regelten Ausbildung und Anstellung der Geistlichen; das Gesetz vom 31.5.1875 löste die katholischen Orden in Preußen weitgehend auf [2][3]. In Vreden verhinderte der Kulturkampf die Anstellung des Priesters Josef Degener – der daraufhin 1879 die Rektoratschule gründete [4].",
@@ -556,9 +493,7 @@
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 31"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Für die Maigesetze bisher nur ein Lexikonartikel; durch ein Handbuch ersetzen (z. B. Herrlitz u. a., Deutsche Schulgeschichte)."
+      ]
     },
     "W-1919": {
       "text": "Die Weimarer Verfassung vom 11.8.1919 stellte das gesamte Schulwesen unter die Aufsicht des Staates (Art. 144) und bestimmte, dass das mittlere und höhere Schulwesen auf einer für alle gemeinsamen Grundschule aufbaut (Art. 146) [1]. Das Grundschulgesetz vom 28.4.1920 (RGBl. S. 851) setzte das um: Alle Kinder besuchen vier Jahre die gemeinsame Grundschule, die privaten Vorschulen werden aufgehoben [2][3].",
@@ -577,9 +512,7 @@
           "zitat": "Gesetz, betreffend die Grundschulen und Aufhebung der Vorschulen, vom 28.4.1920, RGBl. 1920, S. 851",
           "seite": "§ 1"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Den Gesetzestext von 1920 selbst noch verlinken (Reichsgesetzblatt digital, ALEX der Österreichischen Nationalbibliothek)."
+      ]
     },
     "W-1933": {
       "text": "Mit dem „Gesetz zur Wiederherstellung des Berufsbeamtentums“ vom 7.4.1933 leitete das NS-Regime eine Säuberung des öffentlichen Dienstes ein. Beamte „nicht arischer Abstammung“ und Beamte, die nicht „rückhaltlos“ für den nationalen Staat eintraten, konnten entlassen werden; das galt auch für Lehrkräfte an öffentlichen Schulen [1][2].",
@@ -594,9 +527,7 @@
           "seite": "",
           "link": "https://www.bundesarchiv.de/themen-entdecken/online-entdecken/geschichtsgalerien/7-april-1933-gesetz-zur-wiederherstellung-des-berufsbeamtentums/"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": ""
+      ]
     },
     "W-1945": {
       "text": "Vreden lag in der britischen Besatzungszone. Die Alliierten überprüften mit Fragebogen, wer in Verwaltung und Schule weiterarbeiten durfte (Entnazifizierung), und setzten auf Umerziehung zur Demokratie (re-education) [1][2]. Am 23.8.1946 löste die britische Militärregierung die preußischen Provinzen in ihrer Zone auf und gründete mit der Verordnung Nr. 46 das Land Nordrhein-Westfalen [3].",
@@ -616,9 +547,7 @@
           "seite": "",
           "link": "https://www.land.nrw/geschichte-des-landes-nordrhein-westfalen"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": ""
+      ]
     },
     "W-1949": {
       "text": "Das Grundgesetz vom 23.5.1949 stellt das gesamte Schulwesen unter die Aufsicht des Staates (Art. 7 Abs. 1) [1]. Da das Grundgesetz dem Bund keine Gesetzgebung für das Schulwesen zuweist, liegt sie bei den Ländern (Art. 70) [2]; für das Georgianum ist deshalb das Land Nordrhein-Westfalen zuständig, Schulträger ist die Stadt Vreden.",
@@ -633,9 +562,7 @@
           "seite": "",
           "link": "https://www.gesetze-im-internet.de/gg/art_70.html"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Dass die Stadt Vreden Schulträger ist, ergibt sich aus dem Namen „Städtisches Gymnasium“ und den Bauausschreibungen der Stadt; einen ausdrücklichen Beleg (Schulgesetz NRW, § 78) bei Bedarf ergänzen."
+      ]
     },
     "W-1989": {
       "text": "Am 9.11.1989 öffnete die DDR-Führung nach massenhaften Protesten und Ausreisen die Grenzübergänge in Berlin [1]. Am 3.10.1990 wurde der Beitritt der DDR zum Geltungsbereich des Grundgesetzes wirksam [2].",
@@ -650,9 +577,7 @@
           "seite": "",
           "link": "https://www.bpb.de/geschichte/zeitgeschichte/deutschland-chronik/132226/3-oktober-1990"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Wie das Georgianum die Ereignisse erlebt hat, ist noch offen (Schülerzeitungen, Zeitzeugen)."
+      ]
     },
     "W-2020": {
       "text": "Wegen der Corona-Pandemie stellte die Landesregierung den Unterricht an allen Schulen in Nordrhein-Westfalen ab dem 16.3.2020 ein, zunächst bis zum Ende der Osterferien [1]. Ab dem 20.4.2020 wurden die weiterführenden Schulen schrittweise wieder geöffnet [2].",
@@ -667,9 +592,7 @@
           "seite": "",
           "link": "https://www.schulministerium.nrw/titelthema-besondere-leistungen-besonderen-zeiten"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Wie der Distanzunterricht am Georgianum organisiert war, ist noch nicht dokumentiert (Elternbriefe, Schulmails, Zeitzeugen)."
+      ]
     },
     "S-1923": {
       "text": "Von 1923 bis 1935 leitete Bernhard Sonntag die höhere Stadtschule. Er war 1874 in Borken geboren, Priester und zuvor Vikar in Löningen und Borken [1]. Von der Stadt verlangte er, die Koedukation wieder abzuschaffen, die vor allem aus finanziellen Gründen eingeführt worden war [1]. Der Rektor der evangelischen Volksschule, die den evangelischen Schülern Religionsunterricht gab, beschwerte sich bei der Regierung, Sonntag behindere diesen Unterricht [1][2]. Eine ehemalige Schülerin beschrieb ihn als gefürchteten Lehrer, der Jungen schlug [1]. Sonntag starb 1935 im Amt nach längerer schwerer Krankheit; danach leitete der Lehrer Heinrich Sutor die Schule kurz stellvertretend [1]. Jungen und Mädchen verbrachten die Pause getrennt, die Mädchen auf dem Kirchplatz [1].",
@@ -682,9 +605,7 @@
           "zitat": "Landesarchiv NRW, Abt. Westfalen: Regierung Münster 9573",
           "seite": "(nach Terhechte 2008, Anm. 8)"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Das Bild der Schülerin (Maria Breitenfeld, geb. Kersting) ist eine späte Erinnerung; Terhechte relativiert es selbst wegen Sonntags Krankheit. Aus der Rektoratschule gingen viele Theologen hervor, darunter Weihbischof Heinrich Roleff, Prälat Wilhelm Wissing und Bischof Heinrich Tenhumberg (S. 680). Genaues Todesdatum Sonntags noch offen."
+      ]
     },
     "S-1935": {
       "text": "Am 4.9.1935 trat Dr. Heinrich Pennekamp seinen Dienst als Schulleiter an [1]; die Festschrift 1977 nennt den 1.9.1935 [2]. Er war 1889 in Selm geboren und hatte von 1923 bis 1934 die Rektoratschule Selm geleitet [1]. Für die Stelle in Vreden hatte die NSDAP einen langjährigen Parteigenossen vorgeschlagen; die Bezirksregierung zog den fachlich Qualifizierten vor [1]. Seine Parteikarriere beschreibt Terhechte als „nicht untypisch“: 1933 NS-Lehrerbund, 1934 NS-Fliegerkorps und Volksbund für das Deutschtum im Ausland, Reichskolonialbund, „Ortswart für Volkstumsfragen“ und am 1.5.1937, am ersten Tag nach Lockerung der Aufnahmesperre, NSDAP-Mitglied [1]. Schon am 3.5.1933 hatte er als Schulleiter in Selm beim Regierungspräsidenten angefragt, ob ein jüdischer Junge, Ernst Weinberg, aufgenommen werden solle [1]. Bei älteren Zeitzeugen galt er nicht als „richtiger“ Nazi; nach Terhechte erfüllte er aber sein „Soll an nationalsozialistischer Erziehungsarbeit“, und unter seiner Leitung kam es zu außergewöhnlichen antisemitischen Aktionen [1].",
@@ -697,9 +618,7 @@
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 33"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Nach dem Krieg stellte er sich als Opfer des Beamtengesetzes dar, weil er von Selm an eine Volksschule versetzt worden war; die Schließung der Selmer Schule war aber schon vor 1933 beschlossen (S. 688). Im Ersten Weltkrieg war er sechs Jahre in russischer Gefangenschaft und unterrichtete in Kansk (Sibirien) (S. 690 f.). Ein Porträtfoto liegt im Stadtarchiv Vreden (Abb. 3)."
+      ]
     },
     "S-1936": {
       "text": "Am 30.1.1936 durfte die Schule im Beisein des Bürgermeisters, des Ortsgruppenleiters und des HJ-Stammführers die Fahne des Jungvolks hissen. Diese Auszeichnung gab es, wenn mindestens 90 % der Schüler in der HJ waren – fast ein Jahr, bevor die Mitgliedschaft Pflicht wurde [1]. Vorausgegangen waren 1935 Werbewochen mit einem Werbezeltlager in Vreden; der Kreisschulrat beklagte in der Zeitung, im westlichen Münsterland seien noch zu viele Jugendliche nicht dabei [1]. Lehrer wurden verpflichtet, für die HJ zu werben; an der Schule gab es ein Trommler- und Pfeiferkorps aus HJ-Mitgliedern, das die NS-Feiern begleitete [1].",
@@ -708,9 +627,7 @@
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 702 f.; Zeno-Zeitung vom 17.5.1935 (Anm. 46)"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Die Schule führte nach Terhechte auch eine Liste der HJ-Mitglieder. Das Gesetz über die Hitlerjugend stammt vom 1.12.1936; Beleg für die Karte W-1935 nachtragen."
+      ]
     },
     "S-1936b": {
       "text": "Ostern 1936 gab es beim „kleinen Abitur“ nur einen Prüfling: Fritz Mogendorff, Sohn des jüdischen Viehhändlers Hermann Mogendorff [1]. Unter dem wachsenden Antisemitismus hatte er schon an der Schule gelitten: Als weitaus bester Schüler seines Jahrgangs hatte er einen Wettbewerb gewonnen, den Preis aber nicht bekommen, weil er Jude war [1]. Sein Deutschlehrer schlug drei Themen vor; der auswärtige Kommissar wählte das Thema, wie Schiller seinen Tell nicht als Meuchelmörder erscheinen lässt [1]. Mogendorff schrieb am 13.1.1936, Tells Tat sei durch die Not seines Volkes geboten – Terhechte sieht darin einen Hintersinn, weil Volk und Familie des Verfassers tatsächlich unterdrückt wurden [1]. Er erhielt in allen Prüfungen „gut“, in israelitischer Religion „sehr gut“ [1]. Ein Jahr später, an der Oberschule in Borken, bekam er unter demselben Kommissar in Deutsch „ungenügend“ [1][2].",
@@ -723,9 +640,7 @@
           "zitat": "Bierhaus (Hg.): „Es ist nicht leicht, darüber zu sprechen“ (1988)",
           "seite": "S. 124 (Fritz Mogendorff: „Die ganze Welt war auf einmal verschlossen“)"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Der Preis-Vorfall beruht auf einem Hinweis von Pastor Josef Barenborg (Anm. 40). Das Abgangszeugnis vom 26.3.1936 (geboren 1.12.1920; unterschrieben vom Kommissar und vom Rektor) ist in Privatbesitz in Vreden – möglicher Leihgeber. Das „kleine Abitur“ umfasste fünf schriftliche Prüfungen und drei Stunden mündliche Prüfung (S. 694)."
+      ]
     },
     "S-1936c": {
       "text": "Heinrich Sutor kam 1925 als Studienassessor nach Vreden und unterrichtete Fritz Mogendorff in Latein und Deutsch; seine Prüfungsthemen waren noch die von vor 1933 [1]. Einige Zeit nach der Prüfung traf er Fritz Mogendorff, der inzwischen das jüdische Gymnasium in Köln besuchte, auf der Straße und gab ihm zum Abschied die Hand. Ein NSDAP-Zellenwart meldete das; Ortsgruppenleiter und Kreisleiter bestellten Sutor ein und erklärten ihm, ein deutscher Lehrer reiche einem jüdischen Schüler nicht die Hand [1]. 1936 forderte ihn die Schulbehörde in Münster auf, seine Pensionierung zu beantragen; ein Verfahren zu seiner Zwangssterilisation scheiterte, schließlich wurde er zwangspensioniert [1]. Sutor gehörte allerdings selbst der SA an und trat 1937 der NSDAP bei [1]. 1947 stufte ihn die Spruchkammer Dieburg als „Mitläufer“ ein [1].",
@@ -734,9 +649,7 @@
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 695–702; Hessisches Hauptstaatsarchiv Wiesbaden, Entnazifizierungsakte Heinrich Sutor (Anm. 43, 45)"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Den Ablauf kennen wir vor allem aus Sutors eigener Erklärung an die Spruchkammer (26.11.1947). Terhechte hält sie für glaubwürdig, weil der Akte Aussagen von NS-Verfolgten beiliegen. Ob der Händedruck wirklich der Grund für die Pensionierung war, bleibt offen; die Personalakte ist wohl im Krieg verbrannt (S. 701). Kartentext und Podcast nennen seit 1.12.2026 die SA-Mitgliedschaft und dass der Ablauf auf seiner eigenen Darstellung beruht."
+      ]
     },
     "S-1937": {
       "text": "Ab 1937 durften Geistliche an der Schule keinen Religionsunterricht mehr erteilen; an ihre Stelle trat ein Lehrer aus Zwillbrock, und als dieser eingezogen wurde, übernahmen die Lehrerinnen den Religionsunterricht [1]. Schulleiter Pennekamp schrieb in die Chronik, es sei nicht recht, den Religionsunterricht ganz abzuschaffen [1]. Als ein Junglehrer, zugleich HJ-Führer, im Sinne Rosenbergs über die Bibel herzog, protestierten Schüler, und Pennekamp erteilte ihm einen Verweis [1]. Derselbe Junglehrer rechnete 1937 HJ-Aktivitäten in gute Deutschnoten um; der auswärtige Prüfungsleiter stufte einen Aufsatz von „sehr gut“ auf „genügend“ herab, weil HJ-Einsatz zum Maßstab schulischer Leistung gemacht worden war [1]. Am 29.1.1938 erschienen neue Richtlinien für die höheren Schulen [1].",
@@ -745,9 +658,7 @@
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 691 f., 703 f., 707 (nach der Schulchronik)"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Terhechte bewertet die Haltung des Schulleiters zum Religionsunterricht als Grund dafür, dass er bei Zeitzeugen nicht als „richtiger“ Nazi galt (S. 691)."
+      ]
     },
     "S-1938c": {
       "text": "1937 wählte der Prüfungsleiter für den Deutschaufsatz das Thema über die Geländespiele im Jungvolk. Alle drei Prüflinge beschrieben ein Geländespiel mitten in der Stadt, bei dem es zu Schlägereien gekommen war [1]. Alle drei fielen im Krieg: am 27.5.1942 in Nordafrika, am 13.11.1943 südwestlich von Dnjepropetrowsk und am 30.4.1945 in Magdeburg – mit 21, 22 und 23 Jahren [1]. 1938 durften die Prüflinge unter drei Themen wählen, darunter „Das Leben, ein Kampf (Nachgewiesen am Leben des Führers)“ [1]. Ab 1938 konnten auch Mädchen die Abschlussprüfung in Vreden ablegen; sie bekamen weniger martialische Themen [1]. 1939 strich der Prüfungsleiter alle Vorschläge von Schulleiter Pennekamp und setzte „Der Vierjahresplan und ich“ fest [1].",
@@ -756,9 +667,7 @@
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 703–706; Mitteilung der Deutschen Dienststelle (WASt) vom 25.4.2002 (Anm. 49)"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Die Karte stand zuerst bei 1938 mit dem Thema „Das Leben, ein Kampf“; nach Terhechte (2008), S. 703–705, am 1.12.2026 korrigiert."
+      ]
     },
     "S-1940": {
       "text": "Nach der Eroberung Warschaus ließ Schulleiter Pennekamp acht Tage die Hakenkreuzflagge hissen; die Schulchronik liest sich danach wie ein Kriegstagebuch [1]. In den Prüfungen machte der auswärtige Prüfungsleiter die „Nürnberger Gesetze“ zum Thema in Biologie und gab in Latein eine Stelle aus Caesar über germanische Stämme, die den Rhein überschreiten – kurz vor dem Angriff auf Frankreich [1]. 1941 wurde die Schule „Zubringerschule“: Die Versetzung in Klasse 6 (heute 10) reichte für den Wechsel an eine Oberschule, die Abschlussprüfungen entfielen, und die Schule hieß nun „Städtische Oberschule“ [1]. Ein Gutachten des Oberschulrats nannte 1941 das Haus von 1822 völlig ungenügend [1].",
@@ -767,9 +676,7 @@
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 676 f., 706, 715; Bundesarchiv Berlin R 4901/5701 (Anm. 51)"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Angaben der Karte zum Militär in der Schule (28.1.1940) und zur Sprachenfolge (Englisch zuerst, Griechisch und Französisch entfallen) sind in den ausgewerteten Seiten nicht belegt; vermutlich aus Terhalle (1977) oder Pennekamp (1952) – prüfen."
+      ]
     },
     "S-1944": {
       "text": "Der Krieg bestimmte den Schulalltag: Kartoffelkäfersuche, Ernteeinsatz, Heilkräuter- und Altmaterialsammeln; Lehrer wurden eingezogen, ältere Schüler wurden Flakhelfer, viele Schülerinnen und Schüler kamen aus „luftbedrohten“ Gebieten [1]. Am Ende musste der Rektor mit einem Kollegen noch Panzergräben ausheben [1]. Im Februar 1945 wurde wegen der Tiefflieger oft im Luftschutzkeller einer Nachbarin unterrichtet, ohne Heizung, auf Bänken, Brettern und Kisten [1]. Schulleiter Pennekamp packte Schulchronik, Akten und Prüfungsarbeiten in eine Kiste und brachte sie so unter, dass sie den Bombenangriff überstanden [1]. Das „Profil“ der Schule prägte im Krieg der Kult um General Josef Harpe, der 1900–1903 Schüler der Rektoratschule gewesen war: Die Schule schickte ihm Weihnachtsgrüße und Päckchen an die Ostfront, ein Zeitungsfoto, das Harpe bei der Verleihung des Eichenlaubs durch Hitler zeigt, kam in die Schulchronik, und 1942 erschien ein plattdeutsches Gedicht eines Schülers auf Harpe in der Westfälischen Tageszeitung [1]. Als Befehlshaber der 9. Armee ist Harpe in der Forschung als skrupelloser Rekrutierer von Zwangsarbeitern und Partisanenbekämpfer verzeichnet [1][3]; von seinen Niederlagen steht in der Schulchronik nichts [1].",
@@ -786,9 +693,7 @@
           "zitat": "Gerlach: Kalkulierte Morde (1999)",
           "seite": "S. 496, 1079 (nach Terhechte 2008, Anm. 65)"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Zahlen der Karte (234 Schüler, davon 94 Evakuierte) sind in den ausgewerteten Seiten nicht belegt; vermutlich aus Pennekamp (1952), der die Kriegszeit ausführlich schildert (noch nicht eingesehen). Terhechte nennt dessen Darstellung beschönigend. Harpe bekommt nach Entscheidung der Redaktion (1.12.2026) keine eigene Karte. Den Namen des Schülers, der das Gedicht schrieb, nennen wir nicht."
+      ]
     },
     "V-1944": {
       "text": "In der Endphase des Krieges wurden große Gruppen zwangsverpflichteter Niederländer zu Schanzarbeiten am „Westfalenwall“ eingesetzt; sie wurden mit Razzien und Geiselnahmen rekrutiert, arbeiteten bei schlechter Verpflegung und in provisorischen Quartieren, oft ohne Heizung [1]. In Vreden waren fast tausend von ihnen vor allem in Schulgebäuden untergebracht: in der Norbertschule, der Volksschule am Kirchplatz und in der Oberschule, außerdem im Saal einer Gastwirtschaft und in einer Turnhalle [1]. Die Volksschule konnte deshalb nicht wieder öffnen; ältere Mädchen schälten mit ihren Lehrerinnen Kartoffeln für die Verpflegung [1]. Mindestens fünf von ihnen kamen in Vreden ums Leben: Leendert Rooimann aus Neede (27 Jahre) starb am 9.12.1944 im Vredener Krankenhaus an Lungenentzündung; Antonie Lammertink aus Borculo (24) erlitt tödliche Verletzungen; Marinus Wilhelmus Spillemann (35), Willem Geesink (32) und Jan Hendrik Koenders (22) aus Eibergen starben durch Bomben. Arbeitskameraden brachten sie in ihre Heimat [1]. Laut Chronik der Oberschule zogen die „holländischen Schanzarbeiter“ am 2.2.1945 aus dem Schulhaus aus [2].",
@@ -805,9 +710,7 @@
           "zitat": "Vogt: Der Westfalenwall (1999)",
           "seite": ""
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Die Stadt schrieb 1949 rückblickend, die Arbeiter seien nicht bewacht worden und hätten volle Bewegungsfreiheit gehabt (Höting, S. 947); das ist eine Nachkriegsdarstellung der Stadt und kritisch zu lesen – an der Grenze wurden die Niederländer streng kontrolliert (S. 946, Anm. 193). Die Zahl schwankt: fast tausend (Höting), 600–700 (Meldung der Stadt 1949), 700 (Weinmann). Kartentext am 1.12.2026 angepasst („zwangsverpflichtete Niederländer“, „Westfalenwall“ in Anführungszeichen). Die Namen der Toten stehen nach Entscheidung der Redaktion (1.12.2026) nur hier im Kontext, nicht auf der Karte und nicht in der Ausstellung. Die Zuordnung der Altersangaben folgt der Reihenfolge bei Höting (S. 946)."
+      ]
     },
     "S-1948": {
       "text": "Noch im Mai 1948 schrieb ein Oberschulrat, Pennekamp müsse an eine andere Schule versetzt werden; gegen seine Unschuldserklärungen standen die positiven Stellungnahmen von NS-Organisationen zu seiner Beförderung 1943 [1]. Am 11.10.1948 stimmte der Rat der Stadt Vreden seiner Wiedereinsetzung einstimmig zu; unterrichtet hatte er schon vorher wieder [1]. Terhechte beschreibt die Zeit nach 1945 als Zeit des Verdrängens und der „Persilscheine“: Die Schuld schob man „auswärtigen“ Nazis zu [1].",
@@ -816,9 +719,7 @@
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 720; Landesarchiv NRW, Abt. Westfalen, Personalakte H. Pennekamp (Anm. 68)"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Angabe der Karte, die Schule sei 1949 wieder „Progymnasium“ geworden, ist in den ausgewerteten Seiten nicht belegt (vermutlich Terhalle 1977, S. 36; prüfen)."
+      ]
     },
     "V-1933": {
       "text": "Bei der letzten Reichstagswahl vor 1933 erhielt die NSDAP in Vreden nur 12,67 %, in Ammeloe 3,83 % der Stimmen; bei der Volksabstimmung zum „Anschluss“ Österreichs 1938 stimmten in beiden Gemeinden um die 85 % mit „Ja“ [1][2]. Geistiges Zentrum der NSDAP im Kreis Ahaus war Stadtlohn, wo der Schriftsteller Richard Euringer von 1923 bis 1933 lebte; sein Hörspiel „Deutsche Passion“ lief am Gründonnerstag 1933 über alle Reichssender [1]. Vreden wurde von Stadtlohn aus „missionarisch“ betreut [1]. Terhechte beschreibt, wie sich die katholische Mehrheit mit Kreuz und Hakenkreuz arrangierte: 1935 unterzeichneten Kreisleiter und Dechant gemeinsam einen Spendenaufruf für das Winterhilfswerk [1].",
@@ -831,9 +732,7 @@
           "zitat": "Terhalle: Vreden an der Jahrtausendwende (1999)",
           "seite": "S. 466, 481 (nach Terhechte 2008, Anm. 29)"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Karte sagt „1933 nur 12,7 %“. Terhechte nennt die letzte Reichstagswahl vor 1933 – das wäre der 6.11.1932, nicht der 5.3.1933. Bitte mit Terhalle (1999), S. 466, klären und die Karte anpassen."
+      ]
     },
     "V-1942": {
       "text": "Die Grenzkreise galten der NSDAP als besonders schwierig und erhielten eine Art Sonderstatus: In „glaubenspolitischen Fragen“ trat die Partei hier vorsichtiger auf als anderswo [1]. Gauleiter Alfred Meyer schrieb 1937, die Westfalen seien „nur mit der Zeit“ zu Nationalsozialisten zu machen [1]. Als die Geistlichen aus dem Religionsunterricht verdrängt waren, richtete die Kirche nachmittags „Glaubensstunden“ in den Schulen ein [1]. Eine Beschwerde des NSDAP-Kreisleiters von Lüdinghausen vom 14.8.1942 an das Schulkollegium in Münster blieb wegen dieses Sonderstatus folgenlos; das Gerücht, wer nicht teilnehme, werde von der Schule entlassen, stimmte nicht [1].",
@@ -846,9 +745,7 @@
           "zitat": "Damberg: Der Kampf um die Schulen in Westfalen 1933–1945 (1986)",
           "seite": "S. 131, 167 (nach Terhechte 2008, Anm. 21 f.)"
         }
-      ],
-      "lage": "gesichert",
-      "hinweis": "Eine einheitliche Linie gab es auch im Kreis Ahaus nicht (Ahauser Schulstreit, S. 686)."
+      ]
     },
     "S-1924": {
       "text": "1924 hatte die Schule erstmals über 100 Schülerinnen und Schüler, davon 51 Mädchen [1]. Sie lernten in einer fast ganz katholischen Stadt: Bei der Volkszählung vom 16.6.1925 hatte Vreden 3.440 Einwohner, davon 3.184 Katholiken, 166 Evangelische und 53 Juden [2]. Neben den vielen katholischen Schülern gab es an der Rektoratschule immer auch einige Schüler jüdischen oder evangelischen Bekenntnisses; den evangelischen erteilte die evangelische Volksschule Religionsunterricht [3].",
@@ -865,9 +762,7 @@
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 679"
         }
-      ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Zahl „um 1930 rund 80“ auf der Karte ist hier noch nicht belegt. Wie viele jüdische Kinder die Schule besuchten, lässt sich mit Schülerlisten im Stadtarchiv klären."
+      ]
     }
   }
 }

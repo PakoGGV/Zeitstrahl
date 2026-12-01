@@ -4,7 +4,7 @@
   const $ = id => document.getElementById(id);
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
   const json = u => fetch(u, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
-  const [daten, alt] = await Promise.all([json('daten/sammlungen.json'), json('daten/altbestand.json')]);
+  const daten = await json('daten/sammlungen.json');
   let fotos = [];
   const liste = daten ? daten.sammlungen : [];
   const symbol = (k, gr) => sammlungIcon(k, gr);
@@ -30,12 +30,11 @@
     if (s.personen) {
       const tl = el('ol', 's-leiter');
       s.personen.forEach(p => {
-        const li = el('li', p.unsicher ? 'unsicher' : '');
+        const li = el('li');
         if (p.bild) { const im = el('img'); im.src = p.bild; im.alt = p.name; im.loading = 'lazy'; li.append(im); }
         const t = el('div'); t.append(el('span', 's-zeit', p.zeit)); t.append(el('b', '', p.name));
         if (p.rolle) t.append(el('span', 's-rolle', p.rolle));
-        t.append(el('span', 's-quelle', 'Beleg: ' + p.beleg));
-        if (p.unsicher) t.append(el('span', 's-unsicher', 'unsicher oder offen: ' + p.unsicher));
+        if (p.beleg) t.append(el('span', 's-quelle', 'Beleg: ' + p.beleg));
         if (p.bildquelle) t.append(el('span', 's-quelle', 'Bild: ' + p.bildquelle));
         li.append(t); tl.append(li);
       });
@@ -45,13 +44,6 @@
       const g = el('div', 's-raster');
       s.eintraege.forEach(e => g.append(eintrag(e)));
       m.append(g);
-    }
-    const buecher = alt ? alt.titel.filter(t => t.sammlung === s.key) : [];
-    if (buecher.length) {
-      m.append(el('h2', 's-h2', 'passende Bücher aus dem Altbestand'));
-      const ul = el('ul', 's-alt');
-      buecher.forEach(b => { const li = el('li'); li.append(el('b', '', b.zitat)); li.append(el('span', '', ' – ' + b.warum)); li.append(el('span', 's-quelle', b.quelle)); ul.append(li); });
-      m.append(ul);
     }
     m.append(el('h2', 's-h2', 'Fotos aus der Sammlung'));
     const fl = el('div', 's-raster'); fl.id = 's-fotos'; m.append(fl); fotosZeigen(s.key);
@@ -63,8 +55,7 @@
     const c = el('figcaption');
     c.append(el('span', 's-zeit', e.zeit)); c.append(el('b', '', e.titel));
     if (e.text) c.append(el('span', 's-text', e.text));
-    if (e.exponat) c.append(el('span', 's-exponat', 'Exponat: ' + e.exponat));
-    c.append(el('span', 's-quelle', 'Quelle: ' + (e.quelle || 'fehlt noch')));
+    c.append(el('span', 's-quelle', 'Quelle: ' + (e.quelle || '–')));
     k.append(c); return k;
   }
   function fotosZeigen(key) {

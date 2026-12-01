@@ -6,30 +6,27 @@
   const [lit, srv] = await Promise.all([json('daten/literatur.json'), SKRIPT_URL ? json(SKRIPT_URL + '?art=kontext') : null]);
   const gruppen = lit ? lit.gruppen.slice() : [];
   if (srv && srv.ok && srv.literatur && srv.literatur.length)
-    gruppen.push({ titel: 'von der Redaktion freigegebene Vorschläge', eintraege: srv.literatur.map(e => Object.assign({ status: 'vorhanden' }, e)) });
+    gruppen.push({ titel: 'von der Redaktion freigegebene Vorschläge', eintraege: srv.literatur });
 
   function zeichnen() {
-    const q = $('lq').value.trim().toLowerCase(), s = $('ls').value, box = $('lit');
+    const q = $('lq').value.trim().toLowerCase(), box = $('lit');
     box.textContent = '';
     gruppen.forEach(g => {
-      const liste = g.eintraege.filter(e => (!s || e.status === s) && (!q || [e.zitat, e.kurz, e.notiz, e.standort].join(' ').toLowerCase().includes(q)));
+      const liste = g.eintraege.filter(e => !q || [e.zitat, e.kurz].join(' ').toLowerCase().includes(q));
       if (!liste.length) return;
       box.append(el('div', 'ep', g.titel));
       liste.forEach(e => {
         const r = el('div', 'row lit');
         const t = el('div', 'txt');
-        t.append(el('span', 'lit-st ' + (e.status || '').replace(' ', '-'), e.status || ''));
         t.append(el('b', '', e.zitat));
         if (e.kurz) t.append(el('span', 'lit-kurz', 'Kurztitel: ' + e.kurz));
-        if (e.standort) t.append(el('span', 'lit-kurz', 'Standort: ' + e.standort));
-        if (e.notiz) t.append(el('span', 'lit-notiz', e.notiz));
         if (e.link) { const a = el('a', 'lit-link', 'online ansehen'); a.href = e.link; a.target = '_blank'; a.rel = 'noopener'; t.append(a); }
         r.append(t); box.append(r);
       });
     });
     if (!box.children.length) box.append(el('p', 'k-leer', 'Nichts gefunden.'));
   }
-  $('lq').oninput = zeichnen; $('ls').onchange = zeichnen; zeichnen();
+  $('lq').oninput = zeichnen; zeichnen();
 
   try { $('l-name').value = localStorage.getItem('zeitstrahl-wahl-name') || ''; } catch (e) {}
   const datei = () => new Promise((ok, err) => {

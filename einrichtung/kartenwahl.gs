@@ -142,7 +142,7 @@ function kontextOeffentlich_() {
     if (z.status === 'freigegeben') {
       const alt = frei[z.karte];
       if (!alt || new Date(z.entschieden) >= new Date(alt.datum))
-        frei[z.karte] = { text: z.text, belege: z.belege, lage: z.lage, hinweis: z.hinweis, datum: z.entschieden, von: z.name };
+        frei[z.karte] = { text: z.text, belege: z.belege, datum: z.entschieden };   // Quellenlage und Hinweise bleiben intern
     } else if (z.status === 'vorschlag') offen[z.karte] = (offen[z.karte] || 0) + 1;
   });
   return { frei, offen };
@@ -173,7 +173,7 @@ function litZeilen_() {
 }
 function litOeffentlich_() {
   return litZeilen_().filter(z => z.status === 'freigegeben')
-    .map(z => ({ id: z.id, zitat: z.zitat, kurz: z.kurz, art: z.art, link: z.link, standort: z.standort, notiz: z.notiz }));
+    .map(z => ({ id: z.id, zitat: z.zitat, kurz: z.kurz, art: z.art, link: z.link }));   // Standort und Notiz bleiben intern
 }
 function litVorschlag_(d) {
   const name = name_(d.name), zitat = text_(d.zitat, 800);
