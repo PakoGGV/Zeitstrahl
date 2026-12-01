@@ -1,7 +1,7 @@
 {
   "stand": "2026-12-01",
   "autor": "Claude (KI-Entwurf)",
-  "pruefhinweis": "Seitenangaben zu Terhechte (2008) stammen aus Fotos der Seiten 675–720, die Nils Pakeiser am 1.12.2026 ins Projekt gestellt hat; S. 675–696 waren teils schwer lesbar und sind beim Prüfen am Buch zu bestätigen. Seitenangaben zu Groeteken (1922), Terhalle (1977) und Terhechte (2002) stammen aus den Auswertungsnotizen im Projekt (Schulgeschichte, Arbeitsfassung vom 21.9.2026; Rechercheaufträge vom 30.11.2026). Lehrkräfte und Funktionäre, die an Unrecht beteiligt waren, werden nur mit ihrer Funktion bezeichnet.",
+  "pruefhinweis": "Seitenangaben zu Terhechte (2008) stammen aus Fotos der Seiten 675–720, die Nils Pakeiser am 1.12.2026 ins Projekt gestellt hat; S. 675–678 waren teils schwer lesbar; S. 679–696 liegen seit dem 1.12.2026 in guter Qualität vor. Seitenangaben zu Groeteken (1922), Terhalle (1977) und Terhechte (2002) stammen aus den Auswertungsnotizen im Projekt (Schulgeschichte, Arbeitsfassung vom 21.9.2026; Rechercheaufträge vom 30.11.2026). Lehrkräfte und Funktionäre, die an Unrecht beteiligt waren, werden nur mit ihrer Funktion bezeichnet.",
   "karten": {
     "S-1677": {
       "text": "Die Gründung gehört in die Zeit der katholischen Reform nach dem Konzil von Trient. Fürstbischof Christoph Bernhard von Galen (reg. 1650–1678) setzte im Fürstbistum Münster die Rekatholisierung durch. Vreden lag unmittelbar an der Grenze zur calvinistisch geprägten Republik der Niederlande; Terhalle beschreibt den Plan, die Stadt zu einem „Missionszentrum“ für die niederländischen Grenzgebiete auszubauen [1]. Die Schule gehörte der Stadt, die Lehrer stellte der Franziskanerorden; ähnliche Franziskanergymnasien waren zuvor etwa in Attendorn (1639), Dorsten (1642) und Rheine (1658) entstanden [1]. Die Urkunde richtet sich ausdrücklich auch an „die näheren Nachbarn“ [1]. Den Namenspatron belegt die Klosterchronik: Eröffnung im Herbst 1677 „sub Patrocinio St. Georgii“ [2].",
@@ -123,11 +123,11 @@
       "hinweis": "Ab wann Jungen und Mädchen durchgehend gemeinsam unterrichtet wurden, ist offen (Frage für den Projektkurs)."
     },
     "S-1933": {
-      "text": "Das „Gesetz zur Wiederherstellung des Berufsbeamtentums“ vom 7.4.1933 erlaubte es, politisch missliebige und jüdische Beamte zu entlassen [2]. Am Georgianum traf es den Konrektor Dr. Theodor Böcker, Vorsitzender der Zentrumspartei in Vreden: Er wurde am 20.9.1933 zunächst ohne Pension aus dem Dienst entlassen [1]. Auch Fürsprache aus der Kirchengemeinde (Dechant Joseph Bülten) half ihm nicht [1]. Nach der Jubiläumsschrift 2002 hatten ihn Vredener denunziert, teils über Schülerinnen und Schüler [3]. Terhechte nennt die Entlassung einen brutalen Eingriff, hält sie aber allein nicht für die Erklärung dafür, wie stark die Schule danach in den Sog der NS-Ideologie geriet [1].",
+      "text": "Das „Gesetz zur Wiederherstellung des Berufsbeamtentums“ vom 7.4.1933 erlaubte es, politisch „unzuverlässige“ und jüdische Beamte zu entlassen [2]. Im Regierungsbezirk Münster wurden weniger als 1 % der Lehrer entlassen [1]. Umso stärker wirkte der Fall in Vreden: Dr. Theodor Böcker (1887–1960), seit 1921 Lehrer für Latein, Griechisch und Philosophie und Konrektor, war bis 1933 eine Zeit lang Vorsitzender der Zentrumspartei in Vreden [1]. Vredener Nationalsozialisten sammelten Material gegen ihn und nutzten dafür auch Schülerinnen und Schüler, die aus dem Unterricht berichteten [1]. Vorgeworfen wurde ihm u. a., er habe die schwarz-rot-goldene Fahne aufziehen wollen, „Im Westen nichts Neues“ gelobt, der „Liga für Menschenrechte“ angehört und sich gegen den Bau des „Panzerkreuzers A“ eingetragen [1]. Am 20.9.1933 wurde er ohne Pension entlassen; Bescheinigungen von Dechant und Kaplan halfen nicht [1]. Später erhielt er eine gekürzte Pension, an die Schule kehrte er nicht zurück [1]. Terhechte folgert: Die Gleichschaltung ging von Berlin und Münster aus, gelang aber nicht ohne die aktive Unterstützung einiger Vredener [1].",
       "belege": [
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
-          "seite": "S. 680–684, 686"
+          "seite": "S. 680–684; Landesarchiv NRW, Abt. Westfalen, Personalakte Dr. Theodor Böcker (Anm. 12)"
         },
         {
           "zitat": "Gesetz zur Wiederherstellung des Berufsbeamtentums (7.4.1933), German History in Documents and Images",
@@ -135,12 +135,12 @@
           "link": "https://germanhistorydocs.org/de/deutschland-nationalsozialismus-1933-1945/gesetz-zur-wiederherstellung-des-berufsbeamtentums-7-april-1933"
         },
         {
-          "zitat": "Terhechte: Berichte aus dem Leben unserer Schule im Dritten Reich (2002)",
-          "seite": "S. 157–186 (genaue Seite nachtragen)"
+          "zitat": "Damberg: Der Kampf um die Schulen in Westfalen 1933–1945 (1986)",
+          "seite": "S. 53 (nach Terhechte 2008, Anm. 11)"
         }
       ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Seiten 680–684 liegen nur als schwer lesbare Fotos vor; Einzelheiten zur Denunziation bitte am Buch prüfen. Böckers Personalakte liegt im Landesarchiv NRW, Abt. Westfalen; sie ist noch nicht eingesehen."
+      "lage": "gesichert",
+      "hinweis": "Als Vorwand diente Böckers Angabe im Fragebogen, keiner Partei anzugehören (S. 682). Böcker blieb Geschäftsführer des Heimatvereins, der sich dem Drängen der NSDAP lange entzog (S. 683). Die Denunzianten werden auf dem Zeitstrahl nicht namentlich genannt."
     },
     "S-1938": {
       "text": "Die Linde auf dem Schulhof hieß bei den Schülern „Judasbaum“; schon vor 1933 wurden neue Schüler dort zur „Taufe“ angebunden [1]. Kurz vor der Pogromnacht 1938 ließ ein Lehrer den letzten jüdischen Schüler Heinz Mogendorff an diesen Baum binden; die Klasse musste antreten, und jeder Schüler sollte ihm einen Backenstreich geben [1]. Heinz Mogendorff bestätigte das 2001: Er sei angebunden und beschimpft, körperlich aber nicht verletzt worden [1]. Ein Lehrer beschimpfte die beiden letzten jüdischen Schüler als „Judenschwein“ [1]. Bernhard Herz wurde außerhalb der Schulzeit bis zur Bewusstlosigkeit unter Wasser gedrückt; die Gestapo stellte das als Reaktion auf eine jüdische Provokation dar [1]. Er wurde mit seiner Mutter und seinem Bruder im Holocaust ermordet [1][2].",
@@ -209,7 +209,7 @@
         }
       ],
       "lage": "teilweise unsicher",
-      "hinweis": "Die Entnazifizierungsakte (Landesarchiv NRW, NW 1037-B-IV 2697) ist noch nicht eingesehen. Ob Ehrenfriede Melcop offiziell oder kommissarisch leitete, ist offen."
+      "hinweis": "Ehrenfriede Melcop wohnte bei den Ordensschwestern im Josefshaus; 1941 erhielt sie eine hervorragende fachliche Beurteilung. Dem NS-Lehrerbund und der Mitarbeit als „Blockwart“ der NS-Volkswohlfahrt konnte auch sie sich nicht entziehen; keine der Lehrerinnen trat der NSDAP bei, von den Lehrern einer 1933, die übrigen 1937 oder 1938 (Terhechte 2008, S. 684 f.). Die Entnazifizierungsakte des Schulleiters (Landesarchiv NRW, Abt. Rheinland, NW 1037-B-IV 2697) ist noch nicht eingesehen. Ob Melcop offiziell oder kommissarisch leitete, ist offen."
     },
     "S-1952": {
       "text": "Die Schule wurde nicht am alten Ort an der Georgskirche wieder aufgebaut, sondern am Stadtrand an der Zwillbrocker Straße neu errichtet. Pläne für einen Neubau gab es schon 1941 [2]. Den Wettbewerb gewannen die Architekten Felix Ganteführer und Fritz Hannes; der Entwurf wurde auf der ersten Schulausstellung in Düsseldorf als Musterschulbau gezeigt und von vornherein für ein neunklassiges Vollgymnasium geplant [1]. Erster Spatenstich war am 19.1.1951 [3], bezogen wurde der Bau 1952; zur Feier sang der Schulchor „Land des Glaubens, deutsches Land“ nach Rudolf Alexander Schröder, damals als Ersatz-Nationalhymne im Gespräch [2], eingesegnet 1958 durch Weihbischof Heinrich Tenhumberg, einen gebürtigen Vredener [1]. 1952 hatte die Schule sechs Klassen (Sexta bis Untersekunda) mit 182 Schülerinnen und Schülern [3].",
@@ -668,30 +668,34 @@
       "hinweis": "Wie der Distanzunterricht am Georgianum organisiert war, ist noch nicht dokumentiert (Elternbriefe, Schulmails, Zeitzeugen)."
     },
     "S-1923": {
-      "text": "Von 1923 bis 1935 leitete Bernhard Sonntag die höhere Stadtschule; er war 1874 in Borken geboren und Priester [1]. Nach seinem Tod leitete der Lehrer Heinrich Sutor die Schule kurze Zeit stellvertretend [1]; Sutor selbst gab 1947 an, er habe sie 1934/35 kommissarisch geleitet [1]. Jungen und Mädchen verbrachten die Pause getrennt: Ein gemeinsamer Aufenthalt auf dem kleinen Schulhof galt als unschicklich, die Mädchen gingen auf dem Kirchplatz unter den Linden [1]. Ein Foto um 1932 zeigt die Schülerinnen und Schüler mit Rektor Sonntag, Konrektor Dr. Theodor Böcker und den Lehrern Engelbert Stecker und Heinrich Sutor [1].",
+      "text": "Von 1923 bis 1935 leitete Bernhard Sonntag die höhere Stadtschule. Er war 1874 in Borken geboren, Priester und zuvor Vikar in Löningen und Borken [1]. Von der Stadt verlangte er, die Koedukation wieder abzuschaffen, die vor allem aus finanziellen Gründen eingeführt worden war [1]. Der Rektor der evangelischen Volksschule, die den evangelischen Schülern Religionsunterricht gab, beschwerte sich bei der Regierung, Sonntag behindere diesen Unterricht [1][2]. Eine ehemalige Schülerin beschrieb ihn als gefürchteten Lehrer, der Jungen schlug [1]. Sonntag starb 1935 im Amt nach längerer schwerer Krankheit; danach leitete der Lehrer Heinrich Sutor die Schule kurz stellvertretend [1]. Jungen und Mädchen verbrachten die Pause getrennt, die Mädchen auf dem Kirchplatz [1].",
       "belege": [
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
-          "seite": "S. 675, 678–680, 699; Abb. 2 (Privatbesitz Vreden)"
+          "seite": "S. 675, 679 f., 683"
+        },
+        {
+          "zitat": "Landesarchiv NRW, Abt. Westfalen: Regierung Münster 9573",
+          "seite": "(nach Terhechte 2008, Anm. 8)"
         }
       ],
       "lage": "teilweise unsicher",
-      "hinweis": "Dass Sonntag die Koedukation abschaffen wollte, wie die Karte sagt, ist in den bisher ausgewerteten Seiten nicht eindeutig belegt; S. 679 f. sind im Foto schwer lesbar. Bitte am Buch prüfen. Der Vorname „Engelbert“ bei Stecker ist aus einem unscharfen Foto gelesen."
+      "hinweis": "Das Bild der Schülerin (Maria Breitenfeld, geb. Kersting) ist eine späte Erinnerung; Terhechte relativiert es selbst wegen Sonntags Krankheit. Aus der Rektoratschule gingen viele Theologen hervor, darunter Weihbischof Heinrich Roleff, Prälat Wilhelm Wissing und Bischof Heinrich Tenhumberg (S. 680). Genaues Todesdatum Sonntags noch offen."
     },
     "S-1935": {
-      "text": "Am 4.9.1935 trat der neue Schulleiter seinen Dienst an [1]; die Festschrift 1977 nennt den 1.9.1935 [2]. Er war seit 1933 im NS-Lehrerbund, danach in weiteren NS-Verbänden und trat am 1.5.1937 in die NSDAP ein, am ersten Tag nach Lockerung der Aufnahmesperre [1]. Bei seiner Beförderung 1943 äußerten sich NS-Organisationen äußerst positiv über ihn [1]. Nach 1945 sahen die Briten ihn als belastet an [1] (siehe Karten 1946 und 1948).",
+      "text": "Am 4.9.1935 trat der neue Schulleiter seinen Dienst an [1]; die Festschrift 1977 nennt den 1.9.1935 [2]. Er war 1889 in Selm geboren und hatte von 1923 bis 1934 die Rektoratschule Selm geleitet [1]. Für die Stelle in Vreden hatte die NSDAP einen langjährigen Parteigenossen vorgeschlagen; die Bezirksregierung zog den fachlich Qualifizierten vor [1]. Seine Parteikarriere beschreibt Terhechte als „nicht untypisch“: 1933 NS-Lehrerbund, 1934 NS-Fliegerkorps und Volksbund für das Deutschtum im Ausland, Reichskolonialbund, „Ortswart für Volkstumsfragen“ und am 1.5.1937, am ersten Tag nach Lockerung der Aufnahmesperre, NSDAP-Mitglied [1]. Schon am 3.5.1933 hatte er als Schulleiter in Selm beim Regierungspräsidenten angefragt, ob ein jüdischer Junge, Ernst Weinberg, aufgenommen werden solle [1]. Bei älteren Zeitzeugen galt er nicht als „richtiger“ Nazi; nach Terhechte erfüllte er aber sein „Soll an nationalsozialistischer Erziehungsarbeit“, und unter seiner Leitung kam es zu außergewöhnlichen antisemitischen Aktionen [1].",
       "belege": [
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
-          "seite": "S. 688, 693, 720"
+          "seite": "S. 684, 688–694, Abb. 3; Landesarchiv NRW, Abt. Westfalen, Regierung Münster 13244"
         },
         {
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 33"
         }
       ],
-      "lage": "teilweise unsicher",
-      "hinweis": "S. 688–693 nur als schwer lesbare Fotos ausgewertet. Quellen bei Terhechte: Personalakte im Landesarchiv NRW, Abt. Westfalen; Entnazifizierungsakte Landesarchiv NRW, Abt. Rheinland, NW 1037-B-IV 2697. Der Schulleiter selbst hat die Kriegszeit 1952 im Vredener Festbuch dargestellt; Terhechte nennt diese Darstellung beschönigend (S. 720)."
+      "lage": "gesichert",
+      "hinweis": "Nach dem Krieg stellte er sich als Opfer des Beamtengesetzes dar, weil er von Selm an eine Volksschule versetzt worden war; die Schließung der Selmer Schule war aber schon vor 1933 beschlossen (S. 688). Im Ersten Weltkrieg war er sechs Jahre in russischer Gefangenschaft und unterrichtete in Kansk (Sibirien) (S. 690 f.). Ein Porträtfoto liegt im Stadtarchiv Vreden (Abb. 3). Ob der Name auf dem Zeitstrahl genannt wird, entscheidet die Redaktion."
     },
     "S-1936": {
       "text": "Am 30.1.1936 durfte die Schule im Beisein des Bürgermeisters, des Ortsgruppenleiters und des HJ-Stammführers die Fahne des Jungvolks hissen. Diese Auszeichnung gab es, wenn mindestens 90 % der Schüler in der HJ waren – fast ein Jahr, bevor die Mitgliedschaft Pflicht wurde [1]. Vorausgegangen waren 1935 Werbewochen mit einem Werbezeltlager in Vreden; der Kreisschulrat beklagte in der Zeitung, im westlichen Münsterland seien noch zu viele Jugendliche nicht dabei [1]. Lehrer wurden verpflichtet, für die HJ zu werben; an der Schule gab es ein Trommler- und Pfeiferkorps aus HJ-Mitgliedern, das die NS-Feiern begleitete [1].",
@@ -705,11 +709,11 @@
       "hinweis": "Die Schule führte nach Terhechte auch eine Liste der HJ-Mitglieder. Das Gesetz über die Hitlerjugend stammt vom 1.12.1936; Beleg für die Karte W-1935 nachtragen."
     },
     "S-1936b": {
-      "text": "Am 13.1.1936 schrieb der jüdische Obertertianer Fritz Mogendorff seinen Prüfungsaufsatz zu der Frage, wie Schiller seinen Tell nicht als Meuchelmörder erscheinen lässt [1]. Er schloss, Tells Tat sei durch die Not seines Volkes geboten. Terhechte hält die Argumentation für üblich, sieht in ihr 1936 aber einen Hintersinn: Volk und Familie des Verfassers wurden tatsächlich unterdrückt [1]. Mogendorff erhielt in allen schriftlichen Arbeiten und mündlichen Prüfungen „gut“, in israelitischer Religion bei einem externen Lehrer „sehr gut“; der Schulleiter brachte in der Geschichtsprüfung den „Bolschewismus“ zur Sprache [1]. Ein Jahr später, an der Oberschule in Borken, erhielt er in Deutsch „ungenügend“ [1][2]. Das Abgangszeugnis vom 26.3.1936 ist erhalten [1].",
+      "text": "Ostern 1936 gab es beim „kleinen Abitur“ nur einen Prüfling: Fritz Mogendorff, Sohn des jüdischen Viehhändlers Hermann Mogendorff [1]. Unter dem wachsenden Antisemitismus hatte er schon an der Schule gelitten: Als weitaus bester Schüler seines Jahrgangs hatte er einen Wettbewerb gewonnen, den Preis aber nicht bekommen, weil er Jude war [1]. Sein Deutschlehrer schlug drei Themen vor; der auswärtige Kommissar wählte das Thema, wie Schiller seinen Tell nicht als Meuchelmörder erscheinen lässt [1]. Mogendorff schrieb am 13.1.1936, Tells Tat sei durch die Not seines Volkes geboten – Terhechte sieht darin einen Hintersinn, weil Volk und Familie des Verfassers tatsächlich unterdrückt wurden [1]. Er erhielt in allen Prüfungen „gut“, in israelitischer Religion „sehr gut“ [1]. Ein Jahr später, an der Oberschule in Borken, bekam er unter demselben Kommissar in Deutsch „ungenügend“ [1][2].",
       "belege": [
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
-          "seite": "S. 696–699, Abb. 4"
+          "seite": "S. 694–699, Abb. 4 (S. 696)"
         },
         {
           "zitat": "Bierhaus (Hg.): „Es ist nicht leicht, darüber zu sprechen“ (1988)",
@@ -717,29 +721,29 @@
         }
       ],
       "lage": "gesichert",
-      "hinweis": "Das Abgangszeugnis ist in Privatbesitz in Vreden (Terhechte 2008, Abb. 4) – möglicher Leihgeber für die Ausstellung. Die Angabe der Karte zum nicht ausgehändigten Preis ist in den ausgewerteten Seiten nicht belegt."
+      "hinweis": "Der Preis-Vorfall beruht auf einem Hinweis von Pastor Josef Barenborg (Anm. 40). Das Abgangszeugnis vom 26.3.1936 (geboren 1.12.1920; unterschrieben vom Kommissar und vom Rektor) ist in Privatbesitz in Vreden – möglicher Leihgeber. Das „kleine Abitur“ umfasste fünf schriftliche Prüfungen und drei Stunden mündliche Prüfung (S. 694)."
     },
     "S-1936c": {
-      "text": "Heinrich Sutor kam 1925 als Studienassessor nach Vreden [1]. Einige Zeit nach der Prüfung traf er Fritz Mogendorff, der inzwischen das jüdische Gymnasium in Köln besuchte, auf der Straße und gab ihm zum Abschied die Hand. Ein NSDAP-Zellenwart meldete das; Ortsgruppenleiter und Kreisleiter bestellten Sutor ein und erklärten ihm, ein deutscher Lehrer reiche einem jüdischen Schüler nicht die Hand [1]. 1936 forderte ihn die Schulbehörde in Münster auf, seine Pensionierung zu beantragen; ein Verfahren zu seiner Zwangssterilisation scheiterte, schließlich wurde er zwangspensioniert [1]. Sutor gehörte allerdings selbst der SA an und trat 1937 der NSDAP bei [1]. 1947 stufte ihn die Spruchkammer Dieburg als „Mitläufer“ ein [1].",
+      "text": "Heinrich Sutor kam 1925 als Studienassessor nach Vreden und unterrichtete Fritz Mogendorff in Latein und Deutsch; seine Prüfungsthemen waren noch die von vor 1933 [1]. Einige Zeit nach der Prüfung traf er Fritz Mogendorff, der inzwischen das jüdische Gymnasium in Köln besuchte, auf der Straße und gab ihm zum Abschied die Hand. Ein NSDAP-Zellenwart meldete das; Ortsgruppenleiter und Kreisleiter bestellten Sutor ein und erklärten ihm, ein deutscher Lehrer reiche einem jüdischen Schüler nicht die Hand [1]. 1936 forderte ihn die Schulbehörde in Münster auf, seine Pensionierung zu beantragen; ein Verfahren zu seiner Zwangssterilisation scheiterte, schließlich wurde er zwangspensioniert [1]. Sutor gehörte allerdings selbst der SA an und trat 1937 der NSDAP bei [1]. 1947 stufte ihn die Spruchkammer Dieburg als „Mitläufer“ ein [1].",
       "belege": [
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
-          "seite": "S. 695, 699–702; Hessisches Hauptstaatsarchiv Wiesbaden, Entnazifizierungsakte Heinrich Sutor (Anm. 43, 45)"
+          "seite": "S. 695–702; Hessisches Hauptstaatsarchiv Wiesbaden, Entnazifizierungsakte Heinrich Sutor (Anm. 43, 45)"
         }
       ],
       "lage": "teilweise unsicher",
       "hinweis": "Den Ablauf kennen wir vor allem aus Sutors eigener Erklärung an die Spruchkammer (26.11.1947). Terhechte hält sie für glaubwürdig, weil der Akte Aussagen von NS-Verfolgten beiliegen. Ob der Händedruck wirklich der Grund für die Pensionierung war, bleibt offen; die Personalakte ist wohl im Krieg verbrannt (S. 701). Sutors SA- und NSDAP-Mitgliedschaft fehlt bisher auf der Karte und im Podcast."
     },
     "S-1937": {
-      "text": "Ab 1937 durften Geistliche an der Schule keinen Religionsunterricht mehr erteilen [1]. Im selben Jahr rechnete ein Junglehrer, der zugleich HJ-Führer war, HJ-Aktivitäten in gute Deutschnoten um; seine Themenvorschläge für die Prüfung lauteten etwa „Die Bedeutung der Geländespiele im Rahmen der Erziehung zur Wehrhaftigkeit im deutschen Jungvolk“ [1]. Der auswärtige Prüfungsleiter, ein Oberstudiendirektor aus Borken, stufte einen Aufsatz von „sehr gut“ auf „genügend“ herab – nach Terhechte nicht wegen der politischen Tendenz, sondern weil HJ-Einsatz zum Maßstab der Schulleistung gemacht worden war [1]. Am 29.1.1938 erschienen neue Richtlinien für die höheren Schulen [1].",
+      "text": "Ab 1937 durften Geistliche an der Schule keinen Religionsunterricht mehr erteilen; an ihre Stelle trat ein Lehrer aus Zwillbrock, und als dieser eingezogen wurde, übernahmen die Lehrerinnen den Religionsunterricht [1]. Der Schulleiter schrieb in die Chronik, es sei nicht recht, den Religionsunterricht ganz abzuschaffen [1]. Als ein Junglehrer, zugleich HJ-Führer, im Sinne Rosenbergs über die Bibel herzog, protestierten Schüler, und der Schulleiter erteilte ihm einen Verweis [1]. Derselbe Junglehrer rechnete 1937 HJ-Aktivitäten in gute Deutschnoten um; der auswärtige Prüfungsleiter stufte einen Aufsatz von „sehr gut“ auf „genügend“ herab, weil HJ-Einsatz zum Maßstab schulischer Leistung gemacht worden war [1]. Am 29.1.1938 erschienen neue Richtlinien für die höheren Schulen [1].",
       "belege": [
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
-          "seite": "S. 690–692, 703 f., 707"
+          "seite": "S. 691 f., 703 f., 707 (nach der Schulchronik)"
         }
       ],
-      "lage": "teilweise unsicher",
-      "hinweis": "Die Angabe zum Religionsunterricht steht auf einer schwer lesbaren Seite (um S. 691); bitte am Buch prüfen."
+      "lage": "gesichert",
+      "hinweis": "Terhechte bewertet die Haltung des Schulleiters zum Religionsunterricht als Grund dafür, dass er bei Zeitzeugen nicht als „richtiger“ Nazi galt (S. 691)."
     },
     "S-1938c": {
       "text": "1937 wählte der Prüfungsleiter für den Deutschaufsatz das Thema über die Geländespiele im Jungvolk. Alle drei Prüflinge beschrieben ein Geländespiel mitten in der Stadt, bei dem es zu Schlägereien gekommen war [1]. Alle drei fielen im Krieg: am 27.5.1942 in Nordafrika, am 13.11.1943 südwestlich von Dnjepropetrowsk und am 30.4.1945 in Magdeburg – mit 21, 22 und 23 Jahren [1]. 1938 durften die Prüflinge unter drei Themen wählen, darunter „Das Leben, ein Kampf (Nachgewiesen am Leben des Führers)“ [1]. Ab 1938 konnten auch Mädchen die Abschlussprüfung in Vreden ablegen; sie bekamen weniger martialische Themen [1]. 1939 strich der Prüfungsleiter alle Vorschläge des Schulleiters und setzte „Der Vierjahresplan und ich“ fest [1].",
@@ -807,6 +811,36 @@
       ],
       "lage": "teilweise unsicher",
       "hinweis": "Die Angabe der Karte, die Schule sei 1949 wieder „Progymnasium“ geworden, ist in den ausgewerteten Seiten nicht belegt (vermutlich Terhalle 1977, S. 36; prüfen)."
+    },
+    "V-1933": {
+      "text": "Bei der letzten Reichstagswahl vor 1933 erhielt die NSDAP in Vreden nur 12,67 %, in Ammeloe 3,83 % der Stimmen; bei der Volksabstimmung zum „Anschluss“ Österreichs 1938 stimmten in beiden Gemeinden um die 85 % mit „Ja“ [1][2]. Geistiges Zentrum der NSDAP im Kreis Ahaus war Stadtlohn, wo der Schriftsteller Richard Euringer von 1923 bis 1933 lebte; sein Hörspiel „Deutsche Passion“ lief am Gründonnerstag 1933 über alle Reichssender [1]. Vreden wurde von Stadtlohn aus „missionarisch“ betreut [1]. Terhechte beschreibt, wie sich die katholische Mehrheit mit Kreuz und Hakenkreuz arrangierte: 1935 unterzeichneten Kreisleiter und Dechant gemeinsam einen Spendenaufruf für das Winterhilfswerk [1].",
+      "belege": [
+        {
+          "zitat": "Terhechte: Der Judasbaum (2008)",
+          "seite": "S. 680, 686–688"
+        },
+        {
+          "zitat": "Terhalle: Vreden an der Jahrtausendwende (1999)",
+          "seite": "S. 466, 481 (nach Terhechte 2008, Anm. 29)"
+        }
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Die Karte sagt „1933 nur 12,7 %“. Terhechte nennt die letzte Reichstagswahl vor 1933 – das wäre der 6.11.1932, nicht der 5.3.1933. Bitte mit Terhalle (1999), S. 466, klären und die Karte anpassen."
+    },
+    "V-1942": {
+      "text": "Die Grenzkreise galten der NSDAP als besonders schwierig und erhielten eine Art Sonderstatus: In „glaubenspolitischen Fragen“ trat die Partei hier vorsichtiger auf als anderswo [1]. Gauleiter Alfred Meyer schrieb 1937, die Westfalen seien „nur mit der Zeit“ zu Nationalsozialisten zu machen [1]. Als die Geistlichen aus dem Religionsunterricht verdrängt waren, richtete die Kirche nachmittags „Glaubensstunden“ in den Schulen ein [1]. Eine Beschwerde des NSDAP-Kreisleiters von Lüdinghausen vom 14.8.1942 an das Schulkollegium in Münster blieb wegen dieses Sonderstatus folgenlos; das Gerücht, wer nicht teilnehme, werde von der Schule entlassen, stimmte nicht [1].",
+      "belege": [
+        {
+          "zitat": "Terhechte: Der Judasbaum (2008)",
+          "seite": "S. 686, 692; Landesarchiv NRW, Abt. Westfalen, Regierung Münster 9573 (Anm. 36)"
+        },
+        {
+          "zitat": "Damberg: Der Kampf um die Schulen in Westfalen 1933–1945 (1986)",
+          "seite": "S. 131, 167 (nach Terhechte 2008, Anm. 21 f.)"
+        }
+      ],
+      "lage": "gesichert",
+      "hinweis": "Eine einheitliche Linie gab es auch im Kreis Ahaus nicht (Ahauser Schulstreit, S. 686)."
     }
   }
 }

@@ -115,9 +115,9 @@
         {
           "zeit": "1923–1935",
           "name": "Bernhard Sonntag",
-          "rolle": "Rektor der höheren Stadtschule; Priester, geboren 1874 in Borken; stirbt im Amt",
-          "beleg": "Terhechte (2008), S. 679 f.",
-          "unsicher": "Todesdatum noch ergänzen"
+          "rolle": "Rektor der höheren Stadtschule; Priester, geboren 1874 in Borken, zuvor Vikar in Löningen und Borken; stirbt 1935 im Amt",
+          "beleg": "Terhechte (2008), S. 679 f., 683",
+          "unsicher": "genaues Todesdatum fehlt"
         },
         {
           "zeit": "1934/35",
@@ -129,8 +129,8 @@
         {
           "zeit": "1935–1946",
           "name": "Dr. Heinrich Pennekamp",
-          "rolle": "Schulleiter; Dienstantritt 4.9.1935 (Terhechte 2002 und 2008), die Festschrift 1977 nennt den 1.9.1935. Ab 1.5.1937 NSDAP-Mitglied. Zu seiner Rolle in der NS-Zeit siehe die Karten 1935–1948.",
-          "beleg": "Terhalle (1977), S. 33; Terhechte (2008), S. 688, 693",
+          "rolle": "Schulleiter; geboren 1889 in Selm, 1923–1934 Leiter der Rektoratschule Selm. Dienstantritt 4.9.1935 (Terhechte), die Festschrift 1977 nennt den 1.9.1935. Ab 1.5.1937 NSDAP-Mitglied. Zu seiner Rolle in der NS-Zeit siehe die Karten 1935–1948.",
+          "beleg": "Terhalle (1977), S. 33; Terhechte (2008), S. 688–694",
           "unsicher": "Datum des Dienstantritts widersprüchlich"
         },
         {
@@ -259,6 +259,12 @@
           "quelle": "Exponatliste (Stand 23.11.2026); Datierung unsicher"
         },
         {
+          "zeit": "1930er",
+          "titel": "das „kleine Abitur“",
+          "text": "Wer nach Klasse 5 (heute 9) an ein auswärtiges Gymnasium wechseln wollte, legte eine Abschlussprüfung ab: fünf schriftliche Arbeiten (Deutsch, Mathematik, Englisch, Latein, Französisch oder Griechisch) zu je drei bis fünf Stunden und eine dreistündige mündliche Prüfung. Den Deutschaufsatz schrieb man in Sütterlin, die Fremdsprachen in lateinischer Schrift. Den Vorsitz hatte ein auswärtiger Kommissar aus Borken.",
+          "quelle": "Terhechte (2008), S. 694"
+        },
+        {
           "zeit": "1936",
           "titel": "ein Prüfungsaufsatz über Wilhelm Tell",
           "text": "Am 13.1.1936 schrieb der jüdische Obertertianer Fritz Mogendorff seinen Prüfungsaufsatz: Wie lässt Schiller seinen Tell nicht als Meuchelmörder erscheinen? Er bekam „gut“. Heute liest man den Aufsatz auch als Hinweis auf die Lage seiner eigenen Familie.",
@@ -322,8 +328,8 @@
         {
           "zeit": "1936–1943",
           "titel": "Feiern im Gleichschritt",
-          "text": "Ab 30.1.1936 darf die Schule die Fahne des Jungvolks hissen. Ein Trommler- und Pfeiferkorps aus HJ-Mitgliedern begleitet die NS-Feiern; 1943 feiert die Schule den 10. Jahrestag der „Machtergreifung“.",
-          "quelle": "Terhechte (2008), S. 692 f., 702 f."
+          "text": "Ab 30.1.1936 darf die Schule die Fahne des Jungvolks hissen. Ein Trommler- und Pfeiferkorps aus HJ-Mitgliedern begleitet die NS-Feiern. Zum 10. Jahrestag der „Machtergreifung“ 1943: Lieder und Gedichte von NS-Autoren, ein Vortrag über „Hitlers Taten“, am Ende Deutschland- und Horst-Wessel-Lied und ein dreifaches „Sieg Heil“ des Schulleiters.",
+          "quelle": "Terhechte (2008), S. 692 f., 702 f. (nach der Schulchronik)"
         },
         {
           "zeit": "1952",

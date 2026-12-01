@@ -27,7 +27,7 @@
           "zitat": "Terhechte, Hans: Der Judasbaum. Zur Geschichte der städtischen Oberschule im Dritten Reich, in: Höting, Ingeborg / Sodmann, Timothy (Hg.): Tausend Jahre. Vreden 1933–1945, 3 Teile (Westmünsterland. Quellen und Studien 15), Vreden: Landeskundliches Institut Westmünsterland 2008, Teil II, S. 675–720.",
           "status": "vorhanden",
           "standort": "liegt bei Nils Pakeiser vor; Fotos S. 675–720 im Projekt (1.12.2026)",
-          "notiz": "Wichtigste Darstellung der Schule 1933–1945, mit Anmerkungen und Archivsignaturen (Bundesarchiv R 4901/5701; Landesarchiv NRW, Staatsanwaltschaft Münster 313, Personalakte Pennekamp; Hessisches Hauptstaatsarchiv, Entnazifizierungsakte Sutor; Schulchronik im Stadtarchiv Vreden). Teile beruhen auf Erinnerungen von Zeitzeugen. S. 675–696 im Foto teils schwer lesbar."
+          "notiz": "Wichtigste Darstellung der Schule 1933–1945, mit Anmerkungen und Archivsignaturen (Bundesarchiv R 4901/5701; Landesarchiv NRW, Staatsanwaltschaft Münster 313, Personalakte Pennekamp; Hessisches Hauptstaatsarchiv, Entnazifizierungsakte Sutor; Schulchronik im Stadtarchiv Vreden). Teile beruhen auf Erinnerungen von Zeitzeugen. S. 675–678 im Foto teils schwer lesbar."
         },
         {
           "id": "terhechte2002",
@@ -231,6 +231,14 @@
           "status": "gesucht",
           "standort": "Stadtbücherei, Fernleihe",
           "notiz": "Für die Vreden-/Westfalen-Spur ab 1815."
+        },
+        {
+          "id": "damberg1986",
+          "kurz": "Damberg: Der Kampf um die Schulen in Westfalen 1933–1945 (1986)",
+          "zitat": "Damberg, Wilhelm: Der Kampf um die Schulen in Westfalen 1933–1945 (Veröffentlichungen der Kommission für Zeitgeschichte, Reihe B: Forschungen 43), Mainz 1986.",
+          "status": "gesucht",
+          "standort": "Fernleihe / ULB Münster",
+          "notiz": "Standardwerk zur NS-Schulpolitik in Westfalen; nach Terhechte 2008, Anm. 11, 19, 21 f. Für S-1933, V-1942."
         }
       ]
     },
