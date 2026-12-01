@@ -402,7 +402,7 @@
       "hinweis": "Das niederländische Gesetz selbst ist noch nicht eingesehen; Datum, Rechtsform und Wortlaut sollten in niederländischen Quellen (Staatsblad 1825) geprüft werden. Die „Vertheilung der Prämien“ von 1825 im Schulbesitz zeigt die niederländischen Schüler kurz vor dem Verbot."
     },
     "V-1938": {
-      "text": "In der Pogromnacht wurde die Vredener Synagoge zerstört; Schaufenster jüdischer Geschäfte wurden eingeschlagen, Wohnungen verwüstet, und es kam zu einem Totschlag und schweren Körperverletzungen [4]. 1948 verurteilte das Landgericht Münster vier Angeklagte aus Vreden zu Zuchthausstrafen zwischen sechs Monaten und einem Jahr [4]. Seit 2000 erinnert eine Gedenkstätte an der Twicklerstraße an 23 jüdische Opfer aus Vreden [2]. Kaplan Dr. Leo Grüner forderte in einer Predigt die Jugendlichen, die an der Zerstörung der Synagoge beteiligt waren, auf, die Kirche zu verlassen [4]. Verhaftet wurde er nach den bisher geprüften Belegen am 17.2.1941 wegen einer anderen Predigt [3]; Terhechte schreibt, solche mutigen Stellungnahmen hätten ihn ins Gefängnis und fast ins KZ gebracht [4].",
+      "text": "Jüdische Familien sind in Vreden seit Anfang des 14. Jahrhunderts belegt; ihre Zahl erreichte 1852 mit 111 Personen den Höchststand [5]. 1925 lebten 53 Jüdinnen und Juden in der Stadt (1,5 % von 3.440 Einwohnern), am 10.10.1938 noch 41 [5]. Die Synagoge stand an der Twickelerstraße; Mikwe und Unterrichtsraum lagen im Haus des Synagogendieners nebenan [5]. In der Pogromnacht wurde die Vredener Synagoge zerstört; Schaufenster jüdischer Geschäfte wurden eingeschlagen, Wohnungen verwüstet, und es kam zu einem Totschlag und schweren Körperverletzungen [4]. 1948 verurteilte das Landgericht Münster vier Angeklagte aus Vreden zu Zuchthausstrafen zwischen sechs Monaten und einem Jahr [4]. Seit 2000 erinnert eine Gedenkstätte an der Twicklerstraße an 23 jüdische Opfer aus Vreden [2]. Kaplan Dr. Leo Grüner forderte in einer Predigt die Jugendlichen, die an der Zerstörung der Synagoge beteiligt waren, auf, die Kirche zu verlassen [4]. Verhaftet wurde er nach den bisher geprüften Belegen am 17.2.1941 wegen einer anderen Predigt [3]; Terhechte schreibt, solche mutigen Stellungnahmen hätten ihn ins Gefängnis und fast ins KZ gebracht [4]. Nach dem Pogrom sank die Zahl der jüdischen Einwohner rasch: 1939 waren es 19, 1940 noch 11, im Dezember 1941 noch 4; seit Februar 1942 lebte kein Jude mehr in Vreden [5].",
       "belege": [
         {
           "zitat": "Stadt Vreden: Gedenkfeier Novemberpogrom (Pressemitteilung, 2023)",
@@ -422,6 +422,10 @@
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 710 f.; Landesarchiv NRW, Abt. Westfalen, Staatsanwaltschaft Münster 313"
+        },
+        {
+          "zitat": "Höting/Robers: Jüdische Familien in Vreden bis 1942 (2008)",
+          "seite": "S. 1125–1129 (Zahlen nach Stadtarchiv Vreden C 181 und zeitgenössischen Zählungen)"
         }
       ],
       "lage": "teilweise unsicher",
@@ -841,6 +845,25 @@
       ],
       "lage": "gesichert",
       "hinweis": "Eine einheitliche Linie gab es auch im Kreis Ahaus nicht (Ahauser Schulstreit, S. 686)."
+    },
+    "S-1924": {
+      "text": "1924 hatte die Schule erstmals über 100 Schülerinnen und Schüler, davon 51 Mädchen [1]. Sie lernten in einer fast ganz katholischen Stadt: Bei der Volkszählung vom 16.6.1925 hatte Vreden 3.440 Einwohner, davon 3.184 Katholiken, 166 Evangelische und 53 Juden [2]. Neben den vielen katholischen Schülern gab es an der Rektoratschule immer auch einige Schüler jüdischen oder evangelischen Bekenntnisses; den evangelischen erteilte die evangelische Volksschule Religionsunterricht [3].",
+      "belege": [
+        {
+          "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
+          "seite": "S. 32 f."
+        },
+        {
+          "zitat": "Höting/Robers: Jüdische Familien in Vreden bis 1942 (2008)",
+          "seite": "S. 1127 (nach Stadtarchiv Vreden C 181)"
+        },
+        {
+          "zitat": "Terhechte: Der Judasbaum (2008)",
+          "seite": "S. 679"
+        }
+      ],
+      "lage": "teilweise unsicher",
+      "hinweis": "Die Zahl „um 1930 rund 80“ auf der Karte ist hier noch nicht belegt. Wie viele jüdische Kinder die Schule besuchten, lässt sich mit Schülerlisten im Stadtarchiv klären."
     }
   }
 }
