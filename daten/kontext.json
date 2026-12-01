@@ -3,7 +3,7 @@
   "hinweis": "Die Kontexte sind Entwürfe, die aus der genannten Literatur erarbeitet wurden; freigegebene Texte sind gekennzeichnet. Die Zahlen in eckigen Klammern verweisen auf die Belege.",
   "karten": {
     "S-1677": {
-      "text": "Die Gründung gehört in die Zeit der katholischen Reform nach dem Konzil von Trient. Fürstbischof Christoph Bernhard von Galen (reg. 1650–1678) setzte im Fürstbistum Münster die Rekatholisierung durch. Vreden lag unmittelbar an der Grenze zur calvinistisch geprägten Republik der Niederlande; Terhalle beschreibt den Plan, die Stadt zu einem „Missionszentrum“ für die niederländischen Grenzgebiete auszubauen [1]. Die Schule gehörte der Stadt, die Lehrer stellte der Franziskanerorden; ähnliche Franziskanergymnasien waren zuvor etwa in Attendorn (1639), Dorsten (1642) und Rheine (1658) entstanden [1]. Die Urkunde richtet sich ausdrücklich auch an „die näheren Nachbarn“ [1]. Den Namenspatron belegt die Klosterchronik: Eröffnung im Herbst 1677 „sub Patrocinio St. Georgii“ [2].",
+      "text": "Die Gründung gehört in die Zeit der katholischen Reform nach dem Konzil von Trient. Fürstbischof Christoph Bernhard von Galen (reg. 1650–1678) setzte im Fürstbistum Münster die Rekatholisierung durch. Vreden lag unmittelbar an der Grenze zur calvinistisch geprägten Republik der Niederlande; Terhalle beschreibt den Plan, die Stadt zu einem „Missionszentrum“ für die niederländischen Grenzgebiete auszubauen [1]. Die Schule gehörte der Stadt, die Lehrer stellte der Franziskanerorden; ähnliche Franziskanergymnasien waren zuvor etwa in Attendorn (1639), Dorsten (1642) und Rheine (1658) entstanden [1]. Die Urkunde richtet sich ausdrücklich auch an „die näheren Nachbarn“ [1]. Den Namenspatron belegt die Klosterchronik: Eröffnung im Herbst 1677 „sub Patrocinio St. Georgii“ [2]. Auch Tschuschkes Chronik nennt den 31.10.1677, Horstmar als Ausstellungsort und den Namen „Gymnasium Georgiano-Seraphico“, das den Franziskaner-Observanten übertragen wurde [3].",
       "belege": [
         {
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
@@ -12,11 +12,15 @@
         {
           "zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
           "seite": "S. 17"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 23"
         }
       ]
     },
     "S-1811": {
-      "text": "Der Brand traf eine Stadt, die kurz zuvor französisch geworden war (Senatsbeschluss vom 13.12.1810) [2]. Groeteken nennt 311 zerstörte Häuser, drei Viertel der Stadt; Ursache sei das Flachsrösten im Haus Enxing am Wassermühlentor gewesen. Pater Michael Nolten und zwei weitere Menschen starben, Nolten beim Versuch, „Papiere“ zu retten [1]. Terhalle spricht dagegen von rund 200 Häusern [2]. Weil die französische Verwaltung die Feuerversicherungen aufgehoben hatte, war an einen Wiederaufbau der Schule nicht zu denken [2].",
+      "text": "Der Brand traf eine Stadt, die kurz zuvor französisch geworden war (Senatsbeschluss vom 13.12.1810) [2]. Groeteken nennt 311 zerstörte Häuser, drei Viertel der Stadt; Ursache sei das Flachsrösten im Haus Enxing am Wassermühlentor gewesen. Pater Michael Nolten und zwei weitere Menschen starben, Nolten beim Versuch, „Papiere“ zu retten [1]. Terhalle spricht dagegen von rund 200 Häusern [2]. Weil die französische Verwaltung die Feuerversicherungen aufgehoben hatte, war an einen Wiederaufbau der Schule nicht zu denken [2]. Außer Pater Nolten kamen ein sechsjähriges Kind und eine alte Frau in den Flammen um; verbrannt sind auch das Stadtarchiv und der Turmhelm der Pfarrkirche [3].",
       "belege": [
         {
           "zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
@@ -25,6 +29,10 @@
         {
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 23–24"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 28"
         }
       ]
     },
@@ -59,7 +67,7 @@
       ]
     },
     "S-1876": {
-      "text": "Im Kulturkampf hatte Preußen die Aufsicht über alle Schulen allein dem Staat übertragen (Schulaufsichtsgesetz vom 11.3.1872) [3]. Um einen Staatszuschuss von 7500 Mark zu erhalten, bot die Stadt an, die Schule „paritätisch“ für beide Konfessionen zu führen und auf das Recht zur Ernennung des Rektors zu verzichten; Kultusminister Falk lehnte am 19.8.1876 trotzdem ab [1][2]. 1876 hatte die Schule 70, 1878 noch 36 Schüler; 1877 konnten 19 Familien das Schulgeld von 90 Mark nicht zahlen [1]. Am 1.10.1878 endete das Progymnasium; Terhalle nennt die Anordnung, es in eine Mittelschule umzuwandeln, „das endgültige Todesurteil“ [2].",
+      "text": "Im Kulturkampf hatte Preußen die Aufsicht über alle Schulen allein dem Staat übertragen (Schulaufsichtsgesetz vom 11.3.1872) [3]. Um einen Staatszuschuss von 7500 Mark zu erhalten, bot die Stadt an, die Schule „paritätisch“ für beide Konfessionen zu führen und auf das Recht zur Ernennung des Rektors zu verzichten; Kultusminister Falk lehnte am 19.8.1876 trotzdem ab [1][2]. 1876 hatte die Schule 70, 1878 noch 36 Schüler; 1877 konnten 19 Familien das Schulgeld von 90 Mark nicht zahlen [1]. Am 1.10.1878 endete das Progymnasium; Terhalle nennt die Anordnung, es in eine Mittelschule umzuwandeln, „das endgültige Todesurteil“ [2]. Auf Drängen der Stadt durfte die Schule als „Rektoratschule“ noch bis Ostern 1879 weiterlaufen; die vom Kultusminister gewollte Mittelschule scheiterte am Widerstand des Kirchenvorstands, der noch 1879 eine private Rektoratschule mit gymnasialem Lehrplan gründete [4].",
       "belege": [
         {
           "zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
@@ -73,6 +81,10 @@
           "zitat": "Gesetz betreffend die Beaufsichtigung des Unterrichts- und Erziehungswesens (11.3.1872), German History in Documents and Images",
           "seite": "",
           "link": "https://germanhistorydocs.org/de/reichsgruendung-bismarcks-deutschland-1866-1890/gesetz-betreffend-die-beaufsichtigung-des-unterrichts-und-erziehungswesens-11-maerz-1872"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 32"
         }
       ]
     },
@@ -165,7 +177,7 @@
       ]
     },
     "S-1946": {
-      "text": "Vreden lag in der britischen Besatzungszone. Wer im öffentlichen Dienst arbeiten wollte, musste einen Fragebogen der Militärregierung ausfüllen und wurde überprüft [3]. Am 10.10.1945 beschloss der Rat, die Schule im unfertigen früheren HJ-Heim an der Zwillbrocker Straße fortzuführen; am 1.7.1946 wurde sie wiedereröffnet [1]. Weil die Briten Schulleiter Dr. Heinrich Pennekamp als belastet ansahen, leitete die Lehrerin Ehrenfriede Melcop die Schule eine Zeit lang [2]; erst am 11.10.1948 stimmte der Rat seiner Wiedereinsetzung zu [2]. Die Festschrift 1977 erwähnt diese Unterbrechung nicht [1]. Ein Foto des Kollegiums von 1947 zeigt fünf Lehrkräfte, darunter zwei Frauen [4].",
+      "text": "Vreden lag in der britischen Besatzungszone. Wer im öffentlichen Dienst arbeiten wollte, musste einen Fragebogen der Militärregierung ausfüllen und wurde überprüft [3]. Am 10.10.1945 beschloss der Rat, die Schule im unfertigen früheren HJ-Heim an der Zwillbrocker Straße fortzuführen; am 1.7.1946 wurde sie wiedereröffnet [1]. Weil die Briten Schulleiter Dr. Heinrich Pennekamp als belastet ansahen, leitete die Lehrerin Ehrenfriede Melcop die Schule eine Zeit lang [2]; erst am 11.10.1948 stimmte der Rat seiner Wiedereinsetzung zu [2]. Die Festschrift 1977 erwähnt diese Unterbrechung nicht [1]. Ein Foto des Kollegiums von 1947 zeigt fünf Lehrkräfte, darunter zwei Frauen [4]. Auch Tschuschke datiert die Wiedereröffnung der höheren Stadtschule auf den 1.7.1946 [5].",
       "belege": [
         {
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
@@ -183,6 +195,10 @@
         {
           "zitat": "Klein-Reesink: Zur Geschichte des Gymnasiums (1971)",
           "seite": "Foto „Lehrer-Kollegium 1947“"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 38"
         }
       ]
     },
@@ -304,7 +320,7 @@
       ]
     },
     "V-1810": {
-      "text": "Am 13.12.1810 beschloss der französische Senat, große Teile Nordwestdeutschlands dem Kaiserreich einzugliedern; das Königreich Holland war bereits im Juli 1810 an Frankreich gefallen [2]. Vreden, seit 1802/03 Teil des Fürstentums Salm, wurde damit französisch, zunächst im Departement Ober-Yssel, später im Departement der Lippe [1]. Für kurze Zeit lagen Vreden und das niederländische Hinterland im selben Staat [1].",
+      "text": "Am 13.12.1810 beschloss der französische Senat, große Teile Nordwestdeutschlands dem Kaiserreich einzugliedern; das Königreich Holland war bereits im Juli 1810 an Frankreich gefallen [2]. Vreden, seit 1802/03 Teil des Fürstentums Salm, wurde damit französisch, zunächst im Departement Ober-Yssel, später im Departement der Lippe [1]. Für kurze Zeit lagen Vreden und das niederländische Hinterland im selben Staat [1]. Mit der endgültigen Übergabe am 28.2.1811 wurden die Einwohner Vredens französische Bürger [4].",
       "belege": [
         {
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
@@ -318,11 +334,15 @@
         {
           "zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
           "seite": "S. 33"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 28"
         }
       ]
     },
     "V-1815": {
-      "text": "Mit einer Verordnung vom 30.4.1815 gliederte der preußische König seinen Staat in zehn Provinzen und schuf damit die Provinz Westfalen; der Wiener Kongress bestätigte die Gebietsgewinne [2]. 1816 kam Vreden zum neuen Kreis Ahaus [1]. Für die Schule bedeutete das: preußische Schulaufsicht, staatlich geprüfte Lehrer und ab 1820 ein Zuschuss aus dem Münsterischen Studienfonds [1][3].",
+      "text": "Mit einer Verordnung vom 30.4.1815 gliederte der preußische König seinen Staat in zehn Provinzen und schuf damit die Provinz Westfalen; der Wiener Kongress bestätigte die Gebietsgewinne [2]. 1816 kam Vreden zum neuen Kreis Ahaus [1]. Für die Schule bedeutete das: preußische Schulaufsicht, staatlich geprüfte Lehrer und ab 1820 ein Zuschuss aus dem Münsterischen Studienfonds [1][3]. Der Kreis Ahaus wurde am 10.8.1816 eingerichtet [4]. Bernhard Rave, seit 1820 Bürgermeister, war nach Tschuschke wesentlich am Zustandekommen des Progymnasiums beteiligt [4].",
       "belege": [
         {
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
@@ -336,6 +356,10 @@
         {
           "zitat": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
           "seite": "S. 35"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 28–29"
         }
       ]
     },
@@ -353,7 +377,7 @@
       ]
     },
     "V-1938": {
-      "text": "Jüdische Familien sind in Vreden seit Anfang des 14. Jahrhunderts belegt; ihre Zahl erreichte 1852 mit 111 Personen den Höchststand [5]. 1925 lebten 53 Jüdinnen und Juden in der Stadt (1,5 % von 3.440 Einwohnern), am 10.10.1938 noch 41 [5]. Die Synagoge stand an der Twickelerstraße; Mikwe und Unterrichtsraum lagen im Haus des Synagogendieners nebenan [5]. In der Pogromnacht wurde die Vredener Synagoge zerstört; Schaufenster jüdischer Geschäfte wurden eingeschlagen, Wohnungen verwüstet, und es kam zu einem Totschlag und schweren Körperverletzungen [4]. 1948 verurteilte das Landgericht Münster vier Angeklagte aus Vreden zu Zuchthausstrafen zwischen sechs Monaten und einem Jahr [4]. Seit 2000 erinnert eine Gedenkstätte an der Twicklerstraße an 23 jüdische Opfer aus Vreden [2]. Kaplan Dr. Leo Grüner forderte in einer Predigt die Jugendlichen, die an der Zerstörung der Synagoge beteiligt waren, auf, die Kirche zu verlassen [4]. Verhaftet wurde er nach Lahrkamp am 17.2.1941 wegen einer anderen Predigt [3]; Terhechte schreibt, solche mutigen Stellungnahmen hätten ihn ins Gefängnis und fast ins KZ gebracht [4]. Nach dem Pogrom sank die Zahl der jüdischen Einwohner rasch: 1939 waren es 19, 1940 noch 11, im Dezember 1941 noch 4; seit Februar 1942 lebte kein Jude mehr in Vreden [5].",
+      "text": "Jüdische Familien sind in Vreden seit Anfang des 14. Jahrhunderts belegt; ihre Zahl erreichte 1852 mit 111 Personen den Höchststand [5]. 1925 lebten 53 Jüdinnen und Juden in der Stadt (1,5 % von 3.440 Einwohnern), am 10.10.1938 noch 41 [5]. Die Synagoge stand an der Twickelerstraße; Mikwe und Unterrichtsraum lagen im Haus des Synagogendieners nebenan [5]. In der Pogromnacht wurde die Vredener Synagoge zerstört; Schaufenster jüdischer Geschäfte wurden eingeschlagen, Wohnungen verwüstet, und es kam zu einem Totschlag und schweren Körperverletzungen [4]. 1948 verurteilte das Landgericht Münster vier Angeklagte aus Vreden zu Zuchthausstrafen zwischen sechs Monaten und einem Jahr [4]. Seit 2000 erinnert eine Gedenkstätte an der Twicklerstraße an 23 jüdische Opfer aus Vreden [2]. Kaplan Dr. Leo Grüner forderte in einer Predigt die Jugendlichen, die an der Zerstörung der Synagoge beteiligt waren, auf, die Kirche zu verlassen [4]. Verhaftet wurde er nach Lahrkamp am 17.2.1941 wegen einer anderen Predigt [3]; Terhechte schreibt, solche mutigen Stellungnahmen hätten ihn ins Gefängnis und fast ins KZ gebracht [4]. Nach dem Pogrom sank die Zahl der jüdischen Einwohner rasch: 1939 waren es 19, 1940 noch 11, im Dezember 1941 noch 4; seit Februar 1942 lebte kein Jude mehr in Vreden [5]. Am 1.4.1938 wurde die evangelische Schule in Vreden wegen zu geringer Schülerzahl geschlossen; im selben Jahr vertrieben die Nationalsozialisten die Franziskaner aus dem St. Antoniusheim [6]. Die Ruine der Synagoge wurde 1944 abgebrochen; seit dem 26.8.1982 erinnert dort eine Gedenktafel [6].",
       "belege": [
         {
           "zitat": "Stadt Vreden: Gedenkfeier Novemberpogrom (Pressemitteilung, 2023)",
@@ -377,20 +401,28 @@
         {
           "zitat": "Höting/Robers: Jüdische Familien in Vreden bis 1942 (2008)",
           "seite": "S. 1125–1129 (Zahlen nach Stadtarchiv Vreden C 181 und zeitgenössischen Zählungen)"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 37, 42"
         }
       ]
     },
     "V-1945": {
-      "text": "Beim Luftangriff vom 21.3.1945 starben nach Terhalle 200 Menschen; 40 % der Häuser wurden zerstört, darunter beide Kirchen und das Schulhaus von 1822. Am 31.3.1945 rückten britische Truppen ein [1].",
+      "text": "Beim Luftangriff vom 21.3.1945 starben nach Terhalle 200 Menschen; 40 % der Häuser wurden zerstört, darunter beide Kirchen und das Schulhaus von 1822. Am 31.3.1945 rückten britische Truppen ein [1]. Schon am 20.3.1945 war Vreden zum ersten Mal schwer bombardiert worden, mit geringerem Schaden. Am 21.3. griffen Bomber in fünf Wellen an; nach Tschuschke starben über 200 Menschen, 40 % der Gebäude wurden zerstört, darunter alle kunsthistorisch wertvollen. Am 31.3.1945 besetzten Einheiten der 53rd Welsh Division die Stadt; am 16.4. bildete sich mit Genehmigung der Militärregierung ein Bürgerausschuss [2].",
       "belege": [
         {
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
           "seite": "S. 34"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 37–38"
         }
       ]
     },
     "V-1969": {
-      "text": "Zum 1.7.1969 wurden die Gemeinde Ammeloe und die Stadt Vreden zur neuen Stadt Vreden zusammengeschlossen [1]. Mit dem Münster/Hamm-Gesetz vom 9.7.1974 wurde der Kreis Ahaus aufgelöst; seit dem 1.1.1975 gehört Vreden zum Kreis Borken [2].",
+      "text": "Zum 1.7.1969 wurden die Gemeinde Ammeloe und die Stadt Vreden zur neuen Stadt Vreden zusammengeschlossen [1]. Mit dem Münster/Hamm-Gesetz vom 9.7.1974 wurde der Kreis Ahaus aufgelöst; seit dem 1.1.1975 gehört Vreden zum Kreis Borken [2]. Tschuschke bestätigt den Zusammenschluss zum 1.7.1969 [3].",
       "belege": [
         {
           "zitat": "Bünermann: Die Gemeinden des ersten Neugliederungsprogramms in Nordrhein-Westfalen (1970)",
@@ -400,6 +432,10 @@
           "zitat": "Gesetz zur Neugliederung der Gemeinden und Kreise des Neugliederungsraumes Münster/Hamm vom 9.7.1974, recht.nrw.de",
           "seite": "",
           "link": "https://recht.nrw.de/lrgv/gesetz/01012000-gesetz-zur-neugliederung-der-gemeinden-und-kreise-des-neugliederungsraumes-3/"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 41"
         }
       ]
     },
@@ -713,16 +749,20 @@
       ]
     },
     "S-1948": {
-      "text": "Noch im Mai 1948 schrieb ein Oberschulrat, Pennekamp müsse an eine andere Schule versetzt werden; gegen seine Unschuldserklärungen standen die positiven Stellungnahmen von NS-Organisationen zu seiner Beförderung 1943 [1]. Am 11.10.1948 stimmte der Rat der Stadt Vreden seiner Wiedereinsetzung einstimmig zu; unterrichtet hatte er schon vorher wieder [1]. Terhechte beschreibt die Zeit nach 1945 als Zeit des Verdrängens und der „Persilscheine“: Die Schuld schob man „auswärtigen“ Nazis zu [1].",
+      "text": "Noch im Mai 1948 schrieb ein Oberschulrat, Pennekamp müsse an eine andere Schule versetzt werden; gegen seine Unschuldserklärungen standen die positiven Stellungnahmen von NS-Organisationen zu seiner Beförderung 1943 [1]. Am 11.10.1948 stimmte der Rat der Stadt Vreden seiner Wiedereinsetzung einstimmig zu; unterrichtet hatte er schon vorher wieder [1]. Terhechte beschreibt die Zeit nach 1945 als Zeit des Verdrängens und der „Persilscheine“: Die Schuld schob man „auswärtigen“ Nazis zu [1]. 1949 wurde die höhere Stadtschule wieder in ein Progymnasium umgewandelt [2].",
       "belege": [
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 720; Landesarchiv NRW, Abt. Westfalen, Personalakte H. Pennekamp (Anm. 68)"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 38"
         }
       ]
     },
     "V-1933": {
-      "text": "Bei der letzten Reichstagswahl vor 1933 erhielt die NSDAP in Vreden nur 12,67 %, in Ammeloe 3,83 % der Stimmen; bei der Volksabstimmung zum „Anschluss“ Österreichs 1938 stimmten in beiden Gemeinden um die 85 % mit „Ja“ [1][2]. Geistiges Zentrum der NSDAP im Kreis Ahaus war Stadtlohn, wo der Schriftsteller Richard Euringer von 1923 bis 1933 lebte; sein Hörspiel „Deutsche Passion“ lief am Gründonnerstag 1933 über alle Reichssender [1]. Vreden wurde von Stadtlohn aus „missionarisch“ betreut [1]. Terhechte beschreibt, wie sich die katholische Mehrheit mit Kreuz und Hakenkreuz arrangierte: 1935 unterzeichneten Kreisleiter und Dechant gemeinsam einen Spendenaufruf für das Winterhilfswerk [1].",
+      "text": "Bei der letzten Reichstagswahl vor 1933 erhielt die NSDAP in Vreden nur 12,67 %, in Ammeloe 3,83 % der Stimmen; bei der Volksabstimmung zum „Anschluss“ Österreichs 1938 stimmten in beiden Gemeinden um die 85 % mit „Ja“ [1][2]. Geistiges Zentrum der NSDAP im Kreis Ahaus war Stadtlohn, wo der Schriftsteller Richard Euringer von 1923 bis 1933 lebte; sein Hörspiel „Deutsche Passion“ lief am Gründonnerstag 1933 über alle Reichssender [1]. Vreden wurde von Stadtlohn aus „missionarisch“ betreut [1]. Terhechte beschreibt, wie sich die katholische Mehrheit mit Kreuz und Hakenkreuz arrangierte: 1935 unterzeichneten Kreisleiter und Dechant gemeinsam einen Spendenaufruf für das Winterhilfswerk [1]. Am 12.1.1932 gründeten die Nationalsozialisten in Vreden eine Ortsgruppe; bei der Reichstagswahl am 31.7.1932 erhielten sie 15,2 %, die Zentrumspartei 73,2 % [3].",
       "belege": [
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
@@ -731,6 +771,10 @@
         {
           "zitat": "Terhalle: Vreden an der Jahrtausendwende (1999)",
           "seite": "S. 466, 481 (nach Terhechte 2008, Anm. 29)"
+        },
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 36"
         }
       ]
     },
@@ -761,6 +805,37 @@
         {
           "zitat": "Terhechte: Der Judasbaum (2008)",
           "seite": "S. 679"
+        }
+      ]
+    },
+    "S-1759": {
+      "text": "Ab 1736 wurden am Vredener Gymnasium auch Kirchenrecht und Heilige Schrift gelehrt [1]. 1759 beschloss das Provinzkapitel der Observanten in Münster, in Vreden ein philosophisches Studium einzurichten; im September 1760 begann es mit Unterstützung des Magistrats [1]. Damit stieg die Schule nach Tschuschke zu einem „Hauptgymnasium“ auf [1].",
+      "belege": [
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 26"
+        }
+      ]
+    },
+    "V-1765": {
+      "text": "Wegen ständiger Grenzstreitigkeiten trafen sich am 30.9.1765 Vertreter der Regierungen des Fürstbistums Münster und Gelderns im Zisterzienserinnenkloster Mariengarden in Groß-Burlo [1]. Der Vertrag, die „Burloer Konvention“, wurde am 19.10.1765 geschlossen und im folgenden Jahr ratifiziert; 1766 setzte man entlang der Grenze Steine mit den Landeswappen, die zum Teil noch heute gültig sind [1].",
+      "belege": [
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 26"
+        }
+      ]
+    },
+    "S-1965": {
+      "text": "Tschuschke nennt den 22.7.1965 als Tag, an dem das Vredener Progymnasium in ein Vollgymnasium umgewandelt wurde [1]. Ein Zeitungsbericht in der Fotochronik der Familie Zeller nennt dagegen den 22.6.1965 als Datum der Beurkundung durch Kultusminister Mikat [2].",
+      "belege": [
+        {
+          "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
+          "seite": "S. 40"
+        },
+        {
+          "zitat": "Zeller: Chronik des Progymnasiums / Gymnasiums Georgianum 1961–1970, Bd. I",
+          "seite": "Zeitungsbericht 1965"
         }
       ]
     }
