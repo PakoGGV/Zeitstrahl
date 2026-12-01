@@ -8,7 +8,7 @@
         {
           "id": "groeteken1922",
           "kurz": "Groeteken: Geschichte des Gymnasiums Georgianum (1922)",
-          "zitat": "Groeteken, F. A.: Geschichte des Gymnasiums Georgianum und des Franziskanerklosters, des Progymnasiums und der Rektoratschule zu Vreden, 2., vermehrte Aufl., Vreden 1922 (1. Aufl. 1911)."
+          "zitat": "Groeteken, Friedrich Albert: Geschichte des Gymnasiums Georgianum und des Franziskanerklosters, des Progymnasiums und der Rektoratschule zu Vreden, 2., vermehrte Aufl., Vreden 1922 (Nachdruck Vreden 1985 als Beiheft III der Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde)."
         },
         {
           "id": "terhalle1977",
@@ -129,7 +129,57 @@
         {
           "id": "lenhard1977",
           "kurz": "Lenhard/Stefan: Vreden während des Zweiten Weltkrieges (1977)",
-          "zitat": "Lenhard, Jörg / Stefan, Reinhard: Vreden während des Zweiten Weltkrieges nach Augenzeugenberichten, in: Studien zur Sprache und Geschichte des Westmünsterlandes. Eine Aufsatzsammlung (Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde 8), Vreden 1977, S. 161–168."
+          "zitat": "Lenhard, Jörg / Stefan, Reinhard: Vreden während des Zweiten Weltkrieges nach Augenzeugenberichten, in: Studien zur Sprache und Geschichte des Westmünsterlandes. Eine Aufsatzsammlung (Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde 8), Vreden 1977, S. 161–188."
+        },
+        {
+          "id": "terhalle1976",
+          "kurz": "Terhalle: Vreden. Landschaft und Geschichte (1976)",
+          "zitat": "Terhalle, Hermann: Vreden. Landschaft und Geschichte (Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde 6), Vreden 1976."
+        },
+        {
+          "id": "beitraege7",
+          "kurz": "Zur Geschichte von Stadt und Stift Vreden im 17. und 18. Jh. (1977)",
+          "zitat": "Zur Geschichte von Stadt und Stift Vreden im 17. und 18. Jahrhundert (Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde 7), Vreden 1977."
+        },
+        {
+          "id": "terhalle1979",
+          "kurz": "Terhalle: Vreden um 1800 (1979)",
+          "zitat": "Terhalle, Hermann: Vreden um 1800. Stift – Stadt – Land (Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde 14), Vreden 1979."
+        },
+        {
+          "id": "terhalle1980",
+          "kurz": "Terhalle: Lebenserinnerungen des Rabbi Selig Wolff oder Paulus Georgi (1980)",
+          "zitat": "Terhalle, Hermann: Lebenserinnerungen des Rabbi Selig Wolff oder Paulus Georgi (Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde 16), Vreden 1980."
+        },
+        {
+          "id": "terhalle1983grenze",
+          "kurz": "Terhalle: Die Kennzeichnung der münsterisch-geldrischen Grenze (1983)",
+          "zitat": "Terhalle, Hermann: Die Kennzeichnung der münsterisch-geldrischen Grenze durch die Burloer Konvention von 1765, in: Grenslandontmoetingen – Grenzlandbegegnungen 5, Borken/Winterswijk 1983, S. 48–58."
+        },
+        {
+          "id": "terhalle1984grenze",
+          "kurz": "Terhalle: Von der Territorialgrenze zur Staatsgrenze (1984)",
+          "zitat": "Terhalle, Hermann: Von der Territorialgrenze zur Staatsgrenze. Die Entstehung der westfälisch-niederländischen Grenze, in: Spieker 30 (1984), S. 3–23."
+        },
+        {
+          "id": "luebbering1981",
+          "kurz": "Lübbering: Kloster Burlo (1981)",
+          "zitat": "Lübbering, Hermann: Kloster Burlo. Geschichte des Klosters Mariengarden in Groß-Burlo (Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde 20), Vreden 1981."
+        },
+        {
+          "id": "kremer1985",
+          "kurz": "Kremer: Die Heimat im Zweiten Weltkrieg (1985)",
+          "zitat": "Kremer, Georg: Die Heimat im Zweiten Weltkrieg 1939–1945. Erinnerungen (Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde 30), Vreden 1985."
+        },
+        {
+          "id": "tenhagen1939",
+          "kurz": "Tenhagen: Gesammelte Abhandlungen zur Vredener Geschichte (1939)",
+          "zitat": "Tenhagen, Friedrich: Gesammelte Abhandlungen zur Vredener Geschichte, Vreden 1939 (Nachdruck Vreden 1975 als Beiheft I der Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde)."
+        },
+        {
+          "id": "vredenvb1982",
+          "kurz": "Stadt Vreden: Verwaltungsbericht 1982 (1983)",
+          "zitat": "Stadt Vreden: Verwaltungsbericht 1982, Vreden 1983."
         }
       ]
     },
