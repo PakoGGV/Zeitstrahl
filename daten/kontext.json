@@ -609,7 +609,7 @@
       ]
     },
     "W-1989": {
-      "text": "Am 9.11.1989 öffnete die DDR-Führung nach massenhaften Protesten und Ausreisen die Grenzübergänge in Berlin [1]. Am 3.10.1990 wurde der Beitritt der DDR zum Geltungsbereich des Grundgesetzes wirksam [2].",
+      "text": "Am 9.11.1989 öffnete die DDR-Führung nach massenhaften Protesten und Ausreisen die Grenzübergänge in Berlin [1]. Am 3.10.1990 wurde der Beitritt der DDR zum Geltungsbereich des Grundgesetzes wirksam [2]. Am Georgianum diskutierten im August 1990 115 Schülerinnen und Schüler der Stufe 13 auf einem deutschlandpolitischen Seminar über die Vereinigung; dabei waren Lehrer der Erweiterten Oberschule aus Elsterwerda, der Partnerstadt Vredens in Brandenburg [3]. Im Oktober 1990 besuchten die Leistungskurse Erdkunde und Geschichte Elsterwerda, im November kam die dortige Schülervertretung nach Vreden [4].",
       "belege": [
         {
           "zitat": "Bundeszentrale für politische Bildung: Deutschland-Chronik, 9. November 1989",
@@ -620,6 +620,14 @@
           "zitat": "Bundeszentrale für politische Bildung: Deutschland-Chronik, 3. Oktober 1990",
           "seite": "",
           "link": "https://www.bpb.de/geschichte/zeitgeschichte/deutschland-chronik/132226/3-oktober-1990"
+        },
+        {
+          "zitat": "Ruhr Nachrichten, 27.8.1990",
+          "seite": "„Deutsche Einigung diskutiert“"
+        },
+        {
+          "zitat": "Ruhr Nachrichten, 22.12.1990",
+          "seite": "„Kontakte werden vertieft“"
         }
       ]
     },
@@ -962,19 +970,6 @@
         }
       ]
     },
-    "S-2026b": {
-      "text": "Am Gymnasium Georgianum wurde 2026 die Schülergenossenschaft „Snack-o-mingo“ gegründet [1]. Sie betreibt den Schulkiosk; das Management übernehmen Schülerinnen und Schüler des Projektkurses „Kiosk“ der Q1, betreut von Herrn Stapelbroek [2].",
-      "belege": [
-        {
-          "zitat": "Münsterland Zeitung (Ausgabe Ahaus), 26.6.2026",
-          "seite": "S. 23"
-        },
-        {
-          "zitat": "Auskunft der Schulleitung des Gymnasiums Georgianum",
-          "seite": "2.12.2026"
-        }
-      ]
-    },
     "V-2020": {
       "text": "Damit die Abstandsregeln eingehalten werden konnten, tagte der Rat der Stadt Vreden ab 2020 im überdachten Innenhof des Georgianums [1]; dort fand auch die erste Sitzung des neuen Rates am 18.11.2020 statt [2]. Noch im Februar 2022 lud die Stadt zu Ratssitzungen in den Innenhof ein [3]. Die Abiturientia 2020 wurde in einer feierlichen Schulentlassfeier verabschiedet, musste aber auf den Abiball verzichten [4]. Im Dezember 2020 war Distanzunterricht ab Klasse 8 verpflichtend; bei den Jüngeren entschieden die Eltern, ob ihre Kinder zu Hause blieben [5].",
       "belege": [
@@ -1039,6 +1034,23 @@
         {
           "zitat": "Gymnasium Georgianum: Jahresrückblick 1994 (Schulbrief von Dr. Hermann Terhalle, Dezember 1994)",
           "seite": "Abschnitt „Musik“"
+        }
+      ]
+    },
+    "V-1970": {
+      "text": "Seit 1967 kamen Kinder aus Stadtlohn, ab 1969 auch aus Südlohn und Oeding ans Georgianum [1]. 1990 waren von 949 Schülerinnen und Schülern 303 aus Stadtlohn und 113 aus Südlohn und Oeding [2]. Für sie wurde 1990 der Schulbusverkehr verbessert: ein zweiter Bus morgens auf der Linie Stadtlohn–Spoor–Vreden, ein dritter mittags über Wenningfeld und eine zusätzliche Verbindung von Südlohn und Oeding zur zweiten Stunde [3].",
+      "belege": [
+        {
+          "zitat": "Terhalle: Das Georgianum in den Jahren 1993 bis 1995 (1995)",
+          "seite": "S. 1"
+        },
+        {
+          "zitat": "Ruhr Nachrichten, 24.12.1990",
+          "seite": "„Am Gymnasium steigen die Schülerzahlen“"
+        },
+        {
+          "zitat": "Ruhr Nachrichten, 22.12.1990",
+          "seite": "„Mehr Busse eingesetzt“"
         }
       ]
     }
