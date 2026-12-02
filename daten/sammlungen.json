@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-01",
+  "stand": "2026-12-02",
   "sammlungen": [
     {
       "key": "schulleiter",
@@ -279,11 +279,29 @@
           "quelle": "Exponat im Bestand des Gymnasiums"
         },
         {
+          "zeit": "1968–1977",
+          "titel": "das Abitur verändert sich",
+          "text": "1968 legten die ersten vier Oberprimaner das Abitur ab: schriftlich Deutsch, Mathematik und zwei Sprachen, wer abwich, musste in die mündliche Prüfung. Bis 1973 blieben die Klassen bis zur Oberprima zusammen. 1974 bis 1976 galt ein eigenes, vom Schulkollegium in Münster genehmigtes Übergangsmodell mit Grund- und Leistungsfächern, ab 1977 das Kurssystem der reformierten Oberstufe.",
+          "quelle": "Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 14; Münsterland Zeitung, 19.6.1993"
+        },
+        {
+          "zeit": "1968 · 1969",
+          "titel": "Abiturthemen im Fach Deutsch",
+          "text": "Vor der Oberstufenreform schrieben alle eine fünfstündige Deutscharbeit, oft einen „Besinnungsaufsatz“. Ein Thema von 1968: „Kritik – ein Recht, eine Pflicht, eine Gefahr“.",
+          "quelle": "Reinkensmeier, Fritz: Themenwandel. Deutsch als schriftliches Abiturfach in den letzten 25 Jahren, in: Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 14 f."
+        },
+        {
           "zeit": "1980er",
           "titel": "der erste Computer",
           "text": "Ein Apple IIe mit Diskettenlaufwerk aus dem Schulbesitz.",
           "bild": "img/apple-iie.jpg",
           "quelle": "Exponat im Schulbesitz"
+        },
+        {
+          "zeit": "1992/93",
+          "titel": "Informatik-AGs",
+          "text": "Für die Klassen 9 und 10 gibt es Arbeitsgemeinschaften in Informatik: Textverarbeitung und Tabellenkalkulation, erste eigene Programme und kleine „Roboter“ aus Modellbaukästen. Fast 80 % eines Jahrgangs machen mit, besonders viele Mädchen.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Münsterland Zeitung, 30.12.1993"
         }
       ]
     },
@@ -340,6 +358,195 @@
       ]
     },
     {
+      "key": "sport",
+      "titel": "Sport am Georgianum",
+      "symbol": "sport",
+      "einleitung": "Sportfeste, Wettkämpfe, Meisterschaften und Sportabzeichen. Bitte bei jedem Foto angeben, woher es stammt und ob die abgebildeten Personen einverstanden sind.",
+      "eintraege": [
+        {
+          "zeit": "1968",
+          "titel": "das „Sportabitur“",
+          "text": "Zum ersten Abitur gehört ein eigenes Sportabitur mit Leichtathletik und Prüfungsteilen in der Halle.",
+          "quelle": "Münsterland Zeitung, 19.6.1993"
+        },
+        {
+          "zeit": "1991",
+          "titel": "Sportfest mit 35 Angeboten",
+          "text": "Kurz vor den Sommerferien gibt es statt Wettkampf ein großes Fest: Kanufahren, Selbstverteidigung für Mädchen, Voltigieren, Tanz, Triathlon, Orientierungslauf und vieles mehr.",
+          "quelle": "Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 57"
+        },
+        {
+          "zeit": "1992",
+          "titel": "Sportabzeichen",
+          "text": "Im Sportabzeichen-Wettbewerb der Schulen des Kreises Borken wird das Georgianum in der Oberstufe Erster, in der Sekundarstufe I Dritter.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+        },
+        {
+          "zeit": "März 1993",
+          "titel": "Nordrhein-Westfalen-Meister im Handball",
+          "text": "Die Handball-Schulmannschaft gewinnt beim Landessportfest in Münster das Endspiel gegen Geldern 28:25 nach Verlängerung – als erstes Team des Gymnasiums überhaupt ein NRW-Titel.",
+          "quelle": "Münsterland Zeitung, 30.3.1993; Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+        },
+        {
+          "zeit": "2012",
+          "titel": "296 Sportabzeichen",
+          "text": "296 Urkunden und Nadeln für Schülerinnen und Schüler des Gymnasiums.",
+          "quelle": "Münsterland Zeitung, 23.2.2012"
+        },
+        {
+          "zeit": "2012",
+          "titel": "Kreismeister im Fußball",
+          "text": "Die Mannschaft der Jahrgänge 2000 bis 2002 gewinnt die Schulkreismeisterschaft.",
+          "quelle": "Münsterland Zeitung, 26.4.2012"
+        },
+        {
+          "zeit": "2014",
+          "titel": "Schach-AG",
+          "text": "Seit vielen Jahren gibt es eine Schach-AG; 2014 richtet das Georgianum die Schulschachmeisterschaft aus.",
+          "quelle": "Münsterland Zeitung, 13.9.2014"
+        },
+        {
+          "zeit": "2017",
+          "titel": "Sportabzeichen-Wettbewerb",
+          "text": "Im Kreis Borken belegt das Georgianum unter den Schulen mit mehr als 450 Schülern den zweiten Platz.",
+          "quelle": "Münsterland Zeitung, 3.5.2017"
+        },
+        {
+          "zeit": "2025 · 2026",
+          "titel": "die neue Dreifachsporthalle",
+          "text": "Grundstein mit Zeitkapsel im Februar 2025, Eröffnung im September 2026: mehr Platz für den Sportunterricht.",
+          "quelle": "Münsterland Zeitung, 6.2.2025, 14.9.2026 und 17.10.2026"
+        }
+      ]
+    },
+    {
+      "key": "kultur",
+      "titel": "Kultur am Georgianum",
+      "symbol": "kultur",
+      "einleitung": "Theater, Musik, Kunst und Schülerzeitungen: was Schülerinnen und Schüler neben dem Unterricht auf die Bühne und aufs Papier gebracht haben. Bitte bei jedem Foto angeben, woher es stammt.",
+      "eintraege": [
+        {
+          "zeit": "1758",
+          "titel": "lateinische Gedichte",
+          "text": "Präfekt Meletius Froitzheim schreibt lateinische Gedichte und ein Epos, die Schüler öffentlich vortragen. Sein handschriftlicher Band übersteht den Stadtbrand von 1811.",
+          "quelle": "Groeteken (1922), S. 17–27"
+        },
+        {
+          "zeit": "1769",
+          "titel": "Schultheater „Martialis“",
+          "text": "51 Schüler spielen mit, 15 davon aus Holland; eingeübt vom Musik- und Tanzmeister Balthasar Soentgen.",
+          "bild": "img/martialis1769.jpg",
+          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Groeteken (1922), S. 27"
+        },
+        {
+          "zeit": "1976/77 · 1982",
+          "titel": "die Schülerzeitung „Antenne“",
+          "text": "Gegründet 1976 oder 1977; zu Weihnachten 1982 feiert sie fünf Jahre. Auflage 500, Redaktion aus Vreden, Stadtlohn, Südlohn und Weseke; Themen: Frieden und Atomkrieg, Asyl, amnesty international.",
+          "bild": "img/antenne1982.jpg",
+          "quelle": "„Antenne“, Opus 11 (Exponat im Schulbesitz); Münsterland Zeitung, 25.4.2019"
+        },
+        {
+          "zeit": "um 1977–1993",
+          "titel": "das Schülertheater",
+          "text": "Rund 15 Jahre und 20 Inszenierungen lang macht Wolfgang W. Doempke mit Schülerinnen und Schülern Theater, unter anderem „Romulus der Große“, „Leben des Galilei“, „Die Physiker“, „Der Besuch der alten Dame“, „Der Richter und sein Henker“ (1990), „Die Nashörner“ (1991) und „Wer hat Angst vor Virginia Woolf?“. Das Bühnenbild bauen oft Kunstkurse. Die Plakate fast aller Stücke hängen seitdem im alten Foyer.",
+          "quelle": "Doempke, Wolfgang W.: Mit Kommissar Bärlach, absurden Nashörnern, Virginia Woolf zum Theaterjubiläum 1992, in: Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 57–64; Münsterland Zeitung, 16.11.1993"
+        },
+        {
+          "zeit": "um 1978 (vermutlich)",
+          "titel": "die erste Matinee",
+          "text": "2017 zählt die Zeitung die 40. Matinee, die erste war demnach um 1978. 1992 lädt die Schule „traditionsgemäß“ in der Vorweihnachtszeit ein; heute liegt die Matinee im Januar oder Februar.",
+          "quelle": "Münsterland Zeitung, 19.12.1992 und 31.1.2017"
+        },
+        {
+          "zeit": "3.6.1980",
+          "titel": "„LOOK-IN“",
+          "text": "Die Zeitung aller weiterführenden Schulen Vredens (1000 Exemplare) gibt ihr Konzept „ohne Politik“ auf: „Atomkraft – ja oder nein?“",
+          "bild": "img/lookin1980.jpg",
+          "quelle": "„LOOK-IN“ Nr. 5 (Exponat im Schulbesitz)"
+        },
+        {
+          "zeit": "1980",
+          "titel": "die Big Band",
+          "text": "Milovan Martinovic gründet die Big Band. Ihre Ehemaligen spielen ab 1991 als „Euregio-Jazz-Orchester“ weiter, in der Schule entsteht eine neue Big Band.",
+          "quelle": "Paßen, Heinz Gerd: Musikalisches Leben am Georgianum, in: Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 65"
+        },
+        {
+          "zeit": "1988 · 1989",
+          "titel": "„TUBA – das Sprachrohr“",
+          "text": "Sieben Schülerinnen und Schüler gründen Ende November 1988 die „TUBA“: Reportagen über das Brennelement-Zwischenlager Ahaus, Waffenexporte und „Vierzig Jahre DDR“.",
+          "bild": "img/tuba1989.jpg",
+          "quelle": "„TUBA“, Machwerk 2 (Exponat im Schulbesitz)"
+        },
+        {
+          "zeit": "1989–1991",
+          "titel": "Matineen im Advent",
+          "text": "Die Matinee am dritten oder vierten Adventssonntag zeigt, was die musikalischen AGs können – etwa Eisslers „Galilei“-Musik (1989), die Oper „Insalata Italiana“ in drei Akten und sieben Minuten (1990) und einen Vorgeschmack auf die Rockoper „Mega-Modul“ (1991). Rund 110 Schülerinnen und Schüler spielen in Bläserkreis, Big Band, Jazz-Rock-Gruppe, Chören, Streicher- und Flötenensemble.",
+          "quelle": "Paßen, Heinz Gerd: Musikalisches Leben am Georgianum, in: Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 65; Ruhr Nachrichten 1990 (ebd. abgebildet)"
+        },
+        {
+          "zeit": "20./22.3.1992",
+          "titel": "„Studio 13 – Klappe 20“",
+          "text": "Zum Theaterjubiläum spielen Theater-AG und Jazz-Dance-Ensemble eine Revue aus Sketchen und Tanz, dazu gibt es eine Ausstellung mit Requisiten und Kulissen aus 15 Jahren Schultheater.",
+          "quelle": "Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 64"
+        },
+        {
+          "zeit": "20.12.1992",
+          "titel": "Matinee von Barock bis Rock",
+          "text": "„Traditionsgemäß“ lädt das Gymnasium in der Vorweihnachtszeit zur Matinee: Bläserkreis, eine sechste Klasse, Flötenorchester, Gospelchor, Big Band und Streichorchester im überfüllten Konzertsaal.",
+          "quelle": "Münsterland Zeitung, 19.12.1992 und 22.12.1992"
+        },
+        {
+          "zeit": "Dezember 1992",
+          "titel": "„Androklus und der Löwe“",
+          "text": "Nach acht Monaten Proben spielt die 1991 neu gegründete Theatergruppe Shaws Komödie über Christen im alten Rom.",
+          "quelle": "Münsterland Zeitung, 28.11.1992; Ruhr Nachrichten, 10.12.1992; Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+        },
+        {
+          "zeit": "Januar 1993",
+          "titel": "englisches Theater",
+          "text": "Zum ersten Mal spielt eine englische Theatergruppe aus Leeds in der Schule, für die Klassen 9 bis 13.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+        },
+        {
+          "zeit": "Frühjahr 1993",
+          "titel": "Rockoper „Megamodul“",
+          "text": "Fast zwei Jahre Vorbereitung, rund 50 Helferinnen und Helfer hinter der Bühne und ebenso viele Mitwirkende auf der Bühne: Musik-AG, Theater-AG, Tanz-AG, Kunst- und Physikkurse spielen drei ausverkaufte Vorstellungen.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Münsterland Zeitung, 30.9.1992"
+        },
+        {
+          "zeit": "November 1993",
+          "titel": "„Hexenjagd“",
+          "text": "Theater-AG und Jazz-Tanz-AG spielen Arthur Millers Drama über die Hexenprozesse von Salem. Damit endet „zunächst die 18jährige erfolgreiche Theaterarbeit“ am Gymnasium.",
+          "quelle": "Münsterland Zeitung, 16.11.1993"
+        },
+        {
+          "zeit": "1993/94",
+          "titel": "der Kunstkalender",
+          "text": "Die Fachschaft Kunst gibt jedes Jahr einen Kalender mit Arbeiten von Schülerinnen und Schülern heraus; der Erlös geht an die Patenschule in Namibia. Etwa die Hälfte der rund 800 Kalender wird in Stadtlohn verkauft.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994)"
+        },
+        {
+          "zeit": "um 1994",
+          "titel": "„P.O.G.O.“",
+          "text": "„Nach einer langen Zeit des Wartens“ wieder eine Schülerzeitung – erstmals am Computer gesetzt.",
+          "bild": "img/pogo1994.jpg",
+          "quelle": "„P.O.G.O. – publizistisches Organ gymnasialer Opposition“, Ausgabe 1 (Exponat im Schulbesitz)"
+        },
+        {
+          "zeit": "Juni 1995",
+          "titel": "die „Jungregisseure“",
+          "text": "Ein neues, junges Ensemble aus den Klassen 6 und 7 spielt mit vier Schülerinnen und Schülern als Regie Horváths „Himmelwärts“, vor rund 280 Zuschauern.",
+          "quelle": "Münsterland Zeitung, 13.6.1995; Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994)"
+        },
+        {
+          "zeit": "2011–2020",
+          "titel": "Matinee-Mottos",
+          "text": "Musikalische Reise durch Europa (2011), Kino-Hits (2012), Typisch Deutsch (2013), Sing and Swing (2014), Musical Highlights (2015), Weltweit (2016), Have a nice day (2017), Klasse(n)Hits (2018), durch die 2000er (2019), Film-Musik (2020) – jeweils an einem Freitagabend und Sonntagvormittag, meist vor rund 1000 Zuschauerinnen und Zuschauern.",
+          "quelle": "Münsterland Zeitung, 21.2.2011, 6.2.2012, 28.1.2013, 3.2.2014, 26.1.2015, 22.1.2016, 31.1.2017, 30.1.2018, 4.2.2019, 27.1.2020"
+        }
+      ]
+    },
+    {
       "key": "spuren",
       "titel": "Schmierereien und Spuren",
       "symbol": "spuren",
@@ -384,6 +591,100 @@
           "titel": "„die Abtritte mangeln noch immer“",
           "text": "Die Schule im Kloster hatte drei Klassenzimmer – und keine Toiletten.",
           "quelle": "Terhalle (1977), S. 23"
+        }
+      ]
+    },
+    {
+      "key": "sv",
+      "titel": "Schüler­vertretung",
+      "symbol": "sv",
+      "einleitung": "Wann die Schülervertretung (früher SMV) am Georgianum entstand, ist noch nicht belegt – Hinweise, Protokolle und Fotos sind willkommen.",
+      "eintraege": [
+        {
+          "zeit": "1993",
+          "titel": "„kein Angebotsladen“",
+          "text": "Bei ihrer Jahrestagung in Ellewick und im Schüler-Lehrer-Café diskutiert die SV ihr Selbstverständnis: Sie funktioniere nur, wenn die Mehrheit der Schülerinnen und Schüler sie aktiv trägt.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+        },
+        {
+          "zeit": "1993",
+          "titel": "der erste Schülersprechtag",
+          "text": "Auf Antrag der SV gibt es erstmals einen eigenen Sprechtag für die Schülerinnen und Schüler der Stufen 9 bis 13. Im Herbst holt die SV zwei russische Liedermacher zu Konzerten in die Schule.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+        },
+        {
+          "zeit": "1994",
+          "titel": "Pizzeria und Suppenautomat",
+          "text": "Die Oberstufen-Pizzeria ist Treffpunkt; die SV wünscht sich auch eine für die Mittelstufe und einen Automaten für heiße Getränke und Suppen.",
+          "quelle": "Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994)"
+        }
+      ]
+    },
+    {
+      "key": "ehemalige",
+      "titel": "Ehemaligen­verein",
+      "symbol": "ehemalige",
+      "einleitung": "Der Verein der ehemaligen Schülerinnen und Schüler und Freunde des Georgianums – heute ALUMNIanum – hält Kontakt zur Schule und fördert sie.",
+      "eintraege": [
+        {
+          "zeit": "1844",
+          "titel": "ein Geschenk für die Bibliothek",
+          "text": "Ein ehemaliger Schüler, inzwischen Arzt im niederländischen Leeuwarden, schenkt der Schule Band 4 der Werke des Justus Lipsius (Antwerpen 1637).",
+          "quelle": "Exponat im Schulbesitz (Vermerk im Buch)"
+        },
+        {
+          "zeit": "1921",
+          "titel": "Heimatfest der Ehemaligen",
+          "text": "Ein erstes großes Treffen ehemaliger Schüler (siehe „Georgianum feiert“).",
+          "quelle": "Groeteken (1922), S. 49–50"
+        },
+        {
+          "zeit": "1968",
+          "titel": "Neugründung",
+          "text": "Im Jahr des ersten Abiturs wird der Verein der ehemaligen Schüler und Freunde des Gymnasiums neu gegründet.",
+          "quelle": "Münsterland Zeitung, 30.9.1992"
+        },
+        {
+          "zeit": "1971",
+          "titel": "das erste Treffen",
+          "text": "Die „Ehemaligen und Freunde des Georgianums“ treffen sich mit eigener Festschrift.",
+          "quelle": "Festschrift zur Wiedersehensfeier der Ehemaligen und Freunde des Georgianums, 1971 (Schulbesitz)"
+        },
+        {
+          "zeit": "1974 · 1977 · 1980",
+          "titel": "Feste der Ehemaligen",
+          "text": "Neuer Vorstand 1974; 1977 ein großer Festball zum 300-jährigen Jubiläum im Saalbau Kleine, 1980 das fünfte Ehemaligenfest in der Gaxeler Schützenhalle.",
+          "quelle": "Hilbing, Gerd: Neuntes Ehemaligentreffen im Gymnasium, in: Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 66 f."
+        },
+        {
+          "zeit": "1989–1993",
+          "titel": "Aufbau der Schülerbibliothek",
+          "text": "Weil die Mitgliedsbeiträge steigen, beschließt der Vorstand 1989, die Schule stärker zu fördern: 6000 DM fließen in den Aufbau einer Schülerbibliothek; jedes Buch trägt einen Stempel des Vereins. Die Leserzahlen steigen, in den großen Pausen ist der Andrang groß.",
+          "quelle": "Hilbing, in: Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 66; Schulbrief „Jahresrückblick 1993“"
+        },
+        {
+          "zeit": "September 1992",
+          "titel": "zum ersten Mal in der Schule",
+          "text": "Am 26. September 1992 findet das neunte Treffen seit 1968 erstmals im Gymnasium statt, mit rund 400 Gästen. Der Verein hat in drei Jahren unter anderem Fotos für das Schularchiv, einen Jazz-Blues-Workshop, das Rock-Musical „Hänsel und Gretel“ und Klassenfahrten unterstützt.",
+          "quelle": "Münsterland Zeitung, 30.9.1992; Hilbing, in: Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 66 f."
+        },
+        {
+          "zeit": "2012",
+          "titel": "neuer Name: Alumnianum",
+          "text": "Der Förder- und Ehemaligenverein gibt sich einen neuen Namen und einen neuen Vorstand.",
+          "quelle": "Münsterland Zeitung, 13.1.2012"
+        },
+        {
+          "zeit": "2023",
+          "titel": "musikalisch-literarische Matinee",
+          "text": "Das Alumnianum lädt zu einer musikalisch-literarischen Matinee ein.",
+          "quelle": "Münsterland Zeitung, 23.6.2023"
+        },
+        {
+          "zeit": "2026",
+          "titel": "50 Jahre nach dem Abitur",
+          "text": "Ehemalige des Abiturjahrgangs 1976 treffen sich in der Schule und spenden an den Förderverein.",
+          "quelle": "Münsterland Zeitung, 30.6.2026"
         }
       ]
     }

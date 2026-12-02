@@ -43,6 +43,7 @@ BLOBS = {
     '/_blob/73f244a90aaf84c92dab77453026934d': 'img/pogo1994.jpg',
     '/_blob/c97120c02c4939dead6e312631d59f7f': 'img/lookin1980.jpg',
     '/_blob/a97fe7f81993aa6f719fcd13087faacb': 'img/kirchturmblick1971.jpg',
+    '/_blob/5ff7b884e97fe762269b4e9d7fa2a363': 'img/terhalle1995-doku.jpg',
 }
 EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
           '1921–1933', '1933–1945', '1945–1965', '1965–2000', '2000 → 2027']

@@ -269,10 +269,10 @@ button.s-box{border:0;cursor:pointer;font:600 16px Inter,sans-serif;padding:8px 
 #dlg textarea.k-auftrag{height:160px}
 
 /* Sammlungen */
-.sammel{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.sammel{display:grid;grid-template-columns:repeat(auto-fill,minmax(235px,1fr));gap:12px}
 .sammel-k{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:14px 16px;text-decoration:none;color:#1d2433;box-shadow:0 2px 8px rgba(29,36,51,.12);font-size:18px}
 .sammel-k:hover{background:#fdf6ea}
-.sammel-k b{font-family:Oswald,sans-serif;font-weight:600;font-size:21px}
+.sammel-k b{font-family:Oswald,sans-serif;font-weight:600;font-size:21px;min-width:0;hyphens:manual;overflow-wrap:break-word}
 .s-reiter{display:flex;flex-wrap:wrap;gap:8px;padding:10px 16px;background:#e9e3d6;position:sticky;top:58px;z-index:4}
 .s-tab{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #c9c1b0;border-radius:12px;padding:8px 14px;text-decoration:none;color:#1d2433;font-weight:600;font-size:16px}
 .s-tab.an{background:#2c5f8e;color:#fff;border-color:#2c5f8e}

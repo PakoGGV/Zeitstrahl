@@ -31,6 +31,10 @@ function teilNamen(c) { return (c && c.teile || []).map(k => TEILE_DEF[k] && TEI
 // Symbole der Sammlungen (Startseite, Sammlungsseite, Wand)
 const SAMMLUNG_SYM = {
   schulleiter: '<circle cx="24" cy="15" r="8" fill="#2c5f8e"/><path d="M8 42c2-10 8-15 16-15s14 5 16 15z" fill="#2c5f8e"/><path d="M14 9l10-5 10 5-10 4z" fill="#1d2433"/>',
+  sport: '<circle cx="24" cy="24" r="17" fill="#fff" stroke="#1d2433" stroke-width="3"/><path d="M24 14l8 6-3 9h-10l-3-9z" fill="#1d2433"/><path d="M24 7v7M32 20l8-3M29 29l5 7M19 29l-5 7M16 20l-8-3" stroke="#1d2433" stroke-width="2.5"/>',
+  kultur: '<path d="M6 10h20v12c0 7-4 12-10 12S6 29 6 22z" fill="#e8964f"/><circle cx="12" cy="18" r="2" fill="#1d2433"/><circle cx="20" cy="18" r="2" fill="#1d2433"/><path d="M11 25q5 5 10 0" stroke="#1d2433" stroke-width="2" fill="none"/><path d="M22 16h20v12c0 7-4 12-10 12s-10-5-10-12z" fill="#2c5f8e"/><circle cx="28" cy="24" r="2" fill="#fff"/><circle cx="36" cy="24" r="2" fill="#fff"/><path d="M27 34q5-5 10 0" stroke="#fff" stroke-width="2" fill="none"/>',
+  sv: '<path d="M4 8h26v16H14l-7 6v-6H4z" fill="#2c5f8e"/><path d="M18 22h26v16h-3v6l-7-6H18z" fill="#e8964f"/><path d="M10 14h14M10 18h10" stroke="#fff" stroke-width="2"/>',
+  ehemalige: '<circle cx="16" cy="15" r="7" fill="#2c5f8e"/><path d="M3 40c1-9 6-14 13-14s12 5 13 14z" fill="#2c5f8e"/><circle cx="33" cy="17" r="6" fill="#e8964f"/><path d="M22 40c1-8 5-12 11-12s10 4 11 12z" fill="#e8964f"/><path d="M9 8l7-4 7 4-7 3z" fill="#1d2433"/>',
   feiern: '<path d="M10 6v38" stroke="#1d2433" stroke-width="3"/><path d="M11 8h26l-6 8 6 8H11z" fill="#e8964f"/><circle cx="36" cy="36" r="3" fill="#2c5f8e"/><circle cx="28" cy="41" r="2" fill="#2f7d32"/><circle cx="41" cy="29" r="2" fill="#c8102e"/>'
 };
 function sammlungIcon(k, gr) {
