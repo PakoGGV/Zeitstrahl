@@ -66,7 +66,8 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 </div>
 <div class="e-mit">
 <h2>schreiben Sie mit</h2>
-<p>Wir laden Sie ein, unsere Geschichte mitzuschreiben – mit Ihren Geschichten: persönlichen Erinnerungen, Fotos von Ereignissen oder von Gegenständen, die Ihre Schulzeit geprägt haben. Für die Ausstellung ist jedes Exponat willkommen.</p>
+<p>Sie sind hier zur Schule gegangen oder haben hier unterrichtet? Sie haben im Sekretariat, in der Hausmeisterei, in der Reinigung oder am Kiosk gearbeitet – oder für die Schule, in der Pflegschaft, im Förderverein, im Ehemaligenverein? Sie haben Ihre Kinder hier angemeldet? Sie wohnen nebenan und haben laute Abibälle, falsch geparkte Autos und das morgendliche Verkehrschaos ertragen? Sie waren als Austauschschülerin oder Austauschschüler, als Gast oder Partnerschule bei uns – diesseits oder jenseits der Grenze?</p>
+<p>Dann ist ein Stück Georgianum auch Ihre Geschichte. Erzählen Sie sie uns: mit persönlichen Erinnerungen, mit Fotos von Ereignissen oder von Gegenständen, die Ihre Zeit mit dieser Schule geprägt haben. Für die Ausstellung ist jedes Exponat willkommen.</p>
 <p>Besonders freuen wir uns über Toilettengeschichten, gern auch grenzüberschreitende. Alte Toilettenfotos sind äußerst selten – umso willkommener sind sie. Wir sammeln aber auch Toilettenfotos von jenseits der Grenze: Klokultur im Vergleich, volle Toiletten, zweckentfremdete Toiletten, Spuren an den Wänden. Bitte fotografieren Sie dabei keine Menschen.</p>
 <p>Sie können überall auf diesen Seiten mitarbeiten und Ihre Spuren hinterlassen. Wir behalten uns vor, Beiträge redaktionell zu bearbeiten, gegenzulesen und zu entscheiden, welche Geschichten hier erzählt werden.</p>
 <div class="e-knoepfe"><a class="btn gross" href="anmerkungen.html">Geschichte oder Foto einreichen</a><a class="btn hell" href="sammlung.html#toiletten">zur Sammlung „Toiletten“</a></div>
