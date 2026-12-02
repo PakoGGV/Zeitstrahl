@@ -55,13 +55,30 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <a class="btn gross" href="zeitachse.html">ganze Zeitachse öffnen</a>
 </header>
 <main class="start-main">
+<section class="einleitung">
+<div class="e-text">
+<div class="s-ueber">1677–2027</div>
+<h2>warum wir mit den Toiletten anfangen</h2>
+<p>Im November 2027 feiert das Gymnasium Georgianum sein 350-jähriges Bestehen. Aus diesem Anlass haben sich Schülerinnen und Schüler auf den Weg gemacht, unsere Schulgeschichte zu erzählen.</p>
+<p>Zuerst haben sie überlegt, was eigentlich erzählenswert ist, und sich einen Überblick verschafft – zunächst im historischen Abriss unseres ehemaligen Schulleiters Dr. Hermann Terhalle. Hängen geblieben ist vor allem eines: In den ersten Schulräumen im Franziskanerkloster gab es keine Toilette.</p>
+<p>Kann man sich in der Schulgeschichte auch mit Toiletten befassen? Wir haben jedenfalls damit angefangen. Die Toilette ist in der Schule ein Ort des Rückzugs und der Kommunikation – und ein Ort, an dem Grenzen überschritten werden. Für ein paar Minuten ist man der Aufsicht der Lehrkräfte entzogen und hat Privatsphäre. Man kann sich an den Wänden verewigen. Früher war sie der Raum für die schnelle Zigarette, heute ist sie der Raum für das Vapen. Im Winter ist es dort warm, ganze Gruppen ziehen sich zurück. Sie ist ein Ort des Widerstands gegen Lehrkräfte, die sie nicht als Treffpunkt akzeptieren wollen, ein Ort des Ungehorsams und des Regelverstoßes – bis hin zu Verschmutzung und Zerstörung. Und sie ist leider auch ein Ort von Übergriffen, etwa wenn mit dem Handy gefilmt wird.</p>
+<p>Die Toilette zeigt im Kleinen, was unsere Schule ausmacht: einen grenzenlosen Ort, einen Ort des Grenzübertritts. Grenzgeschichten sind aber auch Geschichten internationaler Begegnung: Vreden liegt an der Grenze zu den Niederlanden, Menschen sind von hier nach dort gezogen und umgekehrt, Schülerinnen und Schüler begegnen sich im Austausch. Das ist der rote Faden unserer Schulgeschichte.</p>
+</div>
+<div class="e-mit">
+<h2>schreiben Sie mit</h2>
+<p>Wir laden Sie ein, unsere Geschichte mitzuschreiben – mit Ihren Geschichten: persönlichen Erinnerungen, Fotos von Ereignissen oder von Gegenständen, die Ihre Schulzeit geprägt haben. Für die Ausstellung ist jedes Exponat willkommen.</p>
+<p>Besonders freuen wir uns über Toilettengeschichten, gern auch grenzüberschreitende. Alte Toilettenfotos sind äußerst selten – umso willkommener sind sie. Wir sammeln aber auch Toilettenfotos von jenseits der Grenze: Klokultur im Vergleich, volle Toiletten, zweckentfremdete Toiletten, Spuren an den Wänden. Bitte fotografieren Sie dabei keine Menschen.</p>
+<p>Sie können überall auf diesen Seiten mitarbeiten und Ihre Spuren hinterlassen. Wir behalten uns vor, Beiträge redaktionell zu bearbeiten, gegenzulesen und zu entscheiden, welche Geschichten hier erzählt werden.</p>
+<div class="e-knoepfe"><a class="btn gross" href="anmerkungen.html">Geschichte oder Foto einreichen</a><a class="btn hell" href="sammlung.html#toiletten">zur Sammlung „Toiletten“</a></div>
+</div>
+</section>
 <h2>drei Ebenen</h2>
 <div class="ebenen">
 <div class="ebene s"><span><img src="img/ebenen/georg.svg" alt=""><img src="img/ebenen/ggv.svg" alt=""></span><b>die Schule</b></div>
 <div class="ebene v"><span><img src="img/ebenen/vreden.svg" alt=""><img src="img/ebenen/kreis.svg" alt=""></span><b>Vreden · Kreis Borken · Grenze</b></div>
 <div class="ebene w"><span><img src="img/ebenen/de.svg" alt=""><img src="img/ebenen/eu.svg" alt=""></span><b>Deutschland · Europa</b></div>
 </div>
-<h2>acht Epochen – tippe eine an</h2>
+<h2>neun Epochen – tippe eine an</h2>
 <div class="kacheln">{''.join(kacheln)}</div>
 <h2>Sammlungen – mit einem Klick</h2>
 <div class="sammel">{SAMMEL}</div>

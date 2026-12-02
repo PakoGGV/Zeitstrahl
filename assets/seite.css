@@ -331,3 +331,12 @@ button.s-box{border:0;cursor:pointer;font:600 16px Inter,sans-serif;padding:8px 
 @media (max-width:700px){.s-reiter{position:static;flex-wrap:nowrap;overflow-x:auto}.s-tab{flex:none}}
 #bar [hidden]{display:none !important}
 body.liste{min-height:100vh}
+
+.einleitung{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px;margin:18px 0 6px}
+.einleitung>div{background:#fff;border-radius:14px;padding:20px 24px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.einleitung h2{margin:2px 0 10px}
+.einleitung p{font-size:17px;line-height:1.55;margin:0 0 12px;max-width:760px}
+.einleitung .s-ueber{opacity:.6}
+.e-mit{background:#fdf1e6!important;border:2px solid #e8964f}
+.e-knoepfe{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
+@media (max-width:900px){.einleitung{grid-template-columns:1fr}}
