@@ -60,7 +60,7 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <section class="einleitung">
 <div class="e-text">
 <div class="s-ueber">1677–2027</div>
-<h2>warum ausgerechnet das Klo?</h2>
+<h2>und es gab keine Klos</h2>
 <p>Um 1810 beschwert sich ein Bericht über die Schulräume im Vredener Franziskanerkloster: „Die Abtritte mangeln noch immer.“ Noch immer! Wie sich die Schüler bis dahin beholfen haben, verrät die Quelle nicht. Wir wollen es auch gar nicht so genau wissen.</p>
 <p>Als sich Schülerinnen und Schüler für das Jubiläum durch 350 Jahre Schulgeschichte gearbeitet haben, ist genau dieser Satz hängen geblieben. Nicht die Gründungsurkunde, nicht die Lateinprüfungen, sondern das fehlende Klo. Und je länger wir darüber nachgedacht haben, desto klarer wurde: Das ist kein Witz, das ist ein Schlüssel.</p>
 <p>Die Schultoilette ist der heimliche Mittelpunkt jeder Schule. Hier wird geflüstert, gelästert und getröstet. Hier wurde früher heimlich geraucht, heute wird gedampft. An den Wänden stehen Liebeserklärungen, Bandnamen und Abiturjahrgänge. Es ist der einzige Raum, in den keine Lehrkraft folgt, ein Ort, an dem Grenzen überschritten werden – leider manchmal auch solche, die niemand überschreiten darf.</p>
