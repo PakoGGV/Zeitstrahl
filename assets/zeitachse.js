@@ -118,6 +118,8 @@
       const sym = (typeof EBENEN_SYM !== 'undefined' ? EBENEN_SYM[s.k] : []);
       const box = document.createElement('div'); box.className = 'za-sym';
       sym.forEach(y => { const i = document.createElement('img'); i.src = 'img/ebenen/' + y.k + '.svg'; i.alt = y.t; i.title = y.t; box.append(i); });
+      const maxH = Math.max(16, Math.floor((h - 14) / Math.max(1, sym.length)) - 8);
+      box.querySelectorAll('img').forEach(i => { i.style.maxHeight = maxH + 'px'; i.style.width = 'auto'; i.style.maxWidth = 'calc(var(--label-w, 74px) - 28px)'; });
       const platz = h - 20, b = document.createElement('b');
       b.textContent = [s.name, s.mittel, s.kurz].find(t => t && t.length * 7.4 <= platz) || s.kurz;
       b.title = s.name; n.append(box, b); d.append(n); L.spuren.append(d);

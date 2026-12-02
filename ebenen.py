@@ -64,8 +64,9 @@ def bild(datei, w, h):
             f'<image href="data:image/png;base64,{b64}" width="{w}" height="{h}"/></svg>')
 SYMBOLE['ggv'] = ('Logo des Gymnasiums Georgianum', bild('img/ebenen/logo-ggv.png', 290, 112))
 SYMBOLE['vreden'] = ('Wappen der Stadt Vreden', bild('img/ebenen/wappen-vreden.png', 120, 158))
+SYMBOLE['euregio'] = ('Logo der EUREGIO', bild('img/ebenen/logo-euregio.png', 342, 194))
 
-EBENEN = {'s': ['ggv'], 'v': ['vreden', 'kreis'], 'w': ['de', 'eu']}
+EBENEN = {'s': ['ggv'], 'v': ['vreden', 'kreis', 'euregio'], 'w': ['de', 'eu']}
 
 def eindeutig(svg, praefix):
     # clipPath-IDs pro Einbettung eindeutig machen

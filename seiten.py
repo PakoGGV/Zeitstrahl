@@ -84,7 +84,7 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <h2>drei Ebenen</h2>
 <div class="ebenen">
 <div class="ebene s"><span><img src="img/ebenen/ggv.svg" alt="Logo des Gymnasiums Georgianum"></span><b>die Schule</b></div>
-<div class="ebene v"><span><img src="img/ebenen/vreden.svg" alt=""><img src="img/ebenen/kreis.svg" alt=""></span><b>Vreden · Kreis Borken · Grenze</b></div>
+<div class="ebene v"><span><img src="img/ebenen/vreden.svg" alt="Wappen der Stadt Vreden"><img src="img/ebenen/kreis.svg" alt=""><img src="img/ebenen/euregio.svg" alt="Logo der EUREGIO"></span><b>Vreden · Kreis Borken · Grenze</b></div>
 <div class="ebene w"><span><img src="img/ebenen/de.svg" alt=""><img src="img/ebenen/eu.svg" alt=""></span><b>Deutschland · Europa</b></div>
 </div>
 <h2>Sammlungen – mit einem Klick</h2>
