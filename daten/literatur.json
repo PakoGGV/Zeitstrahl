@@ -232,6 +232,18 @@
           "kurz": "LWL: Internet-Portal Westfälische Geschichte",
           "zitat": "LWL-Institut für westfälische Regionalgeschichte (Hg.): Internet-Portal „Westfälische Geschichte“, online.",
           "link": "https://www.lwl.org/westfaelische-geschichte/"
+        },
+        {
+          "id": "gsg2008",
+          "kurz": "Geschwister-Scholl-Gymnasium Stadtlohn: Schulprogramm (2008)",
+          "zitat": "Geschwister-Scholl-Gymnasium der Stadt Stadtlohn: Schulprogramm, Stand 1.1.2008, online (Pflichtexemplar ULB Münster).",
+          "link": "https://epflicht.ulb.uni-muenster.de/download/pdf/117622"
+        },
+        {
+          "id": "mz2018",
+          "kurz": "Thünte: 1500 Schüler machten hier ihren Abschluss (Münsterland Zeitung, 2018)",
+          "zitat": "Thünte, Victoria: 1500 Schüler machten hier ihren Abschluss, in: Münsterland Zeitung (Ausgabe Vreden), 25.5.2018, online.",
+          "link": "https://www.muensterlandzeitung.de/nachrichten/vreden/web-artikel-1288986.html"
         }
       ]
     }

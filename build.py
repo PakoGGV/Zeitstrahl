@@ -45,13 +45,13 @@ BLOBS = {
     '/_blob/a97fe7f81993aa6f719fcd13087faacb': 'img/kirchturmblick1971.jpg',
 }
 EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
-          '1921–1945', '1945–1965', '1965–2000', '2000 → 2027']
+          '1921–1933', '1933–1945', '1945–1965', '1965–2000', '2000 → 2027']
 LANES = {'s': ('S', 'die Schule'), 'v': ('V', 'Vreden, Kreis Borken & die Grenze'),
          'w': ('W', 'deutsche & europäische Geschichte')}
 
 # Wichtigkeit für die Zoom-Zeitachse: 1 = immer sichtbar, 2 = bei mittlerem Zoom, sonst 3
 KERN1 = set('''S-1677 S-1811 S-1811b S-1822 S-1876 S-1879 S-1921 S-1933 S-1938 S-1938b S-1945 S-1946 S-1952
-S-1968 S-1977b S-xb S-2002b S-2014 S-2025 S-2027 V-1640 V-1810 V-1815 V-1825 V-1938 V-1945 V-1969 V-1995
+S-1968 S-1977b S-xb S-2002b S-2014 S-2025 S-2027 V-1640 V-1810 V-1815 V-1825 V-1938 V-1945 V-1969 V-1995 S-1995
 W-1648 W-1803 W-1815 W-1872 W-1919 W-1933 W-1945 W-1949 W-1989 W-2020'''.split())
 KERN2 = set('''S-1569 S-1817 S-1844 S-1900 S-1970b S-1677c S-1767 S-1799 S-1811c S-1820 S-1825 S-1827 S-1833 S-1869 S-1898 S-1916 S-1923 S-1924
 S-1936 S-1936b S-1936c S-1940 S-1944 S-1945b S-1948 S-1951 S-1956 S-1965 S-1970 S-1973 S-1981 S-1989
