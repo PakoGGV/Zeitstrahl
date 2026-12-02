@@ -59,8 +59,15 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <div class="kacheln">{''.join(kacheln)}</div>
 <section class="einleitung">
 <div class="e-text">
+<div class="e-start">
+<div class="sticker" role="img" aria-label="Ausstellung „zeit- und grenzenlos“, 350 Jahre Gymnasium Georgianum, 12. November 2027 bis März 2028, kult Westmünsterland in Vreden">
+<img class="st-logo" src="img/logo-georg-1677.svg" alt="">
+<div class="st-t"><span class="st-k">Ausstellung</span><b>zeit- und grenzenlos</b><span class="st-u">350 Jahre Gymnasium Georgianum</span><span class="st-d">12.11.2027 – März 2028</span><span class="st-o">kult Westmünsterland · Vreden</span></div>
+</div>
 <div class="s-ueber">1677–2027</div>
-<h2>und es gab keine Klos</h2>
+<p class="e-lead">Dieser Zeitstrahl ist unsere Werkstatt. Hier wächst die Geschichte des Georgianums von 1677 bis 2027, und aus ihr entsteht die Ausstellung „zeit- und grenzenlos“: ab dem 12. November 2027 bis März 2028 im kult Westmünsterland in Vreden. Bis dahin ist noch viel zu tun – und Sie sind eingeladen, mitzubauen.</p>
+</div>
+<h2>und es gab keine Toiletten</h2>
 <p>Um 1810 beschwert sich ein Bericht über die Schulräume im Vredener Franziskanerkloster: „Die Abtritte mangeln noch immer.“ Noch immer! Wie sich die Schüler bis dahin beholfen haben, verrät die Quelle nicht. Wir wollen es auch gar nicht so genau wissen.</p>
 <p>Als sich Schülerinnen und Schüler für das Jubiläum durch 350 Jahre Schulgeschichte gearbeitet haben, ist genau dieser Satz hängen geblieben. Nicht die Gründungsurkunde, nicht die Lateinprüfungen, sondern das fehlende Klo. Und je länger wir darüber nachgedacht haben, desto klarer wurde: Das ist kein Witz, das ist ein Schlüssel.</p>
 <p>Die Schultoilette ist der heimliche Mittelpunkt jeder Schule. Hier wird geflüstert, gelästert und getröstet. Hier wurde früher heimlich geraucht, heute wird gedampft. An den Wänden stehen Liebeserklärungen, Bandnamen und Abiturjahrgänge. Es ist der einzige Raum, in den keine Lehrkraft folgt, ein Ort, an dem Grenzen überschritten werden – leider manchmal auch solche, die niemand überschreiten darf.</p>

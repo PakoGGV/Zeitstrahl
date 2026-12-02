@@ -56,6 +56,17 @@ SYMBOLE = {
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40" width="60" height="40">'
         '<rect width="60" height="40" fill="#003399"/>' + sterne_eu() + '</svg>'),
 }
+
+import base64
+def bild(datei, w, h):
+    b64 = base64.b64encode(open(datei, 'rb').read()).decode()
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">'
+            f'<image href="data:image/png;base64,{b64}" width="{w}" height="{h}"/></svg>')
+LOGO = open('img/logo-georg-1677.svg', encoding='utf-8').read()
+SYMBOLE['georg'] = ('der heilige Georg – Logo-Entwurf „1677“', LOGO)
+SYMBOLE['ggv'] = ('Logo des Gymnasiums Georgianum', bild('img/ebenen/logo-ggv.png', 290, 112))
+SYMBOLE['vreden'] = ('Wappen der Stadt Vreden', bild('img/ebenen/wappen-vreden.png', 120, 158))
+
 EBENEN = {'s': ['georg', 'ggv'], 'v': ['vreden', 'kreis'], 'w': ['de', 'eu']}
 
 def eindeutig(svg, praefix):

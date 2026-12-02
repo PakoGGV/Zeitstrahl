@@ -366,3 +366,15 @@ body.liste{min-height:100vh}
 .r-bilder label{display:flex;gap:8px;align-items:center;font-weight:400;margin-top:6px}
 .r-bilder label input{width:auto}
 .e-form [hidden],.erinnern [hidden]{display:none!important}
+/* Sticker zur Ausstellung */
+.e-start{display:flow-root;margin-bottom:6px}
+.sticker{float:right;margin:0 0 14px 18px;display:flex;align-items:center;gap:12px;background:#1d2433;color:#fdf1e6;border-radius:18px;padding:12px 18px 12px 12px;transform:rotate(-3deg);box-shadow:0 0 0 4px #fff,0 0 0 6px #e8964f,0 8px 18px rgba(29,36,51,.28);max-width:330px}
+.st-logo{width:96px;height:96px;flex:none}
+.st-t{display:flex;flex-direction:column;line-height:1.2}
+.st-k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#e8964f;font-weight:700}
+.st-t b{font-family:Oswald,'Arial Narrow',sans-serif;font-weight:600;font-size:25px;color:#e8964f;line-height:1.05;margin:2px 0}
+.st-u{font-size:13px}
+.st-d{font-size:15px;font-weight:700;margin-top:6px}
+.st-o{font-size:13px}
+.e-lead{font-size:18px;line-height:1.5;font-weight:600}
+@media (max-width:640px){.sticker{float:none;margin:6px auto 16px;max-width:none;transform:rotate(-2deg)}}
