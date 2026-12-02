@@ -378,3 +378,6 @@ body.liste{min-height:100vh}
 .st-o{font-size:13px}
 .e-lead{font-size:18px;line-height:1.5;font-weight:600}
 @media (max-width:640px){.sticker{float:none;margin:6px auto 16px;max-width:none;transform:rotate(-2deg)}}
+.sticker.sticker-logo{background:#fff;padding:10px 12px;max-width:340px;box-shadow:0 0 0 3px #e8964f,0 8px 18px rgba(29,36,51,.22)}
+.sticker-logo img{display:block;width:100%;height:auto}
+@media (max-width:640px){.sticker.sticker-logo{max-width:360px}}

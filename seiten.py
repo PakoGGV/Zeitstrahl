@@ -60,10 +60,7 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <section class="einleitung">
 <div class="e-text">
 <div class="e-start">
-<div class="sticker" role="img" aria-label="Ausstellung „zeit- und grenzenlos“, 350 Jahre Gymnasium Georgianum, 12. November 2027 bis März 2028, kult Westmünsterland in Vreden">
-<img class="st-logo" src="img/logo-georg-1677.svg" alt="">
-<div class="st-t"><span class="st-k">Ausstellung</span><b>zeit- und grenzenlos</b><span class="st-u">350 Jahre Gymnasium Georgianum</span><span class="st-d">12.11.2027 – März 2028</span><span class="st-o">kult Westmünsterland · Vreden</span></div>
-</div>
+<div class="sticker sticker-logo"><img src="img/logo-350-ausstellung.png" alt="350 Jahre Georgianum in Vreden – Ausstellung im kult Westmünsterland, November 2027 bis März 2028"></div>
 <div class="s-ueber">1677–2027</div>
 <p class="e-lead">Dieser Zeitstrahl ist unsere Werkstatt. Hier wächst die Geschichte des Georgianums von 1677 bis 2027, und aus ihr entsteht die Ausstellung „zeit- und grenzenlos“: ab dem 12. November 2027 bis März 2028 im kult Westmünsterland in Vreden. Bis dahin ist noch viel zu tun – und Sie sind eingeladen, mitzubauen.</p>
 </div>
@@ -86,7 +83,7 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 </section>
 <h2>drei Ebenen</h2>
 <div class="ebenen">
-<div class="ebene s"><span><img src="img/ebenen/georg.svg" alt=""><img src="img/ebenen/ggv.svg" alt=""></span><b>die Schule</b></div>
+<div class="ebene s"><span><img src="img/ebenen/ggv.svg" alt="Logo des Gymnasiums Georgianum"></span><b>die Schule</b></div>
 <div class="ebene v"><span><img src="img/ebenen/vreden.svg" alt=""><img src="img/ebenen/kreis.svg" alt=""></span><b>Vreden · Kreis Borken · Grenze</b></div>
 <div class="ebene w"><span><img src="img/ebenen/de.svg" alt=""><img src="img/ebenen/eu.svg" alt=""></span><b>Deutschland · Europa</b></div>
 </div>
