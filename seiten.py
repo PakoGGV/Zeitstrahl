@@ -138,7 +138,7 @@ achse = KOPF.format(titel='Zeitachse – zeit- und grenzenlos', v=VERSION) + f''
 <div id="za" tabindex="0" aria-label="Zeitachse, zum Zoomen Mausrad, zwei Finger oder Plus und Minus">
 <div id="za-baender"></div><div id="za-achse"></div><div id="za-karten"></div><div id="za-marken"></div><div id="za-spuren"></div>
 </div>
-<div id="za-hilfe">zoomen: zwei Finger, Mausrad oder + / − · verschieben: ziehen · Karte antippen für historischen Kontext, Fotos und Kartenwahl · Herausgezoomt siehst du nur die wichtigsten Ereignisse; <b>+3</b> heißt: hier liegen drei weitere.</div>
+<div id="za-hilfe">zoomen: zwei Finger, Mausrad oder + / − · verschieben: ziehen · Karte antippen für historischen Kontext, Fotos und Kartenwahl · Herausgezoomt siehst du nur die wichtigsten Ereignisse; jeder Punkt unter einer Spur ist ein weiteres – antippen zeigt es, noch einmal antippen öffnet die Karte.</div>
 {common}
 <script>const CARDS={cards_json};const ZA={meta};</script>
 <script src="assets/teile.js?v={VERSION}"></script>

@@ -1,5 +1,6 @@
 // Zoom-Zeitachse: drei Spuren, Zoom per Mausrad, zwei Fingern oder Knöpfen.
-// Karten werden nach Wichtigkeit platziert (lvl 1 vor 2 vor 3); was keinen Platz hat, wird als „+n“ gezählt.
+// Karten werden nach Wichtigkeit platziert (lvl 1 vor 2 vor 3); was keinen Platz hat, erscheint als Punkt an seinem Datum.
+// Punkt antippen (oder mit der Maus darauf zeigen) zeigt Jahr und Text, ein weiterer Tipp öffnet die Karte.
 (() => {
   const MIN_Y = 1630, MAX_Y = 2035, MAX_PPY = 700;
   let LABEL_W = 74; const AXIS_H = 80, CW = 236, CH = 110, GAP = 8, ROW_H = CH + 8, STRIP = 24;
@@ -134,7 +135,7 @@
       if (x + CW < LABEL_W - 20 || x > breite + 20) continue;
       const reihen = belegt[c.lane];
       let r = reihen.findIndex(iv => iv.every(([a, b]) => x + CW + GAP <= a || x >= b + GAP));
-      if (r < 0) { versteckt[c.lane].push(xOf(c.x)); continue; }
+      if (r < 0) { versteckt[c.lane].push(c); continue; }
       reihen[r].push([x, x + CW]);
       const d = els.get(c.id);
       d.style.transform = `translate(${Math.round(x)}px,${oben[c.lane] + r * ROW_H}px)`;
@@ -143,23 +144,33 @@
     }
     els.forEach((d, id) => { d.hidden = !gezeigt.has(id); });
 
-    // „+n“-Marken für verdeckte Karten
-    L.marken.textContent = '';
+    // Punkte für Karten, die keinen Platz haben; liegen Punkte zu dicht, werden sie zu einem Stapel mit Zahl
+    L.marken.textContent = ''; blaseZu();
     SPUREN.forEach(s => {
-      const xs = versteckt[s.k].sort((a, b) => a - b);
-      let gruppe = [];
-      const raus = () => {
-        if (!gruppe.length) return;
-        const mx = gruppe.reduce((a, b) => a + b, 0) / gruppe.length;
-        const m = document.createElement('button'); m.className = 'za-mehr ' + s.k; m.textContent = '+' + gruppe.length;
-        m.title = gruppe.length + ' weitere Ereignisse – hineinzoomen';
-        m.style.left = Math.max(LABEL_W + 2, Math.min(breite - 50, mx - 20)) + 'px';
-        m.style.top = (oben[s.k] + zeilen[s.k] * ROW_H + 2) + 'px';
-        m.onclick = () => { if (!bewegt) fahreZu(yOf(mx) - (breite - LABEL_W) / ppy / 6, yOf(mx) + (breite - LABEL_W) / ppy / 6); };
-        L.marken.append(m); gruppe = [];
-      };
-      xs.forEach(x => { if (gruppe.length && x - gruppe[0] > 90) raus(); gruppe.push(x); });
-      raus();
+      const liste = versteckt[s.k].map(c => ({ c, x: xOf(c.x) })).sort((a, b) => a.x - b.x);
+      const gruppen = [];
+      liste.forEach(e => { const g = gruppen[gruppen.length - 1]; if (g && e.x - g[g.length - 1].x < 14) g.push(e); else gruppen.push([e]); });
+      gruppen.forEach(g => {
+        const x = g.reduce((a, e) => a + e.x, 0) / g.length;
+        if (x < LABEL_W + 6 || x > breite - 6) return;
+        const karten = g.map(e => e.c);
+        const m = document.createElement('button');
+        const eine = karten.length === 1 ? karten[0] : null;
+        m.className = 'za-punkt ' + s.k + (eine && eine.open ? ' offen' : '') + (karten.some(c => sterne.has(c.id)) ? ' stern' : '') + (eine ? '' : ' stapel');
+        if (!eine) m.dataset.n = karten.length;
+        m.style.left = (x - (eine ? 10 : 13)) + 'px';
+        m.style.top = (oben[s.k] + zeilen[s.k] * ROW_H + (eine ? 2 : -1)) + 'px';
+        m.setAttribute('aria-label', eine ? eine.year + ': ' + eine.text : karten.length + ' weitere Ereignisse');
+        const schluessel = karten.map(c => c.id).join(',');
+        m.onpointerenter = e => { if (e.pointerType === 'mouse') blaseAuf(karten, m); };
+        m.onpointerleave = e => { if (e.pointerType === 'mouse') blaseSpaeterZu(); };
+        m.onclick = () => {
+          if (bewegt) return;
+          if (eine && blase.dataset.id === schluessel) { blaseZu(); openCard(eine.id); }
+          else blaseAuf(karten, m);
+        };
+        L.marken.append(m);
+      });
     });
     // aktive Epoche markieren
     const mitte = left + (breite - LABEL_W) / ppy / 2;
@@ -167,6 +178,42 @@
     document.querySelectorAll('#chips .chip').forEach(ch => ch.classList.toggle('an', eng && mitte >= +ch.dataset.von && mitte < +ch.dataset.bis + (ch.dataset.bis === '2027' ? 20 : 0)));
     hashMerken();
   }
+
+  // ---------- Blase für Punkte ----------
+  const blase = document.createElement('div'); blase.id = 'za-blase'; blase.hidden = true; za.append(blase);
+  let blaseT = null;
+  function blaseAuf(karten, m) {
+    clearTimeout(blaseT);
+    blase.textContent = '';
+    blase.dataset.id = karten.map(c => c.id).join(',');
+    blase.className = karten[0].lane + (karten.length > 1 ? ' liste' : '');
+    const kurz = (t, n) => t.length > n ? t.slice(0, n - 5).replace(/\s+\S*$/, '') + ' …' : t;
+    karten.forEach(c => {
+      const z = document.createElement('div'); z.className = 'zb-e'; z.dataset.id = c.id;
+      const k = document.createElement('b'); k.textContent = c.year; z.append(k);
+      const t = document.createElement('span'); t.textContent = kurz(c.text, karten.length > 1 ? 80 : 110); z.append(t);
+      blase.append(z);
+    });
+    const h = document.createElement('i'); h.textContent = karten.length > 1 ? 'Ereignis antippen, um die Karte zu öffnen' : 'antippen öffnet die Karte'; blase.append(h);
+    blase.hidden = false;
+    const zr = za.getBoundingClientRect(), mr = m.getBoundingClientRect();
+    const w = blase.offsetWidth, hgt = blase.offsetHeight;
+    let x = mr.left - zr.left + mr.width / 2 - w / 2;
+    x = Math.max(LABEL_W + 4, Math.min(breite - w - 6, x));
+    let y = mr.top - zr.top - hgt - 8;
+    if (y < 4) y = Math.min(mr.bottom - zr.top + 8, zr.height - hgt - 4);
+    blase.style.left = x + 'px'; blase.style.top = Math.max(4, y) + 'px';
+  }
+  function blaseZu() { clearTimeout(blaseT); blase.hidden = true; blase.dataset.id = ''; }
+  function blaseSpaeterZu() { clearTimeout(blaseT); blaseT = setTimeout(blaseZu, 250); }
+  blase.addEventListener('pointerenter', () => clearTimeout(blaseT));
+  blase.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') blaseSpaeterZu(); });
+  blase.addEventListener('click', e => {
+    if (bewegt) return;
+    const z = e.target.closest('.zb-e'); const ids = blase.dataset.id.split(',');
+    const id = z ? z.dataset.id : (ids.length === 1 ? ids[0] : '');
+    if (id) { blaseZu(); openCard(id); }
+  });
 
   // ---------- Adresse merken (zum Teilen und Zurückkehren) ----------
   let hashT = null;
