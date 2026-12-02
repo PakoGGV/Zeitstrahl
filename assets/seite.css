@@ -340,3 +340,29 @@ body.liste{min-height:100vh}
 .e-mit{background:#fdf1e6!important;border:2px solid #e8964f}
 .e-knoepfe{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
 @media (max-width:900px){.einleitung{grid-template-columns:1fr}}
+/* Erinnerung einsenden */
+.erinnern main{max-width:760px}
+.e-form{background:#fff;border-radius:14px;padding:18px 20px;margin-top:16px}
+.e-form label{display:block;font-weight:600;font-size:16px;margin:18px 0 6px}
+.e-form label:first-child{margin-top:0}
+.e-form input,.e-form select,.e-form textarea{display:block;width:100%;box-sizing:border-box;font:17px Inter,sans-serif;padding:12px;border-radius:10px;border:1px solid #b9b2a3;background:#fff}
+.e-form textarea{height:200px;line-height:1.45}
+.e-fotos{border:1px solid #d8d0bf;border-radius:12px;margin:18px 0 0;padding:10px 14px 14px}
+.e-fotos legend{font-weight:600;padding:0 6px}
+.e-form label.e-datei{display:inline-block;margin:10px 0 0;font-size:17px;padding:12px 18px;cursor:pointer}
+.e-bild{display:grid;grid-template-columns:110px 1fr;gap:12px;align-items:start;margin:10px 0}
+.e-bild img{width:110px;height:110px;object-fit:cover;border-radius:8px;background:#e9e3d6}
+.e-bild button{margin-top:8px}
+.e-form label.e-ja{display:flex;gap:12px;align-items:flex-start;font-weight:400;line-height:1.4;background:#f3eee3;border-radius:10px;padding:12px 14px}
+.e-ja input{width:22px!important;height:22px;flex:none;margin-top:1px}
+.e-falle{position:absolute!important;left:-9999px;width:1px!important;height:1px!important;opacity:0}
+.e-form button.gross,.erinnern .btn.gross{font-size:19px;padding:14px 26px}
+.s-erinnern{background:#fdf1e6;border:2px solid #e8964f;border-radius:14px;padding:14px 18px;margin:18px 0}
+.s-erinnern p{margin:0 0 10px}
+.s-von{font-style:italic;color:#5a6372;font-size:14px}
+.r-bilder{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px;margin:8px 0}
+.r-bilder figure{margin:0;background:#fff;border-radius:10px;padding:8px}
+.r-bilder img{width:100%;max-height:220px;object-fit:contain;background:#e9e3d6;border-radius:6px;min-height:80px}
+.r-bilder label{display:flex;gap:8px;align-items:center;font-weight:400;margin-top:6px}
+.r-bilder label input{width:auto}
+.e-form [hidden],.erinnern [hidden]{display:none!important}

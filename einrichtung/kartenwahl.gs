@@ -6,6 +6,8 @@
  * - Sternchen (bis zu 55 zentrale Karten pro Person)
  * - historischer Kontext: Vorschläge zu den Karten, Freigabe durch die Redaktion
  * - Literatur: Vorschläge für die Literaturliste, Scans im privaten Ordner „Zeitstrahl Literatur“
+ * - Erinnerungen: Geschichten und Fotos von Ehemaligen und allen anderen, privat bis zur Freigabe
+ *   (Blatt „Erinnerungen“, privater Ordner „Zeitstrahl Erinnerungen“, Hinweis per E-Mail)
  * - Redaktion: Anmeldung mit Benutzername und Kennwort aus den Skripteigenschaften
  *
  * Einrichtung: siehe README im Ordner „einrichtung“.
@@ -27,10 +29,17 @@ const MAX_FOTO_BYTES = 4 * 1024 * 1024;
 const MAX_LIT_BYTES = 15 * 1024 * 1024;
 const KARTE_RE = /^([SVW]-[0-9a-z]+|NEU|X-[a-z]+)$/i;   // X-… = Sammlungen
 const SITZUNG_SEKUNDEN = 6 * 60 * 60;
+const ERI_BLATT = 'Erinnerungen';
+const ERI_ORDNER = 'Zeitstrahl Erinnerungen';
+const ERI_MELDUNG_AN = '1677@gymnasium-vreden.de';   // neue Einsendungen werden hierhin gemeldet
+const ERI_MAX_BILDER = 5;
+const ERI_MAX_PRO_STUNDE = 40;                       // Schutz gegen Massen-Einsendungen
+const REDAKTION_SEITE = 'https://pakoggv.github.io/Zeitstrahl/redaktion.html#erinnerungen';
 
 /** Einmal im Editor ausführen: legt Blätter und Ordner an und fragt die Berechtigungen ab. */
 function einrichten() {
-  blatt_(); fotoBlatt_(); sternBlatt_(); kontextBlatt_(); litBlatt_(); ordner_(); litOrdner_();
+  blatt_(); fotoBlatt_(); sternBlatt_(); kontextBlatt_(); litBlatt_(); eriBlatt_(); ordner_(); litOrdner_(); eriOrdner_();
+  MailApp.getRemainingDailyQuota();   // fragt die Berechtigung für die E-Mail-Benachrichtigung ab
   const p = PropertiesService.getScriptProperties();
   if (!p.getProperty('REDAKTION_NUTZER') || !p.getProperty('REDAKTION_KENNWORT'))
     Logger.log('Bitte noch in Projekteinstellungen → Skripteigenschaften REDAKTION_NUTZER und REDAKTION_KENNWORT eintragen.');
@@ -194,6 +203,114 @@ function litVorschlag_(d) {
   return antwort_({ ok: true });
 }
 
+
+// ---------- Erinnerungen (Einsendungen, privat bis zur Freigabe) ----------
+// Status: neu | freigegeben | abgelehnt
+function eriBlatt_() {
+  return neuesBlatt_(ERI_BLATT, ['ID', 'Zeit', 'Name', 'E-Mail', 'Bezug', 'Zeitraum', 'Sammlung', 'Titel', 'Text',
+    'Bilder (JSON)', 'öffentlich als', 'Zustimmung', 'Status', 'entschieden am', 'Notiz der Redaktion']);
+}
+function eriOrdner_() {
+  const it = DriveApp.getFoldersByName(ERI_ORDNER);
+  return it.hasNext() ? it.next() : DriveApp.createFolder(ERI_ORDNER);
+}
+function eriBilder_(s) { try { const b = JSON.parse(s || '[]'); return Array.isArray(b) ? b : []; } catch (e) { return []; } }
+function eriZeilen_() {
+  return werte_(eriBlatt_(), 15).map((r, i) => ({
+    zeile: i + 2, id: String(r[0]), zeit: r[1], name: String(r[2]), mail: String(r[3]), bezug: String(r[4]), zeitraum: String(r[5]),
+    sammlung: String(r[6]), titel: String(r[7]), text: String(r[8]), bilder: eriBilder_(r[9]), anzeige: String(r[10]),
+    zustimmung: String(r[11]), status: String(r[12]) || 'neu', entschieden: r[13], notiz: String(r[14])
+  })).filter(z => z.id);
+}
+function eriOeffentlich_() {
+  return eriZeilen_().filter(z => z.status === 'freigegeben').map(z => ({
+    id: z.id, sammlung: z.sammlung, zeit: z.zeitraum, titel: z.titel, text: z.text, von: z.anzeige || 'anonym',
+    bilder: z.bilder.filter(b => b.frei).map(b => ({ id: b.id, was: b.was || '' }))
+  }));
+}
+function eriEinreichen_(d) {
+  if (String(d.web || '').trim()) return antwort_({ ok: true });   // Falle für Spam-Programme
+  const c = CacheService.getScriptCache();
+  const n = Number(c.get('eri_stunde') || 0);
+  if (n >= ERI_MAX_PRO_STUNDE) return antwort_({ ok: false, fehler: 'Gerade kommen sehr viele Einsendungen an. Bitte versuchen Sie es in einer Stunde noch einmal oder schreiben Sie an ' + ERI_MELDUNG_AN + '.' });
+  const name = text_(d.name, 80), mail = text_(d.mail, 120), titel = text_(d.titel, 120), text = text_(d.text, 8000);
+  const bilder = Array.isArray(d.bilder) ? d.bilder.slice(0, ERI_MAX_BILDER) : [];
+  if (name.length < 2) return antwort_({ ok: false, fehler: 'Bitte geben Sie Ihren Namen an (für Rückfragen, er wird nicht veröffentlicht).' });
+  if (mail && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)) return antwort_({ ok: false, fehler: 'Die E-Mail-Adresse scheint nicht zu stimmen.' });
+  if (text.length < 10 && !bilder.length) return antwort_({ ok: false, fehler: 'Bitte schreiben Sie ein paar Sätze oder fügen Sie ein Foto hinzu.' });
+  if (d.zustimmung !== true) return antwort_({ ok: false, fehler: 'Bitte bestätigen Sie die Einverständniserklärung.' });
+  if (bilder.length && d.bildrechte !== true) return antwort_({ ok: false, fehler: 'Bitte bestätigen Sie, dass Sie die Fotos weitergeben dürfen.' });
+  const id = Utilities.getUuid().slice(0, 8);
+  const zeit = Utilities.formatDate(new Date(), 'Europe/Berlin', 'yyyy-MM-dd_HH-mm');
+  const ordner = eriOrdner_();
+  const gespeichert = [];
+  for (let i = 0; i < bilder.length; i++) {
+    const daten = String(bilder[i] && bilder[i].bild || '').replace(/^data:image\/\w+;base64,/, '');
+    if (!daten) continue;
+    const bytes = Utilities.base64Decode(daten);
+    if (bytes.length > MAX_FOTO_BYTES) return antwort_({ ok: false, fehler: 'Ein Foto ist zu groß.' });
+    const datei = ordner.createFile(Utilities.newBlob(bytes, 'image/jpeg', zeit + '_' + id + '_' + (i + 1) + '.jpg'));
+    gespeichert.push({ id: datei.getId(), was: text_(bilder[i].was, 300), frei: true });   // frei = nach Freigabe zeigen
+  }
+  const sammlung = /^[a-z]{2,20}$/.test(String(d.sammlung || '')) ? String(d.sammlung) : '';
+  const zustimmung = 'Veröffentlichung und Bearbeitung: ja' + (gespeichert.length ? '; Bildrechte und Einverständnis abgebildeter Personen: ja' : '');
+  eriBlatt_().appendRow([id, new Date(), name, mail, text_(d.bezug, 80), text_(d.zeitraum, 80), sammlung, titel, text,
+    JSON.stringify(gespeichert), text_(d.anzeige, 80), zustimmung, 'neu', '', '']);
+  c.put('eri_stunde', String(n + 1), 3600);
+  try {
+    MailApp.sendEmail({
+      to: ERI_MELDUNG_AN,
+      subject: 'Neue Erinnerung für den Zeitstrahl: ' + (titel || text.slice(0, 50) || 'Foto'),
+      body: 'Neue Einsendung (' + id + ')\n\nvon: ' + name + (mail ? ' <' + mail + '>' : '') + '\nBezug: ' + text_(d.bezug, 80) +
+        '\nZeitraum: ' + text_(d.zeitraum, 80) + '\nSammlung: ' + (sammlung || 'offen') + '\nFotos: ' + gespeichert.length +
+        '\n\n' + titel + '\n' + text.slice(0, 1500) + '\n\nPrüfen und freigeben: ' + REDAKTION_SEITE,
+      replyTo: mail || ERI_MELDUNG_AN
+    });
+  } catch (e) {}
+  return antwort_({ ok: true, id });
+}
+function eriFreigabe_(datei, frei) {
+  try {
+    const f = DriveApp.getFileById(datei);
+    if (frei) f.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
+    else f.setSharing(DriveApp.Access.PRIVATE, DriveApp.Permission.NONE);
+  } catch (e) {}
+}
+function eriRedaktion_(d) {
+  const z = eriZeilen_().find(z => z.id === d.id);
+  if (!z) return antwort_({ ok: false, fehler: 'Einsendung nicht gefunden.' });
+  const sh = eriBlatt_();
+  if (d.status === 'loeschen') {
+    z.bilder.forEach(b => { try { DriveApp.getFileById(b.id).setTrashed(true); } catch (e) {} });
+    sh.deleteRow(z.zeile);
+    return antwort_({ ok: true, erinnerungen: eriZeilen_() });
+  }
+  const status = ['neu', 'freigegeben', 'abgelehnt'].indexOf(d.status) >= 0 ? d.status : z.status;
+  const sammlung = d.sammlung !== undefined ? (/^[a-z]{2,20}$/.test(String(d.sammlung)) ? String(d.sammlung) : '') : z.sammlung;
+  const titel = d.titel !== undefined ? text_(d.titel, 120) : z.titel;
+  if (status === 'freigegeben' && !sammlung) return antwort_({ ok: false, fehler: 'Bitte zuerst eine Sammlung wählen.' });
+  if (status === 'freigegeben' && !titel) return antwort_({ ok: false, fehler: 'Bitte einen Titel eintragen.' });
+  const wahl = Array.isArray(d.bilder) ? d.bilder : null;
+  const bilder = z.bilder.map(b => {
+    const w = wahl && wahl.find(x => x && x.id === b.id);
+    return { id: b.id, was: w ? text_(w.was, 300) : (b.was || ''), frei: w ? !!w.frei : !!b.frei };
+  });
+  bilder.forEach(b => eriFreigabe_(b.id, status === 'freigegeben' && b.frei));
+  sh.getRange(z.zeile, 6, 1, 6).setValues([[
+    d.zeitraum !== undefined ? text_(d.zeitraum, 80) : z.zeitraum, sammlung, titel,
+    d.text !== undefined ? text_(d.text, 8000) : z.text, JSON.stringify(bilder),
+    d.anzeige !== undefined ? text_(d.anzeige, 80) : z.anzeige]]);
+  sh.getRange(z.zeile, 13, 1, 3).setValues([[status, new Date(), d.notiz !== undefined ? text_(d.notiz, 1000) : z.notiz]]);
+  return antwort_({ ok: true, erinnerungen: eriZeilen_() });
+}
+function eriBild_(d) {
+  // Vorschau für die Redaktion, auch solange das Foto privat ist
+  const gehoert = eriZeilen_().some(z => z.bilder.some(b => b.id === d.datei));
+  if (!gehoert) return antwort_({ ok: false, fehler: 'Foto nicht gefunden.' });
+  const blob = DriveApp.getFileById(d.datei).getBlob();
+  return antwort_({ ok: true, bild: 'data:' + blob.getContentType() + ';base64,' + Utilities.base64Encode(blob.getBytes()) });
+}
+
 // ---------- Redaktion ----------
 function anmelden_(d) {
   const p = PropertiesService.getScriptProperties();
@@ -222,7 +339,7 @@ function redaktion_(d) {
   const a = d.aktion;
   if (a === 'abmelden') { CacheService.getScriptCache().remove('sitzung_' + d.token); return antwort_({ ok: true }); }
   if (a === 'r_liste') {
-    return antwort_({ ok: true, kontext: kontextZeilen_(), literatur: litZeilen_(), fotos: fotos_(true) });
+    return antwort_({ ok: true, kontext: kontextZeilen_(), literatur: litZeilen_(), fotos: fotos_(true), erinnerungen: eriZeilen_() });
   }
   if (a === 'r_kontext') {
     // Vorschlag entscheiden (id) oder neuen Text direkt freigeben (karte)
@@ -264,6 +381,8 @@ function redaktion_(d) {
     if (!z || !z.datei) return antwort_({ ok: false, fehler: 'Keine Datei vorhanden.' });
     return antwort_({ ok: true, url: DriveApp.getFileById(z.datei).getUrl() });
   }
+  if (a === 'r_erinnerung') return eriRedaktion_(d);
+  if (a === 'r_bild') return eriBild_(d);
   if (a === 'r_foto') {
     const f = fotos_(true).find(f => f.id === d.id);
     if (!f) return antwort_({ ok: false, fehler: 'Foto nicht gefunden.' });
@@ -277,8 +396,9 @@ function redaktion_(d) {
 function doGet(e) {
   const art = e && e.parameter && e.parameter.art;
   if (art === 'sterne') return antwort_({ ok: true, personen: sternePersonen_() });
+  if (art === 'erinnerungen') return antwort_({ ok: true, erinnerungen: eriOeffentlich_() });
   if (art === 'kontext') { const k = kontextOeffentlich_(); return antwort_({ ok: true, frei: k.frei, offen: k.offen, literatur: litOeffentlich_() }); }
-  return antwort_({ ok: true, wahl: liste_(), fotos: fotos_(), maxPerson: MAX_PRO_PERSON, maxKarte: MAX_PRO_KARTE, version: 3 });
+  return antwort_({ ok: true, wahl: liste_(), fotos: fotos_(), maxPerson: MAX_PRO_PERSON, maxKarte: MAX_PRO_KARTE, version: 4 });
 }
 
 function doPost(e) {
@@ -289,6 +409,7 @@ function doPost(e) {
     if (d.aktion === 'sterne') return sterne_(d);
     if (d.aktion === 'kontext') return kontextVorschlag_(d);
     if (d.aktion === 'literatur') return litVorschlag_(d);
+    if (d.aktion === 'erinnerung') return eriEinreichen_(d);
     if (d.aktion === 'anmelden' || /^(abmelden|r_)/.test(String(d.aktion))) return redaktion_(d);
     const karte = String(d.karte || '').trim().slice(0, 20);
     const name = name_(d.name);

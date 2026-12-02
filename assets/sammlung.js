@@ -1,11 +1,12 @@
 // Sammlungen: Schulleiter, Unterricht, Feiern, Spuren, Toiletten
-// Einträge aus daten/sammlungen.json, Fotos über das Google-Skript (Karte „X-<sammlung>“)
+// Einträge aus daten/sammlungen.json; freigegebene Erinnerungen und ältere Fotos über das Google-Skript.
+// Neue Beiträge laufen über erinnern.html und erscheinen erst nach Freigabe durch die Redaktion.
 (async function () {
   const $ = id => document.getElementById(id);
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
   const json = u => fetch(u, { cache: 'no-store' }).then(r => r.ok ? r.json() : null).catch(() => null);
   const daten = await json('daten/sammlungen.json');
-  let fotos = [];
+  let fotos = [], erinnerungen = [];
   const liste = daten ? daten.sammlungen : [];
   const symbol = (k, gr) => sammlungIcon(k, gr);
   const aktiv = () => { const h = location.hash.slice(1); return liste.find(s => s.key === h) ? h : (liste[0] && liste[0].key); };
@@ -45,9 +46,31 @@
       s.eintraege.forEach(e => g.append(eintrag(e)));
       m.append(g);
     }
-    m.append(el('h2', 's-h2', 'Fotos aus der Sammlung'));
+    const eh = el('h2', 's-h2', 'Erinnerungen'); eh.id = 's-eh'; m.append(eh);
+    const er = el('div', 's-raster'); er.id = 's-erinnerungen'; m.append(er); erinnerungenZeigen(s.key);
+    const fh = el('h2', 's-h2', 'Fotos aus der Sammlung'); fh.id = 's-fh'; m.append(fh);
     const fl = el('div', 's-raster'); fl.id = 's-fotos'; m.append(fl); fotosZeigen(s.key);
-    m.append(hochladen(s));
+    m.append(einladung(s));
+  }
+  function einladung(s) {
+    const b = el('div', 's-erinnern');
+    b.append(el('h2', 's-h2', 'Haben Sie etwas dazu?'));
+    b.append(el('p', '', 'Erzählen Sie uns Ihre Geschichte oder schicken Sie ein Foto. Die Redaktion liest jede Einsendung und schaltet sie nach der Bearbeitung frei.'));
+    const a = el('a', 'btn gross', 'Erinnerung oder Foto einsenden'); a.href = 'erinnern.html?sammlung=' + encodeURIComponent(s.key);
+    b.append(a); return b;
+  }
+  function erinnerungenZeigen(key) {
+    const box = $('s-erinnerungen'); if (!box) return; box.textContent = '';
+    const meine = erinnerungen.filter(e => e.sammlung === key);
+    $('s-eh').hidden = !meine.length;
+    meine.forEach(e => {
+      const k = eintrag({ bild: e.bilder[0] ? fotoBild(e.bilder[0].id) : '', titel: e.titel, zeit: e.zeit, text: e.text, quelle: '' });
+      const c = k.querySelector('figcaption'); c.lastChild.remove(); const tx = c.querySelector('.s-text'); if (tx) tx.style.whiteSpace = 'pre-line';
+      e.bilder.slice(1).forEach(b => { const im = el('img'); im.src = fotoBild(b.id, 600); im.alt = b.was; im.loading = 'lazy'; c.append(im); });
+      e.bilder.forEach(b => { if (b.was) c.append(el('span', 's-quelle', 'Foto: ' + b.was)); });
+      c.append(el('span', 's-von', 'erinnert von ' + (e.von || 'anonym')));
+      box.append(k);
+    });
   }
   function eintrag(e) {
     const k = el('figure', 's-karte');
@@ -61,60 +84,15 @@
   function fotosZeigen(key) {
     const fl = $('s-fotos'); if (!fl) return; fl.textContent = '';
     const meine = fotos.filter(f => f.karte === 'X-' + key);
-    if (!meine.length) { fl.append(el('p', 'k-leer', 'Noch keine Fotos. Lade unten das erste hoch.')); return; }
+    $('s-fh').hidden = !meine.length;
+    if (!meine.length) return;
     meine.forEach(f => fl.append(eintrag({ bild: fotoBild(f.id), titel: f.was, zeit: 'Foto von ' + f.name, quelle: f.wo })));
-  }
-  function hochladen(s) {
-    const f = el('form', 'k-form s-hoch');
-    f.append(el('h2', 's-h2', 'Foto hinzufügen'));
-    f.append(el('p', 'k-regel', 'Bitte immer angeben, was zu sehen ist (Ort, Jahr, Anlass) und woher das Foto stammt: Wer hat es gemacht, wo liegt das Original? Personen nur zeigen, wenn sie einverstanden sind.'));
-    const lab = (t, e) => { f.append(el('label', '', t), e); return e; };
-    const name = lab('dein Name', el('input')); name.maxLength = 40;
-    try { name.value = localStorage.getItem('zeitstrahl-wahl-name') || ''; } catch (e) {}
-    const datei = lab('Foto', el('input')); datei.type = 'file'; datei.accept = 'image/*';
-    const was = lab('Was ist zu sehen? (Ort, Jahr, Anlass)', el('textarea')); was.className = 'kurz'; was.maxLength = 500;
-    const wo = lab('Quelle: Wer hat das Foto gemacht, wo liegt das Original?', el('input')); wo.maxLength = 300;
-    const kn = el('div', 'knoepfe'); const b = el('button', '', 'Foto hochladen'); b.type = 'submit'; kn.append(b); f.append(kn);
-    const meld = el('p', 'w-fehler'); f.append(meld);
-    f.onsubmit = async ev => {
-      ev.preventDefault(); meld.className = 'w-fehler';
-      if (name.value.trim().length < 2) { meld.textContent = 'Bitte deinen Namen eintragen.'; return; }
-      if (!datei.files[0]) { meld.textContent = 'Bitte ein Foto auswählen.'; return; }
-      if (was.value.trim().length < 3) { meld.textContent = 'Bitte schreib, was zu sehen ist.'; return; }
-      if (wo.value.trim().length < 3) { meld.textContent = 'Ohne Quelle geht es nicht: Bitte angeben, woher das Foto stammt.'; return; }
-      b.disabled = true; meld.textContent = 'Foto wird vorbereitet …';
-      try {
-        const bild = await verkleinern(datei.files[0], 1600);
-        meld.textContent = 'Foto wird hochgeladen …';
-        const schl = schluessel();
-        const r = await fetch(SKRIPT_URL, { method: 'POST', body: JSON.stringify({ aktion: 'foto', karte: 'X-' + s.key, name: name.value.trim(), was: was.value.trim(), wo: wo.value.trim(), bild, schluessel: schl }) });
-        const d = await r.json();
-        if (d.ok) { if (d.fotos) fotos = d.fotos; f.reset(); try { localStorage.setItem('zeitstrahl-wahl-name', name.value.trim()); } catch (e) {} meld.className = 'ok'; meld.textContent = 'Danke! Das Foto ist gespeichert.'; fotosZeigen(s.key); }
-        else meld.textContent = d.fehler || 'Das hat nicht geklappt.';
-      } catch (err) { meld.textContent = 'Das hat nicht geklappt. Bitte ein JPG oder PNG wählen oder später noch einmal versuchen.'; }
-      b.disabled = false;
-    };
-    return f;
-  }
-  function schluessel() {
-    let s = ''; try { s = localStorage.getItem('zeitstrahl-wahl-schluessel') || ''; } catch (e) {}
-    if (!s) { const a = new Uint8Array(16); crypto.getRandomValues(a); s = [...a].map(x => x.toString(16).padStart(2, '0')).join(''); try { localStorage.setItem('zeitstrahl-wahl-schluessel', s); } catch (e) {} }
-    return s;
-  }
-  async function verkleinern(datei, max) {
-    const url = URL.createObjectURL(datei);
-    try {
-      const img = await new Promise((ok, err) => { const i = new Image(); i.onload = () => ok(i); i.onerror = err; i.src = url; });
-      const f = Math.min(1, max / Math.max(img.naturalWidth, img.naturalHeight));
-      const c = document.createElement('canvas'); c.width = Math.round(img.naturalWidth * f); c.height = Math.round(img.naturalHeight * f);
-      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height);
-      return c.toDataURL('image/jpeg', 0.85);
-    } finally { URL.revokeObjectURL(url); }
   }
   addEventListener('hashchange', () => { zeichnen(); scrollTo(0, 0); });
   zeichnen();
   if (SKRIPT_URL) {
-    const d = await json(SKRIPT_URL);
+    const [d, e] = await Promise.all([json(SKRIPT_URL), json(SKRIPT_URL + '?art=erinnerungen')]);
     if (d && d.ok && d.fotos) { fotos = d.fotos; fotosZeigen(aktiv()); }
+    if (e && e.ok && e.erinnerungen) { erinnerungen = e.erinnerungen; erinnerungenZeigen(aktiv()); }
   }
 })();

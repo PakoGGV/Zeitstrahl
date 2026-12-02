@@ -33,3 +33,17 @@ Im Alltag:
 - Blatt „Literatur“: Vorschläge für die Literaturliste; Scans liegen im privaten Ordner „Zeitstrahl Literatur“.
 - Blatt „Fotos“: Spalte H „x“ blendet ein Foto aus (geht auch über die Redaktionsseite).
 - Nach acht Fehlversuchen ist die Anmeldung 15 Minuten gesperrt.
+
+## Version 4: Erinnerungen einsenden (Dezember 2026)
+
+Ehemalige und alle anderen können auf `erinnern.html` Text und bis zu fünf Fotos einsenden. Alles bleibt privat, bis die Redaktion es freigibt.
+
+1. Neuen Inhalt von `kartenwahl.gs` einfügen, speichern.
+2. `einrichten` ausführen und die neuen Berechtigungen erlauben (E-Mail senden). Es entstehen das Blatt „Erinnerungen“ und der private Ordner „Zeitstrahl Erinnerungen“.
+3. Bereitstellen → Bereitstellungen verwalten → Stift → Version: Neue Version → Bereitstellen. Die Adresse bleibt gleich.
+
+Im Alltag:
+- Jede Einsendung wird an 1677@gymnasium-vreden.de gemeldet (Konstante `ERI_MELDUNG_AN` oben im Skript), mit Link zur Redaktionsseite.
+- Redaktion → Reiter „Erinnerungen“: Text redigieren, Sammlung wählen, Fotos ansehen und anhaken, dann „freigeben“. Erst dann werden die angehakten Fotos per Link sichtbar und der Beitrag erscheint in der Sammlung.
+- „endgültig löschen“ entfernt Zeile und Fotos (Fotos landen im Drive-Papierkorb). So lassen sich Löschwünsche erfüllen.
+- Name und E-Mail stehen nur im Blatt, nie auf der Seite.

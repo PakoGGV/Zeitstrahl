@@ -33,22 +33,88 @@
     } catch (err) { m.textContent = 'Keine Verbindung zum Skript. Ist die neue Version bereitgestellt?'; }
   };
 
+  let SAMML = [];
   async function laden() {
-    const [a, k] = await Promise.all([post({ aktion: 'r_liste' }), fetch('daten/kontext.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null)]);
+    const [a, k, s] = await Promise.all([post({ aktion: 'r_liste' }), fetch('daten/kontext.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null),
+      fetch('daten/sammlungen.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null)]);
     if (!a.ok) throw new Error(a.fehler);
-    D = a; ENTW = k;
+    D = a; ENTW = k; SAMML = s ? s.sammlungen : [];
   }
   async function start() {
     $('r-login').hidden = true; $('r-app').hidden = false; $('r-ab').hidden = false;
     $('r-inhalt').textContent = 'wird geladen …';
     try { await laden(); zeichnen(); } catch (e) { $('r-inhalt').textContent = e.message || 'Fehler beim Laden.'; }
   }
-  const reiter = () => (location.hash.slice(1) || 'kontext');
+  const reiter = () => (location.hash.slice(1) || 'erinnerungen');
   addEventListener('hashchange', () => D && zeichnen());
   function zeichnen() {
     document.querySelectorAll('.r-reiter .s-tab').forEach(a => a.classList.toggle('an', a.dataset.t === reiter()));
     const m = $('r-inhalt'); m.textContent = '';
-    ({ kontext: kontextTab, literatur: litTab, fotos: fotoTab })[reiter()](m);
+    ({ erinnerungen: eriTab, kontext: kontextTab, literatur: litTab, fotos: fotoTab }[reiter()] || eriTab)(m);
+  }
+
+
+  // ---------- Erinnerungen ----------
+  const bildCache = {};
+  function eriTab(m) {
+    const l = (D.erinnerungen || []).slice().sort((a, b) => new Date(b.zeit) - new Date(a.zeit));
+    if (!D.erinnerungen) m.append(el('p', 'w-fehler', 'Das Skript kennt noch keine Erinnerungen. Bitte die neue Version von kartenwahl.gs bereitstellen.'));
+    m.append(el('p', 'k-regel', 'Einsendungen bleiben privat, bis du sie freigibst. Vor der Freigabe: Text redigieren, Sammlung wählen, Fotos ansehen und nur die anhaken, die gezeigt werden dürfen (keine Personen ohne Einverständnis). Name und E-Mail werden nie veröffentlicht, nur „öffentlich als“.'));
+    [['neu', 'neu eingegangen'], ['freigegeben', 'freigegeben'], ['abgelehnt', 'abgelehnt']].forEach(([st, t]) => {
+      const z = l.filter(x => (x.status || 'neu') === st);
+      m.append(el('h2', 's-h2', t + ' (' + z.length + ')'));
+      if (!z.length && st === 'neu') m.append(el('p', 'k-leer', 'Keine neuen Einsendungen.'));
+      z.forEach(x => m.append(st === 'neu' ? eriBox(x) : (() => { const d = el('details', 'r-box'); const s = el('summary'); s.append(el('b', '', (x.titel || '(ohne Titel)') + ' · ' + (x.zeitraum || ''))); s.append(el('span', 'r-meta', ' ' + datum(x.zeit) + ' · ' + x.name)); d.append(s); d.append(eriBox(x, true)); return d; })()));
+    });
+  }
+  function eriBox(x, innen) {
+    const box = el('div', innen ? '' : 'r-box');
+    const meta = el('p', 'r-meta');
+    meta.append('eingegangen ' + datum(x.zeit) + ' · von ' + x.name + (x.bezug ? ' (' + x.bezug + ')' : '') + ' · ');
+    if (x.mail) { const a = el('a', '', x.mail); a.href = 'mailto:' + x.mail + '?subject=' + encodeURIComponent('Ihre Erinnerung für den Zeitstrahl: ' + (x.titel || '')); meta.append(a); } else meta.append('keine E-Mail');
+    box.append(meta);
+    const f = el('div', 'k-form');
+    const titel = el('input'); titel.value = x.titel; f.append(el('label', '', 'Titel'), titel);
+    const zeit = el('input'); zeit.value = x.zeitraum; f.append(el('label', '', 'Zeit (Jahr oder Zeitraum)'), zeit);
+    const samml = el('select'); const o0 = el('option', '', '– bitte wählen –'); o0.value = ''; samml.append(o0);
+    SAMML.forEach(s => { const o = el('option', '', s.titel.replace(/­/g, '')); o.value = s.key; samml.append(o); }); samml.value = x.sammlung || '';
+    f.append(el('label', '', 'Sammlung'), samml);
+    const text = el('textarea'); text.value = x.text; text.style.height = '220px'; f.append(el('label', '', 'Text'), text);
+    const anz = el('input'); anz.value = x.anzeige; anz.placeholder = 'leer = anonym'; f.append(el('label', '', 'öffentlich als'), anz);
+    const bwahl = (x.bilder || []).map(b => ({ id: b.id, was: b.was || '', frei: !!b.frei }));
+    if (bwahl.length) {
+      f.append(el('label', '', 'Fotos (' + bwahl.length + ')'));
+      const g = el('div', 'r-bilder'); f.append(g);
+      bwahl.forEach(b => {
+        const fig = el('figure'); const im = el('img'); im.alt = 'wird geladen …'; fig.append(im);
+        const was = el('input'); was.value = b.was; was.placeholder = 'Bildunterschrift'; was.oninput = () => { b.was = was.value; }; fig.append(was);
+        const lb = el('label'); const cb = el('input'); cb.type = 'checkbox'; cb.checked = b.frei; cb.onchange = () => { b.frei = cb.checked; }; lb.append(cb, ' zeigen'); fig.append(lb);
+        g.append(fig);
+        (bildCache[b.id] ? Promise.resolve(bildCache[b.id]) : post({ aktion: 'r_bild', datei: b.id }).then(a => a.ok ? (bildCache[b.id] = a.bild) : ''))
+          .then(src => { if (src) im.src = src; else im.alt = 'Foto nicht verfügbar'; }).catch(() => { im.alt = 'Foto nicht verfügbar'; });
+      });
+    }
+    const notiz = el('input'); notiz.value = x.notiz || ''; notiz.placeholder = 'nur intern'; f.append(el('label', '', 'Notiz der Redaktion'), notiz);
+    const kn = el('div', 'knoepfe'); const meld = el('p', 'w-fehler');
+    const werte = () => ({ titel: titel.value.trim(), zeitraum: zeit.value.trim(), sammlung: samml.value, text: text.value.trim(), anzeige: anz.value.trim(), notiz: notiz.value.trim(), bilder: bwahl });
+    const knopf = (t, cls, status, frage) => {
+      const b = el('button', cls, t); b.type = 'button';
+      b.onclick = async () => {
+        if (frage && !confirm(frage)) return;
+        b.disabled = true; meld.className = 'w-fehler'; meld.textContent = 'speichere …';
+        try { const a = await post(Object.assign({ aktion: 'r_erinnerung', id: x.id, status }, werte())); if (a.ok) { D.erinnerungen = a.erinnerungen; zeichnen(); } else { meld.textContent = a.fehler || 'Fehler'; b.disabled = false; } }
+        catch (e) { meld.textContent = e.message || 'Fehler'; b.disabled = false; }
+      };
+      kn.append(b);
+    };
+    const st = x.status || 'neu';
+    if (st !== 'freigegeben') knopf('freigeben', '', 'freigegeben');
+    if (st === 'freigegeben') knopf('Änderung speichern', '', 'freigegeben');
+    if (st === 'neu') knopf('nur speichern', 'grau', 'neu');
+    if (st === 'freigegeben') knopf('Freigabe zurücknehmen', 'grau', 'neu');
+    if (st !== 'abgelehnt') knopf('ablehnen', 'grau', 'abgelehnt');
+    knopf('endgültig löschen', 'grau', 'loeschen', 'Einsendung und Fotos endgültig löschen? Das lässt sich nicht rückgängig machen.');
+    f.append(kn, meld); box.append(f); return box;
   }
 
   // ---------- Kontext ----------

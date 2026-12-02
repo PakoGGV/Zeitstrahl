@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Erinnerung einsenden – 350 Jahre Georgianum</title>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/seite.css?v=1796226913">
+</head>
+<body class="liste erinnern">
+<div id="bar"><a class="btn hell" href="index.html">‹ Übersicht</a><b>Erinnerung einsenden</b><a class="btn hell" href="sammlung.html">Sammlungen</a></div>
+<main>
+<section class="anleitung">
+<h1>schreiben Sie mit</h1>
+<p>Erzählen Sie uns Ihre Geschichte mit dem Georgianum – als ehemalige Schülerin oder ehemaliger Schüler, als Lehrkraft, als Mitarbeiterin oder Mitarbeiter, als Eltern, Nachbarn oder Gäste. Ein paar Sätze genügen, ein Foto auch.</p>
+<p>Wir lesen jede Einsendung, bearbeiten sie bei Bedarf und schalten sie dann frei. Bis dahin sieht sie niemand außer der Redaktion.</p>
+<p class="klein">Lieber per E-Mail? Schreiben Sie an <a href="mailto:1677@gymnasium-vreden.de">1677@gymnasium-vreden.de</a>.</p>
+</section>
+
+<form id="e-form" class="e-form" novalidate>
+<label for="e-titel">Worum geht es? (kurzer Titel)</label>
+<input id="e-titel" maxlength="120" placeholder="z. B. Die Klassenfahrt nach Berlin 1985">
+
+<label for="e-text">Ihre Erinnerung</label>
+<textarea id="e-text" maxlength="8000" placeholder="Was ist passiert? Wer war dabei? Was ist Ihnen geblieben?"></textarea>
+
+<label for="e-zeit">Wann war das?</label>
+<input id="e-zeit" maxlength="80" placeholder="z. B. 1985, um 1970 oder Abiturjahrgang 1992">
+
+<label for="e-sammlung">Wozu passt es am besten?</label>
+<select id="e-sammlung"><option value="">weiß nicht – die Redaktion ordnet es zu</option></select>
+
+<fieldset class="e-fotos">
+<legend>Fotos (bis zu fünf)</legend>
+<p class="klein">Zum Beispiel Klassenfotos, Zeugnisse, Eintrittskarten, Schülerausweise – oder die Spuren an den Wänden. Fotos werden vor dem Hochladen verkleinert.</p>
+<div id="e-bilder"></div>
+<label class="btn hell e-datei">Foto auswählen<input id="e-datei" type="file" accept="image/*" multiple hidden></label>
+</fieldset>
+
+<label for="e-bezug">Was verbindet Sie mit dem Georgianum?</label>
+<select id="e-bezug">
+<option>ehemalige Schülerin oder ehemaliger Schüler</option>
+<option>Lehrkraft (heute oder früher)</option>
+<option>Mitarbeit in der Schule (Sekretariat, Hausmeisterei, Reinigung, Kiosk …)</option>
+<option>Eltern</option>
+<option>Nachbarin oder Nachbar</option>
+<option>Gast, Austausch oder Partnerschule</option>
+<option>Schülerin oder Schüler heute</option>
+<option>etwas anderes</option>
+</select>
+
+<label for="e-name">Ihr Name</label>
+<input id="e-name" maxlength="80" autocomplete="name">
+<label for="e-mail">Ihre E-Mail-Adresse (für Rückfragen, freiwillig)</label>
+<input id="e-mail" type="email" maxlength="120" autocomplete="email">
+<p class="klein">Name und E-Mail-Adresse sieht nur die Redaktion.</p>
+
+<label for="e-anzeige">So dürfen wir Sie auf der Seite nennen</label>
+<input id="e-anzeige" maxlength="80" placeholder="z. B. Maria S., Abitur 1985 – leer lassen für „anonym“">
+
+<input id="e-web" class="e-falle" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+<label class="e-ja"><input type="checkbox" id="e-zustimmung"> Ich bin einverstanden, dass die Redaktion meinen Beitrag bearbeitet und kürzt und ihn auf dieser Website und in der Ausstellung „zeit- und grenzenlos“ (kult Vreden, 2027) zeigt.</label>
+<label class="e-ja" id="e-rechte-l" hidden><input type="checkbox" id="e-rechte"> Ich darf die Fotos weitergeben, und Personen, die darauf zu erkennen sind, sind mit der Veröffentlichung einverstanden.</label>
+
+<div class="knoepfe"><button type="submit" class="gross" id="e-los">einsenden</button></div>
+<p id="e-meld" class="w-fehler" role="status"></p>
+<p class="klein">Wenn Sie Ihren Beitrag zurückziehen oder ändern möchten, schreiben Sie an <a href="mailto:1677@gymnasium-vreden.de">1677@gymnasium-vreden.de</a>. Wir löschen ihn dann.</p>
+</form>
+
+<section id="e-danke" class="anleitung" hidden>
+<h1>vielen Dank!</h1>
+<p>Ihre Erinnerung ist bei uns angekommen. Wir lesen sie, melden uns bei Rückfragen und schalten sie frei, sobald sie bearbeitet ist.</p>
+<div class="knoepfe"><a class="btn gross" href="erinnern.html">noch etwas einsenden</a><a class="btn hell" href="sammlung.html">zu den Sammlungen</a></div>
+</section>
+</main>
+<script src="assets/skript-url.js?v=1796226913"></script>
+<script src="assets/erinnern.js?v=1796226913"></script>
+</body>
+</html>
