@@ -133,6 +133,8 @@ for lm in re.finditer(r'<div class="lane (\w)".*?(?=<div class="lane |\Z)', src,
                  'lvl': 1 if cm.group(2) in KERN1 else 2 if cm.group(2) in KERN2 else 3}
             if c['id'] in TEILE: c['teile'] = TEILE[c['id']]
             if im: c['img'] = BLOBS.get(im.group(1), im.group(1))
+            alle = [BLOBS.get(u, u) for u in re.findall(r'<img[^>]*src="([^"]+)"', inner)]
+            if len(alle) > 1: c['imgs'] = alle
             if pc: c['cap'] = html.unescape(pc.group(1))
             if tg: c['tag'] = html.unescape(tg.group(1))
             cards.append(c)

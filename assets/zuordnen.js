@@ -25,6 +25,14 @@ function openCard(id) {
   $('d-id2').textContent = c.id;
   $('d-meta').textContent = 'Epoche ' + c.epoch + ' · Spur: ' + c.laneName + (c.open ? ' · Karte noch ungeprüft' : '');
   $('d-text').textContent = c.year + ': ' + c.text;
+  // Bild der Karte auch im geöffneten Dialog zeigen
+  let fig = $('d-bild');
+  if (!fig) { fig = document.createElement('figure'); fig.id = 'd-bild'; $('d-text').after(fig); }
+  fig.textContent = '';
+  const bilder = c.imgs || (c.img ? [c.img] : []);
+  bilder.forEach(u => { const im = document.createElement('img'); im.src = u; im.alt = c.cap || ''; im.onload = () => { im.style.height = Math.min(280, Math.round(im.naturalHeight * 1.6)) + 'px'; }; fig.append(im); });
+  if (bilder.length && c.cap) { const fc = document.createElement('figcaption'); fc.textContent = c.cap; fig.append(fc); }
+  fig.hidden = !bilder.length;
   const dt = $('d-teile');
   if (dt) { dt.textContent = ''; if (window.teilSymbole && c.teile) { c.teile.forEach(k => { const i = teilIcon(k, 26); const n = document.createElement('span'); n.textContent = TEILE_DEF[k].name; i.append(n); dt.append(i); }); } dt.hidden = !(c.teile && c.teile.length); }
   $('d-ep').textContent = c.epoch;

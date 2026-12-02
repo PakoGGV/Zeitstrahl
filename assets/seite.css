@@ -402,3 +402,8 @@ body.liste{min-height:100vh}
 .za-punkt.stapel{width:26px;height:26px}
 .za-punkt.stapel::after{content:attr(data-n);left:2px;top:2px;width:22px;height:22px;color:#fff;font:700 12px/22px Inter,sans-serif;text-align:center}
 .za-punkt.stapel:hover::after{transform:scale(1.15)}
+/* Bild der Karte im geöffneten Dialog */
+#d-bild{margin:10px 0 14px;display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start}
+#d-bild[hidden]{display:none}
+#d-bild img{max-height:280px;height:auto;max-width:100%;width:auto;object-fit:contain;border-radius:8px;background:#e9e3d6;box-shadow:0 2px 8px rgba(29,36,51,.15)}
+#d-bild figcaption{flex-basis:100%;font-size:14px;color:#5a6372}
