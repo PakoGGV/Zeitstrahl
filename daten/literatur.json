@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-01",
+  "stand": "2026-12-02",
   "hinweis": "Literatur und gedruckte Quellen, auf die sich die Kontexte des Zeitstrahls stützen – zum Weiterlesen. Zitierweise: Nachname, Vorname: Titel, Ort Jahr; bei Aufsätzen mit Herausgeber, Sammelband und Seiten.",
   "gruppen": [
     {
@@ -44,6 +44,11 @@
           "id": "zeller",
           "kurz": "Zeller: Chronik des Progymnasiums / Gymnasiums Georgianum 1961–1970, Bd. I",
           "zitat": "Zeller, Karl (Zusammenstellung): Chronik des Progymnasiums / Gymnasiums Georgianum Vreden 1961–1970, Bd. I (Fotochronik, ungedruckt)."
+        },
+        {
+          "id": "terhalle1995",
+          "kurz": "Terhalle: Das Georgianum in den Jahren 1993 bis 1995 (1995)",
+          "zitat": "Terhalle, Hermann: Das Georgianum in den Jahren 1993 bis 1995, maschinenschriftliche Dokumentation, Vreden 1995 (im Besitz des Gymnasiums Georgianum)."
         },
         {
           "id": "terhalle1999",

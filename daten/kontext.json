@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-01",
+  "stand": "2026-12-02",
   "hinweis": "Die Kontexte sind Entwürfe, die aus der genannten Literatur erarbeitet wurden; freigegebene Texte sind gekennzeichnet. Die Zahlen in eckigen Klammern verweisen auf die Belege.",
   "karten": {
     "S-1677": {
@@ -847,7 +847,7 @@
       ]
     },
     "S-1965": {
-      "text": "Tschuschke nennt den 22.7.1965 als Tag, an dem das Vredener Progymnasium in ein Vollgymnasium umgewandelt wurde [1]. Ein Zeitungsbericht in der Fotochronik der Familie Zeller nennt dagegen den 22.6.1965 als Datum der Beurkundung durch Kultusminister Mikat [2].",
+      "text": "Tschuschke nennt den 22.7.1965 als Tag, an dem das Vredener Progymnasium in ein Vollgymnasium umgewandelt wurde [1]. Ein Zeitungsbericht in der Fotochronik der Familie Zeller nennt dagegen den 22.6.1965 als Datum der Beurkundung durch Kultusminister Mikat [2]. Auch Schulleiter Terhalle nennt 1995 den 22.7.1965 als Tag, an dem der Ausbau zum Vollgymnasium genehmigt wurde [3].",
       "belege": [
         {
           "zitat": "Tschuschke: Chronologischer Abriß der Vredener Geschichte (1987)",
@@ -856,11 +856,15 @@
         {
           "zitat": "Zeller: Chronik des Progymnasiums / Gymnasiums Georgianum 1961–1970, Bd. I",
           "seite": "Zeitungsbericht 1965"
+        },
+        {
+          "zitat": "Terhalle: Das Georgianum in den Jahren 1993 bis 1995 (1995)",
+          "seite": "S. 1"
         }
       ]
     },
     "S-1995": {
-      "text": "Das Geschwister-Scholl-Gymnasium der Stadt Stadtlohn nahm zum 1.8.1995 den Unterricht auf [1]. Bis dahin kamen Schülerinnen und Schüler aus Stadtlohn, Südlohn und Oeding als Fahrschüler an das Georgianum (siehe die Karten 1970er und 1979); nach Auskunft der Schulleitung waren es bis 1995 30 bis 40 Stadtlohner pro Jahrgang, die nun in Stadtlohn blieben [3]. Die neue Schule veränderte auch die Vredener Schullandschaft: Im Gegenzug, so der damalige Bürgermeister Hermann Pennekamp, wurden in Vreden die Forderungen nach einer eigenen Realschule immer lauter [2]. Sie begann am 10.8.1998 mit 115 Fünftklässlern und acht Lehrkräften; weil es noch kein eigenes Gebäude gab, nutzte sie zwei Klassenräume im Gymnasium und zwei Container [2].",
+      "text": "Das Geschwister-Scholl-Gymnasium der Stadt Stadtlohn nahm zum 1.8.1995 den Unterricht auf [1]. Schulleiter Dr. Hermann Terhalle nannte die Gründung im selben Jahr das für das Georgianum „wohl einschneidendste Ereignis“ der Jahre 1993 bis 1995 [2]. Seit 1967 hatten Kinder aus Stadtlohn das Vredener Gymnasium besucht: Am 7.9.1967 waren es acht, 1969 wurden 19 eingeschult, und im selben Jahr kamen auch die ersten aus Südlohn und Oeding [2]. 1990 waren es erstmals mehr als 300 Stadtlohner Schülerinnen und Schüler, zu Beginn des Schuljahres 1994/95 mit 337 so viele wie nie [2]. Das Georgianum hatte damals 986 Schülerinnen und Schüler – nach 998 im Jahr 1980 die zweithöchste Zahl [2]. 1995 meldeten sich aus Stadtlohn nur noch zwei Mädchen an; insgesamt kamen 69 Anmeldungen für die Klasse 5 zusammen, im Jahr davor waren es 140 [2]. Terhalle rechnete damit, dass 2003 und 2004 zum letzten Mal Stadtlohner in Vreden Abitur machen würden, und fürchtete um das Kursangebot in der Oberstufe; ein Vertrag zwischen Stadtlohn und Vreden sollte die Dreizügigkeit sichern [2]. Er sah auch Vorteile: Ohne das neue Gymnasium wäre das Georgianum fünfzügig geworden und hätte bauen müssen, nun gab es wieder genug Räume für alle Klassen [2]. Bei einem Gespräch mit Kultusminister Hans Schwier am 15.2.1995 wurde festgehalten, man wolle exklusive Angebote entwickeln, um das Vredener Gymnasium attraktiver zu machen [2]. In Vreden wurden danach, so der damalige Bürgermeister Hermann Pennekamp, die Forderungen nach einer eigenen Realschule immer lauter [3]. Sie begann am 10.8.1998 mit 115 Fünftklässlern und acht Lehrkräften; weil es noch kein eigenes Gebäude gab, nutzte sie zwei Klassenräume im Gymnasium und zwei Container [3].",
       "belege": [
         {
           "zitat": "Geschwister-Scholl-Gymnasium Stadtlohn: Schulprogramm (2008)",
@@ -868,13 +872,13 @@
           "link": "https://epflicht.ulb.uni-muenster.de/download/pdf/117622"
         },
         {
+          "zitat": "Terhalle: Das Georgianum in den Jahren 1993 bis 1995 (1995)",
+          "seite": "S. 1 f., Tabelle „Entwicklung der Schülerzahlen von 1968 bis 1995“, S. 7"
+        },
+        {
           "zitat": "Thünte: 1500 Schüler machten hier ihren Abschluss (Münsterland Zeitung, 2018)",
           "seite": "Artikel vom 25.5.2018",
           "link": "https://www.muensterlandzeitung.de/nachrichten/vreden/web-artikel-1288986.html"
-        },
-        {
-          "zitat": "Auskunft der Schulleitung des Gymnasiums Georgianum",
-          "seite": "2.12.2026; genaue Zahlen nach den Schulakten 1994/95 folgen"
         }
       ]
     }
