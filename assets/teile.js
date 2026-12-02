@@ -38,7 +38,7 @@ const SAMMLUNG_SYM = {
   feiern: '<path d="M10 6v38" stroke="#1d2433" stroke-width="3"/><path d="M11 8h26l-6 8 6 8H11z" fill="#e8964f"/><circle cx="36" cy="36" r="3" fill="#2c5f8e"/><circle cx="28" cy="41" r="2" fill="#2f7d32"/><circle cx="41" cy="29" r="2" fill="#c8102e"/>'
 };
 function sammlungIcon(k, gr) {
-  const teil = { unterricht: 'k1900', spuren: 'spuren', toiletten: 'klo' }[k];
+  const teil = { unterricht: 'k1900', spuren: 'spuren', toiletten: 'klo', grenze: 'grenze' }[k];
   if (teil) return teilIcon(teil, gr);
   const s = document.createElement('span'); s.className = 'teil-ic';
   s.innerHTML = `<svg viewBox="0 0 48 48" width="${gr || 20}" height="${gr || 20}" aria-hidden="true">${SAMMLUNG_SYM[k] || ''}</svg>`;
