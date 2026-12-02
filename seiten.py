@@ -156,3 +156,6 @@ for name in ('literatur', 'sammlung', 'redaktion', 'erinnern'):
     t = open(f'vorlagen/{name}.html', encoding='utf-8').read().replace('{V}', VERSION).replace('{CARDS}', cards_json)
     open(f'{name}.html', 'w', encoding='utf-8').write(t)
 print('Startseite und Zeitachse erzeugt')
+
+import subprocess as _sp, sys as _sys
+_sp.run([_sys.executable, 'logo_ecke.py'], check=True)
