@@ -469,13 +469,24 @@
           "zeit": "Undatiert",
           "titel": "Einweihung der neuen Turnhalle",
           "text": "Zwei in einer Chronik überlieferte Zeitungsausschnitte dokumentieren einen Festakt in der neuen Turnhalle. Dr. Wülker spricht als Vertreter des Schulkollegiums Münster. Schülerinnen der Untertertia zeigen eine turnerische Darbietung. Das genaue Einweihungsdatum und die Identität der Halle sind noch zu klären.",
-          "quelle": "Chronikseite „Bilder der Einweihungsfeier der neuen Turnhalle“, zwei undatierte Zeitungsausschnitte."
+          "quelle": "Chronikseite „Bilder der Einweihungsfeier der neuen Turnhalle“, zwei undatierte Zeitungsausschnitte.",
+          "bild": "img/turnhalle-einweihung.jpg",
+          "bildquelle": "Festakt zur Einweihung, Bildbestand Gymnasium Georgianum (Zeitungsausschnitt; Fotograf nicht ermittelt).",
+          "weitereBilder": [
+            {
+              "bild": "img/turnhalle-turnvorfuehrung.jpg",
+              "titel": "Turnerische Vorführung bei der Einweihung",
+              "quelle": "Bildbestand Gymnasium Georgianum (Zeitungsausschnitt; Fotograf nicht ermittelt)."
+            }
+          ]
         },
         {
           "zeit": "Undatiert",
           "titel": "Erste Teilnahme an Fußball-Rundenspielen der Mittelstufe",
           "text": "Ein Zeitungsbericht mit Mannschaftsfoto dokumentiert, dass eine Mannschaft des Gymnasiums Georgianum erstmals an den Fußball-Rundenspielen für Mittelstufenmannschaften teilnimmt. Das Jahr der Teilnahme und die Namen der Mannschaftsmitglieder sind noch nicht ermittelt.",
-          "quelle": "„Eine Mannschaft des Gymnasiums Georgianum Vreden …“, undatierter, unvollständig erhaltener Zeitungsausschnitt."
+          "quelle": "„Eine Mannschaft des Gymnasiums Georgianum Vreden …“, undatierter, unvollständig erhaltener Zeitungsausschnitt.",
+          "bild": "img/fussball-schulmannschaft.jpg",
+          "bildquelle": "Mannschaftsfoto, Bildbestand Gymnasium Georgianum (Zeitungsausschnitt; Fotograf nicht ermittelt)."
         }
       ]
     },

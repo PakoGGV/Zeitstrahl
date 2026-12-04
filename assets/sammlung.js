@@ -75,6 +75,8 @@
   function eintrag(e) {
     const k = el('figure', 's-karte');
     if (e.bild) { const im = el('img'); im.src = e.bild; im.alt = e.titel; im.loading = 'lazy'; k.append(im); }
+    if (e.bild && e.bildquelle) k.append(el('span', 's-quelle', 'Bild: ' + e.bildquelle));
+    (e.weitereBilder || []).forEach(b => { const im = el('img'); im.src = b.bild; im.alt = b.titel || e.titel; im.loading = 'lazy'; k.append(im); if (b.titel || b.quelle) k.append(el('span', 's-quelle', [b.titel, b.quelle].filter(Boolean).join(' – '))); });
     const c = el('figcaption');
     c.append(el('span', 's-zeit', e.zeit)); c.append(el('b', '', e.titel));
     if (e.text) c.append(el('span', 's-text', e.text));

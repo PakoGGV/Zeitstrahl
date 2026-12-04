@@ -78,6 +78,11 @@
     } else {
       inhalt.append(el('p', 'k-leer', 'Zu dieser Karte gibt es noch keinen historischen Kontext. Schreib einen Vorschlag – immer mit Beleg.'));
     }
+    const bilder = ENTW && ENTW.karten && ENTW.karten[id] && ENTW.karten[id].bilder;
+    if (bilder && bilder.length) {
+      inhalt.append(el('div', 'k-zw', 'Historische Fotografien'));
+      bilder.forEach(b => { const fig = el('figure'); fig.style.margin = '8px 0 12px'; const im = el('img'); im.src = b.bild; im.alt = b.titel || ''; im.loading = 'lazy'; im.style.maxWidth = '100%'; im.style.maxHeight = '380px'; im.style.objectFit = 'contain'; fig.append(im); fig.append(el('figcaption', 's-quelle', [b.titel, b.quelle].filter(Boolean).join(' – '))); inhalt.append(fig); });
+    }
     const offen = SERVER && SERVER.offen && SERVER.offen[id];
     if (offen) inhalt.append(el('p', 'k-offen', offen === 1 ? 'Ein Vorschlag wartet auf die Freigabe.' : offen + ' Vorschläge warten auf die Freigabe.'));
 
