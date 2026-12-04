@@ -32,11 +32,11 @@
       const tl = el('ol', 's-leiter');
       s.personen.forEach(p => {
         const li = el('li');
-        if (p.bild) { const im = el('img'); im.src = p.bild; im.alt = p.name; im.loading = 'lazy'; li.append(im); }
+        if (p.bild) { const im = el('img'); if (p.bildformat === 'gruppe') { li.classList.add('s-leiter-gruppe'); im.alt = p.name + ' mit der Schülervertretung'; } else { im.alt = p.name; } if (p.bildfallback) im.addEventListener('error', () => { if (im.getAttribute('src') === p.bildfallback) return; im.src = p.bildfallback; im.alt = p.name; li.classList.remove('s-leiter-gruppe'); const bq = li.querySelector('.s-bildquelle'); if (bq) bq.textContent = 'Bild: ' + (p.bildfallbackquelle || 'Gymnasium Georgianum'); }); im.loading = 'lazy'; im.src = p.bild; li.append(im); }
         const t = el('div'); t.append(el('span', 's-zeit', p.zeit)); t.append(el('b', '', p.name));
         if (p.rolle) t.append(el('span', 's-rolle', p.rolle));
         if (p.beleg) t.append(el('span', 's-quelle', 'Beleg: ' + p.beleg));
-        if (p.bildquelle) t.append(el('span', 's-quelle', 'Bild: ' + p.bildquelle));
+        if (p.bildquelle) t.append(el('span', 's-quelle s-bildquelle', 'Bild: ' + p.bildquelle));
         li.append(t); tl.append(li);
       });
       m.append(tl);

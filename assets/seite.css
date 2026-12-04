@@ -424,3 +424,8 @@ body.achse .ggv-ecke{position:sticky;right:0;top:auto;margin-left:auto;flex:none
 .zk.mitbild img[src$="klomfass.jpg"]{object-position:center 25%}
 .zk.mitbild img[src$="internationale-klasse-2020.jpg"]{object-position:60% center}
 .s-karte img[src$="internationale-klasse-2020.jpg"]{object-position:60% center}
+
+/* Schulleitersammlung: Gruppenfoto im Querformat, ohne Gesichter abzuschneiden. */
+.s-leiter li.s-leiter-gruppe{align-items:flex-start}
+.s-leiter li.s-leiter-gruppe img{width:min(42%,300px);height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center}
+@media(max-width:520px){.s-leiter li.s-leiter-gruppe{flex-direction:column}.s-leiter li.s-leiter-gruppe img{width:100%;max-width:360px}}

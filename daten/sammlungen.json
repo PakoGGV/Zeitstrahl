@@ -150,10 +150,13 @@
         {
           "zeit": "1997–2017",
           "name": "Bernd Telgmann",
-          "rolle": "Oberstudiendirektor; bis Februar 2017",
-          "beleg": "Jubiläumsschrift 2002, S. 152 (Beginn)",
-          "bild": "img/telgmann-portraet.jpg",
-          "bildquelle": "Gymnasium Georgianum, Ausschnitt aus dem Foto einer Zeugnisübergabe; Aufnahmejahr offen"
+          "rolle": "Oberstudiendirektor; Verabschiedung am 20. Januar 2017, Dienstzeit endet zum Februar 2017.",
+          "beleg": "Jubiläumsschrift 2002, S. 152 (Beginn); Gymnasium Georgianum, „Daumen hoch für den Ruhestand“, 21.1.2017.",
+          "bild": "https://www.gymnasium-vreden.de/wp-content/uploads/2017/01/TelgmannmitSV.jpg",
+          "bildquelle": "Bernd Telgmann mit der Schülervertretung bei seiner Verabschiedung am 20. Januar 2017 (Foto: Gymnasium Georgianum). Schulhomepage: „Daumen hoch für den Ruhestand“, 21.1.2017.",
+          "bildformat": "gruppe",
+          "bildfallback": "img/telgmann-portraet.jpg",
+          "bildfallbackquelle": "Gymnasium Georgianum; Ausschnitt aus dem Foto einer Zeugnisübergabe, Aufnahmejahr offen."
         },
         {
           "zeit": "2017–2022",
