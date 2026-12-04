@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-02",
+  "stand": "2026-12-04",
   "hinweis": "Die Kontexte sind Entwürfe, die aus der genannten Literatur erarbeitet wurden; freigegebene Texte sind gekennzeichnet. Die Zahlen in eckigen Klammern verweisen auf die Belege.",
   "karten": {
     "S-1677": {
@@ -263,11 +263,15 @@
       ]
     },
     "S-2002b": {
-      "text": "Nach der Schulbroschüre „Einblicke“ beschloss der Rat der Stadt Vreden 2002 einen Umbau in drei Stufen mit Foyer, Lernzentrum mit Computern und Schülerbibliothek, Küche und Mensa sowie größeren Klassenräumen im ältesten Gebäudeteil [1].",
+      "text": "Nach der Schulbroschüre „Einblicke“ beschloss der Rat der Stadt Vreden 2002 einen Umbau in drei Stufen mit Foyer, Lernzentrum mit Computern und Schülerbibliothek, Küche und Mensa sowie größeren Klassenräumen im ältesten Gebäudeteil [1]. Im Februar 2003 wurde der Computerraum R222 mit Pentium-IV-Rechnern eröffnet. Beide Informatikräume verfügten über je 15 Schüler-PCs, einen Lehrer-PC, Netzwerkdrucker, Scanner und OH-Projektor. Kurz darauf wurde das Schülerlernzentrum (SLZ) mit sechs vernetzten Computern, Drucker und Präsenzbibliothek fertiggestellt. Dort arbeiteten Oberstufenschüler in Freistunden auch selbstständig an per E-Mail übermittelten Aufgaben. In den Sommerferien 2004 wurden alle Klassen- und Fachräume vernetzt: Über 7.500 Meter Kabel und mehr als 50 Netzwerkdosen waren erforderlich. R219 erhielt einen fest installierten Beamer. Für die nahe Zukunft waren 16 mobile WLAN-Laptops, ein Drucker und ein Beamer vorgesehen – die Anschaffung war im Bericht noch als Planung formuliert [2].",
       "belege": [
         {
           "zitat": "Einblicke 2002–2005 (Schulbroschüre)",
           "seite": ""
+        },
+        {
+          "zitat": "H. Hövel: Jeder Klassenraum mit Anschluss ans WWW. Multimediaentwicklung am Gymnasium Georgianum",
+          "seite": "18.9.2005 (Datierung auf dem Scan; 3 Seiten)"
         }
       ]
     },
@@ -1056,6 +1060,57 @@
         {
           "zitat": "Ruhr Nachrichten, 22.12.1990",
           "seite": "„Mehr Busse eingesetzt“"
+        }
+      ]
+    },
+    "S-1973": {
+      "text": "Das Auslaufen des altsprachlichen Zweiges wurde bereits 1969 vorbereitet. Im Mai standen drei Sprachenfolgen zur Diskussion: Latein–Englisch–Griechisch, Englisch–Latein–Französisch und Latein–Englisch–Französisch [1]. Von 137 Elternpaaren der Schulneulinge entschieden sich nur 31 für den altsprachlichen Zweig; der Rat hielt zunächst dennoch an ihm fest [2]. Eltern der Untertertianer beantragten anschließend Französisch anstelle von Griechisch, worauf der Rat eine Elternbefragung beschloss [3]. Im Juli empfahl die Schulaufsicht angesichts des Lehrermangels einen einheitlichen Beginn mit Englisch [4]. Am 4. August 1969 berichtete die Ahauser Kreiszeitung über den Dringlichkeitsbeschluss zum Abbau des altsprachlichen Gymnasiums ab 1969/70: Keine neuen altsprachlichen Sexten; Quinta bis Obertertia sollten auf den neusprachlichen Typ B umgestellt werden (Latein, Englisch, Französisch). Typ A begann weiterhin mit Englisch. Die Zustimmung des Kultusministeriums stand noch aus [5]. Der Vorgang erklärt den späteren Auslauf der Griechischprüfungen, belegt aber nicht das genaue Jahr des letzten altsprachlichen Abiturs.",
+      "belege": [
+        {
+          "zitat": "„Welche Sprache zuerst lernen?“, Zeitungsausschnitt und Entwurf der Elterneinladung",
+          "seite": "Veröffentlichung laut handschriftlichem Vermerk 12.5.1969"
+        },
+        {
+          "zitat": "Ahauser Kreiszeitung: Eine Sexta beginnt noch mit Latein",
+          "seite": "13.6.1969"
+        },
+        {
+          "zitat": "Ahauser Kreiszeitung: Rat hielt Sondersitzung / Eltern sollen zwischen Alt- und Neusprachlichem Zweig entscheiden",
+          "seite": "19.6.1969"
+        },
+        {
+          "zitat": "Ahauser Kreiszeitung: Die kleine Stadt, in die niemand will",
+          "seite": "10.7.1969"
+        },
+        {
+          "zitat": "Ahauser Kreiszeitung: Gymnasium Georgianum mit Beginn des Schuljahres nur noch neusprachlich",
+          "seite": "4.8.1969"
+        }
+      ]
+    },
+    "S-1970": {
+      "text": "Schon im Sommer 1969 spitzte sich der Lehrermangel zu. Die Schulpflegschaft warnte, für vier neue Klassen sei keine einzige zusätzliche Lehrkraft zugewiesen worden; sie befürchtete rund 25 Prozent Unterrichtskürzung oder eine Beschränkung zugesagter Neuaufnahmen [1]. Am 10. Juli berichtete die Ahauser Kreiszeitung über eine Elternversammlung: 140 Neuanmeldungen, vier zusätzliche Klassen und eine prognostizierte Unterrichtskürzung von 21,5 Prozent bei Fortführung von 41 nebenamtlich erteilten Wochenstunden. Über 300 Anwesende unterstützten eine Resolution an Ministerium, Regierung, Parteien und Schulbehörden. Der Bericht deutete die Grenzlage als Standortnachteil bei der Gewinnung von Lehrkräften; er erwähnte Hoffnungen auf Gastlehrer aus England und Frankreich [2]. Am 4. August meldete die Zeitung zwei gewonnene zusätzliche Lehrkräfte und 533 Schülerinnen und Schüler zum Schuljahresbeginn [3]. Die Quellen zeigen, wie der Vollausbau und die wachsende Nachfrage die personelle Versorgung der Schule herausforderten.",
+      "belege": [
+        {
+          "zitat": "Lehrermangel am Gymnasium soll begegnet werden (undatierter Zeitungsausschnitt, Sommer 1969)",
+          "seite": "Schuljahr 1969/70"
+        },
+        {
+          "zitat": "Ahauser Kreiszeitung: Die kleine Stadt, in die niemand will",
+          "seite": "10.7.1969"
+        },
+        {
+          "zitat": "Ahauser Kreiszeitung: Gymnasium Georgianum mit Beginn des Schuljahres nur noch neusprachlich",
+          "seite": "4.8.1969"
+        }
+      ]
+    },
+    "S-1980": {
+      "text": "H. Hövel blickt 2005 auf die Entwicklung der Schulcomputer zurück: Erste Apple-Computer wurden in den 1980er-Jahren für den Informatikunterricht der Oberstufe angeschafft. Es folgten 286er und 486er PCs; im August 1998 kamen Pentium-II-PCs im neuen Informatikraum R219 hinzu, mit denen erstmals Multimediaanwendungen realisiert werden konnten [1].",
+      "belege": [
+        {
+          "zitat": "H. Hövel: Jeder Klassenraum mit Anschluss ans WWW. Multimediaentwicklung am Gymnasium Georgianum",
+          "seite": "S. 1 des Scans"
         }
       ]
     }
