@@ -127,7 +127,7 @@ body.start{background:#f3eee3;margin:0;font-family:Inter,sans-serif;color:#1d243
 .kacheln{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
 .kachel{display:flex;flex-direction:column;background:#fff;border-radius:16px;overflow:hidden;text-decoration:none;color:#1d2433;box-shadow:0 2px 8px rgba(29,36,51,.12);transition:transform .15s}
 .kachel:hover,.kachel:focus{transform:translateY(-3px)}
-.k-bild{height:170px;background-size:cover;background-position:center;background-color:#d9d2c3}
+.k-bild{width:100%;aspect-ratio:16/9;background-size:cover;background-position:center;background-color:#d9d2c3;flex:none}
 .k-text{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
 .k-jahre{font-family:Oswald,sans-serif;font-size:32px;color:#245382;line-height:1}
 .k-titel{font-weight:700;font-size:19px}
@@ -418,3 +418,9 @@ body.achse .ggv-ecke{position:sticky;right:0;top:auto;margin-left:auto;flex:none
 .start-kopf .ggv-ecke{top:16px;right:18px;padding:5px 10px}
 .start-kopf .ggv-ecke img{height:46px}
 @media (max-width:640px){#bar{padding-right:96px}.ggv-ecke img{height:24px}.ggv-ecke{top:10px;right:8px;padding:2px 6px}.start-kopf{padding-top:70px}.start-kopf .ggv-ecke img{height:34px}}
+
+/* Bildredaktion V2: Motivschwerpunkt bei kleinen Vorschauen; Dialog zeigt das Originalformat. */
+.zk.mitbild img[src$="telgmann-zeugnisuebergabe.jpg"]{object-position:70% 22%}
+.zk.mitbild img[src$="klomfass.jpg"]{object-position:center 25%}
+.zk.mitbild img[src$="internationale-klasse-2020.jpg"]{object-position:60% center}
+.s-karte img[src$="internationale-klasse-2020.jpg"]{object-position:60% center}

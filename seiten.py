@@ -8,15 +8,15 @@ CARDS = json.loads(open('assets/karten.js', encoding='utf-8').read().split('=', 
 
 EPOCHEN = [
     # Schlüssel, von, bis, Titel, Leitfrage, Zeitfenster, Bild
-    ('1677–1811', 1677, 1811, 'Franziskaner-Gymnasium', 'Bildung oder Mission: Wozu wurde die Schule gegründet?', 'Zeitfenster 1677', 'img/martialis1769.jpg'),
-    ('1811–1820', 1811, 1820, 'Brand und Napoleon', 'Ohne Haus und ohne Orden: Wie überlebt eine Schule?', 'Zeitfenster 1811', 'img/stadtbrand1811.jpg'),
-    ('1820–1879', 1820, 1879, 'preußisches Progymnasium', 'Der Staat übernimmt: geprüfte Lehrer, Schulaufsicht, Berechtigungen.', '', 'img/rektoratschule1822.jpg'),
-    ('1879–1921', 1879, 1921, 'kirchliche Rektoratschule', 'Der Kulturkampf nimmt die Schule – und rettet sie.', '', 'img/klassenfoto1898.jpg'),
-    ('1921–1933', 1921, 1933, 'öffentliche Stadtschule', 'Eine Schule für alle? Jungen und Mädchen, katholische, evangelische und jüdische Kinder.', 'Zeitfenster 1921', 'img/heimatfest1921.jpg'),
-    ('1933–1945', 1933, 1945, 'Schule im Nationalsozialismus', 'Mitgemacht, weggesehen, widersprochen?', 'Zeitfenster 1938', 'img/postkarte-kirche.jpg'),
-    ('1945–1965', 1945, 1965, 'Neubeginn und Neubau', 'Wie fängt eine Schule nach Diktatur und Krieg neu an?', 'Zeitfenster 1945/46', 'img/hj-heim1946.jpg'),
-    ('1965–2000', 1965, 2000, 'Vollgymnasium, erstes Abitur', 'Bildungsexpansion: Vreden bekommt sein Abitur.', '', 'img/luftbild1977.jpg'),
-    ('2000 → 2027', 2000, 2027, 'Europaschule und Zukunft', 'Und morgen?', '', 'img/atrium2015.jpg'),
+    ('1677–1811', 1677, 1811, 'Franziskaner-Gymnasium', 'Bildung oder Mission: Wozu wurde die Schule gegründet?', 'Zeitfenster 1677', 'img/epochen/1677-alternative-vreden.jpg'),
+    ('1811–1820', 1811, 1820, 'Brand und Napoleon', 'Ohne Haus und ohne Orden: Wie überlebt eine Schule?', 'Zeitfenster 1811', 'img/epochen/stadtbrand1811.jpg'),
+    ('1820–1879', 1820, 1879, 'preußisches Progymnasium', 'Der Staat übernimmt: geprüfte Lehrer, Schulaufsicht, Berechtigungen.', '', 'img/epochen/rektoratschule1822.jpg'),
+    ('1879–1921', 1879, 1921, 'kirchliche Rektoratschule', 'Der Kulturkampf nimmt die Schule – und rettet sie.', '', 'img/epochen/klassenfoto1898.jpg'),
+    ('1921–1933', 1921, 1933, 'öffentliche Stadtschule', 'Eine Schule für alle? Jungen und Mädchen, katholische, evangelische und jüdische Kinder.', 'Zeitfenster 1921', 'img/epochen/heimatfest1921.jpg'),
+    ('1933–1945', 1933, 1945, 'Schule im Nationalsozialismus', 'Mitgemacht, weggesehen, widersprochen?', 'Zeitfenster 1938', 'img/epochen/postkarte-kirche.jpg'),
+    ('1945–1965', 1945, 1965, 'Neubeginn und Neubau', 'Wie fängt eine Schule nach Diktatur und Krieg neu an?', 'Zeitfenster 1945/46', 'img/epochen/hj-heim1946.jpg'),
+    ('1965–2000', 1965, 2000, 'Vollgymnasium, erstes Abitur', 'Bildungsexpansion: Vreden bekommt sein Abitur.', '', 'img/epochen/luftbild1977.jpg'),
+    ('2000 → 2027', 2000, 2027, 'Europaschule und Zukunft', 'Und morgen?', '', 'img/epochen/atrium-neu.jpg'),
 ]
 FENSTER = [(1677.8, '1677', 'Gründung'), (1811.6, '1811', 'Stadtbrand'), (1921.25, '1921', 'Mädchen kommen'),
            (1938.85, '1938', 'Pogrom'), (1946.0, '1945/46', 'Neubeginn')]
