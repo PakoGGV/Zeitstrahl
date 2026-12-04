@@ -1,5 +1,5 @@
 {
-  "stand": "2026-12-02",
+  "stand": "2026-12-04",
   "sammlungen": [
     {
       "key": "schulleiter",
@@ -382,6 +382,24 @@
       "einleitung": "Sportfeste, Wettkämpfe, Meisterschaften und Sportabzeichen. Bitte bei jedem Foto angeben, woher es stammt und ob die abgebildeten Personen einverstanden sind.",
       "eintraege": [
         {
+          "zeit": "September 1963",
+          "titel": "Dietrich Plewa wird Deutscher Juniorenmeister im Springreiten",
+          "text": "Der Untersekundaner Dietrich Plewa gewinnt bei den Deutschen Meisterschaften in Berlin den Juniorentitel im Springreiten. Die Kreis Ahauser Nachrichten kündigen für den 17. September einen Empfang in Vreden an. Später wechselt Plewa zur Dressur und feiert internationale Erfolge, wie die Chronik des Vredener Reitvereins berichtet. Der Erfolg ist ein Beispiel für die sportlichen Leistungen von Georgianum-Schülern auch außerhalb der Schule.",
+          "quelle": "Kreis Ahauser Nachrichten, 17.9.1963: „Untersekundaner Dietrich Plewa wurde Deutscher Meister der Springreiter in der Juniorenklasse in Berlin“; Reit- & Fahrverein Vreden, Vereinsgeschichte (https://www.reitverein-vreden.de/vereinsgeschichte/)."
+        },
+        {
+          "zeit": "April 1966",
+          "titel": "Winterspiele in der Turnhalle am Stadion",
+          "text": "Unter der Leitung von Frau Wissen (Mädchenturnen) und Studienassessor Riche (Jungenturnen) veranstaltet das Georgianum seine Winterspiele. 91 Jungen und 76 Mädchen nehmen teil. Wegen Platzmangels treten die Klassen nacheinander an. Die Jungen turnen an Reck, Barren, Boden und Kasten, die Mädchen an Stufenbarren, Kasten, Schwebebalken und mit dem Seil. Dem Bericht zufolge werden 68 Siegerurkunden und 20 Ehrenurkunden vergeben; die Überschrift nennt nur 68 Urkunden.",
+          "quelle": "„Winterspiele beim Gymnasium. 68 Schüler errangen Urkunden“, Zeitungsausschnitt, laut handschriftlicher Angabe Westfälische Nachrichten, 12.4.1966."
+        },
+        {
+          "zeit": "Januar 1968",
+          "titel": "Schülersprecher Heinz Siehoff als Tischtennis-Weltrekordler",
+          "text": "Eine Bekanntmachung des Schulleiters vom 11. Januar 1968 berichtet, dass acht Vredener Tischtennisspieler, darunter Schülersprecher Heinz Siehoff (Unterprima), mit 266 Stunden den bisherigen Dauerrekord um 26 Stunden überboten haben. Rund 1.250 DM Spenden sollen der „Aktion Sorgenkind“ übergeben werden. Für denselben Abend kündigt die Schule ein Fernsehinterview im zweiten Programm an.",
+          "quelle": "Bekanntmachung des Schulleiters, Vreden, 11.1.1968 (Scan)."
+        },
+        {
           "zeit": "1968",
           "titel": "das „Sportabitur“",
           "text": "Zum ersten Abitur gehört ein eigenes Sportabitur mit Leichtathletik und Prüfungsteilen in der Halle.",
@@ -446,6 +464,18 @@
           "titel": "die neue Dreifachsporthalle",
           "text": "Grundstein mit Zeitkapsel im Februar 2025, Eröffnung im September 2026: mehr Platz für den Sportunterricht.",
           "quelle": "Münsterland Zeitung, 6.2.2025, 14.9.2026 und 17.10.2026"
+        },
+        {
+          "zeit": "Undatiert",
+          "titel": "Einweihung der neuen Turnhalle",
+          "text": "Zwei in einer Chronik überlieferte Zeitungsausschnitte dokumentieren einen Festakt in der neuen Turnhalle. Dr. Wülker spricht als Vertreter des Schulkollegiums Münster. Schülerinnen der Untertertia zeigen eine turnerische Darbietung. Das genaue Einweihungsdatum und die Identität der Halle sind noch zu klären.",
+          "quelle": "Chronikseite „Bilder der Einweihungsfeier der neuen Turnhalle“, zwei undatierte Zeitungsausschnitte."
+        },
+        {
+          "zeit": "Undatiert",
+          "titel": "Erste Teilnahme an Fußball-Rundenspielen der Mittelstufe",
+          "text": "Ein Zeitungsbericht mit Mannschaftsfoto dokumentiert, dass eine Mannschaft des Gymnasiums Georgianum erstmals an den Fußball-Rundenspielen für Mittelstufenmannschaften teilnimmt. Das Jahr der Teilnahme und die Namen der Mannschaftsmitglieder sind noch nicht ermittelt.",
+          "quelle": "„Eine Mannschaft des Gymnasiums Georgianum Vreden …“, undatierter, unvollständig erhaltener Zeitungsausschnitt."
         }
       ]
     },
