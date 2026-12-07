@@ -380,6 +380,12 @@
           "quelle": "Foto A. Kleyboldt, Ahaus; Bericht im „Vredener Anzeiger“ vom 1.9.1921 nach Groeteken (1922), S. 49–50"
         },
         {
+          "zeit": "22.–24.8.1926",
+          "titel": "Heimatfest der Progymnasiasten und Rektoratschüler",
+          "text": "Rund 200 ehemalige Schüler kommen nach Vreden: Hochamt in der Pfarrkirche, Frühschoppen, Festessen im Hotel Degener. Prälat Degener, der 1879 den ersten Unterricht der Rektoratschule gab, hält eine Rede. In der Rektoratschule ist eine Heimatausstellung aufgebaut, abends ziehen alle mit Fackeln durch die geschmückte Stadt. Ein Seelenamt für die Toten der Schule beschließt das Fest.",
+          "quelle": "Vredener Anzeiger, 25.8.1926 (Nachdruck im Vredener Anzeiger vom 15.9. und 6.10.1977)"
+        },
+        {
           "zeit": "1936–1943",
           "titel": "Feiern im Gleichschritt",
           "text": "Ab 30.1.1936 darf die Schule die Fahne des Jungvolks hissen. Ein Trommler- und Pfeiferkorps aus HJ-Mitgliedern begleitet die NS-Feiern. Zum 10. Jahrestag der „Machtergreifung“ 1943: Lieder und Gedichte von NS-Autoren, ein Vortrag über „Hitlers Taten“, am Ende Deutschland- und Horst-Wessel-Lied und ein dreifaches „Sieg Heil“ des Schulleiters.",
@@ -416,6 +422,25 @@
           "text": "Mit der Kutsche zum Rathaus, Eintrag ins Goldene Buch, 1970 ein „Festball“.",
           "bild": "img/zeller-chronik.jpg",
           "quelle": "Zeller-Chronik 1961–1970, Bd. I"
+        },
+        {
+          "zeit": "25.9.–2.10.1977",
+          "titel": "Schulkirmes zum 300. Geburtstag",
+          "text": "Zum Auftakt der Festwoche verwandeln Schülerinnen und Schüler die Schule in einen Rummelplatz: Wurfbuden, Ponyreiten, Karussell, Mäuserennen, Kino und Disco – eine Unterstufenklasse baut sogar eine Geisterbahn. Abends lädt die SMV zum Tanz ins Foyer.",
+          "quelle": "Vredener Anzeiger, 29.9.1977",
+          "bild": "img/schulkirmes1977.jpg"
+        },
+        {
+          "zeit": "6.7.2002",
+          "titel": "Festakademie zum 325-jährigen Bestehen",
+          "text": "Festakademie in der Aula mit Streicherquintett und Tanztheater, danach Kunstausstellung der Ehemaligen, Schulführungen und ein Festabend im Innenhof. Zum Abschluss der Jubiläumsfeiern gibt es ein Schulfest; der Erlös geht an Schulen für afghanische Flüchtlingskinder.",
+          "quelle": "Münsterland Zeitung, 5.7.2002; Borkener Zeitung, 8.7.2002"
+        },
+        {
+          "zeit": "26.–27.11.2010",
+          "titel": "Europa-Schulfest zum 333. Geburtstag",
+          "text": "Feierstunde zur Auszeichnung als Europaschule, ein Nachmittag für Grundschulkinder, ein Partnerschaftsabend mit den Partnern der Schule und am Samstag ein Tag der offenen Tür.",
+          "quelle": "Programm „333 Jahre Georgianum Vreden – Europa-Schulfest“"
         }
       ]
     },
@@ -585,6 +610,13 @@
           "quelle": "Münsterland Zeitung, 19.12.1992 und 31.1.2017; Website Gymnasium Georgianum, Musik und Theater"
         },
         {
+          "zeit": "29.9.1977",
+          "titel": "„Biedermann und die Brandstifter“",
+          "text": "Zur Jubiläumswoche spielt die Theatergruppe der Mittel- und Oberstufe Max Frischs Stück. Die Nachlese im Vredener Anzeiger lobt das „überraschend souveräne Spiel der Akteure, die wie naturwüchsige Schauspieler“ wirkten.",
+          "quelle": "Vredener Anzeiger, 6.10.1977",
+          "bild": "img/biedermann1977.jpg"
+        },
+        {
           "zeit": "1980",
           "titel": "die Big Band",
           "text": "Milovan Martinovic gründet die Big Band. Ihre Ehemaligen gründen 1991 den Verein „Euregio-Jazzorchester“ der Volkshochschule und nehmen eine Musikkassette auf; in der Schule entsteht 1990 eine neue Big Band.",
@@ -635,12 +667,6 @@
           "quelle": "Münsterland Zeitung, 19.12.1992 und 22.12.1992"
         },
         {
-          "zeit": "Dezember 1992",
-          "titel": "„Androklus und der Löwe“",
-          "text": "Nach acht Monaten Proben spielt die 1991 neu gegründete Theatergruppe Shaws Komödie über Christen im alten Rom.",
-          "quelle": "Münsterland Zeitung, 28.11.1992; Ruhr Nachrichten, 10.12.1992; Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
-        },
-        {
           "zeit": "1993/94",
           "titel": "der Kunstkalender",
           "text": "Die Fachschaft Kunst gibt jedes Jahr einen Kalender mit Arbeiten von Schülerinnen und Schülern heraus; der Erlös geht an die Patenschule in Namibia. Etwa die Hälfte der rund 800 Kalender wird in Stadtlohn verkauft.",
@@ -678,10 +704,22 @@
           "quelle": "Münsterland Zeitung, 13.6.1995; Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994)"
         },
         {
+          "zeit": "Juli 2002",
+          "titel": "„Lost of Words“",
+          "text": "Zum Jubiläum feiert das Tanztheater der Tanzgruppen Premiere; Ehemalige zeigen unter dem Titel „Georgianische Kunst“ eigene Werke.",
+          "quelle": "Münsterland Zeitung, 5.7.2002"
+        },
+        {
           "zeit": "2011–2020",
           "titel": "Matinee-Mottos",
           "text": "Musikalische Reise durch Europa (2011), Kino-Hits (2012), Typisch Deutsch (2013), Sing and Swing (2014), Musical Highlights (2015), Weltweit (2016), Have a nice day (2017), Klasse(n)Hits (2018), durch die 2000er (2019), Film-Musik (2020) – jeweils an einem Freitagabend und Sonntagvormittag, meist vor rund 1000 Zuschauerinnen und Zuschauern.",
           "quelle": "Münsterland Zeitung, 21.2.2011, 6.2.2012, 28.1.2013, 3.2.2014, 26.1.2015, 22.1.2016, 31.1.2017, 30.1.2018, 4.2.2019, 27.1.2020"
+        },
+        {
+          "zeit": "Dezember 1992",
+          "titel": "„Androklus und der Löwe“",
+          "text": "Nach acht Monaten Proben spielt die 1991 neu gegründete Theatergruppe Shaws Komödie über Christen im alten Rom.",
+          "quelle": "Münsterland Zeitung, 28.11.1992; Ruhr Nachrichten, 10.12.1992; Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
         }
       ]
     },
@@ -730,6 +768,12 @@
           "titel": "„die Abtritte mangeln noch immer“",
           "text": "Die Schule im Kloster hatte drei Klassenzimmer – und keine Toiletten.",
           "quelle": "Terhalle (1977), S. 23"
+        },
+        {
+          "zeit": "um 1948",
+          "titel": "zwei Plumpsklos und ein Rohrstock",
+          "text": "Ein Ehemaliger, der 1948 die Aufnahmeprüfung bestand, erinnerte sich beim Schuljubiläum 2002: Im früheren HJ-Heim gab es „für Lehrer und Schüler, nach Geschlecht getrennt, zwei Plumpsklos“. Wer als Junge versuchte, einen Blick über die Trennwand zu werfen, und erwischt wurde, bekam Hiebe mit dem Rohrstock.",
+          "quelle": "Münsterland Zeitung: „Erster Abi-Jahrgang hatte vier Schüler“, Juli 2002"
         },
         {
           "zeit": "1991",
@@ -788,6 +832,12 @@
           "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 2"
         },
         {
+          "zeit": "Sept. 1977",
+          "titel": "Volleyball mit Groenlo und Winterswijk",
+          "text": "Zur 300-Jahr-Feier spielen die Gymnasien aus Groenlo und Winterswijk mit den Gymnasien des Kreises Borken ein Volleyballturnier in der Hamaland-Sporthalle.",
+          "quelle": "Vredener Anzeiger, 22.9.1977"
+        },
+        {
           "zeit": "1990",
           "titel": "die Partnerstadt Elsterwerda",
           "text": "Beim deutschlandpolitischen Seminar im August 1990 sind Lehrer der Erweiterten Oberschule aus Elsterwerda dabei, der Partnerstadt Vredens in Brandenburg. Im Oktober besuchen die Leistungskurse Erdkunde und Geschichte Elsterwerda, im November kommt die dortige Schülervertretung nach Vreden.",
@@ -810,6 +860,12 @@
           "titel": "Partnerschulen in Afghanistan",
           "text": "Das Afghanistan-Komitee unterstützt den Verein „Afghanistan-Schulen“ und dessen Schulen in Andkhoi, vor allem die Bildung von Mädchen. Das Geld kommt aus Valentinsrosen, Fruchtspießen und Stutenkerlen, die Schülerinnen und Schüler im Advent backen und verkaufen. 2015 unterstützt die Schule den Neubau eines Mädchen-Lyzeums.",
           "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 5.7.2012, S. 26; 3.12.2015, S. 25; 9.12.2015, S. 22; 3.12.2022, S. 26; Website Gymnasium Georgianum, Berichte vom 26.10.2016, 19.2.2024, 29.11.2024"
+        },
+        {
+          "zeit": "2002",
+          "titel": "mit Niederländern nach London",
+          "text": "25 Schülerinnen und Schüler der bilingualen Klasse 9c fahren gemeinsam mit 50 Schülern einer niederländischen Schule nach London.",
+          "quelle": "Münsterland Zeitung, 5.7.2002"
         },
         {
           "zeit": "seit 2003",
@@ -1050,6 +1106,12 @@
           "titel": "Wiedersehensfeier mit Rundbrief",
           "text": "Zur Wiedersehensfeier geben Schulleitung und Ehemaligenverein einen Bericht über die Jahre 1971 bis 1974 heraus. Am Ende bitten sie die Ehemaligen, Neuigkeiten ans Sekretariat zu schicken – „im nächsten Bericht fließt dann die Information an die Ehemaligen zurück“.",
           "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974)"
+        },
+        {
+          "zeit": "30.9.1977",
+          "titel": "Kommers mit Farbfilm",
+          "text": "Zur Festwoche treffen sich die Ehemaligen zu Hauptversammlung und Kommers im Saal Kleine. Uraufgeführt wird der Farbtonfilm „Gymnasium Georgianum 77 – Ein Einblick in das Schulleben von heute“.",
+          "quelle": "Vredener Anzeiger, 22.9. und 6.10.1977"
         },
         {
           "zeit": "1989–1993",
