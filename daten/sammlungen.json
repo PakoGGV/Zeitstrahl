@@ -5,7 +5,7 @@
       "key": "schulleiter",
       "titel": "die Schulleiter",
       "symbol": "leitung",
-      "einleitung": "Erst leiteten Franziskanerpatres als Präfekten das Gymnasium, von 1820 bis 1839 gab es gar keinen Rektor; später standen Rektoren, Priester, nach dem Krieg kurz eine Lehrerin und schließlich Oberstudiendirektoren an der Spitze. Hier sammeln wir, was über die Schulleiter bekannt ist; die Liste stützt sich auf Groeteken (1922), Terhalle (1977), die Jubiläumsschrift 2002 und Terhechte (2008). Haben Sie einen von ihnen erlebt oder besitzen Sie Fotos, Briefe oder Zeugnisse mit seiner Unterschrift? Erzählen Sie uns davon.",
+      "einleitung": "Erst leiteten Franziskanerpatres als Präfekten das Gymnasium, von 1820 bis 1839 gab es gar keinen Rektor; später standen Rektoren, Priester, nach dem Krieg kurz eine Lehrerin und schließlich Oberstudiendirektoren an der Spitze. Hier sammeln wir, was über die Schulleiter bekannt ist; die Liste stützt sich auf Groeteken (1922), Terhalle (1977), die Jubiläumsschrift 2002 und Terhechte (2008) und Pennekamps Bericht im Festbuch 1952. Haben Sie einen von ihnen erlebt oder besitzen Sie Fotos, Briefe oder Zeugnisse mit seiner Unterschrift? Erzählen Sie uns davon.",
       "personen": [
         {
           "zeit": "1677–1811",
@@ -38,76 +38,88 @@
           "beleg": "Groeteken (1922), S. 35–40"
         },
         {
-          "zeit": "ab 1839",
-          "name": "Offenberg",
-          "rolle": "Rektor des Progymnasiums",
-          "beleg": "Groeteken (1922), S. 35–45"
+          "zeit": "1839–1851",
+          "name": "Dr. Offenberg",
+          "rolle": "seit Herbst 1833 Lehrer am Progymnasium; unterschreibt nach Groeteken als Erster seit 1839 als „Rektor des Progymnasiums“, 1843 Doktorexamen. Wie lange er Rektor gewesen sei, habe Groeteken nicht ermitteln können; sein Nachfolger ist ab 1851 belegt.",
+          "beleg": "Groeteken (1922), S. 44 f."
         },
         {
-          "zeit": "ab 1851",
-          "name": "Busch",
-          "rolle": "Rektor",
-          "beleg": "Groeteken (1922)"
+          "zeit": "1851–1856",
+          "name": "C. Busch",
+          "rolle": "Oberlehrer; Nachfolger Offenbergs, als Rektor seit 1851 belegt, 1856 abgelöst",
+          "beleg": "Groeteken (1922), S. 45"
         },
         {
           "zeit": "ab 1856",
-          "name": "Erdmann",
-          "rolle": "Rektor",
-          "beleg": "Groeteken (1922)"
+          "name": "Dr. Erdtmann",
+          "rolle": "Geistlicher; löst 1856 Busch als Rektor ab. Wann er die Schule verlässt, nennt Groeteken nicht.",
+          "beleg": "Groeteken (1922), S. 45"
+        },
+        {
+          "zeit": "bis 1860",
+          "name": "Dr. Peters",
+          "rolle": "erster Lehrer und vorläufiger Rektor; wird vor Oktober 1860 an das Gymnasium in Köln versetzt",
+          "beleg": "Groeteken (1922), S. 45"
         },
         {
           "zeit": "1860–1872",
-          "name": "Faber",
-          "rolle": "Rektor, auch Schriftsteller; erteilt 1869 freiwilligen Englischunterricht",
-          "beleg": "Groeteken (1922)"
+          "name": "Karl Faber",
+          "rolle": "geboren 1827 in Soest, 1859 kurz Lehrer in Vreden; am 1.10.1860 bittet ihn das Kuratorium, die Rektorstelle zu übernehmen. Zwölf Jahre Rektor, erteilt 1869 freiwillig Englischunterricht; zum 1.4.1872 erster Oberlehrer in Bochum, † 17.7.1883 in Bochum. Auch Schriftsteller (Reiseschilderungen).",
+          "beleg": "Groeteken (1922), S. 45"
         },
         {
-          "zeit": "bis 1878",
-          "name": "Mues",
-          "rolle": "letzter Rektor des Progymnasiums; klagt erfolgreich, die Stadt zahlt 945 Mark Schadenersatz",
-          "beleg": "Groeteken (1922), S. 41–45"
+          "zeit": "1872–1876",
+          "name": "H. Schräder",
+          "rolle": "seit 1862 Lehrer; nach Fabers Weggang als Rektor tätig, bis er im Juni 1876 Kreisschulinspektor in Olpe wird. Groeteken zufolge brachten ihm Lehrer und Schüler zum Abschied einen Fackelzug.",
+          "beleg": "Groeteken (1922), S. 45"
+        },
+        {
+          "zeit": "1876–1879",
+          "name": "Dr. Mues",
+          "rolle": "seit 1863/64 Lehrer; nach Schräder letzter Rektor des Progymnasiums, das im Herbst 1878 endet. Er führt die Schule als Rektoratschule bis Ostern 1879 weiter, wird dann stellenlos und erstreitet 945 Mark Schadenersatz; im Oktober 1879 Rektor in Rietberg.",
+          "beleg": "Groeteken (1922), S. 41–46"
         },
         {
           "zeit": "1879–1893",
           "name": "Josef Degener",
-          "rolle": "Priester; gründet die private kirchliche Rektoratschule",
+          "rolle": "Priester; beginnt im Herbst 1879 mit acht Jungen eine private kirchliche Rektoratschule; geht 1893 nach vierzehn Jahren als Lehrer nach Gaesdonk",
           "beleg": "Groeteken (1922), S. 46–48; Terhalle (1977), S. 31"
         },
         {
           "zeit": "1893–1903",
           "name": "Friedrich Tenhagen",
-          "rolle": "Kaplan und Heimatforscher; seit 1881 Hilfslehrer",
-          "beleg": "Groeteken (1922), S. 46–48; Terhalle (1977), S. 31"
+          "rolle": "Kaplan und Heimatforscher; seit 20.11.1881 Hilfslehrer, dann Konrektor; übergibt die Rektorstelle 1903 nach zehn Jahren",
+          "beleg": "Groeteken (1922), S. 47 f.; Terhalle (1977), S. 31"
         },
         {
           "zeit": "1903–1907",
-          "name": "Te Pass",
-          "rolle": "Rektor der Rektoratschule",
-          "beleg": "Groeteken (1922), S. 46–48"
+          "name": "August te Pass",
+          "rolle": "1902/03 Konrektor, ab 1903 Rektor; geht Weihnachten 1907 unerwartet als Lehrer an das Lehrerseminar Ratzeburg",
+          "beleg": "Groeteken (1922), S. 47 f."
         },
         {
           "zeit": "1908–1918",
-          "name": "Hüging",
-          "rolle": "Rektor; die Schule kommt in den städtischen Etat",
-          "beleg": "Groeteken (1922), S. 46–48"
+          "name": "Aloys Hüging",
+          "rolle": "Kaplan, seit 1906 Konrektor; leitet die Schule vom 1.1.1908 bis Herbst 1918, danach Rektor in Horst-Emscher. Unter ihm kommt die Schule in den städtischen Etat; im Februar und März 1917 ist er zum Kriegsdienst eingezogen.",
+          "beleg": "Groeteken (1922), S. 48"
         },
         {
           "zeit": "1918–1923?",
           "name": "Karl Brüggemeier",
-          "rolle": "Rektor; ab 1921 Leiter der öffentlichen höheren Stadtschule",
-          "beleg": "Groeteken (1922), S. 48"
+          "rolle": "zuvor Rektor in Werne an der Lippe; im Herbst 1918 von der bischöflichen Behörde mit der Leitung betraut; ab 1.4.1921 Leiter der öffentlichen höheren Stadtschule. Das Ende seiner Amtszeit ist nur erschlossen (Nachfolger ab 1923).",
+          "beleg": "Groeteken (1922), S. 48 f."
         },
         {
           "zeit": "1923–1935",
           "name": "Bernhard Sonntag",
-          "rolle": "Rektor der höheren Stadtschule; Priester, geboren 1874 in Borken, zuvor Vikar in Löningen und Borken; stirbt 1935 im Amt",
-          "beleg": "Terhechte (2008), S. 679 f., 683"
+          "rolle": "Rektor der höheren Stadtschule; Priester, geboren 1874 in Borken, zuvor Vikar in Löningen und Borken; stirbt am 10.1.1935 im Amt (in Montabaur)",
+          "beleg": "Terhechte (2008), S. 679 f., 683; Pennekamp (1952), S. 117"
         },
         {
-          "zeit": "1934/35",
+          "zeit": "1935",
           "name": "Heinrich Sutor",
-          "rolle": "Lehrer; leitet die Schule nach Sonntags Tod kurz stellvertretend, nach eigener Angabe 1934/35 kommissarisch",
-          "beleg": "Terhechte (2008), S. 679 f., 699; Erklärung Sutors an die Spruchkammer Dieburg vom 26.11.1947 (Kopie im Archiv des Gymnasiums Georgianum)"
+          "rolle": "Lehrer; leitet die Schule nach Sonntags Tod im Januar 1935 bis zum Dienstantritt Pennekamps im September 1935 stellvertretend; er selbst gab später an, 1934/35 kommissarisch geleitet zu haben. Am 31.1.1938 tritt er krankheitshalber in den Ruhestand.",
+          "beleg": "Terhechte (2008), S. 679 f., 699; Erklärung Sutors an die Spruchkammer Dieburg vom 26.11.1947 (Kopie im Archiv des Gymnasiums Georgianum); Pennekamp (1952), S. 119"
         },
         {
           "zeit": "1935–1946",
@@ -124,26 +136,32 @@
           "beleg": "Terhechte (2008), S. 685, 719"
         },
         {
-          "zeit": "1948–1956",
+          "zeit": "1948–1954?",
           "name": "Dr. Heinrich Pennekamp",
-          "rolle": "wieder Schulleiter nach Ratsbeschluss vom 11.10.1948",
+          "rolle": "wieder Schulleiter nach Ratsbeschluss vom 11.10.1948, ab Ostern 1949 des Progymnasiums. Er scheidet mit Erreichen der Altersgrenze aus; geboren am 12.10.1889, also wohl um 1954.",
           "beleg": "Terhechte (2008), S. 720; Terhalle (1977), S. 36",
           "bild": "img/pennekamp.jpg",
           "bildquelle": "Stadtarchiv Vreden (abgebildet bei Terhechte 2008, S. 689)"
         },
         {
+          "zeit": "1954–1956?",
+          "name": "Heribert Goy",
+          "rolle": "Studienrat; leitet die Schule nach Pennekamps Ausscheiden zwei Jahre lang interimistisch, bis Hermann Maessen kommt. Er stirbt am 5.5.1966 als Oberstudienrat im Dienst.",
+          "beleg": "Terhalle (1977), S. 36; Mitteilungen an die Ehemaligen (um 1970)"
+        },
+        {
           "zeit": "1956–1981",
           "name": "Hermann Maessen",
           "rolle": "Oberstudiendirektor; unter ihm wird die Schule 1965 Vollgymnasium",
-          "beleg": "Terhalle (1977), S. 36–38; Jubiläumsschrift 2002 (Schulchronik)",
+          "beleg": "Terhalle (1977), S. 36–38; Glückwunsch zum 85. Geburtstag (2002): „leitete von 1956 bis 1981“",
           "bild": "img/maessen.jpg",
           "bildquelle": "Foto aus dem Nachruf"
         },
         {
           "zeit": "1981–1997",
           "name": "Dr. Hermann Terhalle",
-          "rolle": "seit 1968 Lehrer in Vreden; Historiker der Schule und der Stadt",
-          "beleg": "Jubiläumsschrift 2002, S. 152",
+          "rolle": "seit 1968 Lehrer in Vreden; Historiker der Schule und der Stadt. Geht zum Ende des Schuljahres 1996/97 nach 16 Jahren als Schulleiter auf eigenen Wunsch vorzeitig in den Ruhestand.",
+          "beleg": "Jubiläumsschrift 2002, „Abschiede“ und S. 152",
           "bild": "img/terhalle.jpg",
           "bildquelle": "Jubiläumsschrift 2002"
         },
