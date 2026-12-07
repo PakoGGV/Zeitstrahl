@@ -52,6 +52,10 @@ BLOBS = {
     '/_blob/9f7ede1e34b9d58fe01a1094145c04ea': 'img/festakt2002.jpg',
     '/_blob/ba6a4240376e065f3d4ad72047f4b74f': 'img/telgmann.jpg',
     '/_blob/fd04306623f195b9d2c4e74da69c90cd': 'img/kottemoelle.jpg',
+    '/_blob/de53374cb0c2bb478f47cc19726bdabc': 'img/zeugnis-mogendorff1936.jpg',
+    '/_blob/86f113d1f1b9cbd687bebb124247b772': 'img/tellarbeit1936.jpg',
+    '/_blob/dca710463f6d126022d640e0f2302bcd': 'img/pruefungsaufsatz1937-a.jpg',
+    '/_blob/c0e46267441f90093cebc736dd9c0c2a': 'img/pruefungsaufsatz1937-b.jpg',
 }
 EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
           '1921–1933', '1933–1945', '1945–1965', '1965–2000', '2000 → 2027']
@@ -129,9 +133,9 @@ for lm in re.finditer(r'<div class="lane (\w)".*?(?=<div class="lane |\Z)', src,
         for cm in re.finditer(r'<div class="e( q)?" data-id="([^"]+)"[^>]*><b class="y">([^<]*)</b>(.*?)</div>', col, re.S):
             inner = cm.group(4)
             im = re.search(r'<img[^>]*src="([^"]+)"[^>]*>', inner)
-            pc = re.search(r'<span class="pc">([^<]*)</span>', inner)
+            pc = re.search(r'<span class="pc"[^>]*>([^<]*)</span>', inner)
             tg = re.search(r'<span class="t">([^<]*)</span>', inner)
-            text = re.sub(r'<span class="(t|pc)">[^<]*</span>', '', inner)
+            text = re.sub(r'<span class="(t|pc)"[^>]*>[^<]*</span>', '', inner)
             text = re.sub(r'<svg.*?</svg>', '', text, flags=re.S)
             text = html.unescape(re.sub(r'<[^>]+>', '', text)).replace('§', '').strip()
             yr = html.unescape(cm.group(3))

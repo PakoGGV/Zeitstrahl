@@ -107,7 +107,7 @@
           "zeit": "1934/35",
           "name": "Heinrich Sutor",
           "rolle": "Lehrer; leitet die Schule nach Sonntags Tod kurz stellvertretend, nach eigener Angabe 1934/35 kommissarisch",
-          "beleg": "Terhechte (2008), S. 679 f., 699"
+          "beleg": "Terhechte (2008), S. 679 f., 699; Erklärung Sutors an die Spruchkammer Dieburg vom 26.11.1947 (Kopie im Archiv des Gymnasiums Georgianum)"
         },
         {
           "zeit": "1935–1946",
@@ -247,6 +247,12 @@
           "quelle": "Exponate im Schulbesitz"
         },
         {
+          "zeit": "1920er/30er",
+          "titel": "Silentium",
+          "text": "Von 17 bis 19 Uhr mussten die Schülerinnen und Schüler lernen und durften sich nicht auf der Straße sehen lassen. Eine Lehrkraft spazierte in dieser Zeit durch die Stadt. Eine ehemalige Schülerin: „So ein richtiger Blödsinn!“",
+          "quelle": "Erinnerungen einer ehemaligen Schülerin (Typoskript), S. 18; Kopie im Archiv des Gymnasiums Georgianum"
+        },
+        {
           "zeit": "1930er",
           "titel": "das „kleine Abitur“",
           "text": "Wer nach Klasse 5 (heute 9) an ein auswärtiges Gymnasium wechseln wollte, legte eine Abschlussprüfung ab: fünf schriftliche Arbeiten (Deutsch, Mathematik, Englisch, Latein, Französisch oder Griechisch) zu je drei bis fünf Stunden und eine dreistündige mündliche Prüfung. Den Deutschaufsatz schrieb man in Sütterlin, die Fremdsprachen in lateinischer Schrift. Den Vorsitz hatte ein auswärtiger Kommissar aus Borken.",
@@ -255,14 +261,18 @@
         {
           "zeit": "1936",
           "titel": "ein Prüfungsaufsatz über Wilhelm Tell",
-          "text": "Am 13.1.1936 schrieb der jüdische Obertertianer Fritz Mogendorff seinen Prüfungsaufsatz: Wie lässt Schiller seinen Tell nicht als Meuchelmörder erscheinen? Er bekam „gut“. Heute liest man den Aufsatz auch als Hinweis auf die Lage seiner eigenen Familie.",
-          "quelle": "Terhechte (2008), S. 696–698, Abb. 4"
+          "text": "Am 13.3.1936 schrieb der jüdische Obertertianer Fritz Mogendorff seinen Prüfungsaufsatz: Wie lässt Schiller seinen Tell nicht als Meuchelmörder erscheinen? Sein Deutschlehrer Heinrich Sutor gab ihm „gut“. Heute liest man den Aufsatz auch als Hinweis auf die Lage seiner eigenen Familie.",
+          "quelle": "Terhechte (2008), S. 696–698, Abb. 4; Kopie im Archiv des Gymnasiums Georgianum",
+          "bild": "img/tellarbeit1936.jpg",
+          "bildquelle": "Kopie im Archiv des Gymnasiums Georgianum"
         },
         {
           "zeit": "1937–1939",
           "titel": "Prüfungsthemen werden politisch",
-          "text": "1937: Geländespiele im Jungvolk – alle drei Prüflinge fallen später im Krieg. 1938: „Das Leben, ein Kampf (Nachgewiesen am Leben des Führers)“. 1939 streicht der auswärtige Prüfungsleiter alle Vorschläge und setzt „Der Vierjahresplan und ich“ fest. In Biologie lässt er die „Nürnberger Gesetze“ referieren.",
-          "quelle": "Terhechte (2008), S. 703–706, nach den Prüfungsprotokollen im Stadtarchiv Vreden"
+          "text": "1937: Geländespiele im Jungvolk – alle drei Prüflinge fallen später im Krieg. Auf einem der Aufsätze ist das „sehr gut“ gestrichen und durch „genügend“ ersetzt. 1938: „Das Leben, ein Kampf (Nachgewiesen am Leben des Führers)“. 1939 streicht der auswärtige Prüfungsleiter alle Vorschläge und setzt „Der Vierjahresplan und ich“ fest. In Biologie lässt er die „Nürnberger Gesetze“ referieren.",
+          "quelle": "Terhechte (2008), S. 703–706, nach den Prüfungsprotokollen im Stadtarchiv Vreden; Prüfungsaufsatz vom 8.3.1937 (Kopie im Archiv des Gymnasiums Georgianum)",
+          "bild": "img/pruefungsaufsatz1937-b.jpg",
+          "bildquelle": "Gutachten vom 9.3.1937, Kopie im Archiv des Gymnasiums Georgianum"
         },
         {
           "zeit": "um 1944",
