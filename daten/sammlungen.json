@@ -5,7 +5,7 @@
       "key": "schulleiter",
       "titel": "die Schulleiter",
       "symbol": "leitung",
-      "einleitung": "Wer hat die Schule geleitet? Die Liste stützt sich auf Groeteken (1922), Terhalle (1977), die Jubiläumsschrift 2002 und Terhechte (2008).",
+      "einleitung": "Erst leiteten Franziskanerpatres als Präfekten das Gymnasium, von 1820 bis 1839 gab es gar keinen Rektor; später standen Rektoren, Priester, nach dem Krieg kurz eine Lehrerin und schließlich Oberstudiendirektoren an der Spitze. Hier sammeln wir, was über die Schulleiter bekannt ist; die Liste stützt sich auf Groeteken (1922), Terhalle (1977), die Jubiläumsschrift 2002 und Terhechte (2008). Haben Sie einen von ihnen erlebt oder besitzen Sie Fotos, Briefe oder Zeugnisse mit seiner Unterschrift? Erzählen Sie uns davon.",
       "personen": [
         {
           "zeit": "1677–1811",
@@ -171,13 +171,14 @@
           "bild": "img/kottemoelle.jpg",
           "bildquelle": "Gymnasium Georgianum, 2025"
         }
-      ]
+      ],
+      "untertitel": "Präfekten, Rektoren, Direktoren"
     },
     {
       "key": "unterricht",
       "titel": "Blick in den Unterricht",
       "symbol": "unterricht",
-      "einleitung": "Wie hat sich Unterricht in 350 Jahren verändert? Lehrer, Methoden, Medien, Räume – in Bildern, Quellen und Exponaten.",
+      "einleitung": "Im 18. Jahrhundert verteidigten Schüler öffentlich lateinische Thesen, 1972 sprachen sie im Sprachlabor nach, in den 1980er Jahren kam der erste Computer. Hier sammeln wir, wie am Georgianum gelernt und gelehrt wurde: Fächer, Methoden, Medien, Prüfungen und Räume. Haben Sie noch alte Hefte, Zeugnisse, Klassenarbeiten oder Schulbücher? Erinnern Sie sich an eine besondere Stunde? Erzählen Sie uns davon.",
       "eintraege": [
         {
           "zeit": "1767",
@@ -324,6 +325,13 @@
           "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 3"
         },
         {
+          "zeit": "2. Hälfte 20. Jh. (?)",
+          "titel": "Film ab: der Siemens-Projektor",
+          "text": "Ein Filmprojektor von Siemens mit grünem Transportkoffer. Bevor es Videorekorder und Beamer gab, wurden Unterrichtsfilme so gezeigt: Film einlegen, Raum verdunkeln, Projektor anwerfen.",
+          "bild": "img/projektor-siemens.jpg",
+          "quelle": "Exponat im Bestand des Gymnasiums"
+        },
+        {
           "zeit": "1980er",
           "titel": "der erste Computer",
           "text": "Ein Apple IIe mit Diskettenlaufwerk aus dem Schulbesitz.",
@@ -353,25 +361,19 @@
           "titel": "Informatik-AGs",
           "text": "Für die Klassen 9 und 10 gibt es Arbeitsgemeinschaften in Informatik: Textverarbeitung und Tabellenkalkulation, erste eigene Programme und kleine „Roboter“ aus Modellbaukästen. Fast 80 % eines Jahrgangs machen mit, besonders viele Mädchen.",
           "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Münsterland Zeitung, 30.12.1993"
-        },
-        {
-          "zeit": "2. Hälfte 20. Jh. (?)",
-          "titel": "Film ab: der Siemens-Projektor",
-          "text": "Ein Filmprojektor von Siemens mit grünem Transportkoffer. Bevor es Videorekorder und Beamer gab, wurden Unterrichtsfilme so gezeigt: Film einlegen, Raum verdunkeln, Projektor anwerfen.",
-          "bild": "img/projektor-siemens.jpg",
-          "quelle": "Exponat im Bestand des Gymnasiums"
         }
-      ]
+      ],
+      "untertitel": "von der Disputation zum Computer"
     },
     {
       "key": "feiern",
       "titel": "Georgianum feiert",
       "symbol": "feiern",
-      "einleitung": "Preisverteilungen, Heimatfeste, Abiturfeiern, Jubiläen – und viele Schulfeste. Hier kommen die Fotos hinein. Bitte immer dazuschreiben, woher das Foto stammt.",
+      "einleitung": "Schon 1799 gab es „goldene Bücher“ als Prämien, 1824 ein Scheibenschießen zur Schlussprüfung, und 1977 verwandelte sich die Schule zum 300. Geburtstag in einen Rummelplatz. Hier sammeln wir Preisverteilungen, Abiturfeiern, Jubiläen und Schulfeste. Haben Sie Fotos, Einladungen oder Programmhefte? Schicken Sie sie uns – und schreiben Sie bitte dazu, woher das Foto stammt.",
       "eintraege": [
         {
           "zeit": "1799",
-          "titel": "Preisverteilung",
+          "titel": "„goldene Bücher“ für die Besten",
           "text": "„Goldene Bücher“ als Prämien, gestiftet von der Stadt; bei Gleichstand entschied das Los.",
           "quelle": "Groeteken (1922), S. 17–27; Terhalle (1977), S. 20–21"
         },
@@ -415,13 +417,13 @@
         },
         {
           "zeit": "2.6.1962",
-          "titel": "Georgsfeier",
+          "titel": "ein Drachentöter fürs Foyer",
           "text": "Mit Schulchor, Schulorchester und einer Festansprache von Schulleiter Maessen übergibt das Progymnasium das neue Wandgemälde des heiligen Georg im Foyer.",
           "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962"
         },
         {
           "zeit": "8.9.1965",
-          "titel": "Erhebungsfeier",
+          "titel": "endlich Vollgymnasium",
           "text": "Schule und Stadt feiern den Ausbau zum Vollgymnasium.",
           "quelle": "Terhalle (1977), S. 40; Zeitungsartikel in der Zeller-Chronik"
         },
@@ -451,13 +453,14 @@
           "text": "Feierstunde zur Auszeichnung als Europaschule, ein Nachmittag für Grundschulkinder, ein Partnerschaftsabend mit den Partnern der Schule und am Samstag ein Tag der offenen Tür.",
           "quelle": "Programm „333 Jahre Georgianum Vreden – Europa-Schulfest“"
         }
-      ]
+      ],
+      "untertitel": "Prämien, Kommers und Schulkirmes"
     },
     {
       "key": "sport",
       "titel": "Sport am Georgianum",
       "symbol": "sport",
-      "einleitung": "Sportfeste, Wettkämpfe, Meisterschaften und Sportabzeichen. Bitte bei jedem Foto angeben, woher es stammt und ob die abgebildeten Personen einverstanden sind.",
+      "einleitung": "1963 wurde ein Untersekundaner Deutscher Juniorenmeister im Springreiten, 1993 holte die Handballmannschaft den Landestitel, 2026 öffnete die neue Dreifachsporthalle. Hier sammeln wir Sportfeste, Wettkämpfe, Meisterschaften und Sportabzeichen. Haben Sie in einer Schulmannschaft gespielt oder eine Urkunde aufbewahrt? Schicken Sie uns Fotos – bitte mit Angabe, woher sie stammen und ob die abgebildeten Personen einverstanden sind.",
       "eintraege": [
         {
           "zeit": "September 1963",
@@ -478,16 +481,16 @@
           "quelle": "Westfälische Nachrichten, 5.10.1966 (Ausschnitt in der Zeller-Chronik)"
         },
         {
-          "zeit": "Januar 1968",
-          "titel": "Schülersprecher Heinz Siehoff als Tischtennis-Weltrekordler",
-          "text": "Eine Bekanntmachung des Schulleiters vom 11. Januar 1968 berichtet, acht Vredener Tischtennisspieler, darunter Schülersprecher Heinz Siehoff (Unterprima), hätten mit 266 Stunden den bisherigen Dauerrekord um 26 Stunden überboten. Rund 1.250 DM Spenden sollten der „Aktion Sorgenkind“ übergeben werden. Für denselben Abend kündigt die Schule ein Fernsehinterview im zweiten Programm an.",
-          "quelle": "Bekanntmachung des Schulleiters, Vreden, 11.1.1968 (Scan)."
-        },
-        {
           "zeit": "1968",
           "titel": "das „Sportabitur“",
           "text": "Zum ersten Abitur gehört ein eigenes Sportabitur mit Leichtathletik und Prüfungsteilen in der Halle.",
           "quelle": "Münsterland Zeitung, 19.6.1993"
+        },
+        {
+          "zeit": "Januar 1968",
+          "titel": "Schülersprecher Heinz Siehoff als Tischtennis-Weltrekordler",
+          "text": "Eine Bekanntmachung des Schulleiters vom 11. Januar 1968 berichtet, acht Vredener Tischtennisspieler, darunter Schülersprecher Heinz Siehoff (Unterprima), hätten mit 266 Stunden den bisherigen Dauerrekord um 26 Stunden überboten. Rund 1.250 DM Spenden sollten der „Aktion Sorgenkind“ übergeben werden. Für denselben Abend kündigt die Schule ein Fernsehinterview im zweiten Programm an.",
+          "quelle": "Bekanntmachung des Schulleiters, Vreden, 11.1.1968 (Scan)."
         },
         {
           "zeit": "1990 · 1991",
@@ -503,7 +506,7 @@
         },
         {
           "zeit": "1992",
-          "titel": "Sportabzeichen",
+          "titel": "Kreissieger im Sportabzeichen",
           "text": "Im Sportabzeichen-Wettbewerb der Schulen des Kreises Borken wird das Georgianum in der Oberstufe Erster, in der Sekundarstufe I Dritter.",
           "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
         },
@@ -527,7 +530,7 @@
         },
         {
           "zeit": "2014",
-          "titel": "Schach-AG",
+          "titel": "Schachmatt in der Aula",
           "text": "Seit vielen Jahren gibt es eine Schach-AG; 2014 richtet das Georgianum die Schulschachmeisterschaft aus.",
           "quelle": "Münsterland Zeitung, 13.9.2014"
         },
@@ -572,13 +575,14 @@
           "bild": "img/fussball-schulmannschaft.jpg",
           "bildquelle": "Mannschaftsfoto, Bildbestand Gymnasium Georgianum (Zeitungsausschnitt; Fotograf nicht ermittelt)."
         }
-      ]
+      ],
+      "untertitel": "vom Widukind-Stadion zur Dreifachhalle"
     },
     {
       "key": "kultur",
       "titel": "Kultur am Georgianum",
       "symbol": "kultur",
-      "einleitung": "Theater, Musik, Kunst und Schülerzeitungen: was Schülerinnen und Schüler neben dem Unterricht auf die Bühne und aufs Papier gebracht haben. Bitte bei jedem Foto angeben, woher es stammt.",
+      "einleitung": "1769 standen 51 Schüler im Stück „Martialis“ auf der Bühne, 1977 entstand die Theater-AG, 1980 die Big Band, und immer wieder gründeten Schülerinnen und Schüler eine neue Schülerzeitung. Hier sammeln wir Theater, Musik, Kunst und Schülerzeitungen. Haben Sie mitgespielt, mitgesungen oder mitgeschrieben? Besitzen Sie Programmhefte, Plakate oder alte Ausgaben? Erzählen Sie uns davon.",
       "eintraege": [
         {
           "zeit": "1758",
@@ -670,16 +674,16 @@
           "quelle": "Ruhr Nachrichten, 20.3.1992 und 25.3.1992; Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 64"
         },
         {
+          "zeit": "Dezember 1992",
+          "titel": "„Androklus und der Löwe“",
+          "text": "Nach acht Monaten Proben spielt die 1991 neu gegründete Theatergruppe Shaws Komödie über Christen im alten Rom.",
+          "quelle": "Münsterland Zeitung, 28.11.1992; Ruhr Nachrichten, 10.12.1992; Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+        },
+        {
           "zeit": "20.12.1992",
           "titel": "Matinee von Barock bis Rock",
           "text": "„Traditionsgemäß“ lädt das Gymnasium in der Vorweihnachtszeit zur Matinee: Bläserkreis, eine sechste Klasse, Flötenorchester, Gospelchor, Big Band und Streichorchester im überfüllten Konzertsaal.",
           "quelle": "Münsterland Zeitung, 19.12.1992 und 22.12.1992"
-        },
-        {
-          "zeit": "1993/94",
-          "titel": "der Kunstkalender",
-          "text": "Die Fachschaft Kunst gibt jedes Jahr einen Kalender mit Arbeiten von Schülerinnen und Schülern heraus; der Erlös geht an die Patenschule in Namibia. Etwa die Hälfte der rund 800 Kalender wird in Stadtlohn verkauft.",
-          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994)"
         },
         {
           "zeit": "Januar 1993",
@@ -692,6 +696,12 @@
           "titel": "Rockoper „Megamodul“",
           "text": "Fast zwei Jahre Vorbereitung, rund 50 Helferinnen und Helfer hinter der Bühne und ebenso viele Mitwirkende auf der Bühne: Musik-AG, Theater-AG, Tanz-AG, Kunst- und Physikkurse spielen drei ausverkaufte Vorstellungen.",
           "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Münsterland Zeitung, 30.9.1992"
+        },
+        {
+          "zeit": "1993/94",
+          "titel": "der Kunstkalender",
+          "text": "Die Fachschaft Kunst gibt jedes Jahr einen Kalender mit Arbeiten von Schülerinnen und Schülern heraus; der Erlös geht an die Patenschule in Namibia. Etwa die Hälfte der rund 800 Kalender wird in Stadtlohn verkauft.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994)"
         },
         {
           "zeit": "November 1993",
@@ -723,20 +733,15 @@
           "titel": "Matinee-Mottos",
           "text": "Musikalische Reise durch Europa (2011), Kino-Hits (2012), Typisch Deutsch (2013), Sing and Swing (2014), Musical Highlights (2015), Weltweit (2016), Have a nice day (2017), Klasse(n)Hits (2018), durch die 2000er (2019), Film-Musik (2020) – jeweils an einem Freitagabend und Sonntagvormittag, meist vor rund 1000 Zuschauerinnen und Zuschauern.",
           "quelle": "Münsterland Zeitung, 21.2.2011, 6.2.2012, 28.1.2013, 3.2.2014, 26.1.2015, 22.1.2016, 31.1.2017, 30.1.2018, 4.2.2019, 27.1.2020"
-        },
-        {
-          "zeit": "Dezember 1992",
-          "titel": "„Androklus und der Löwe“",
-          "text": "Nach acht Monaten Proben spielt die 1991 neu gegründete Theatergruppe Shaws Komödie über Christen im alten Rom.",
-          "quelle": "Münsterland Zeitung, 28.11.1992; Ruhr Nachrichten, 10.12.1992; Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
         }
-      ]
+      ],
+      "untertitel": "Bühne, Big Band, Schülerzeitung"
     },
     {
       "key": "spuren",
       "titel": "Schmierereien und Spuren",
       "symbol": "spuren",
-      "einleitung": "Kritzeleien in Büchern, auf Tischen, Etuis und Heften: Spuren von Schülerinnen und Schülern aus 350 Jahren. Bitte bei jedem Foto angeben, wo das Original ist.",
+      "einleitung": "Jemand zeichnete Gesichter in einen Gedichtband, ein anderer ritzte „H.T.“ und ein Herz in ein Stehpult, Generationen beschrieben einen Zweiertisch mit Kuli, Filzstift und Zirkel. Hier sammeln wir Spuren, die Schülerinnen und Schüler hinterlassen haben: in Büchern, auf Tischen, Etuis und Heften. Haben Sie so etwas aufbewahrt – oder selbst hinterlassen? Schicken Sie uns ein Foto und schreiben Sie bitte dazu, wo das Original ist.",
       "eintraege": [
         {
           "zeit": "nach 1831",
@@ -764,13 +769,14 @@
           "text": "„H.T.“, ein Herz, ein grüner Strich und geritzte Schrift auf der Pultplatte.",
           "quelle": "Exponat im Schulbesitz"
         }
-      ]
+      ],
+      "untertitel": "Kritzeleien aus 350 Jahren"
     },
     {
       "key": "toiletten",
       "titel": "Toiletten",
       "symbol": "klo",
-      "einleitung": "Schultoiletten aus verschiedenen Zeiten – vom Georgianum und ausdrücklich auch von anderen Schulen, besonders aus dem Grenzgebiet in Deutschland und den Niederlanden. Bitte bei jedem Foto Schule, Ort, Jahr und Fotografin oder Fotografen angeben und keine Menschen fotografieren.",
+      "einleitung": "Um 1810 hatte die Schule im Kloster nach einem Bericht keine Toiletten, 1948 gab es im Behelfsgebäude zwei Plumpsklos, 2020 wurde das große Jungen-WC erneuert. Hier sammeln wir Schultoiletten aus verschiedenen Zeiten – vom Georgianum und ausdrücklich auch von anderen Schulen, besonders aus dem Grenzgebiet in Deutschland und den Niederlanden. Kennen Sie eine besonders alte, schöne oder schreckliche Schultoilette? Schicken Sie uns ein Foto mit Schule, Ort, Jahr und Fotografin oder Fotograf – bitte ohne Menschen.",
       "eintraege": [
         {
           "zeit": "um 1810",
@@ -802,19 +808,63 @@
           "text": "Mit dem Förderprogramm „Gute Schule 2020“ nimmt die Stadt die Sanierung der Toiletten ins Programm; 2018 stehen dafür und für neue Fenster 125.000 Euro bereit. Im Sommer 2019 werden die Mädchentoiletten neu gestrichen, im Sommer 2020 wird das große Jungen-WC erneuert.",
           "quelle": "Münsterland Zeitung, 5.10.2017 und 7.3.2020; Münsterland Zeitung (Ausgabe Ahaus), 9.4.2018, S. 19; 19.8.2019, S. 22"
         }
-      ]
+      ],
+      "untertitel": "ein stilles Örtchen mit Geschichte"
     },
     {
       "key": "grenze",
-      "titel": "Grenz­geschichten – Georgianum international",
+      "titel": "Grenz­geschichten",
       "symbol": "grenze",
-      "einleitung": "Vreden liegt an der Grenze. Schon im 18. Jahrhundert wohnten Schüler aus Amsterdam, Groenlo und Enschede als Kostgänger in der Stadt; heute pflegt das Georgianum Partnerschaften diesseits und jenseits der Grenze und weit darüber hinaus. Hier sammeln wir Geschichten von Austausch und Partnerschulen, von Gästen, Geflüchteten und Grenzgängern. Waren Sie bei einem Austausch dabei oder haben Sie Gäste aufgenommen? Erzählen Sie uns davon.",
+      "einleitung": "Vreden liegt an der Grenze. Schon im 18. Jahrhundert kamen die meisten auswärtigen Schüler aus Holland, besonders aus Amsterdam; heute pflegt das Georgianum Partnerschaften diesseits und jenseits der Grenze und weit darüber hinaus. Hier sammeln wir Geschichten von Austausch und Partnerschulen, von Gästen, Geflüchteten und Grenzgängern. Waren Sie bei einem Austausch dabei oder haben Sie Gäste aufgenommen? Erzählen Sie uns davon.",
       "eintraege": [
+        {
+          "zeit": "1640 · 17. Jh.",
+          "titel": "ein Kloster für die Mission über der Grenze",
+          "text": "Die Äbtissin des Vredener Damenstifts habe schon länger daran gedacht, von Vreden aus katholische Priester nach Holland zu senden, wo der katholische Gottesdienst verboten war, schreibt Groeteken; dafür habe sie Franziskaner nach Vreden holen wollen – den Orden, der später das Gymnasium führt. Die Vredener Patres hätten die Katholiken in der Twente und in Overijssel betreut, oft in weltlicher Kleidung und in wechselnden Häusern. Ein Blatt im erzbischöflichen Archiv Utrecht nenne Enschede, Delden, Goor, Borne, Hengelo und Rijssen.",
+          "quelle": "Groeteken (1922), Abschnitt Franziskanerkloster"
+        },
         {
           "zeit": "1647",
           "titel": "Helfer aus Groenlo und Winterswijk",
           "text": "Für den Bau des Franziskanerklosters, in dem später unterrichtet wird, sammelt ein Pater Spenden bei Katholiken in holländischen Städten. 1647 packen junge Leute aus Groenlo und Winterswijk mit an.",
           "quelle": "Groeteken (1922), Abschnitt Franziskanerkloster; Terhalle (1977), S. 17"
+        },
+        {
+          "zeit": "18. Jahrhundert",
+          "titel": "aus Amsterdam „besonders zahlreich“",
+          "text": "Wie Fürstbischof Christoph Bernhard es bei der Gründung erwartet habe, seien viele junge Leute aus den Niederlanden nach Vreden gezogen, berichtet Groeteken: aus Amsterdam „besonders zahlreich“, aber auch aus Lichtenvoorde, Zwolle, Groenlo, Borculo, Enschede, Ootmarsum, Oldenzaal, Kampen und Hengelo. Etwa ein Drittel der Schüler sei von auswärts gekommen, die meisten davon aus Holland; der Stadt hätten sie eine nicht unbedeutende Einnahmequelle erschlossen. 1804 zählte das Gymnasium 32 Schüler, elf davon Auswärtige, darunter acht Holländer.",
+          "quelle": "Groeteken (1922), S. 20"
+        },
+        {
+          "zeit": "1765 · 1766",
+          "titel": "zwei Amsterdamer im Gelehrtenstreit",
+          "text": "Bei den öffentlichen philosophischen Disputationen treten Everhard Dieckmann und Theodor Lansing aus Amsterdam auf: im Dezember 1765 als Opponenten, im April 1766 verteidigt Dieckmann selbst zwölf Thesen. Ein gedrucktes Thesenblatt von 1765 nennt auch Lansing als Verteidiger. Am Vredener Gymnasium habe somit ein reges wissenschaftliches Streben geherrscht, folgert Groeteken.",
+          "quelle": "Groeteken (1922), S. 27–30"
+        },
+        {
+          "zeit": "1769",
+          "titel": "15 Holländer auf der Bühne",
+          "text": "Beim Schultheater „Martialis“ spielen 51 Schüler mit, 15 davon aus Holland.",
+          "bild": "img/martialis1769.jpg",
+          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Zahlen nach Groeteken (1922), S. 27"
+        },
+        {
+          "zeit": "1794–1796",
+          "titel": "Zuflucht vor der Revolution",
+          "text": "Zehn französische Franziskaner seien nach Vreden gekommen, um vor den „Greueln der Revolution“ ein Obdach zu suchen, schreibt Groeteken. Er stützt sich auf eine Notiz, die die geflüchteten Franziskaner der Jahre 1794 bis 1796 verzeichne.",
+          "quelle": "Groeteken (1922), S. 30–32"
+        },
+        {
+          "zeit": "1796",
+          "titel": "150 holländische Gulden für arme Schüler",
+          "text": "Auch in Vreden gab es Stiftungen für arme Schüler: 1796 ist von einem Kapital von 150 holländischen Gulden die Rede.",
+          "quelle": "Groeteken (1922), S. 17"
+        },
+        {
+          "zeit": "1811–1815",
+          "titel": "„sogar aus Amsterdam, Rotterdam und dem Haag“",
+          "text": "In einem Bericht vom 23. Januar 1815 schreibt die Stadtverwaltung, das Gymnasium sei früher eines der berühmtesten im Münsterland gewesen und vor allem von Holländern besucht worden, „sogar aus Amsterdam, Rotterdam und dem Haag“; zeitweise hätten bis zu 100 Studenten hier gelernt. Die Besetzung Hollands durch die Franzosen und deren Wehrpflicht hätten die Zahl schrumpfen lassen, nun seien nur noch elf Schüler da. Den ehemaligen Franziskanern sei zum Teil die Pension verweigert worden, weil man sie als Ausländer betrachtet habe, so Groeteken. Einer der letzten Lehrer, P. Theodebert Georgi, wurde 1814 Kaplan im niederländischen Raalte.",
+          "quelle": "Groeteken (1922), S. 33–34"
         },
         {
           "zeit": "1825 · 1833",
@@ -835,6 +885,12 @@
           "quelle": "Fotochronik von Karl Zeller, Bd. I (Schulbesitz)"
         },
         {
+          "zeit": "2.6.1962",
+          "titel": "ein Georg aus Amsterdam",
+          "text": "Das neue Wandgemälde des heiligen Georg im Foyer stammt von Theo Linnemann, einem gebürtigen Alstätter, der in Amsterdam lebt. In seiner Festansprache erinnert Schulleiter Maessen laut Zeitungsbericht daran, dass die Schule früher einen guten Ruf gehabt habe: Nicht nur Kinder aus dem Kreisgebiet, sondern auch Schüler aus Holland und sogar aus Amsterdam hätten hier die Grundlage für ihre Ausbildung bekommen.",
+          "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962"
+        },
+        {
           "zeit": "1973/74",
           "titel": "Kollegium aus aller Welt",
           "text": "Zum Kollegium gehören zwei ausländische Austauschassistenten aus Großbritannien und Frankreich, ein Lehrer aus Neuseeland und ein Musiklehrer aus Jugoslawien.",
@@ -847,6 +903,12 @@
           "quelle": "Vredener Anzeiger, 22.9.1977"
         },
         {
+          "zeit": "28.–30.8.1989",
+          "titel": "Projekttage „Grenzen“",
+          "text": "Projekttage unter den Leitthemen „Grenzen“ und „Schule und Umfeld“: Die Fotos im Schulalbum zeigen ein Kartenstudium für eine Fahrradtour und eine Gruppe zum Thema „Rassenschranken in Südafrika“.",
+          "quelle": "Fotoalbum im Schularchiv (Beschriftung der Seite)"
+        },
+        {
           "zeit": "1990",
           "titel": "die Partnerstadt Elsterwerda",
           "text": "Beim deutschlandpolitischen Seminar im August 1990 sind Lehrer der Erweiterten Oberschule aus Elsterwerda dabei, der Partnerstadt Vredens in Brandenburg. Im Oktober besuchen die Leistungskurse Erdkunde und Geschichte Elsterwerda, im November kommt die dortige Schülervertretung nach Vreden.",
@@ -855,8 +917,56 @@
         {
           "zeit": "1990er Jahre bis 2019",
           "titel": "Písek: 14 Stunden Bus",
-          "text": "Der Austausch mit dem Gymnasium im tschechischen Písek gehört zu den ältesten: 2016 findet er zum 21. Mal statt. Meist kommen die Gäste im Juni, im Herbst folgt der Gegenbesuch – nach rund 14 Stunden Busfahrt. 2016 wird die Reihenfolge getauscht, weil in Písek der Ziegenpeter umgeht. Der letzte Austausch ist 2019 belegt; heute gibt es ihn nicht mehr.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 13.10.2010, S. 21; 3.10.2012, S. 27; Website Gymnasium Georgianum, Berichte vom 23.10.2016, 4.7.2017, 11.10.2018, 24.6.2019"
+          "text": "Der Austausch mit dem Gymnasium im tschechischen Písek gehört zu den ältesten: Vom 13. bis 19. September 2015 findet er zum 20. Mal statt, 2016 zum 21. Mal. Die Schulzeitschrift zählt ihn neben den Austauschen mit Polen (Resko, Poznań) und den Niederlanden (Haren) zu den wichtigen Bausteinen der Europaarbeit. Meist kommen die Gäste im Juni, im Herbst folgt der Gegenbesuch – nach rund 14 Stunden Busfahrt. 2016 wird die Reihenfolge getauscht, weil in Písek der Ziegenpeter umgeht. Der letzte Austausch ist 2019 belegt; heute gibt es ihn nicht mehr.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 13.10.2010, S. 21; 3.10.2012, S. 27; Website Gymnasium Georgianum, Berichte vom 23.10.2016, 4.7.2017, 11.10.2018, 24.6.2019; Schulzeitschrift „ggv.“ 2015/16, S. 4–7"
+        },
+        {
+          "zeit": "1991",
+          "titel": "Lille: drei Wochen mit dem Collège Carnot",
+          "text": "Am 25. September 1991 kommen zum ersten Mal 27 Schülerinnen und Schüler vom Collège Carnot in Lille nach Vreden, um ihre Brieffreunde aus der Jahrgangsstufe 9 zu treffen. Am 6. Oktober fahren die Vredener mit ihnen nach Lille und kehren am 16. Oktober zurück – nach dem Schulbrief mit „einer Fülle von Eindrücken“ und der Gewissheit, in Lille Freunde zu haben.",
+          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
+        },
+        {
+          "zeit": "1991",
+          "titel": "von Alsemberg nach Antwerpen, von Jakarta nach Vreden",
+          "text": "Der Austausch mit dem St.-Victor-Institut im belgischen Alsemberg bei Brüssel endet, weil dort keine Austauschschüler mehr zur Verfügung stünden; über das deutsche Generalkonsulat in Antwerpen entstehen neue Kontakte. Für England ist eine Schule in Sheffield vermittelt, mit einer Schule in Plymouth gibt es erste Briefe. Als AFS-Gastschülerin besucht eine Schülerin aus Jakarta die Klasse 11, zwei Vredener sind für ein Jahr an Schulen in den USA.",
+          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
+        },
+        {
+          "zeit": "1991",
+          "titel": "Oper in Enschede",
+          "text": "Den Schülerinnen und Schülern der Oberstufe werden Konzert- und Opernbesuche in Enschede angeboten. In der zweiten Jahreshälfte hätten sie nicht weitergeführt werden können, weil es keine verbilligten Schülerkarten mehr gebe, berichtet der Schulbrief.",
+          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
+        },
+        {
+          "zeit": "Sept. 1991",
+          "titel": "mit Groenlo an die innerdeutsche Grenze",
+          "text": "Auf Einladung des Europa- und Deutschlandpolitischen Bildungsinstituts der EUREGIO fahren Niederländischkurse der Stufe 11 mit einem Deutschkurs des Marianum in Groenlo zu einem einwöchigen Seminar nach Duderstadt im Eichsfeld. Aus dem Jugendgästehaus sehen sie Waldschneise, Betonplatten und halb zerstörte Wachtürme der früheren Grenze. Dort treffen Niederländer und Deutsche auf eine Gruppe aus Thüringen; in Diskussionen und Planspielen habe sich gezeigt, wie viele Unterschiede im Denken und Fühlen zwischen Ost und West bestünden, heißt es im Schulbrief.",
+          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
+        },
+        {
+          "zeit": "März 1992",
+          "titel": "23 junge Flamen aus Antwerpen",
+          "text": "23 Schülerinnen und Schüler des Euro van Celst Instituut in Antwerpen besuchen ihre Parallelklassen am Georgianum. Sie erwidern den Besuch der Vredener Klassen 10 in der ersten Märzwoche.",
+          "quelle": "Ruhr Nachrichten, 30.3.1992"
+        },
+        {
+          "zeit": "1993",
+          "titel": "Plymouth: endlich ein Austausch mit England",
+          "text": "Nach langer Vorbereitung und viel Briefeschreiben kommen im Juni 23 Kinder vom Sir John Kitto Community College in Plymouth nach Vreden; im September fahren die Vredener nach England. Vier Oberstufenschülerinnen nehmen am Westfalen-Yorkshire-Austausch teil.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+        },
+        {
+          "zeit": "1993–1995",
+          "titel": "Lille wird Tradition",
+          "text": "Im April 1993 fahren 32 Fünfzehnjährige für zehn Tage nach Lille, im November kommen 30 Französinnen und Franzosen nach Vreden, Stadtlohn und Südlohn – die „dritte Runde“. Im Mai 1994 folgt die Rückrunde mit Ausflügen nach Chantilly, Douai und Brügge. Im März 1995 sind 32 Gäste aus Lille da; die Zeitung nennt den Austausch „nun schon zur Tradition geworden“.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994); Münsterland Zeitung, 4.4.1995"
+        },
+        {
+          "zeit": "19.6.1993",
+          "titel": "Nächstenliebe, Kant und Artikel 1",
+          "text": "Bei der Abiturfeier gibt Schulleiter Dr. Hermann Terhalle den 79 Abiturientinnen und Abiturienten „vor dem Hintergrund der jüngsten gewaltsamen Ausschreitungen gegen Ausländer“ drei Dinge mit auf den Weg: das Gebot der christlichen Nächstenliebe, den kategorischen Imperativ Kants und Artikel 1 des Grundgesetzes.",
+          "quelle": "Münsterland Zeitung, 21.6.1993"
         },
         {
           "zeit": "1995",
@@ -925,6 +1035,18 @@
           "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 15.3.2014, S. 27; 18.3.2015, S. 25; 24.3.2017, S. 16 und 26"
         },
         {
+          "zeit": "2015",
+          "titel": "Sportfahrt nach Friesland",
+          "text": "Die Stufe EF fährt zum ersten Mal zur Sportfahrt in die Niederlande, nach Grou: Segeln, Kanufahren, Rafting und abends Sumo-Ringen in Luftanzügen. Heute geht es nach De Veenloop in Friesland.",
+          "quelle": "Website Gymnasium Georgianum, Bericht vom 17.9.2015; Seite „Sportliche Veranstaltungen“"
+        },
+        {
+          "zeit": "um 2015",
+          "titel": "auf Niederländisch durch die Synagoge",
+          "text": "Im Rahmen einer Unterrichtsreihe über die Niederlande im Zweiten Weltkrieg besucht der Niederländisch-Leistungskurs der Q1 die Synagoge in Enschede und lässt sich durch das Haus führen.",
+          "quelle": "Schulzeitschrift „ggv.“ 2015/16, S. 5"
+        },
+        {
           "zeit": "Sept. 2015",
           "titel": "zwei Stadträte im Innenhof",
           "text": "Die Räte aus Vreden und Winterswijk treffen sich im Innenhof des Georgianums – es geht um ein grenzüberschreitendes Gewerbegebiet.",
@@ -939,10 +1061,10 @@
           "bildquelle": "Gymnasium Georgianum, Internationale Klasse 2020 (nicht 2015)"
         },
         {
-          "zeit": "2015",
-          "titel": "Sportfahrt nach Friesland",
-          "text": "Die Stufe EF fährt zum ersten Mal zur Sportfahrt in die Niederlande, nach Grou: Segeln, Kanufahren, Rafting und abends Sumo-Ringen in Luftanzügen. Heute geht es nach De Veenloop in Friesland.",
-          "quelle": "Website Gymnasium Georgianum, Bericht vom 17.9.2015; Seite „Sportliche Veranstaltungen“"
+          "zeit": "13.12.2015",
+          "titel": "Een dagje Amsterdam",
+          "text": "In der Vorweihnachtszeit fährt eine Gruppe mit dem Zug über Winterswijk nach Amsterdam und erkundet die Stadt auf eigene Faust. Das Fazit des Berichts: „Een dagje Amsterdam – graag weer“.",
+          "quelle": "Schulzeitschrift „ggv.“ 2015/16, S. 6"
         },
         {
           "zeit": "seit Nov. 2016",
@@ -975,18 +1097,6 @@
           "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 7.10.2023, S. 26; Website Gymnasium Georgianum, Bericht vom 13.10.2023"
         },
         {
-          "zeit": "Okt. 2024",
-          "titel": "zwei Wochen Pittsburgh",
-          "text": "Schülerinnen und Schüler verbringen mit dem Programm „Think outside the window“ zwei Wochen in Pittsburgh (USA).",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 31.10.2024, S. 24"
-        },
-        {
-          "zeit": "Herbst 2024",
-          "titel": "Deutsch in den Ferien",
-          "text": "In den Herbstferien lernen im Gymnasium erneut Kinder und Jugendliche Deutsch, die aus der Türkei, Nordmazedonien, Afghanistan, Iran, Irak, Bulgarien, Nigeria und Polen nach Vreden gekommen sind.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 6.11.2024, S. 23"
-        },
-        {
           "zeit": "2024",
           "titel": "Trondheim",
           "text": "Mit Erasmus+ fahren elf Schülerinnen und Schüler an die Katedralskole in Trondheim (Norwegen) und wohnen in Gastfamilien. Norwegen gehört heute zu den Austauschzielen der Oberstufe.",
@@ -999,18 +1109,31 @@
           "quelle": "Website Gymnasium Georgianum, Berichte vom 24.6.2024 und 8.6.2025; Seite „Austausche“"
         },
         {
+          "zeit": "Okt. 2024",
+          "titel": "zwei Wochen Pittsburgh",
+          "text": "Schülerinnen und Schüler verbringen mit dem Programm „Think outside the window“ zwei Wochen in Pittsburgh (USA).",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 31.10.2024, S. 24"
+        },
+        {
+          "zeit": "Herbst 2024",
+          "titel": "Deutsch in den Ferien",
+          "text": "In den Herbstferien lernen im Gymnasium erneut Kinder und Jugendliche Deutsch, die aus der Türkei, Nordmazedonien, Afghanistan, Iran, Irak, Bulgarien, Nigeria und Polen nach Vreden gekommen sind.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 6.11.2024, S. 23"
+        },
+        {
           "zeit": "jeden Dezember",
           "titel": "Sinterklaas kommt vorbei",
           "text": "Am 5. oder 6. Dezember zieht der niederländische Sinterklaas mit seinen Helfern durch die Schule und verteilt Süßigkeiten. Ob er Schülern aus dem Niederländisch-Leistungskurs ähnlich sehe, konnte „nicht zuverlässig geklärt werden“.",
           "quelle": "Website Gymnasium Georgianum, Berichte vom 9.12.2019, 6.12.2022, 6.12.2023, 5.12.2024"
         }
-      ]
+      ],
+      "untertitel": "Georgianum international"
     },
     {
       "key": "sv",
       "titel": "Schüler­vertretung",
       "symbol": "sv",
-      "einleitung": "Wann die Schülervertretung (früher SMV) am Georgianum entstand, ist noch nicht belegt – Hinweise, Protokolle und Fotos sind willkommen.",
+      "einleitung": "1968 gab es schon einen Schülersprecher, 1991 setzte die SV einen Umwelttag durch, und auf ihren Antrag gab es 1993 den ersten Schülersprechtag. Wann die Schülervertretung (früher SMV) am Georgianum entstand, ist noch nicht belegt. Hier sammeln wir, was Schülerinnen und Schüler selbst bewegt haben. Waren Sie Klassen- oder Schülersprecherin, Schülersprecher, oder haben Sie Protokolle, Flugblätter oder Fotos? Erzählen Sie uns davon.",
       "eintraege": [
         {
           "zeit": "1990",
@@ -1066,13 +1189,14 @@
           "text": "Schülerinnen und Schüler gründen eine Schülergenossenschaft für den Schulkiosk. Das Management übernimmt der Projektkurs „Kiosk“ der Q1, betreut von Herrn Stapelbroek.",
           "quelle": "Münsterland Zeitung, 26.6.2026; Münsterland Zeitung (Ausgabe Ahaus), 26.6.2026 S. 23; Auskunft der Schulleitung des Gymnasiums Georgianum 2.12.2026"
         }
-      ]
+      ],
+      "untertitel": "mitreden, mitmachen, mitbestimmen"
     },
     {
       "key": "ehemalige",
       "titel": "Ehemaligen­verein",
       "symbol": "ehemalige",
-      "einleitung": "Der Verein der ehemaligen Schülerinnen und Schüler und Freunde des Georgianums – heute ALUMNIanum – hält Kontakt zur Schule und fördert sie.",
+      "einleitung": "1921 kamen über hundert ehemalige Schüler zum ersten Heimatfest, 1926 ging aus einem Ehemaligentreffen sogar der Heimatverein Vreden hervor. Heute hält der Verein der ehemaligen Schülerinnen und Schüler und Freunde des Georgianums – das ALUMNIanum – Kontakt zur Schule und fördert sie. Hier sammeln wir Treffen, Feste und Geschichten von Ehemaligen. Haben Sie ein Jahrgangstreffen organisiert oder Fotos von früheren Festen? Erzählen Sie uns davon.",
       "eintraege": [
         {
           "zeit": "1844",
@@ -1094,13 +1218,13 @@
         },
         {
           "zeit": "1968",
-          "titel": "Neugründung",
+          "titel": "ein Verein fürs erste Abitur",
           "text": "Im Jahr des ersten Abiturs wird der Verein der ehemaligen Schüler und Freunde des Gymnasiums neu gegründet.",
           "quelle": "Münsterland Zeitung, 30.9.1992"
         },
         {
           "zeit": "1971",
-          "titel": "das erste Treffen",
+          "titel": "das erste Treffen mit Festschrift",
           "text": "Erstes Treffen der „Ehemaligen und Freunde des Georgianums“ mit eigener Festschrift. Auf dem Umschlag: Georg mit dem Drachen und ein griechischer Mäander.",
           "quelle": "Festschrift zur Wiedersehensfeier der Ehemaligen und Freunde des Georgianums, 1971 (Schulbesitz)"
         },
@@ -1158,7 +1282,8 @@
           "text": "Die Abiturjahrgänge 1975 und 1976 feiern 50-jähriges Wiedersehen; die Ehemaligen von 1976 treffen sich in der Schule und spenden an den Förderverein.",
           "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 24.7.2025, S. 23; Münsterland Zeitung, 30.6.2026"
         }
-      ]
+      ],
+      "untertitel": "Heimatfest, Kommers, ALUMNIanum"
     }
   ]
 }

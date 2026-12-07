@@ -26,6 +26,7 @@
     if (!s) { m.append(el('p', 'k-leer', 'Die Sammlungen konnten nicht geladen werden.')); return; }
     const kopf = el('div', 'anleitung');
     const h = el('h1'); const i = symbol(s.key, 40); if (i) h.append(i); h.append(' ' + s.titel); kopf.append(h);
+    if (s.untertitel) kopf.append(el('p', 's-unter', s.untertitel));
     kopf.append(el('p', '', s.einleitung)); m.append(kopf);
 
     if (s.personen) {

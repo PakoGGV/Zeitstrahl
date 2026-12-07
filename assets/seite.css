@@ -276,6 +276,7 @@ button.s-box{border:0;cursor:pointer;font:600 16px Inter,sans-serif;padding:8px 
 .s-reiter{display:flex;flex-wrap:wrap;gap:8px;padding:10px 16px;background:#e9e3d6;position:sticky;top:58px;z-index:4}
 .s-tab{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #c9c1b0;border-radius:12px;padding:8px 14px;text-decoration:none;color:#1d2433;font-weight:600;font-size:16px}
 .s-tab.an{background:#2c5f8e;color:#fff;border-color:#2c5f8e}
+.s-unter{margin:-6px 0 10px;font-size:19px;font-style:italic;color:#5a6372}
 .sammlung main,.redaktion main{max-width:1000px}
 .anleitung h1 .teil-ic{vertical-align:middle}
 .s-h2{font-family:Oswald,sans-serif;font-weight:600;font-size:24px;margin:24px 0 8px}
