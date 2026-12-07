@@ -120,6 +120,17 @@ for m in card_re.finditer(src):
     pos = m.end()
 out.append(src[pos:])
 src = ''.join(out)
+# --- 1b. Sammlungsleiste unter dem großen Zeitstrahl (Symbole wie auf den Karten) ---
+_samml = json.load(open('daten/sammlungen.json', encoding='utf-8'))['sammlungen']
+_svg = dict(re.findall(r"\n  (\w+): \{ name: '[^']*', svg: '([^']*)' \}", open('assets/teile.js', encoding='utf-8').read()))
+_knopf = ('display:inline-flex;align-items:center;gap:10px;background:#fff;color:#1d2433;border:2px solid #2c5f8e;'
+          'border-radius:12px;padding:10px 20px 10px 12px;font:600 22px Oswald,sans-serif;text-decoration:none')
+_leiste = ('<!--sammel--><div style="display:flex;flex-wrap:wrap;align-items:center;gap:14px;margin:0 0 18px 16px">'
+           '<span style="font-family:Oswald,sans-serif;font-size:26px;margin-right:12px">Sammlungen</span>' + ''.join(
+    f'<a href="https://pakoggv.github.io/Zeitstrahl/sammlung.html#{x["key"]}" target="_blank" rel="noopener" style="{_knopf}">'
+    f'<svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">{_svg.get(x["key"], "")}</svg>{html.escape(x["titel"].replace(chr(173), ""))}</a>'
+    for x in _samml) + '</div><!--/sammel-->')
+src = re.sub(r'<!--sammel-->.*?<!--/sammel-->', lambda m: _leiste, src, flags=re.S)
 open(SRC, 'w', encoding='utf-8').write(src)
 
 # --- 2. Karten einsammeln ------------------------------------------------
@@ -158,6 +169,7 @@ for k, v in BLOBS.items():
 assert '/_blob/' not in body, 'neues Bild: in BLOBS eintragen'
 
 cards_json = json.dumps(cards, ensure_ascii=False).replace('<', '\\u003c')
+
 common = open('assets/zuordnen.html', encoding='utf-8').read() + open('assets/sterne.html', encoding='utf-8').read()
 
 index = f'''<!doctype html>
@@ -229,7 +241,7 @@ function ausHash(){{
     filter=new Set(decodeURIComponent(m[1]).split(',').filter(id=>byId[id]));
     const t=(location.hash.match(/titel=([^&]*)/)||[])[1];
     box.textContent='';
-    box.append((t?decodeURIComponent(t)+': ':'Auswahl: ')+filter.size+' Karten');
+    box.append((t?decodeURIComponent(t)+': ':'Auswahl: ')+filter.size+(filter.size===1?' Karte':' Karten'));
     const a=document.createElement('a');a.href='#';a.textContent='alle Karten zeigen';
     a.onclick=e=>{{e.preventDefault();history.replaceState(null,'',location.pathname);ausHash();}};
     box.append(a);box.hidden=false;
@@ -273,7 +285,7 @@ liste = f'''<!doctype html>
 <input id="q" type="search" placeholder="suchen, z. B. Stadtbrand oder 1938">
 <select id="ep"><option value="">alle Epochen</option></select>
 <select id="ln"><option value="">alle Spuren</option><option value="s">die Schule</option><option value="v">Vreden &amp; Grenze</option><option value="w">deutsche &amp; europäische Geschichte</option></select>
-<select id="tf"><option value="">alle Ausstellungsteile</option></select>
+<select id="tf"><option value="">alle Sammlungen</option></select>
 <select id="wf" class="nur-wahl" hidden><option value="">vergebene und freie Karten</option><option value="frei">nur freie Karten</option><option value="meine">nur meine Vertiefung</option><option value="vergeben">nur vergebene Karten</option></select>
 </div>
 <div id="list"></div>

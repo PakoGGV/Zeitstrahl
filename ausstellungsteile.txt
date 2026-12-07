@@ -1,67 +1,90 @@
-# Zuordnung der Karten zu den Ausstellungsteilen (Symbole)
-# Pro Zeile: Kartennummer, dann die Teile, durch Leerzeichen getrennt.
-# Teile: fenster (Zeitfenster), haus (Gebäude & Umzüge), grenze (Grenzgeschichten), klo (Klohäuschen),
-#        spuren (Kritzelwand), erzaehlen (Erinnern: Ehemalige erzählen, Leseecke),
-#        k1900 (Klassenzimmer um 1900), k1980 (Klassenzimmer frühe 1980er), vitrine (Vitrinen), georg (Namenspatron Georg)
+# Zuordnung der Karten zu den Sammlungen. Die Sammlungen sind zugleich die Ausstellungsteile im Raum;
+# ihr Symbol steht auf den Karten der Wand und der Zeitachse.
+# Pro Zeile: Kartennummer, dann die Sammlungen, durch Leerzeichen getrennt.
+# Sammlungen: schulleiter, fenster (Zeitfenster), haus (Gebäude und Umzüge), unterricht (Blick in den Unterricht,
+#   mit den Klassenzimmern um 1900 und der frühen 1980er), vitrine (Vitrinen), georg (Namenspatron Georg),
+#   feiern, sport, kultur, spuren, toiletten, grenze, sv (Schülervertretung), ehemalige (Ehemalige, Erzählecke)
 S-1677 fenster vitrine georg
 S-1677b fenster georg
-S-1677c fenster haus klo
+S-1677c fenster haus toiletten
 S-1681 haus
-S-1759 vitrine
-S-1767 vitrine grenze
+S-1759 unterricht vitrine
+S-1767 unterricht vitrine kultur grenze
+S-1799 unterricht feiern
 S-1811 fenster haus
 S-1811b fenster
 S-1811c fenster haus grenze
 S-1820 haus
+S-1820b unterricht
 S-1822 haus
-S-1825 vitrine grenze
+S-1825 unterricht vitrine feiern grenze
+S-1817 vitrine spuren
 S-1833 grenze
+S-1842 unterricht
 S-1863 vitrine
-S-1869 vitrine
-S-1873 vitrine k1900
-S-1898 k1900
+S-1869 schulleiter unterricht vitrine
+S-1873 unterricht vitrine
+S-1879 schulleiter
+S-1569 vitrine
+S-1893 schulleiter
+S-1898 unterricht
+S-1900 unterricht vitrine
 S-1905 vitrine georg
-S-1962 georg haus
-S-x spuren k1900
-S-1921 fenster erzaehlen
-S-1923 fenster
+S-x unterricht spuren
+S-1921 fenster feiern ehemalige
+S-1923 schulleiter fenster
 S-1924 fenster
-S-1936b fenster
+S-1935 schulleiter
+S-1936b fenster unterricht
 S-1936c fenster
+S-1937 unterricht
+S-1938c fenster unterricht
 S-1938 fenster
 S-1938b fenster
-S-1938c fenster
-S-1940 haus
-S-1944 vitrine
+S-1940 haus unterricht
+S-1944 unterricht vitrine
 S-1945 fenster haus
 S-1945b fenster haus
-S-1946 fenster haus
-S-1947 fenster erzaehlen
+S-1946 schulleiter fenster haus
+S-1948 schulleiter
+S-1947 fenster ehemalige
 S-1951 haus
 S-1952 haus
+S-1956 schulleiter
+S-1961 unterricht spuren
+S-1961b grenze ehemalige
+S-1962 haus georg feiern grenze
+S-1963 unterricht
+S-1965 feiern
+S-1968 feiern ehemalige
+S-1969b unterricht
+S-1970b unterricht vitrine
+S-1969 feiern ehemalige
 S-1972 haus
-S-1961 spuren
-S-1961b erzaehlen grenze
-S-1968 erzaehlen
-S-1969 erzaehlen
-S-1971 erzaehlen
-S-1973 erzaehlen
-S-1974 erzaehlen
-S-1977 erzaehlen
-S-1977b haus
-S-1980 k1980 spuren
-S-1980b k1980 erzaehlen
-S-1982 k1980
-S-1982b k1980 erzaehlen
+S-1973 feiern sv ehemalige
+S-1974 feiern ehemalige
+S-1977 ehemalige
+S-1977b haus feiern kultur
+S-1978 kultur
+S-1981 schulleiter
+S-1980 unterricht spuren
+S-1982 unterricht
 S-1989 grenze
-S-1989b erzaehlen
-S-1992 erzaehlen
-S-1994 erzaehlen
-S-1997 haus
+S-1992 ehemalige
+S-xb unterricht
+S-1997 schulleiter haus
+S-2002 feiern
 S-2002b haus
+S-2010 feiern grenze
 S-2012 haus
-S-xc grenze
-S-2025 haus
+S-2013 unterricht
+S-2014 haus
+S-2015 grenze
+S-xc unterricht grenze
+S-xd schulleiter
+S-xe unterricht
+S-2025 haus sport
+S-2027 feiern
 V-1640 haus grenze
 V-1665 grenze
 V-1749 grenze
@@ -74,27 +97,25 @@ V-1833 grenze
 V-1857 haus
 V-1875 grenze
 V-1920 fenster
+V-1926 ehemalige
 V-1922 grenze
-V-1926 erzaehlen
 V-1930 grenze
 V-1938 fenster
 V-1940 grenze
 V-1942 grenze
-V-1944 grenze haus
+V-1944 haus grenze
 V-1945 fenster haus
 V-1945b fenster grenze
+V-1952 feiern
 V-1958 grenze
-V-1962 grenze
 V-1995 grenze
 V-2002 grenze
+V-2023 grenze
 V-x grenze
 W-1648 grenze
+W-1776 unterricht
 W-1810 fenster grenze
+W-1810b unterricht
 W-1945 fenster
+W-1972 unterricht
 W-1992 grenze
-S-2014 haus
-S-1569 vitrine
-S-1817 vitrine spuren
-S-1844 vitrine grenze
-S-1900 k1900 vitrine
-S-1970b vitrine

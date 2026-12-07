@@ -276,6 +276,10 @@ button.s-box{border:0;cursor:pointer;font:600 16px Inter,sans-serif;padding:8px 
 .s-reiter{display:flex;flex-wrap:wrap;gap:8px;padding:10px 16px;background:#e9e3d6;position:sticky;top:58px;z-index:4}
 .s-tab{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1px solid #c9c1b0;border-radius:12px;padding:8px 14px;text-decoration:none;color:#1d2433;font-weight:600;font-size:16px}
 .s-tab.an{background:#2c5f8e;color:#fff;border-color:#2c5f8e}
+.s-zs{margin:18px 0}.s-zs .s-h2{display:flex;align-items:center;gap:8px}.s-zs-hinweis{color:#5a6372;margin:4px 0 8px}
+.s-zs-liste{list-style:none;padding:0;margin:0 0 12px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.s-zs-liste a{display:flex;flex-direction:column;gap:3px;background:#fff;border-radius:10px;padding:10px 12px;text-decoration:none;color:#1d2433;box-shadow:0 1px 3px rgba(29,36,51,.12);font-size:15px;line-height:1.35;height:100%;box-sizing:border-box}
+.s-zs-liste a:hover{background:#f3eee3}
 .s-unter{margin:-6px 0 10px;font-size:19px;font-style:italic;color:#5a6372}
 .sammlung main,.redaktion main{max-width:1000px}
 .anleitung h1 .teil-ic{vertical-align:middle}
@@ -430,3 +434,13 @@ body.achse .ggv-ecke{position:sticky;right:0;top:auto;margin-left:auto;flex:none
 .s-leiter li.s-leiter-gruppe{align-items:flex-start}
 .s-leiter li.s-leiter-gruppe img{width:min(42%,300px);height:auto;aspect-ratio:4/3;object-fit:contain;object-position:center}
 @media(max-width:520px){.s-leiter li.s-leiter-gruppe{flex-direction:column}.s-leiter li.s-leiter-gruppe img{width:100%;max-width:360px}}
+
+/* Sammlungen = Ausstellungsteile: Kacheln mit Kartenzahl, Leiste unter Wand und Zeitachse */
+.sammel-t{display:flex;flex-direction:column;gap:2px}.sammel-t small{font-size:14px;color:#5a6372;font-weight:400}
+.sammel-leiste{display:flex;flex-wrap:wrap;gap:8px;align-items:center;background:#e9e3d6;padding:10px 16px}
+.sammel-leiste>span{font-weight:600;font-size:16px;margin-right:4px}
+.sammel-leiste a{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#1d2433;text-decoration:none;border:1px solid #c9c1b0;border-radius:12px;padding:8px 14px;font-weight:600;font-size:16px}
+.sammel-leiste a:hover{background:#f3eee3}
+.sammel-ic.klein{display:inline-flex}
+body.achse .sammel-leiste{flex:none;padding:6px 12px;gap:6px;overflow-x:auto;flex-wrap:nowrap}
+body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}

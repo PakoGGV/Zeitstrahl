@@ -233,7 +233,7 @@
     const z = g('zeige'), box = $('auswahl');
     if (z) {
       filter = new Set(decodeURIComponent(z).split(',').filter(id => byId[id]));
-      const t = g('titel'); box.textContent = (t ? decodeURIComponent(t) + ': ' : 'Auswahl: ') + filter.size + ' Karten ';
+      const t = g('titel'); box.textContent = (t ? decodeURIComponent(t) + ': ' : 'Auswahl: ') + filter.size + (filter.size === 1 ? ' Karte ' : ' Karten ');
       const a = document.createElement('a'); a.href = '#'; a.textContent = 'alle Karten zeigen';
       a.onclick = e => { e.preventDefault(); filter = null; box.hidden = true; history.replaceState(null, '', location.pathname); zeichnen(); };
       box.append(a); box.hidden = false;
@@ -241,14 +241,14 @@
     return [g('von'), g('bis')];
   }
 
-  // ---------- Ausstellungsteile als Filter ----------
+  // ---------- Sammlungen (= Ausstellungsteile) als Filter ----------
   const tl = $('teileleiste');
   function teileKnoepfe() {
     if (!tl) return;
     tl.querySelectorAll('button').forEach(b => b.classList.toggle('an', b.dataset.teil === teil));
   }
   if (tl) {
-    const lab = document.createElement('span'); lab.textContent = 'Ausstellungsteile:'; tl.append(lab);
+    const lab = document.createElement('span'); lab.textContent = 'Sammlungen:'; tl.append(lab);
     TEILE_REIHE.forEach(k => {
       const b = document.createElement('button'); b.className = 'teilknopf'; b.dataset.teil = k;
       b.append(teilIcon(k, 22)); const n = document.createElement('span'); n.textContent = TEILE_DEF[k].name.split(':')[0]; b.append(n);
@@ -327,4 +327,6 @@
   const [von, bis] = ausHash();
   sterneZeigen();
   if (von && bis) bereich(+von, +bis); else bereich(MIN_Y, MAX_Y);
+  // aus einer Sammlung kommend: eine einzelne Karte heranholen und öffnen
+  if (filter && filter.size === 1) { const c = byId[[...filter][0]]; if (c) { bereich(Math.floor(c.x) - 15, Math.ceil(c.x) + 15); setTimeout(() => openCard(c.id), 400); } }
 })();

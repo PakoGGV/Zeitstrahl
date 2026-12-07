@@ -46,7 +46,10 @@ for i, (k, a, b, t, f, fe, img) in enumerate(EPOCHEN):
 <div class="k-fuss"><span>{n} Ereignisse</span>{f'<span class="k-fenster">{esc(fe)}</span>' if fe else ''}</div></div></a>''')
 
 SAMMLUNGEN = json.load(open('daten/sammlungen.json', encoding='utf-8'))['sammlungen']
-SAMMEL = ''.join(f'<a class="sammel-k" href="sammlung.html#{x["key"]}"><span class="sammel-ic" data-k="{x["key"]}"></span><b>{esc(x["titel"])}</b></a>' for x in SAMMLUNGEN)
+def _n(k):
+    n = sum(1 for c in CARDS if k in c.get('teile', []))
+    return f'<small>{n} {"Karte" if n == 1 else "Karten"} auf dem Zeitstrahl</small>' if n else ''
+SAMMEL = ''.join(f'<a class="sammel-k" href="sammlung.html#{x["key"]}"><span class="sammel-ic" data-k="{x["key"]}"></span><span class="sammel-t"><b>{esc(x["titel"])}</b>{_n(x["key"])}</span></a>' for x in SAMMLUNGEN)
 index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VERSION) + f'''<body class="start">
 <header class="start-kopf">
 <div><div class="s-ueber">Zeitstrahl zur Ausstellung im kult Vreden · Entwurf</div>
@@ -88,10 +91,8 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <div class="ebene w"><span><img src="img/ebenen/de.svg" alt=""><img src="img/ebenen/eu.svg" alt=""></span><b>Deutschland · Europa</b></div>
 </div>
 <h2>Sammlungen – mit einem Klick</h2>
+<p class="klein">Jede Sammlung ist zugleich ein Teil der Ausstellung im Raum. Ihr Symbol steht auch auf den Karten der Zeitachse und der großen Wand.</p>
 <div class="sammel">{SAMMEL}</div>
-<h2>Ausstellungsteile – wo findet man was im Raum?</h2>
-<p class="klein">Die Symbole stehen auch auf den Karten. Tippe ein Symbol an, um alle passenden Ereignisse auf der Zeitachse zu sehen.</p>
-<div class="legende" id="legende"></div>
 <h2>weitere Ansichten</h2>
 <div class="links-gross">
 <a class="btn hell" href="wand.html">große Wand (alle Karten, zum Drucken)</a>
@@ -107,17 +108,6 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <script>const CARDS={cards_json};</script>
 <script src="assets/teile.js?v={VERSION}"></script>
 <script src="assets/ebenen.js?v={VERSION}"></script>
-<script>
-const lg = document.getElementById('legende');
-TEILE_REIHE.forEach(k => {{
-  const n = CARDS.filter(c => (c.teile || []).includes(k)).length;
-  const a = document.createElement('a'); a.className = 'leg'; a.href = 'zeitachse.html#teil=' + k;
-  a.append(teilIcon(k, 40));
-  const t = document.createElement('span'); t.innerHTML = '<b></b><small></small>';
-  t.firstChild.textContent = TEILE_DEF[k].name; t.lastChild.textContent = n + (n === 1 ? ' Ereignis' : ' Ereignisse');
-  a.append(t); lg.append(a);
-}});
-</script>
 </body>
 </html>'''
 open('index.html', 'w', encoding='utf-8').write(index)

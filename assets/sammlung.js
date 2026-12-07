@@ -1,4 +1,4 @@
-// Sammlungen: Schulleiter, Unterricht, Feiern, Spuren, Toiletten
+// Sammlungen (zugleich die Ausstellungsteile): Einträge, Karten des Zeitstrahls mit demselben Symbol, Erinnerungen, Fotos
 // Einträge aus daten/sammlungen.json; freigegebene Erinnerungen und ältere Fotos über das Google-Skript.
 // Neue Beiträge laufen über erinnern.html und erscheinen erst nach Freigabe durch die Redaktion.
 (async function () {
@@ -47,11 +47,28 @@
       s.eintraege.forEach(e => g.append(eintrag(e)));
       m.append(g);
     }
+    m.append(zeitstrahlKarten(s));
     const eh = el('h2', 's-h2', 'Erinnerungen'); eh.id = 's-eh'; m.append(eh);
     const er = el('div', 's-raster'); er.id = 's-erinnerungen'; m.append(er); erinnerungenZeigen(s.key);
     const fh = el('h2', 's-h2', 'Fotos aus der Sammlung'); fh.id = 's-fh'; m.append(fh);
     const fl = el('div', 's-raster'); fl.id = 's-fotos'; m.append(fl); fotosZeigen(s.key);
     m.append(einladung(s));
+  }
+  // Karten des Zeitstrahls mit dem Symbol dieser Sammlung
+  function zeitstrahlKarten(s) {
+    const box = el('section', 's-zs');
+    const karten = (typeof CARDS !== 'undefined' ? CARDS : []).filter(c => (c.teile || []).includes(s.key)).sort((a, b) => a.x - b.x);
+    if (!karten.length) return box;
+    const h = el('h2', 's-h2'); const i = symbol(s.key, 26); if (i) h.append(i); h.append(' auf dem Zeitstrahl'); box.append(h);
+    box.append(el('p', 's-zs-hinweis', karten.length + (karten.length === 1 ? ' Karte trägt' : ' Karten tragen') + ' das Symbol dieser Sammlung. Antippen öffnet die Karte auf der Zeitachse.'));
+    const ul = el('ul', 's-zs-liste');
+    karten.forEach(c => {
+      const li = el('li'); const a = el('a'); a.href = 'zeitachse.html#zeige=' + encodeURIComponent(c.id) + '&titel=' + encodeURIComponent(s.titel.replace(/\u00ad/g, ''));
+      a.append(el('span', 's-zeit', c.year)); a.append(el('span', 's-zs-text', c.text)); li.append(a); ul.append(li);
+    });
+    box.append(ul);
+    const alle = el('a', 'btn hell', 'alle ' + karten.length + ' auf der Zeitachse zeigen'); alle.href = 'zeitachse.html#teil=' + s.key; box.append(alle);
+    return box;
   }
   function einladung(s) {
     const b = el('div', 's-erinnern');
