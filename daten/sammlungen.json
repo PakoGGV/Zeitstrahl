@@ -876,7 +876,7 @@
       "key": "grenze",
       "titel": "Grenz­geschichten",
       "symbol": "grenze",
-      "einleitung": "Vreden liegt an der Grenze. Schon im 18. Jahrhundert kamen die meisten auswärtigen Schüler aus Holland, besonders aus Amsterdam; heute pflegt das Georgianum Partnerschaften diesseits und jenseits der Grenze und weit darüber hinaus. Hier sammeln wir Geschichten von Austausch und Partnerschulen, von Gästen, Geflüchteten und Grenzgängern. Waren Sie bei einem Austausch dabei oder haben Sie Gäste aufgenommen? Erzählen Sie uns davon.",
+      "einleitung": "Vreden liegt an der Grenze – und genau hier wurde die Schule 1677 gegründet: für die Vredener und ausdrücklich auch für „die näheren Nachbarn“. Im 18. Jahrhundert kamen die meisten auswärtigen Schüler aus Holland, besonders aus Amsterdam; heute pflegt das Georgianum Partnerschaften diesseits und jenseits der Grenze und weit darüber hinaus. Hier sammeln wir Geschichten von Austausch und Partnerschulen, von Gästen, Geflüchteten und Grenzgängern. Waren Sie bei einem Austausch dabei oder haben Sie Gäste aufgenommen? Erzählen Sie uns davon.",
       "eintraege": [
         {
           "zeit": "1640 · 17. Jh.",
@@ -889,6 +889,12 @@
           "titel": "Helfer aus Groenlo und Winterswijk",
           "text": "Für den Bau des Franziskanerklosters, in dem später unterrichtet wird, sammelt ein Pater Spenden bei Katholiken in holländischen Städten. 1647 packen junge Leute aus Groenlo und Winterswijk mit an.",
           "quelle": "Groeteken (1922), Abschnitt Franziskanerkloster; Terhalle (1977), S. 17"
+        },
+        {
+          "zeit": "31.10.1677",
+          "titel": "eine Schule für „die näheren Nachbarn“",
+          "text": "Fürstbischof Christoph Bernhard von Galen erlaubt in der Gründungsurkunde eine Schule nicht nur für die Vredener, sondern auch für „die näheren Nachbarn“ und alle, die die Liebe zum Studium nach Vreden ziehe. Er nennt sich darin „Herr in Borculo“, nach einer Herrschaft gleich hinter der Grenze, um die er zweimal gegen die Niederländische Republik Krieg geführt hatte. Vreden habe ein „Missionszentrum“ werden sollen, von dem aus die niederländischen Grenzgebiete für den katholischen Glauben zurückgewonnen werden sollten, schreibt Terhalle; nach Groeteken habe der Fürstbischof bei der Gründung erwartet, dass Schüler aus Holland kämen.",
+          "quelle": "Gründungsurkunde vom 31.10.1677 (lateinischer Text in Groeteken 1922, Anhang Nr. 9, S. 55); Terhalle (1977), S. 16–17; Groeteken (1922), S. 20"
         },
         {
           "zeit": "18. Jahrhundert",

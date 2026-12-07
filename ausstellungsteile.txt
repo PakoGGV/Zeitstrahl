@@ -4,7 +4,7 @@
 # Sammlungen: schulleiter, fenster (Zeitfenster), haus (Gebäude und Umzüge), unterricht (Blick in den Unterricht,
 #   mit den Klassenzimmern um 1900 und der frühen 1980er), vitrine (Vitrinen), georg (Namenspatron Georg),
 #   feiern, sport, kultur, spuren, toiletten, grenze, sv (Schülervertretung), ehemalige (Ehemalige, Erzählecke)
-S-1677 fenster vitrine georg
+S-1677 fenster vitrine georg grenze
 S-1677b fenster georg
 S-1677c fenster haus toiletten
 S-1681 haus
