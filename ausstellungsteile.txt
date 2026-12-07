@@ -21,6 +21,7 @@ S-1869 vitrine
 S-1873 vitrine k1900
 S-1898 k1900
 S-1905 vitrine georg
+S-1962 georg haus
 S-x spuren k1900
 S-1921 fenster erzaehlen
 S-1923 fenster

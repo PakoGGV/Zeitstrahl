@@ -266,6 +266,12 @@
           "quelle": "Terhechte (2008), S. 703–706, nach den Prüfungsprotokollen im Stadtarchiv Vreden"
         },
         {
+          "zeit": "um 1944",
+          "titel": "ein Abgangszeugnis der „Oberschule für Jungen“",
+          "text": "Die Abschrift eines Abgangszeugnisses zählt die Klassen von 1 bis 5 statt von Sexta bis Obertertia. Die „allgemeine Beurteilung des körperlichen, charakterlichen und geistigen Strebens“ steht vor den Noten, und in der Notenliste kommt die Leibeserziehung zuerst, noch vor Deutsch und Geschichte.",
+          "quelle": "Abschrift im Schulbesitz (Foto: Nils Pakeiser, Dezember 2026)"
+        },
+        {
           "zeit": "Februar 1945",
           "titel": "Unterricht im Luftschutzkeller",
           "text": "Wegen der Tiefflieger wird oft den ganzen Vormittag im Keller einer Nachbarin unterrichtet: wenig Licht, keine Heizung, keine Tische – die Schülerinnen und Schüler sitzen auf Bänken, Brettern und Kisten. Im Schulhaus selbst wohnen bis zum 2. Februar zwangsverpflichtete niederländische Schanzarbeiter.",
@@ -277,13 +283,6 @@
           "text": "Im leeren HJ-Heim fehlten Bänke; im Winter trugen die Kinder Holzschuhe.",
           "bild": "img/hj-heim1946.jpg",
           "quelle": "Terhalle (1977), S. 34–35, mit Foto"
-        },
-        {
-          "zeit": "2. Hälfte 20. Jh. (?)",
-          "titel": "Film ab: der Siemens-Projektor",
-          "text": "Ein Filmprojektor von Siemens mit grünem Transportkoffer. Bevor es Videorekorder und Beamer gab, wurden Unterrichtsfilme so gezeigt: Film einlegen, Raum verdunkeln, Projektor anwerfen.",
-          "bild": "img/projektor-siemens.jpg",
-          "quelle": "Exponat im Bestand des Gymnasiums"
         },
         {
           "zeit": "1968–1977",
@@ -327,6 +326,13 @@
           "titel": "Informatik-AGs",
           "text": "Für die Klassen 9 und 10 gibt es Arbeitsgemeinschaften in Informatik: Textverarbeitung und Tabellenkalkulation, erste eigene Programme und kleine „Roboter“ aus Modellbaukästen. Fast 80 % eines Jahrgangs machen mit, besonders viele Mädchen.",
           "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Münsterland Zeitung, 30.12.1993"
+        },
+        {
+          "zeit": "2. Hälfte 20. Jh. (?)",
+          "titel": "Film ab: der Siemens-Projektor",
+          "text": "Ein Filmprojektor von Siemens mit grünem Transportkoffer. Bevor es Videorekorder und Beamer gab, wurden Unterrichtsfilme so gezeigt: Film einlegen, Raum verdunkeln, Projektor anwerfen.",
+          "bild": "img/projektor-siemens.jpg",
+          "quelle": "Exponat im Bestand des Gymnasiums"
         }
       ]
     },
@@ -368,6 +374,12 @@
           "quelle": "Terhechte (2008), S. 719 f."
         },
         {
+          "zeit": "2.6.1962",
+          "titel": "Georgsfeier",
+          "text": "Mit Schulchor, Schulorchester und einer Festansprache von Schulleiter Maessen übergibt das Progymnasium das neue Wandgemälde des heiligen Georg im Foyer.",
+          "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962"
+        },
+        {
           "zeit": "8.9.1965",
           "titel": "Erhebungsfeier",
           "text": "Schule und Stadt feiern den Ausbau zum Vollgymnasium.",
@@ -399,6 +411,12 @@
           "titel": "Winterspiele in der Turnhalle am Stadion",
           "text": "Unter der Leitung von Frau Wissen (Mädchenturnen) und Studienassessor Riche (Jungenturnen) veranstaltet das Georgianum seine Winterspiele. 91 Jungen und 76 Mädchen nehmen teil. Wegen Platzmangels treten die Klassen nacheinander an. Die Jungen turnen an Reck, Barren, Boden und Kasten, die Mädchen an Stufenbarren, Kasten, Schwebebalken und mit dem Seil. Dem Bericht zufolge werden 68 Siegerurkunden und 20 Ehrenurkunden vergeben; die Überschrift nennt nur 68 Urkunden.",
           "quelle": "„Winterspiele beim Gymnasium. 68 Schüler errangen Urkunden“, Zeitungsausschnitt, laut handschriftlicher Angabe Westfälische Nachrichten, 12.4.1966."
+        },
+        {
+          "zeit": "Sept. 1966",
+          "titel": "Bundesjugendspiele im Widukind-Stadion",
+          "text": "Am 22. September treten 134 Jungen und 116 Mädchen im Dreikampf aus Kurzstreckenlauf, Weitsprung und Wurf an. 100 von ihnen erhalten eine Sieger- oder Ehrenurkunde – 40 Prozent, im Vorjahr waren es 35 Prozent. Höhepunkt ist das schon traditionelle Faustballspiel Lehrer gegen Schüler; die Oberstufe gewinnt knapp im dritten Satz.",
+          "quelle": "Westfälische Nachrichten, 5.10.1966 (Ausschnitt in der Zeller-Chronik)"
         },
         {
           "zeit": "Januar 1968",
@@ -515,6 +533,12 @@
           "text": "51 Schüler spielen mit, 15 davon aus Holland; eingeübt vom Musik- und Tanzmeister Balthasar Soentgen.",
           "bild": "img/martialis1769.jpg",
           "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Groeteken (1922), S. 27"
+        },
+        {
+          "zeit": "16.–19.6.1965",
+          "titel": "Schülerinnen und Schüler machen eine Ausstellung",
+          "text": "Zum Tag der deutschen Einheit zeigt die Untersekunda des Progymnasiums eine Ausstellung mit Bilddokumenten über die deutschen Ostgebiete und die sowjetische Besatzungszone, dazu Filme und Lichtbilder in der Aula. Die Schüler erklären den Besuchern die Ausstellung, der Eintritt ist frei.",
+          "quelle": "Zeitungsausschnitt Juni 1965 (Zeller-Chronik)"
         },
         {
           "zeit": "1976/77 · 1982",
