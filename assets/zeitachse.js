@@ -66,6 +66,14 @@
     if (teil) zeichnen();
   });
 
+  // Karten über einen längeren Zeitraum (z. B. „1923–1935“) bekommen einen Balken bis zum Enddatum
+  const balken = new Map();
+  function spanne(c) {
+    const m = /(\d{4})\s*[–-]\s*(\d{4})/.exec(c.year || '');
+    if (!m || +m[2] - +m[1] < 2) return null;
+    return [+m[1], +m[2] + 1];
+  }
+
   // ---------- Hilfsfunktionen ----------
   function $(id) { return document.getElementById(id); }
   const xOf = y => LABEL_W + (y - left) * ppy;
@@ -172,17 +180,29 @@
     const gezeigt = new Set();
     for (const c of sortiert) {
       const x = xOf(c.x) - 14;
-      if (x + CW < LABEL_W - 20 || x > breite + 20) continue;
+      const sp = spanne(c), bis = sp ? xOf(sp[1]) : 0;
+      const ende = Math.max(x + CW, bis);
+      if (ende < LABEL_W - 20 || x > breite + 20) continue;
       const reihen = belegt[c.lane];
-      let r = reihen.findIndex(iv => iv.every(([a, b]) => x + CW + GAP <= a || x >= b + GAP));
+      let r = reihen.findIndex(iv => iv.every(([a, b]) => ende + GAP <= a || x >= b + GAP));
       if (r < 0) { versteckt[c.lane].push(c); continue; }
-      reihen[r].push([x, x + CW]);
+      reihen[r].push([x, ende]);
       const d = els.get(c.id);
-      d.style.transform = `translate(${Math.round(x)}px,${oben[c.lane] + r * ROW_H}px)`;
+      const y = oben[c.lane] + r * ROW_H;
+      d.style.transform = `translate(${Math.round(x)}px,${y}px)`;
       d.classList.toggle('sternkarte', sterne.has(c.id));
       gezeigt.add(c.id);
+      if (sp) {
+        // Zeitraum: Balken vom Anfangs- bis zum Enddatum direkt unter der Karte
+        let b = balken.get(c.id);
+        if (!b) { b = document.createElement('div'); b.className = 'zk-dauer ' + c.lane; b.title = c.year; L.karten.append(b); balken.set(c.id, b); }
+        const a = xOf(sp[0]);
+        b.style.transform = `translate(${Math.round(a)}px,${y + CH + 1}px)`;
+        b.style.width = Math.max(6, Math.round(bis - a)) + 'px';
+      }
     }
     els.forEach((d, id) => { d.hidden = !gezeigt.has(id); });
+    balken.forEach((b, id) => { b.hidden = !gezeigt.has(id); });
 
     // Punkte für Karten, die keinen Platz haben; liegen Punkte zu dicht, werden sie zu einem Stapel mit Zahl
     L.marken.textContent = ''; blaseZu();
