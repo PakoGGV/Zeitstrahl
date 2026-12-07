@@ -32,6 +32,7 @@ Im Alltag:
 - Blatt „Kontext“: jede Zeile ein Vorschlag oder eine Freigabe. Auf der Seite erscheint je Karte der zuletzt freigegebene Text.
 - Blatt „Literatur“: Vorschläge für die Literaturliste; Scans liegen im privaten Ordner „Zeitstrahl Literatur“.
 - Blatt „Fotos“: Spalte H „x“ blendet ein Foto aus (geht auch über die Redaktionsseite).
+- E-Mail-Pflicht (Version 5, 7.12.2026): Wer einen Kontext vorschlägt oder ein Foto hochlädt, muss eine E-Mail-Adresse angeben. Sie steht im Blatt „Kontext“ in Spalte M und im Blatt „Fotos“ in Spalte I („E-Mail (nur Redaktion)“; die Überschrift ergänzt das Skript selbst). Die Adresse wird nie öffentlich ausgegeben; auf der Redaktionsseite steht sie als Mail-Link beim Vorschlag bzw. Foto.
 - Nach acht Fehlversuchen ist die Anmeldung 15 Minuten gesperrt.
 
 ## Version 4: Erinnerungen einsenden (Dezember 2026)

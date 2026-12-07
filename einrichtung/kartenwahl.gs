@@ -8,6 +8,7 @@
  * - Literatur: Vorschläge für die Literaturliste, Scans im privaten Ordner „Zeitstrahl Literatur“
  * - Erinnerungen: Geschichten und Fotos von Ehemaligen und allen anderen, privat bis zur Freigabe
  *   (Blatt „Erinnerungen“, privater Ordner „Zeitstrahl Erinnerungen“, Hinweis per E-Mail)
+ * - Kontext und Fotos nur mit E-Mail-Adresse für Rückfragen (Spalte „E-Mail (nur Redaktion)“, nie öffentlich)
  * - Redaktion: Anmeldung mit Benutzername und Kennwort aus den Skripteigenschaften
  *
  * Einrichtung: siehe README im Ordner „einrichtung“.
@@ -52,6 +53,10 @@ function antwort_(obj) {
 }
 function text_(s, max) { return String(s == null ? '' : s).trim().slice(0, max); }
 function name_(s) { return String(s || '').trim().replace(/\s+/g, ' ').slice(0, 40); }
+function mail_(s) { const m = String(s || '').trim().slice(0, 120); return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m) ? m : ''; }
+const MAIL_FEHLER = 'Bitte gib deine E-Mail-Adresse an, damit die Redaktion nachfragen kann. Sie wird nicht veröffentlicht.';
+/** fehlende Spaltenüberschrift in einem schon vorhandenen Blatt ergänzen */
+function kopf_(sh, spalte, titel) { const z = sh.getRange(1, spalte); if (!String(z.getValue()).trim()) z.setValue(titel); return sh; }
 function norm_(s) { return String(s).trim().toLowerCase().replace(/\s+/g, ' '); }
 function neuesBlatt_(name, kopf) {
   const ss = SpreadsheetApp.getActiveSpreadsheet();
@@ -105,14 +110,14 @@ function sterne_(d) {
 }
 
 // ---------- Fotos ----------
-function fotoBlatt_() { return neuesBlatt_(FOTO_BLATT, ['Zeit', 'Karte', 'Name', 'Was ist zu sehen?', 'Wo liegt das Original? / Quelle', 'Datei-ID', 'Link', 'ausblenden (x)']); }
+function fotoBlatt_() { return kopf_(neuesBlatt_(FOTO_BLATT, ['Zeit', 'Karte', 'Name', 'Was ist zu sehen?', 'Wo liegt das Original? / Quelle', 'Datei-ID', 'Link', 'ausblenden (x)', 'E-Mail (nur Redaktion)']), 9, 'E-Mail (nur Redaktion)'); }
 function ordner_() {
   const it = DriveApp.getFoldersByName(FOTO_ORDNER);
   return it.hasNext() ? it.next() : DriveApp.createFolder(FOTO_ORDNER);
 }
 function fotos_(alle) {
-  return werte_(fotoBlatt_(), 8)
-    .map((r, i) => ({ zeile: i + 2, karte: String(r[1]), name: String(r[2]), was: String(r[3]), wo: String(r[4]), id: String(r[5]), aus: !!String(r[7]).trim(), zeit: r[0] }))
+  return werte_(fotoBlatt_(), 9)
+    .map((r, i) => ({ zeile: i + 2, karte: String(r[1]), name: String(r[2]), was: String(r[3]), wo: String(r[4]), id: String(r[5]), aus: !!String(r[7]).trim(), zeit: r[0], mail: String(r[8] || '') }))
     .filter(f => f.karte && f.id && (alle || !f.aus))
     .map(f => alle ? f : ({ karte: f.karte, name: f.name, was: f.was, wo: f.wo, id: f.id }));
 }
@@ -121,6 +126,8 @@ function foto_(d, karte, name) {
   const was = text_(d.was, 500), wo = text_(d.wo, 300);
   if (was.length < 3) return antwort_({ ok: false, fehler: 'Bitte schreib, was auf dem Foto zu sehen ist.' });
   if (wo.length < 3) return antwort_({ ok: false, fehler: 'Bitte gib die Quelle an: Wo liegt das Original, wer hat das Foto gemacht?' });
+  const mail = mail_(d.mail);
+  if (!mail) return antwort_({ ok: false, fehler: MAIL_FEHLER });
   const daten = String(d.bild || '').replace(/^data:image\/\w+;base64,/, '');
   if (!daten) return antwort_({ ok: false, fehler: 'Kein Foto ausgewählt.' });
   const bytes = Utilities.base64Decode(daten);
@@ -128,20 +135,20 @@ function foto_(d, karte, name) {
   const zeit = Utilities.formatDate(new Date(), 'Europe/Berlin', 'yyyy-MM-dd_HH-mm-ss');
   const datei = ordner_().createFile(Utilities.newBlob(bytes, 'image/jpeg', karte + '_' + zeit + '_' + name.replace(/[^\wäöüÄÖÜß-]+/g, '-') + '.jpg'));
   try { datei.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW); } catch (e) {}
-  fotoBlatt_().appendRow([new Date(), karte, name, was, wo, datei.getId(), datei.getUrl(), '']);
+  fotoBlatt_().appendRow([new Date(), karte, name, was, wo, datei.getId(), datei.getUrl(), '', mail]);
   return antwort_({ ok: true, wahl: liste_(), fotos: fotos_() });
 }
 
 // ---------- historischer Kontext ----------
 // Status: vorschlag | freigegeben | abgelehnt
 function kontextBlatt_() {
-  return neuesBlatt_(KONTEXT_BLATT, ['ID', 'Zeit', 'Karte', 'Name', 'Text', 'Belege (JSON)', 'Quellenlage', 'Hinweis', 'Status', 'entschieden am', 'Notiz der Redaktion', 'Grundlage']);
+  return kopf_(neuesBlatt_(KONTEXT_BLATT, ['ID', 'Zeit', 'Karte', 'Name', 'Text', 'Belege (JSON)', 'Quellenlage', 'Hinweis', 'Status', 'entschieden am', 'Notiz der Redaktion', 'Grundlage', 'E-Mail (nur Redaktion)']), 13, 'E-Mail (nur Redaktion)');
 }
 function kontextZeilen_() {
-  return werte_(kontextBlatt_(), 12).map((r, i) => {
+  return werte_(kontextBlatt_(), 13).map((r, i) => {
     let belege = []; try { belege = JSON.parse(r[5] || '[]'); } catch (e) {}
     return { zeile: i + 2, id: String(r[0]), zeit: r[1], karte: String(r[2]), name: String(r[3]), text: String(r[4]), belege,
-      lage: String(r[6]), hinweis: String(r[7]), status: String(r[8]), entschieden: r[9], notiz: String(r[10]), grundlage: String(r[11]) };
+      lage: String(r[6]), hinweis: String(r[7]), status: String(r[8]), entschieden: r[9], notiz: String(r[10]), grundlage: String(r[11]), mail: String(r[12] || '') };
   }).filter(z => z.id && z.karte);
 }
 /** öffentlich: je Karte der zuletzt freigegebene Text, dazu die Zahl offener Vorschläge */
@@ -160,10 +167,12 @@ function kontextVorschlag_(d) {
   const karte = text_(d.karte, 20), name = name_(d.name), text = text_(d.text, 6000);
   if (!/^([SVW]-[0-9a-z]+|X-[a-z]+)$/i.test(karte)) return antwort_({ ok: false, fehler: 'Unbekannte Karte.' });
   if (name.length < 2) return antwort_({ ok: false, fehler: 'Bitte einen Namen eingeben.' });
+  const mail = mail_(d.mail);
+  if (!mail) return antwort_({ ok: false, fehler: MAIL_FEHLER });
   if (text.length < 40) return antwort_({ ok: false, fehler: 'Der Text ist zu kurz.' });
   const belege = belege_(d.belege);
   if (!belege.length) return antwort_({ ok: false, fehler: 'Ohne Beleg geht es nicht: Bitte mindestens eine Quelle mit Seitenzahl oder Link angeben.' });
-  kontextBlatt_().appendRow([Utilities.getUuid(), new Date(), karte, name, text, JSON.stringify(belege), lage_(d.lage), text_(d.hinweis, 1000), 'vorschlag', '', '', text_(d.grundlage, 60)]);
+  kontextBlatt_().appendRow([Utilities.getUuid(), new Date(), karte, name, text, JSON.stringify(belege), lage_(d.lage), text_(d.hinweis, 1000), 'vorschlag', '', '', text_(d.grundlage, 60), mail]);
   return antwort_({ ok: true });
 }
 
@@ -398,7 +407,7 @@ function doGet(e) {
   if (art === 'sterne') return antwort_({ ok: true, personen: sternePersonen_() });
   if (art === 'erinnerungen') return antwort_({ ok: true, erinnerungen: eriOeffentlich_() });
   if (art === 'kontext') { const k = kontextOeffentlich_(); return antwort_({ ok: true, frei: k.frei, offen: k.offen, literatur: litOeffentlich_() }); }
-  return antwort_({ ok: true, wahl: liste_(), fotos: fotos_(), maxPerson: MAX_PRO_PERSON, maxKarte: MAX_PRO_KARTE, version: 4 });
+  return antwort_({ ok: true, wahl: liste_(), fotos: fotos_(), maxPerson: MAX_PRO_PERSON, maxKarte: MAX_PRO_KARTE, version: 5 });
 }
 
 function doPost(e) {

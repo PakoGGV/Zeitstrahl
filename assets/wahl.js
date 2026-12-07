@@ -4,7 +4,8 @@
 const WAHL_URL = SKRIPT_URL;
 
 const WAHL_MAX = 4;
-const W_NAME = 'zeitstrahl-wahl-name', W_KEY = 'zeitstrahl-wahl-schluessel';
+const W_NAME = 'zeitstrahl-wahl-name', W_KEY = 'zeitstrahl-wahl-schluessel', W_MAIL = 'zeitstrahl-mail';
+const MAIL_OK = m => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m);
 let wahl = [];               // [{karte, name}]
 let fotos = [];              // [{karte, name, was, wo, id}]
 let wahlGeladen = false, wahlFehler = '';
@@ -167,6 +168,7 @@ document.addEventListener('DOMContentLoaded', () => {
       bild = await bildVerkleinern(datei, 1600);
       document.getElementById('f-vorschau').src = bild;
       document.getElementById('f-name').value = wName();
+      document.getElementById('f-mail').value = wSpeicher(W_MAIL);
       document.getElementById('f-was').value = ''; document.getElementById('f-wo').value = '';
       document.getElementById('f-form').hidden = false; ff('');
     } catch (err) { ff('Dieses Bild kann nicht gelesen werden. Bitte ein JPG oder PNG wählen.'); }
@@ -176,15 +178,18 @@ document.addEventListener('DOMContentLoaded', () => {
     const name = document.getElementById('f-name').value.trim().replace(/\s+/g, ' ');
     const was = document.getElementById('f-was').value.trim();
     if (name.length < 2) { ff('Bitte trag deinen Spitznamen ein.'); return; }
+    const mail = document.getElementById('f-mail').value.trim();
+    if (!MAIL_OK(mail)) { ff('Bitte gib deine E-Mail-Adresse an, damit die Redaktion nachfragen kann. Sie wird nicht veröffentlicht.'); document.getElementById('f-mail').focus(); return; }
     if (was.length < 3) { ff('Bitte schreib kurz, was auf dem Foto zu sehen ist.'); return; }
     if (!bild) { ff('Bitte zuerst ein Foto auswählen.'); return; }
     const k = document.getElementById('f-senden'); k.disabled = true; ff('Foto wird hochgeladen …');
     try {
-      const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion: 'foto', karte: aktuelleKarte, name, was, wo: document.getElementById('f-wo').value.trim(), bild, schluessel: wSchluessel() }) });
+      const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion: 'foto', karte: aktuelleKarte, name, mail, was, wo: document.getElementById('f-wo').value.trim(), bild, schluessel: wSchluessel() }) });
       const d = await r.json();
       if (d.ok) {
         if (d.fotos) fotos = d.fotos;
         if (!wName()) wSpeicher(W_NAME, name);
+        wSpeicher(W_MAIL, mail);
         fotoZuruecksetzen(); ff('Danke! Das Foto ist gespeichert.');
         fotoListe(aktuelleKarte); wahlZeigen(true);
       } else ff(d.fehler || 'Das hat nicht geklappt.');

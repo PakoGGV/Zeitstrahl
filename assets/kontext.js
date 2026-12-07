@@ -111,7 +111,8 @@
     f.append(el('p', 'k-regel', 'Regeln: Jede Aussage braucht einen Beleg (Literatur mit Seitenzahl, Archivsignatur oder seriöse Online-Quelle). Was unsicher ist, kommt in das Feld „unsicher oder offen“. In der NS-Zeit werden Opfer mit Namen genannt, Täter nur mit ihrer Funktion. Dein Vorschlag erscheint erst nach der Freigabe.'));
     const lab = (t, e) => { const l = el('label', '', t); f.append(l, e); return e; };
     const name = lab('dein Name', el('input')); name.maxLength = 40;
-    try { name.value = localStorage.getItem('zeitstrahl-wahl-name') || ''; } catch (e) {}
+    const mail = lab('deine E-Mail-Adresse (nur für Rückfragen der Redaktion, wird nicht veröffentlicht)', el('input')); mail.type = 'email'; mail.maxLength = 120; mail.autocomplete = 'email';
+    try { name.value = localStorage.getItem('zeitstrahl-wahl-name') || ''; mail.value = localStorage.getItem('zeitstrahl-mail') || ''; } catch (e) {}
     const text = lab('Text (Belege im Text mit [1], [2] … kennzeichnen)', el('textarea')); text.value = k ? k.text : ''; text.maxLength = 6000;
     f.append(el('label', '', 'Belege'));
     const dl = el('datalist'); dl.id = 'k-litliste'; literatur().forEach(e => { const o = el('option'); o.value = e.kurz || e.zitat; dl.append(o); }); f.append(dl);
@@ -131,15 +132,16 @@
       e.preventDefault();
       const belege = [...liste.querySelectorAll('.k-bz')].map(z => { const [q, s, l] = z.querySelectorAll('input'); return { zitat: q.value.trim(), seite: s.value.trim(), link: l.value.trim() }; }).filter(b => b.zitat);
       if (name.value.trim().length < 2) { fm.textContent = 'Bitte deinen Namen eintragen.'; return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail.value.trim())) { fm.textContent = 'Bitte gib deine E-Mail-Adresse an, damit die Redaktion nachfragen kann. Sie wird nicht veröffentlicht.'; mail.focus(); return; }
       if (text.value.trim().length < 40) { fm.textContent = 'Der Text ist zu kurz.'; return; }
       if (!belege.length) { fm.textContent = 'Ohne Beleg geht es nicht: Bitte mindestens eine Quelle angeben.'; return; }
       if (belege.some(b => !b.seite && !b.link)) { fm.textContent = 'Bitte bei jedem Beleg eine Seitenzahl oder einen Link angeben.'; return; }
       if (!/\[\d+\]/.test(text.value)) { fm.textContent = 'Bitte im Text mit [1], [2] … zeigen, welche Aussage welcher Beleg stützt.'; return; }
       senden.disabled = true; fm.textContent = 'wird gesendet …';
       try {
-        const r = await fetch(SKRIPT_URL, { method: 'POST', body: JSON.stringify({ aktion: 'kontext', karte: id, name: name.value.trim(), text: text.value.trim(), belege, lage: lage.value, hinweis: hinweis.value.trim(), grundlage: k ? (k.frei ? 'freigegeben' : 'ki-entwurf') : 'neu' }) });
+        const r = await fetch(SKRIPT_URL, { method: 'POST', body: JSON.stringify({ aktion: 'kontext', karte: id, name: name.value.trim(), mail: mail.value.trim(), text: text.value.trim(), belege, lage: lage.value, hinweis: hinweis.value.trim(), grundlage: k ? (k.frei ? 'freigegeben' : 'ki-entwurf') : 'neu' }) });
         const d = await r.json();
-        if (d.ok) { f.remove(); meld.textContent = ''; meld.className = 'ok'; meld.textContent = 'Danke! Der Vorschlag ist bei der Redaktion und erscheint nach der Freigabe.'; kontextDaten(true); }
+        if (d.ok) { try { localStorage.setItem('zeitstrahl-mail', mail.value.trim()); } catch (e) {} f.remove(); meld.textContent = ''; meld.className = 'ok'; meld.textContent = 'Danke! Der Vorschlag ist bei der Redaktion und erscheint nach der Freigabe.'; kontextDaten(true); }
         else { fm.textContent = d.fehler || 'Das hat nicht geklappt.'; senden.disabled = false; }
       } catch (err) { fm.textContent = 'Keine Verbindung. Bitte später noch einmal versuchen.'; senden.disabled = false; }
     };

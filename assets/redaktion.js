@@ -152,7 +152,9 @@
     if (!offen.length) m.append(el('p', 'k-leer', 'Keine offenen Vorschläge.'));
     offen.forEach(z => {
       const box = el('div', 'r-box'); box.append(kartenKopf(z.karte));
-      box.append(el('p', 'r-meta', 'von ' + z.name + ' am ' + datum(z.zeit) + (z.grundlage ? ' · Grundlage: ' + z.grundlage : '')));
+      const meta = el('p', 'r-meta', 'von ' + z.name + ' am ' + datum(z.zeit) + (z.grundlage ? ' · Grundlage: ' + z.grundlage : ''));
+      if (z.mail) { meta.append(' · '); const a = el('a', '', z.mail); a.href = 'mailto:' + z.mail + '?subject=' + encodeURIComponent('Zeitstrahl: Ihr Kontextvorschlag zu ' + z.karte); meta.append(a); }
+      box.append(meta);
       const alt = frei[z.karte] || (ENTW && ENTW.karten[z.karte]);
       if (alt) { const d = el('details', 'r-alt'); d.append(el('summary', '', frei[z.karte] ? 'bisher freigegebener Text' : 'bisheriger KI-Entwurf')); d.append(el('p', '', alt.text)); box.append(d); }
       box.append(editor(z, [
@@ -218,6 +220,7 @@
       const im = el('img'); im.src = 'https://drive.google.com/thumbnail?id=' + encodeURIComponent(x.id) + '&sz=w600'; im.loading = 'lazy'; k.append(im);
       const c = el('figcaption');
       c.append(el('b', '', x.karte + ' · ' + x.name)); c.append(el('span', 's-text', x.was)); c.append(el('span', 's-quelle', 'Quelle: ' + (x.wo || 'fehlt'))); c.append(el('span', 's-quelle', datum(x.zeit)));
+      if (x.mail) { const a = el('a', 's-quelle', x.mail); a.href = 'mailto:' + x.mail + '?subject=' + encodeURIComponent('Zeitstrahl: Ihr Foto zu ' + x.karte); c.append(a); }
       const b = el('button', x.aus ? '' : 'grau', x.aus ? 'wieder einblenden' : 'ausblenden');
       b.onclick = async () => { b.disabled = true; try { const a = await post({ aktion: 'r_foto', id: x.id, ausblenden: !x.aus }); if (a.ok) { D.fotos = a.fotos; zeichnen(); } } catch (e) { b.disabled = false; } };
       c.append(b); k.append(c); g.append(k);
