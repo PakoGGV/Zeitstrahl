@@ -50,6 +50,8 @@ BLOBS = {
     '/_blob/1adf21b9b513d182b168d72d8062cf7f': 'img/einsegnung1958.jpg',
     '/_blob/676d4c73b162fa7bba5c2eba71c7bcec': 'img/logo-jubilaeum1977.jpg',
     '/_blob/9f7ede1e34b9d58fe01a1094145c04ea': 'img/festakt2002.jpg',
+    '/_blob/5abcaf6e69a98970606c9976d1475ebb': 'img/telgmann.jpg',
+    '/_blob/fd04306623f195b9d2c4e74da69c90cd': 'img/kottemoelle.jpg',
 }
 EPOCHS = ['1677–1811', '1811–1820', '1820–1879', '1879–1921',
           '1921–1933', '1933–1945', '1945–1965', '1965–2000', '2000 → 2027']
