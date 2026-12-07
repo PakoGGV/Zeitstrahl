@@ -39,6 +39,7 @@ S-1946 fenster haus
 S-1947 fenster erzaehlen
 S-1951 haus
 S-1952 haus
+S-1972 haus
 S-1961 spuren
 S-1961b erzaehlen grenze
 S-1968 erzaehlen

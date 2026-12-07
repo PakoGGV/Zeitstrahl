@@ -297,6 +297,24 @@
           "quelle": "Reinkensmeier, Fritz: Themenwandel. Deutsch als schriftliches Abiturfach in den letzten 25 Jahren, in: Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 14 f."
         },
         {
+          "zeit": "1972",
+          "titel": "das Sprachlabor",
+          "text": "Im Erweiterungsbau wird ein Sprachlabor mit 42 Plätzen eingerichtet. Nach dem HSA-Verfahren – Hören, Sprechen, Aufnehmen – üben die Schülerinnen und Schüler ihre Aussprache mit Kopfhörer und Tonband.",
+          "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 4"
+        },
+        {
+          "zeit": "seit 1972",
+          "titel": "Kurse statt Klassen",
+          "text": "In den Primen läuft ein Reformversuch: Der Klassenverband wird aufgelöst, die Schülerinnen und Schüler wählen Leistungskurse in Deutsch, Mathematik, Englisch, Französisch und Biologie. Ab 1973/74 beginnt die Differenzierung schon in der Obertertia, und in der Quarta darf man zwischen Latein und Französisch wählen.",
+          "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 4"
+        },
+        {
+          "zeit": "1974",
+          "titel": "Abiturthemen im Fach Deutsch",
+          "text": "Im Leistungskurs: ein Gedicht von Günter Eich interpretieren oder eine typische Unterrichtssituation analysieren. Im Grundkurs: Büchners „Woyzeck“ und das Antimärchen.",
+          "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 3"
+        },
+        {
           "zeit": "1980er",
           "titel": "der erste Computer",
           "text": "Ein Apple IIe mit Diskettenlaufwerk aus dem Schulbesitz.",
@@ -372,6 +390,13 @@
           "titel": "Einzug ins neue Schulgebäude",
           "text": "Nach wochenlangen Proben singt der Schulchor „Land des Glaubens, deutsches Land“, ein Schüler trägt ein Gedicht von Ernst von Wildenbruch vor. Terhechte fragt, was dabei verschwiegen wurde.",
           "quelle": "Terhechte (2008), S. 719 f."
+        },
+        {
+          "zeit": "22.10.1958",
+          "titel": "Einsegnung mit dem Weihbischof",
+          "text": "Weihbischof Heinrich Tenhumberg, selbst ehemaliger Schüler, segnet den Neubau, trägt sich ins Goldene Buch ein und geht von Klasse zu Klasse. Schulchor und Orchester unter Musiklehrer Goldschmidt spielen Schubert und Haydns Kindersymphonie.",
+          "quelle": "Ahauser Nachrichten und Heimat-Nachrichten, 23.10.1958",
+          "bild": "img/einsegnung1958-gaeste.jpg"
         },
         {
           "zeit": "2.6.1962",
@@ -757,6 +782,12 @@
           "quelle": "Fotochronik von Karl Zeller, Bd. I (Schulbesitz)"
         },
         {
+          "zeit": "1973/74",
+          "titel": "Kollegium aus aller Welt",
+          "text": "Zum Kollegium gehören zwei ausländische Austauschassistenten aus Großbritannien und Frankreich, ein Lehrer aus Neuseeland und ein Musiklehrer aus Jugoslawien.",
+          "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 2"
+        },
+        {
           "zeit": "1990",
           "titel": "die Partnerstadt Elsterwerda",
           "text": "Beim deutschlandpolitischen Seminar im August 1990 sind Lehrer der Erweiterten Oberschule aus Elsterwerda dabei, der Partnerstadt Vredens in Brandenburg. Im Oktober besuchen die Leistungskurse Erdkunde und Geschichte Elsterwerda, im November kommt die dortige Schülervertretung nach Vreden.",
@@ -1013,6 +1044,12 @@
           "titel": "Feste der Ehemaligen",
           "text": "Neuer Vorstand 1974; 1977 ein großer Festball zum 300-jährigen Jubiläum im Saalbau Kleine, 1980 das fünfte Ehemaligenfest in der Gaxeler Schützenhalle.",
           "quelle": "Hilbing, Gerd: Neuntes Ehemaligentreffen im Gymnasium, in: Gymnasium Georgianum Vreden 1990–92 (Jahresschrift, 1992), S. 66 f."
+        },
+        {
+          "zeit": "15.6.1974",
+          "titel": "Wiedersehensfeier mit Rundbrief",
+          "text": "Zur Wiedersehensfeier geben Schulleitung und Ehemaligenverein einen Bericht über die Jahre 1971 bis 1974 heraus. Am Ende bitten sie die Ehemaligen, Neuigkeiten ans Sekretariat zu schicken – „im nächsten Bericht fließt dann die Information an die Ehemaligen zurück“.",
+          "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974)"
         },
         {
           "zeit": "1989–1993",
