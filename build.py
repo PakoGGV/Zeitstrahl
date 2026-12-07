@@ -46,6 +46,8 @@ BLOBS = {
     '/_blob/5ff7b884e97fe762269b4e9d7fa2a363': 'img/terhalle1995-doku.jpg',
     '/_blob/6aa64a6850293485ad227f3ed5fb6e6e': 'img/georg-wandbild1962.jpg',
     '/_blob/d326675b6794b50d0f51ad17903fabea': 'img/hjheim-stadion.jpg',
+    '/_blob/62c755e2eb59f3ab61c9e543bc2919b0': 'img/hjheim-stadion.jpg',
+    '/_blob/80ff7fe9ac558e92131706b3e54b4cf0': 'img/schadensplan1945.jpg',
     '/_blob/c2b4fa51396c980062287e90969456d9': 'img/gymnasium1977-sportplatz.jpg',
     '/_blob/1adf21b9b513d182b168d72d8062cf7f': 'img/einsegnung1958.jpg',
     '/_blob/676d4c73b162fa7bba5c2eba71c7bcec': 'img/logo-jubilaeum1977.jpg',

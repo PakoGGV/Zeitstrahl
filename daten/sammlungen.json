@@ -329,15 +329,15 @@
         {
           "zeit": "Februar 1945",
           "titel": "Unterricht im Luftschutzkeller",
-          "text": "Die Schulchronik hält fest, wegen der Tiefflieger werde oft den ganzen Vormittag im Keller einer Nachbarin unterrichtet: wenig Licht, keine Heizung, keine Tische – die Schülerinnen und Schüler säßen auf Bänken, Brettern und Kisten. Im Schulhaus selbst wohnen bis zum 2. Februar zwangsverpflichtete niederländische Schanzarbeiter.",
-          "quelle": "Schulchronik der Höheren Stadtschule (Stadtarchiv Vreden), zitiert bei Terhechte (2008), S. 718; Höting (2008), S. 946"
+          "text": "Die Schulchronik hält fest, wegen der Tiefflieger werde oft den ganzen Vormittag im Keller einer Nachbarin unterrichtet: wenig Licht, keine Heizung, keine Tische – die Schülerinnen und Schüler säßen auf Bänken, Brettern und Kisten. Im Schulhaus selbst wohnen bis zum 2. Februar zwangsverpflichtete niederländische Schanzarbeiter. Schulleiter Pennekamp schreibt 1952, man habe sich in diesem Keller sicher gefühlt. Am 21. März 1945 habe dort vormittags noch Unterricht stattgefunden; beim Luftangriff am Nachmittag seien im selben Keller fünf Menschen ums Leben gekommen, darunter eine Lehrerin.",
+          "quelle": "Schulchronik der Höheren Stadtschule (Stadtarchiv Vreden), zitiert bei Terhechte (2008), S. 718; Höting (2008), S. 946; Pennekamp: Das Städtische Progymnasium Georgianum in Vreden im zweiten Weltkrieg und in den ersten Nachkriegsjahren, in: Vredener Festbuch (1952), S. 125"
         },
         {
           "zeit": "1946",
           "titel": "Unterricht im Stehen",
           "text": "Im leeren HJ-Heim fehlten Bänke; im Winter trugen die Kinder Holzschuhe.",
           "bild": "img/hj-heim1946.jpg",
-          "quelle": "Terhalle (1977), S. 34–35, mit Foto"
+          "quelle": "Terhalle (1977), S. 34–35, mit Foto; Pennekamp: Das Städtische Progymnasium Georgianum in Vreden im zweiten Weltkrieg und in den ersten Nachkriegsjahren, in: Vredener Festbuch (1952), S. 128 (mit Vorbehalt: Bericht des damaligen Schulleiters)"
         },
         {
           "zeit": "um 1955",
@@ -403,14 +403,28 @@
       "titel": "Vitrinen",
       "untertitel": "Fundstücke aus 350 Jahren",
       "einleitung": "Eine Glocke von 1863, eine Schulfahne mit dem heiligen Georg, ein Zeugnis von 1873, das älteste Buch der Schule von 1569: In der Schule liegen Dinge, die Geschichte erzählen. Hier sammeln wir Exponate und Fundstücke. Haben Sie zu Hause noch ein Zeugnis, eine Schülermütze, ein Jahrbuch oder ein anderes Stück aus Ihrer Schulzeit? Erzählen Sie uns davon – vielleicht liegt es 2027 in der Vitrine.",
-      "eintraege": []
+      "eintraege": [
+        {
+          "zeit": "1944–1946",
+          "titel": "1000 Bücher im Kirchturm",
+          "text": "Im Herbst 1944 habe die Schule ihre alte Gymnasialbibliothek mit rund 1000 Bänden ins unterste Geschoss des Turms der Pfarrkirche gebracht, berichtet Schulleiter Pennekamp 1952. Beim Luftangriff am 21. März 1945 sei der Turm eingestürzt und das Gewölbe habe die Bücher begraben; im Frühjahr 1946 habe man sie unversehrt geborgen. Welche Bände heute noch zum Altbestand der Schule gehören, ist offen.",
+          "quelle": "Pennekamp: Das Städtische Progymnasium Georgianum in Vreden im zweiten Weltkrieg und in den ersten Nachkriegsjahren, in: Vredener Festbuch (1952), S. 122 f. (mit Vorbehalt: Bericht des damaligen Schulleiters)"
+        }
+      ]
     },
     {
       "key": "georg",
       "titel": "Namens­patron Georg",
       "untertitel": "Schutzpatron seit 1677",
       "einleitung": "1677 wurde die Schule „sub Patrocinio St. Georgii“ eröffnet, unter dem Schutz des heiligen Georg. 1905 zeigte die Schulfahne den Heiligen, und seit 1962 kämpft er im Foyer gegen den Drachen. Hier sammeln wir Spuren des Namenspatrons. Wo ist Ihnen der heilige Georg in der Schule begegnet – auf Fahnen, Abzeichen, Urkunden oder bei einer Georgsfeier? Erzählen Sie uns davon.",
-      "eintraege": []
+      "eintraege": [
+        {
+          "zeit": "1949",
+          "titel": "wieder unter Georgs Schutz",
+          "text": "Mit dem alten Namen „Progymnasium“ habe sich die Schule seit Ostern 1949 „erneut unter den Schutz ihres alten Patrons, des hl. Georg“ gestellt, schreibt Schulleiter Pennekamp 1952.",
+          "quelle": "Pennekamp: Das Städtische Progymnasium Georgianum in Vreden im zweiten Weltkrieg und in den ersten Nachkriegsjahren, in: Vredener Festbuch (1952), S. 117"
+        }
+      ]
     },
     {
       "key": "feiern",
