@@ -25,9 +25,45 @@
     const t = document.createElement('div'); t.className = 'zk-text'; t.textContent = c.text; d.append(t);
     const ab = document.createElement('div'); ab.className = 'zk-ab';
     ab.append(wahlAbzeichen(c.id), fotoAbzeichen(c.id)); d.append(ab);
-    d.addEventListener('click', e => { if (!bewegt) openCard(c.id); });
+    d.addEventListener('click', e => { if (!bewegt) oeffne(c.id); });
     d.hidden = true;
     L.karten.append(d); els.set(c.id, d);
+  });
+
+  // Einträge der Sammlungen (z. B. alle Schulleiter) als zusätzliche Karten, nur bei gewählter Sammlung
+  function oeffne(id) { if (id.startsWith('X-')) location.href = 'sammlung.html#' + id.split('-')[1]; else openCard(id); }
+  const EXTRA = {};
+  const jahrVon = z => {
+    let m = /(\d{1,2})\.(\d{1,2})\.(\d{4})/.exec(z); if (m) return +m[3] + (m[2] - 1) / 12 + m[1] / 366;
+    m = /(1[5-9]\d\d|20\d\d)/.exec(z); if (m) return +m[1] + 0.3;
+    m = /(\d{2})\.\s*J(ahrhundert|h)/.exec(z); if (m) return (m[1] - 1) * 100 + 50;
+    return null;
+  };
+  const worte = t => new Set((t.toLowerCase().match(/[a-zäöüß]{6,}/g) || []));
+  fetch('daten/sammlungen.json', { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(d => {
+    if (!d) return;
+    d.sammlungen.forEach(sm => {
+      const echte = CARDS.filter(c => (c.teile || []).includes(sm.key));
+      const liste = (sm.personen || []).map(p => ({ zeit: p.zeit, titel: p.name, text: p.rolle || '' })).concat(sm.eintraege || []);
+      EXTRA[sm.key] = [];
+      liste.forEach((e, i) => {
+        const x = jahrVon(e.zeit || ''); if (x == null) return;
+        const w = worte(e.titel + ' ' + (e.text || ''));
+        const doppelt = echte.some(c => Math.abs(c.x - x) < 2 && [...worte(c.text)].some(v => w.has(v)));
+        if (doppelt) return;
+        const c = { id: 'X-' + sm.key + '-' + i, lane: 's', year: e.zeit, text: e.titel + (e.text ? ': ' + e.text : ''), x, lvl: 2, teile: [sm.key], sammel: true };
+        EXTRA[sm.key].push(c);
+        const el = document.createElement('div'); el.className = 'zk s sammeleintrag'; el.dataset.id = c.id;
+        const kopf = document.createElement('div'); kopf.className = 'zk-kopf';
+        const j = document.createElement('b'); j.textContent = c.year; kopf.append(j);
+        const ts = teilSymbole(c, 18); if (ts) kopf.append(ts); el.append(kopf);
+        const t = document.createElement('div'); t.className = 'zk-text'; t.textContent = c.text; el.append(t);
+        el.title = 'Eintrag der Sammlung „' + sm.titel.replace(/\u00ad/g, '') + '“ – antippen öffnet die Sammlung';
+        el.addEventListener('click', () => { if (!bewegt) oeffne(c.id); });
+        el.hidden = true; L.karten.append(el); els.set(c.id, el);
+      });
+    });
+    if (teil) zeichnen();
   });
 
   // ---------- Hilfsfunktionen ----------
@@ -130,7 +166,9 @@
     const versteckt = { s: [], v: [], w: [] };
     const belegt = { s: [], v: [], w: [] };
     for (const k in belegt) for (let r = 0; r < zeilen[k]; r++) belegt[k].push([]);
-    const sortiert = CARDS.filter(c => (!ids || ids.has(c.id)) && (!teil || (c.teile || []).includes(teil))).slice().sort((a, b) => a.lvl - b.lvl || a.x - b.x);
+    // Überblick ohne Detailkarten (lvl 3); mit Sammlung, Auswahl oder Sternchen alle passenden Karten, bei einer Sammlung auch ihre Einträge
+    const quelle = teil ? CARDS.concat(EXTRA[teil] || []) : CARDS;
+    const sortiert = quelle.filter(c => (!ids || ids.has(c.id)) && (teil ? (c.teile || []).includes(teil) : (ids || c.lvl < 3))).slice().sort((a, b) => a.lvl - b.lvl || a.x - b.x);
     const gezeigt = new Set();
     for (const c of sortiert) {
       const x = xOf(c.x) - 14;
@@ -168,7 +206,7 @@
         m.onpointerleave = e => { if (e.pointerType === 'mouse') blaseSpaeterZu(); };
         m.onclick = () => {
           if (bewegt) return;
-          if (eine && blase.dataset.id === schluessel) { blaseZu(); openCard(eine.id); }
+          if (eine && blase.dataset.id === schluessel) { blaseZu(); oeffne(eine.id); }
           else blaseAuf(karten, m);
         };
         L.marken.append(m);
@@ -214,7 +252,7 @@
     if (bewegt) return;
     const z = e.target.closest('.zb-e'); const ids = blase.dataset.id.split(',');
     const id = z ? z.dataset.id : (ids.length === 1 ? ids[0] : '');
-    if (id) { blaseZu(); openCard(id); }
+    if (id) { blaseZu(); oeffne(id); }
   });
 
   // ---------- Adresse merken (zum Teilen und Zurückkehren) ----------
@@ -328,5 +366,5 @@
   sterneZeigen();
   if (von && bis) bereich(+von, +bis); else bereich(MIN_Y, MAX_Y);
   // aus einer Sammlung kommend: eine einzelne Karte heranholen und öffnen
-  if (filter && filter.size === 1) { const c = byId[[...filter][0]]; if (c) { bereich(Math.floor(c.x) - 15, Math.ceil(c.x) + 15); setTimeout(() => openCard(c.id), 400); } }
+  if (filter && filter.size === 1) { const c = byId[[...filter][0]]; if (c) { bereich(Math.floor(c.x) - 15, Math.ceil(c.x) + 15); setTimeout(() => oeffne(c.id), 400); } }
 })();

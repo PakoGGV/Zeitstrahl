@@ -133,6 +133,11 @@ _leiste = ('<!--sammel--><div style="display:flex;flex-wrap:wrap;align-items:cen
     f'<svg viewBox="0 0 48 48" width="34" height="34" aria-hidden="true">{_svg.get(x["key"], "")}</svg>{html.escape(x["titel"].replace(chr(173), ""))}</a>'
     for x in _samml) + '</div><!--/sammel-->')
 src = re.sub(r'<!--sammel-->.*?<!--/sammel-->', lambda m: _leiste, src, flags=re.S)
+# --- 1c. Detailkarten (weder KERN1 noch KERN2) erscheinen im Überblick nicht, nur in den Sammlungen ---
+src = src.replace(' data-detail', '')
+src = re.sub(r'(<div class="e(?: q)?" data-id="([^"]+)")', lambda m: m.group(1) + ('' if m.group(2) in KERN1 or m.group(2) in KERN2 else ' data-detail'), src)
+if '.e[data-detail]' not in src:
+    src = src.replace('</style>', '.e[data-detail]{display:none}.alle .e[data-detail]{display:block}\n</style>', 1)
 open(SRC, 'w', encoding='utf-8').write(src)
 
 # --- 2. Karten einsammeln ------------------------------------------------
@@ -186,7 +191,7 @@ index = f'''<!doctype html>
 </head>
 <body class="wand">
 <div id="bar"><b>zeit- und grenzenlos · Wand</b><a class="btn hell" href="index.html">Startseite</a><a class="btn hell" href="zeitachse.html">Zeitachse</a><span class="note">Entwurf, Inhalte teilweise ungeprüft, Bildrechte noch ungeklärt.</span>
-<button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a><a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a>
+<select id="sammelwahl" aria-label="Sammlung zeigen"><option value="">Überblick (wichtige Karten)</option></select><button id="fit">ganz zeigen</button><button id="full">Originalgröße</button><a class="btn hell" href="karten.html">Quellen zuordnen (Kartenliste)</a><a class="btn hell" href="anmerkungen.html">Anmerkung schreiben</a>
 <button id="senden" class="s-box" title="meine Sternchen: Spitzname und Stand"><span class="stern an">★</span><span class="s-zahl">0 / 55</span><span class="s-stand"></span></button><button id="nurmeine">nur meine Sternchen zeigen</button><a class="btn hell" href="auswertung.html">Auswertung</a>
 <span class="w-box2 nur-wahl" hidden>meine Vertiefung <span class="w-zahl">0 / 4</span></span><button id="frei" class="nur-wahl" hidden>nur freie Karten</button></div>
 <div id="auswahl" hidden></div>
@@ -218,16 +223,18 @@ document.querySelectorAll('.e[data-id]').forEach(el=>{{
   el.addEventListener('click',()=>openCard(el.dataset.id));
 }});
 // Filter: nur bestimmte Karten zeigen (eigene Sternchen oder Auswahl aus der Auswertung)
-let filter=null,nurMeine=false,nurFrei=false;
+let filter=null,nurMeine=false,nurFrei=false,teil='';
 function filtern(){{
   const ids=nurMeine?sterne:filter;
+  // Überblick: Detailkarten (data-detail) sind ausgeblendet; mit Sammlung, Auswahl oder Sternchen erscheinen alle passenden Karten
+  root.classList.toggle('alle',!!ids||!!teil);
   document.querySelectorAll('.e[data-id]').forEach(el=>{{
-    el.classList.toggle('weg',(!!ids&&!ids.has(el.dataset.id))||(nurFrei&&wahlVon(el.dataset.id).length>0));
+    const c=byId[el.dataset.id]||{{}};
+    el.classList.toggle('weg',(!!ids&&!ids.has(el.dataset.id))||(!!teil&&!(c.teile||[]).includes(teil))||(nurFrei&&wahlVon(el.dataset.id).length>0));
     el.classList.toggle('sternkarte',sterne.has(el.dataset.id));
   }});
-  const klein=!!ids||nurFrei;
-  root.style.height=klein?'auto':H+'px';
-  H2=klein?root.offsetHeight:H;
+  root.style.height='auto';
+  H2=root.offsetHeight;
   apply();
 }}
 window.nachSternen=filtern;
@@ -239,7 +246,16 @@ nb.onclick=()=>{{nurMeine=!nurMeine;nb.classList.toggle('an',nurMeine);nb.textCo
 document.getElementById('senden').onclick=sendenOeffnen;
 function ausHash(){{
   const m=location.hash.match(/zeige=([^&]*)/),box=document.getElementById('auswahl');
-  if(m){{
+  const tm=location.hash.match(/teil=([^&]*)/);teil=tm&&TEILE_DEF[tm[1]]?tm[1]:'';
+  const sw=document.getElementById('sammelwahl');if(sw)sw.value=teil;
+  if(teil){{
+    filter=null;box.textContent='';
+    const n=CARDS.filter(c=>(c.teile||[]).includes(teil)).length;
+    box.append(TEILE_DEF[teil].name+': alle '+n+(n===1?' Karte ':' Karten '));
+    const a=document.createElement('a');a.href='#';a.textContent='zurück zum Überblick';
+    a.onclick=e=>{{e.preventDefault();history.replaceState(null,'',location.pathname);ausHash();}};
+    box.append(a);box.hidden=false;
+  }} else if(m){{
     filter=new Set(decodeURIComponent(m[1]).split(',').filter(id=>byId[id]));
     const t=(location.hash.match(/titel=([^&]*)/)||[])[1];
     box.textContent='';
@@ -250,6 +266,9 @@ function ausHash(){{
   }} else {{ filter=null; box.hidden=true; }}
   filtern();
 }}
+const sw=document.getElementById('sammelwahl');
+TEILE_REIHE.forEach(k=>{{const o=document.createElement('option');o.value=k;o.textContent='Sammlung: '+TEILE_DEF[k].name;sw.append(o);}});
+sw.onchange=()=>{{if(sw.value)location.hash='teil='+sw.value;else{{history.replaceState(null,'',location.pathname);ausHash();}}}};
 addEventListener('hashchange',ausHash);
 sterneZeigen();ausHash();
 </script>
