@@ -9,6 +9,7 @@
  * - Erinnerungen: Geschichten und Fotos von Ehemaligen und allen anderen, privat bis zur Freigabe
  *   (Blatt „Erinnerungen“, privater Ordner „Zeitstrahl Erinnerungen“, Hinweis per E-Mail)
  * - Karte wählen, Kontext und Fotos nur mit E-Mail-Adresse für Rückfragen (Spalte „E-Mail (nur Redaktion)“, nie öffentlich)
+ * - Namensart: Mitarbeitende wählen Spitzname oder richtigen Name (Spalte „Namensart“ in Wahl und Fotos)
  * - Redaktion: Anmeldung mit Benutzername und Kennwort aus den Skripteigenschaften
  *
  * Einrichtung: siehe README im Ordner „einrichtung“.
@@ -54,6 +55,8 @@ function antwort_(obj) {
 function text_(s, max) { return String(s == null ? '' : s).trim().slice(0, max); }
 function name_(s) { return String(s || '').trim().replace(/\s+/g, ' ').slice(0, 40); }
 function mail_(s) { const m = String(s || '').trim().slice(0, 120); return /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m) ? m : ''; }
+/** „name“ = richtiger Name, sonst Spitzname */
+function namensart_(s) { return s === 'name' ? 'richtiger Name' : 'Spitzname'; }
 const MAIL_FEHLER = 'Bitte gib deine E-Mail-Adresse an, damit die Redaktion nachfragen kann. Sie wird nicht veröffentlicht.';
 /** fehlende Spaltenüberschrift in einem schon vorhandenen Blatt ergänzen */
 function kopf_(sh, spalte, titel) { const z = sh.getRange(1, spalte); if (!String(z.getValue()).trim()) z.setValue(titel); return sh; }
@@ -79,7 +82,7 @@ function belege_(b) {
 function lage_(s) { return ['gesichert', 'teilweise unsicher', 'unsicher'].indexOf(s) >= 0 ? s : 'unsicher'; }
 
 // ---------- Kartenwahl ----------
-function blatt_() { return kopf_(neuesBlatt_(BLATT, ['Zeit', 'Karte', 'Name', 'Schlüssel', 'E-Mail (nur Redaktion)']), 5, 'E-Mail (nur Redaktion)'); }
+function blatt_() { return kopf_(kopf_(neuesBlatt_(BLATT, ['Zeit', 'Karte', 'Name', 'Schlüssel', 'E-Mail (nur Redaktion)', 'Namensart']), 5, 'E-Mail (nur Redaktion)'), 6, 'Namensart'); }
 function zeilen_() {
   return werte_(blatt_(), 4).map((r, i) => ({
     zeile: i + 2, zeit: r[0], karte: String(r[1]).trim(), name: String(r[2]).trim(), schluessel: String(r[3])
@@ -110,7 +113,7 @@ function sterne_(d) {
 }
 
 // ---------- Fotos ----------
-function fotoBlatt_() { return kopf_(neuesBlatt_(FOTO_BLATT, ['Zeit', 'Karte', 'Name', 'Was ist zu sehen?', 'Wo liegt das Original? / Quelle', 'Datei-ID', 'Link', 'ausblenden (x)', 'E-Mail (nur Redaktion)']), 9, 'E-Mail (nur Redaktion)'); }
+function fotoBlatt_() { return kopf_(kopf_(neuesBlatt_(FOTO_BLATT, ['Zeit', 'Karte', 'Name', 'Was ist zu sehen?', 'Wo liegt das Original? / Quelle', 'Datei-ID', 'Link', 'ausblenden (x)', 'E-Mail (nur Redaktion)', 'Namensart']), 9, 'E-Mail (nur Redaktion)'), 10, 'Namensart'); }
 function ordner_() {
   const it = DriveApp.getFoldersByName(FOTO_ORDNER);
   return it.hasNext() ? it.next() : DriveApp.createFolder(FOTO_ORDNER);
@@ -135,7 +138,7 @@ function foto_(d, karte, name) {
   const zeit = Utilities.formatDate(new Date(), 'Europe/Berlin', 'yyyy-MM-dd_HH-mm-ss');
   const datei = ordner_().createFile(Utilities.newBlob(bytes, 'image/jpeg', karte + '_' + zeit + '_' + name.replace(/[^\wäöüÄÖÜß-]+/g, '-') + '.jpg'));
   try { datei.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW); } catch (e) {}
-  fotoBlatt_().appendRow([new Date(), karte, name, was, wo, datei.getId(), datei.getUrl(), '', mail]);
+  fotoBlatt_().appendRow([new Date(), karte, name, was, wo, datei.getId(), datei.getUrl(), '', mail, namensart_(d.namensart)]);
   return antwort_({ ok: true, wahl: liste_(), fotos: fotos_() });
 }
 
@@ -407,7 +410,7 @@ function doGet(e) {
   if (art === 'sterne') return antwort_({ ok: true, personen: sternePersonen_() });
   if (art === 'erinnerungen') return antwort_({ ok: true, erinnerungen: eriOeffentlich_() });
   if (art === 'kontext') { const k = kontextOeffentlich_(); return antwort_({ ok: true, frei: k.frei, offen: k.offen, literatur: litOeffentlich_() }); }
-  return antwort_({ ok: true, wahl: liste_(), fotos: fotos_(), maxPerson: MAX_PRO_PERSON, maxKarte: MAX_PRO_KARTE, version: 6 });
+  return antwort_({ ok: true, wahl: liste_(), fotos: fotos_(), maxPerson: MAX_PRO_PERSON, maxKarte: MAX_PRO_KARTE, version: 7 });
 }
 
 function doPost(e) {
@@ -440,7 +443,7 @@ function doPost(e) {
         return antwort_({ ok: false, fehler: 'Diese Karte ist schon vergeben.' });
       const mail = mail_(d.mail);
       if (!mail) return antwort_({ ok: false, fehler: MAIL_FEHLER });
-      blatt_().appendRow([new Date(), karte, name, schluessel, mail]);
+      blatt_().appendRow([new Date(), karte, name, schluessel, mail, namensart_(d.namensart)]);
       return antwort_({ ok: true, wahl: liste_() });
     }
 

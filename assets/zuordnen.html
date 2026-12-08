@@ -7,7 +7,8 @@
 <div id="w-box" hidden>
 <h3>diese Karte vertiefen</h3>
 <p id="w-status"></p>
-<div id="w-namefeld"><label for="w-name">dein Spitzname</label><input id="w-name" type="text" maxlength="40" autocomplete="off">
+<div id="w-namefeld"><fieldset class="n-art"><legend>So erscheinst du auf dem Zeitstrahl:</legend><label><input type="radio" name="w-art" value="spitzname" checked> mit Spitznamen</label><label><input type="radio" name="w-art" value="name"> mit richtigem Namen</label></fieldset>
+<label for="w-name" class="n-label">dein Spitzname</label><input id="w-name" type="text" maxlength="40" autocomplete="off"><p class="n-hinweis">Dieser Name ist für alle sichtbar.</p>
 <label for="w-mail">deine E-Mail-Adresse (nur für Rückfragen der Redaktion, wird nicht veröffentlicht)</label><input id="w-mail" type="email" maxlength="120" autocomplete="email"></div>
 <div class="knoepfe"><button id="w-waehlen">Karte wählen</button><button id="w-zurueck" class="grau">Karte zurückgeben</button></div>
 <p class="w-fehler" id="w-fehler"></p>
@@ -19,7 +20,8 @@
 <input id="f-datei" type="file" accept="image/*" hidden>
 <div id="f-form" hidden>
 <img id="f-vorschau" alt="Vorschau">
-<label for="f-name">dein Spitzname</label><input id="f-name" type="text" maxlength="40" autocomplete="off">
+<fieldset class="n-art"><legend>So erscheinst du auf dem Zeitstrahl:</legend><label><input type="radio" name="f-art" value="spitzname" checked> mit Spitznamen</label><label><input type="radio" name="f-art" value="name"> mit richtigem Namen</label></fieldset>
+<label for="f-name" class="n-label">dein Spitzname</label><input id="f-name" type="text" maxlength="40" autocomplete="off"><p class="n-hinweis">Dieser Name ist für alle sichtbar.</p>
 <label for="f-mail">deine E-Mail-Adresse (nur für Rückfragen der Redaktion, wird nicht veröffentlicht)</label><input id="f-mail" type="email" maxlength="120" autocomplete="email">
 <label for="f-was">Was ist zu sehen? (Quelle, Exponat, Datum)</label><textarea id="f-was" maxlength="500"></textarea>
 <label for="f-wo">Wo liegt das Original? (Besitzer, Archiv)</label><input id="f-wo" type="text" maxlength="300" autocomplete="off">

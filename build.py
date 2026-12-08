@@ -300,9 +300,9 @@ liste = f'''<!doctype html>
 <ol>
 <li>Suche die Karte im Zeitstrahl, zu der deine Quelle oder dein Objekt passt. Jede Karte hat eine Nummer, z. B. <b>S-1811</b> (S = Schule, V = Vreden/Grenze, W = Welt).</li>
 <li>Fotografiere die Quelle oder das Objekt: ganz im Bild, scharf, ohne Spiegelung. Bei Objekten einen Maßstab oder ein Lineal daneben legen.</li>
-<li>Tippe auf <b>zuordnen</b> und dann auf <b>Foto hinzufügen</b>. Trag deinen Spitznamen ein, schreib, was zu sehen ist und wo das Original liegt, und lade das Foto hoch.</li>
+<li>Tippe auf <b>zuordnen</b> und dann auf <b>Foto hinzufügen</b>. Trag deinen Spitznamen oder deinen Namen und deine E-Mail-Adresse ein, schreib, was zu sehen ist und wo das Original liegt, und lade das Foto hoch.</li>
 </ol>
-<p class="nur-wahl" hidden>Zur Vertiefung wählst du vier Karten: Tippe auf <b>zuordnen</b>, trag oben im Fenster deinen Spitznamen ein und tippe auf <b>Karte wählen</b>. Alle sehen dann, wer welche Karte bearbeitet.</p>
+<p class="nur-wahl" hidden>Zur Vertiefung wählst du vier Karten: Tippe auf <b>zuordnen</b>, trag oben im Fenster deinen Spitznamen oder deinen Namen und deine E-Mail-Adresse ein und tippe auf <b>Karte wählen</b>. Alle sehen dann, wer welche Karte bearbeitet.</p>
 <p>Außerdem kannst du mit ☆ bis zu 55 Karten markieren, die für dich zentral sind. Deine Sternchen werden automatisch gespeichert und kommen direkt in die Auswertung.</p>
 <p>Passt deine Quelle zu keiner Karte? Dann nimm die Nummer <b>NEU</b> und schreib dazu, welches Ereignis fehlt.</p>
 </section>

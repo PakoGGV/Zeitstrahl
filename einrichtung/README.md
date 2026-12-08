@@ -32,6 +32,7 @@ Im Alltag:
 - Blatt „Kontext“: jede Zeile ein Vorschlag oder eine Freigabe. Auf der Seite erscheint je Karte der zuletzt freigegebene Text.
 - Blatt „Literatur“: Vorschläge für die Literaturliste; Scans liegen im privaten Ordner „Zeitstrahl Literatur“.
 - Blatt „Fotos“: Spalte H „x“ blendet ein Foto aus (geht auch über die Redaktionsseite).
+- Namensart (Version 7, 8.12.2026): Beim Karte-Wählen und beim Foto wählen die Mitarbeitenden „mit Spitznamen“ oder „mit richtigem Namen“. Das steht im Blatt „Wahl“ in Spalte F und im Blatt „Fotos“ in Spalte J („Namensart“). Öffentlich erscheint der eingetragene Name.
 - E-Mail-Pflicht (Version 5/6, 7./8.12.2026): Wer eine Karte zur Vertiefung wählt, einen Kontext vorschlägt oder ein Foto hochlädt, muss eine E-Mail-Adresse angeben. Sie steht im Blatt „Wahl“ in Spalte E, im Blatt „Kontext“ in Spalte M und im Blatt „Fotos“ in Spalte I („E-Mail (nur Redaktion)“; die Überschrift ergänzt das Skript selbst). Die Adresse wird nie öffentlich ausgegeben; auf der Redaktionsseite steht sie als Mail-Link beim Vorschlag bzw. Foto.
 - Nach acht Fehlversuchen ist die Anmeldung 15 Minuten gesperrt.
 

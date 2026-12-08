@@ -5,6 +5,14 @@ const WAHL_URL = SKRIPT_URL;
 
 const WAHL_MAX = 4;
 const W_NAME = 'zeitstrahl-wahl-name', W_KEY = 'zeitstrahl-wahl-schluessel', W_MAIL = 'zeitstrahl-mail';
+const W_ART = 'zeitstrahl-namensart';
+function wArt() { return wSpeicher(W_ART) === 'name' ? 'name' : 'spitzname'; }
+// Auswahl „mit Spitznamen / mit richtigem Namen“ in Wahl- und Fotoformular gleich halten
+function artZeigen() {
+  const a = wArt();
+  document.querySelectorAll('.n-art input').forEach(r => { r.checked = r.value === a; });
+  document.querySelectorAll('.n-label').forEach(l => { l.textContent = a === 'name' ? 'dein Vor- und Nachname' : 'dein Spitzname'; });
+}
 const MAIL_OK = m => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(m);
 let wahl = [];               // [{karte, name}]
 let fotos = [];              // [{karte, name, was, wo, id}]
@@ -42,10 +50,10 @@ async function wahlLaden() {
   }
 }
 
-async function wahlSenden(aktion, karte, name, mail) {
+async function wahlSenden(aktion, karte, name, mail, namensart) {
   wahlPostLaeuft = true;
   try {
-    const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion, karte, name, mail: mail || '', schluessel: wSchluessel() }) });
+    const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion, karte, name, mail: mail || '', namensart: namensart || '', schluessel: wSchluessel() }) });
     const d = await r.json();
     if (d.wahl) { wahl = d.wahl; wahlGeladen = true; }
     if (d.fotos) fotos = d.fotos;
@@ -138,15 +146,17 @@ function wahlDialog(id) {
 document.addEventListener('DOMContentLoaded', () => {
   if (!WAHL_URL) { document.querySelectorAll('.nur-wahl').forEach(e => e.remove()); return; }
   document.querySelectorAll('.nur-wahl').forEach(e => { e.hidden = false; });
+  document.querySelectorAll('.n-art input').forEach(r => r.addEventListener('change', () => { if (r.checked) { wSpeicher(W_ART, r.value); artZeigen(); } }));
+  artZeigen();
   const fehler = t => { document.getElementById('w-fehler').textContent = t || ''; };
   document.getElementById('w-waehlen').onclick = async () => {
     const name = document.getElementById('w-name').value.trim().replace(/\s+/g, ' ');
-    if (name.length < 2) { fehler('Bitte trag deinen Spitznamen ein.'); return; }
+    if (name.length < 2) { fehler(wArt() === 'name' ? 'Bitte trag deinen Namen ein.' : 'Bitte trag deinen Spitznamen ein.'); return; }
     const mail = document.getElementById('w-mail').value.trim();
     if (!MAIL_OK(mail)) { fehler('Bitte gib deine E-Mail-Adresse an, damit die Redaktion nachfragen kann. Sie wird nicht veröffentlicht.'); document.getElementById('w-mail').focus(); return; }
     fehler('wird gespeichert …');
     try {
-      const d = await wahlSenden('waehlen', aktuelleKarte, name, mail);
+      const d = await wahlSenden('waehlen', aktuelleKarte, name, mail, wArt());
       if (d.ok) { wSpeicher(W_NAME, name); wSpeicher(W_MAIL, mail); fehler(''); wahlZeigen(); }
       else fehler(d.fehler);
     } catch (e) { fehler('Keine Verbindung. Bitte später noch einmal versuchen.'); }
@@ -188,7 +198,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!bild) { ff('Bitte zuerst ein Foto auswählen.'); return; }
     const k = document.getElementById('f-senden'); k.disabled = true; ff('Foto wird hochgeladen …');
     try {
-      const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion: 'foto', karte: aktuelleKarte, name, mail, was, wo: document.getElementById('f-wo').value.trim(), bild, schluessel: wSchluessel() }) });
+      const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion: 'foto', karte: aktuelleKarte, name, mail, namensart: wArt(), was, wo: document.getElementById('f-wo').value.trim(), bild, schluessel: wSchluessel() }) });
       const d = await r.json();
       if (d.ok) {
         if (d.fotos) fotos = d.fotos;
