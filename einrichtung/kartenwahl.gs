@@ -8,7 +8,7 @@
  * - Literatur: Vorschläge für die Literaturliste, Scans im privaten Ordner „Zeitstrahl Literatur“
  * - Erinnerungen: Geschichten und Fotos von Ehemaligen und allen anderen, privat bis zur Freigabe
  *   (Blatt „Erinnerungen“, privater Ordner „Zeitstrahl Erinnerungen“, Hinweis per E-Mail)
- * - Kontext und Fotos nur mit E-Mail-Adresse für Rückfragen (Spalte „E-Mail (nur Redaktion)“, nie öffentlich)
+ * - Karte wählen, Kontext und Fotos nur mit E-Mail-Adresse für Rückfragen (Spalte „E-Mail (nur Redaktion)“, nie öffentlich)
  * - Redaktion: Anmeldung mit Benutzername und Kennwort aus den Skripteigenschaften
  *
  * Einrichtung: siehe README im Ordner „einrichtung“.
@@ -79,7 +79,7 @@ function belege_(b) {
 function lage_(s) { return ['gesichert', 'teilweise unsicher', 'unsicher'].indexOf(s) >= 0 ? s : 'unsicher'; }
 
 // ---------- Kartenwahl ----------
-function blatt_() { return neuesBlatt_(BLATT, ['Zeit', 'Karte', 'Name', 'Schlüssel']); }
+function blatt_() { return kopf_(neuesBlatt_(BLATT, ['Zeit', 'Karte', 'Name', 'Schlüssel', 'E-Mail (nur Redaktion)']), 5, 'E-Mail (nur Redaktion)'); }
 function zeilen_() {
   return werte_(blatt_(), 4).map((r, i) => ({
     zeile: i + 2, zeit: r[0], karte: String(r[1]).trim(), name: String(r[2]).trim(), schluessel: String(r[3])
@@ -407,7 +407,7 @@ function doGet(e) {
   if (art === 'sterne') return antwort_({ ok: true, personen: sternePersonen_() });
   if (art === 'erinnerungen') return antwort_({ ok: true, erinnerungen: eriOeffentlich_() });
   if (art === 'kontext') { const k = kontextOeffentlich_(); return antwort_({ ok: true, frei: k.frei, offen: k.offen, literatur: litOeffentlich_() }); }
-  return antwort_({ ok: true, wahl: liste_(), fotos: fotos_(), maxPerson: MAX_PRO_PERSON, maxKarte: MAX_PRO_KARTE, version: 5 });
+  return antwort_({ ok: true, wahl: liste_(), fotos: fotos_(), maxPerson: MAX_PRO_PERSON, maxKarte: MAX_PRO_KARTE, version: 6 });
 }
 
 function doPost(e) {
@@ -438,7 +438,9 @@ function doPost(e) {
         return antwort_({ ok: false, fehler: 'Du hast schon ' + MAX_PRO_PERSON + ' Karten gewählt. Gib erst eine zurück.' });
       if (alle.filter(z => z.karte === karte).length >= MAX_PRO_KARTE)
         return antwort_({ ok: false, fehler: 'Diese Karte ist schon vergeben.' });
-      blatt_().appendRow([new Date(), karte, name, schluessel]);
+      const mail = mail_(d.mail);
+      if (!mail) return antwort_({ ok: false, fehler: MAIL_FEHLER });
+      blatt_().appendRow([new Date(), karte, name, schluessel, mail]);
       return antwort_({ ok: true, wahl: liste_() });
     }
 

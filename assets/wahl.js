@@ -42,10 +42,10 @@ async function wahlLaden() {
   }
 }
 
-async function wahlSenden(aktion, karte, name) {
+async function wahlSenden(aktion, karte, name, mail) {
   wahlPostLaeuft = true;
   try {
-    const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion, karte, name, schluessel: wSchluessel() }) });
+    const r = await fetch(WAHL_URL, { method: 'POST', body: JSON.stringify({ aktion, karte, name, mail: mail || '', schluessel: wSchluessel() }) });
     const d = await r.json();
     if (d.wahl) { wahl = d.wahl; wahlGeladen = true; }
     if (d.fotos) fotos = d.fotos;
@@ -129,6 +129,8 @@ function wahlDialog(id) {
   document.getElementById('w-namefeld').hidden = !!ich && meins;
   const nf = document.getElementById('w-name');
   if (document.activeElement !== nf) nf.value = ich;
+  const mf = document.getElementById('w-mail');
+  if (mf && document.activeElement !== mf && !mf.value) mf.value = wSpeicher(W_MAIL);
   document.getElementById('w-waehlen').hidden = meins || !!v.length || !wahlGeladen;
   document.getElementById('w-zurueck').hidden = !meins;
 }
@@ -140,10 +142,12 @@ document.addEventListener('DOMContentLoaded', () => {
   document.getElementById('w-waehlen').onclick = async () => {
     const name = document.getElementById('w-name').value.trim().replace(/\s+/g, ' ');
     if (name.length < 2) { fehler('Bitte trag deinen Spitznamen ein.'); return; }
+    const mail = document.getElementById('w-mail').value.trim();
+    if (!MAIL_OK(mail)) { fehler('Bitte gib deine E-Mail-Adresse an, damit die Redaktion nachfragen kann. Sie wird nicht veröffentlicht.'); document.getElementById('w-mail').focus(); return; }
     fehler('wird gespeichert …');
     try {
-      const d = await wahlSenden('waehlen', aktuelleKarte, name);
-      if (d.ok) { wSpeicher(W_NAME, name); fehler(''); wahlZeigen(); }
+      const d = await wahlSenden('waehlen', aktuelleKarte, name, mail);
+      if (d.ok) { wSpeicher(W_NAME, name); wSpeicher(W_MAIL, mail); fehler(''); wahlZeigen(); }
       else fehler(d.fehler);
     } catch (e) { fehler('Keine Verbindung. Bitte später noch einmal versuchen.'); }
   };
