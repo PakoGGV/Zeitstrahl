@@ -12,6 +12,9 @@ import html, json, re, sys
 
 SRC = sys.argv[1]
 BLOBS = {
+    '/_blob/904b6b1ea6b9be86f256c04c40ddff1e': 'img/wandbild-georg-2026.jpg',
+    '/_blob/147b88b45845f7d41616c9a3719128be': 'img/atrium-2026.jpg',
+    '/_blob/92fd5209053db05b6184fe9c357b7454': 'img/bronzetafel-1977.jpg',
     '/_blob/662726c6ebafb7d81f1f7d424ae64a77': 'img/stadtbrand1811.jpg',
     '/_blob/2b5c03c605c4768afc3f45bf10bd6f02': 'img/rektoratschule1822.jpg',
     '/_blob/617bb68bde143ce32e9190ecafe1a5da': 'img/glocke1863.jpg',

@@ -235,7 +235,22 @@
       "titel": "Gebäude und Umzüge",
       "untertitel": "vom Kloster zum Glasdach",
       "einleitung": "Drei Räume im Franziskanerkloster, ein Schulhaus aus den Steinen der abgebrannten Klosterkirche, das unfertige HJ-Heim, ein Musterbau der 1950er Jahre und schließlich ein Innenhof unter Glas: Das Georgianum ist oft umgezogen und hat viel gebaut. Hier sammeln wir Gebäude, Räume und Umzüge. Haben Sie Fotos von alten Klassenräumen, vom Bau oder vom Abriss? Schicken Sie sie uns – und schreiben Sie bitte dazu, woher das Foto stammt.",
-      "eintraege": []
+      "eintraege": [
+        {
+          "zeit": "25.9.1977",
+          "titel": "eine Tafel aus Bronze",
+          "text": "Zum Auftakt der Festwoche schenkt die Stadt der Schule eine Bronzetafel. Sie hängt bis heute neben dem Haupteingang und erzählt die Geschichte in Großbuchstaben: von der Gründung am 31.10.1677 über den Stadtbrand 1811 bis zum Neubau „an dieser Stelle“ 1952. Die Schüler, heißt es dort, seien aus dem Münsterland und den benachbarten Niederlanden gekommen. Als Jahr des Vollgymnasiums nennt die Tafel 1967 – die Urkunde des Kultusministers stammt von 1965. Der letzte Satz: Im Jubiläumsjahr 1977 unterrichteten 51 Lehrer 930 Schüler.",
+          "quelle": "Bronzetafel am Haupteingang (Foto Dezember 2026); Ahauser Zeitung Nr. 224, 27.9.1977",
+          "bild": "img/bronzetafel-1977.jpg"
+        },
+        {
+          "zeit": "2026",
+          "titel": "der Haupteingang heute",
+          "text": "Der Haupteingang des Gebäudes, das die Schule 1952 bezogen hat, mit dem Schriftzug „Gymnasium Georgianum“. Rechts neben der Tür hängt die Bronzetafel von 1977.",
+          "quelle": "Foto Dezember 2026",
+          "bild": "img/eingang-2026.jpg"
+        }
+      ]
     },
     {
       "key": "unterricht",
@@ -448,6 +463,12 @@
           "text": "Zur 300-Jahr-Feier entsteht eine Plakette: Georg als mittelalterlicher Ritter nach dem Kampf mit dem Drachen, der sich zu seinen Füßen windet. Seine Haltung zeige Dankbarkeit für Gottes Beistand im Kampf gegen das Böse, heißt es in der Erläuterung; im Hintergrund stehen ein altes und ein neues Vreden. Umschrift: „Gymnasium Georgianum 1677 · 1977“.",
           "quelle": "Blatt „Jubiläumsplakette“ zur 300-Jahr-Feier (1977, Scan im Schulbesitz)",
           "bild": "img/plakette1977.jpg"
+        },
+        {
+          "zeit": "26.11.2010",
+          "titel": "Woher kommt der Name?",
+          "text": "Zum 333-jährigen Bestehen erarbeiten eine Klasse 5 und ein Grundkurs Katholische Religion der Jahrgangsstufe 13 eine Tafel, die seitdem neben dem Wandbild im Foyer hängt; alle haben unterschrieben. Sie erzählt die Legende vom Drachenkampf und fragt, was Georg heute sagen könne: Er stehe für einen Menschen, der das Böse überwindet und daraus Mut schöpft, für andere einzustehen – eine Leitfigur für Zivilcourage und Hilfsbereitschaft.",
+          "quelle": "Tafel „Woher kommt der Name?“ im Foyer, Vreden, 26.11.2010"
         }
       ]
     },
@@ -813,6 +834,12 @@
           "titel": "„Lost of Words“",
           "text": "Zum Jubiläum feiert das Tanztheater der Tanzgruppen Premiere; Ehemalige zeigen unter dem Titel „Georgianische Kunst“ eigene Werke.",
           "quelle": "Münsterland Zeitung, 5.7.2002"
+        },
+        {
+          "zeit": "12.10.2003",
+          "titel": "Nünning-Preis für einen Lehrer",
+          "text": "Hendrik Schulze Ameling, der in Münster Geschichte und Latein studiert hat und am Georgianum unterrichtet, erhält in der Musikschule Vreden den Jodocus-Hermann-Nünning-Preis des Kreises Borken. Ausgezeichnet wird seine Magisterarbeit von 1999 über die Schützenvereine im westlichen Münsterland in der NS-Zeit 1933–1939. Der Historiker Hans-Ulrich Thamer habe sie eine Arbeit von „großer Gründlichkeit“ genannt. In seiner Festrede zeigt Schulze Ameling, wie verschieden Schützenvereine im katholischen Kreis Borken mit den Nationalsozialisten umgingen – von ausgewechselten Vorständen bis zu Hakenkreuzen im Schützensilber.",
+          "quelle": "Münsterland Zeitung, 14.10.2003: „Nünning-Preis für Ahauser Historiker“"
         },
         {
           "zeit": "2011–2020",
