@@ -176,7 +176,7 @@
     for (const k in belegt) for (let r = 0; r < zeilen[k]; r++) belegt[k].push([]);
     // Überblick ohne Detailkarten (lvl 3); mit Sammlung, Auswahl oder Sternchen alle passenden Karten, bei einer Sammlung auch ihre Einträge
     const quelle = teil ? CARDS.concat(EXTRA[teil] || []) : CARDS;
-    const sortiert = quelle.filter(c => (!ids || ids.has(c.id)) && (teil ? (c.teile || []).includes(teil) : (ids || c.lvl < 3))).slice().sort((a, b) => a.lvl - b.lvl || a.x - b.x);
+    const sortiert = quelle.filter(c => (!ids || ids.has(c.id)) && (teil ? (c.teile || []).includes(teil) : (ids || c.lvl < 3 || gewaehlt(c.id)))).slice().sort((a, b) => a.lvl - b.lvl || a.x - b.x);
     const gezeigt = new Set();
     for (const c of sortiert) {
       const x = xOf(c.x) - 14;
@@ -377,6 +377,10 @@
   nb.onclick = () => { nurMeine = !nurMeine; nb.classList.toggle('an', nurMeine); nb.textContent = nurMeine ? 'alle Karten zeigen' : 'nur meine Sternchen zeigen'; zeichnen(); };
   $('senden').onclick = sendenOeffnen;
   window.nachSternen = zeichnen;
+  // Karten, die jemand zur Vertiefung gewählt hat, bleiben auch im Überblick sichtbar
+  function gewaehlt(id) { return !!(window.wahlVon && wahlVon(id).length); }
+  let wahlStand = '';
+  window.nachWahl = () => { const s = CARDS.filter(c => c.lvl >= 3 && gewaehlt(c.id)).map(c => c.id).join(','); if (s !== wahlStand) { wahlStand = s; zeichnen(); } };
   addEventListener('resize', zeichnen);
   addEventListener('hashchange', () => { const [v, b] = ausHash(); if (v && b) bereich(+v, +b); else zeichnen(); });
 

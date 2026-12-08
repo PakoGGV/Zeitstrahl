@@ -136,8 +136,9 @@ src = re.sub(r'<!--sammel-->.*?<!--/sammel-->', lambda m: _leiste, src, flags=re
 # --- 1c. Detailkarten (weder KERN1 noch KERN2) erscheinen im Überblick nicht, nur in den Sammlungen ---
 src = src.replace(' data-detail', '')
 src = re.sub(r'(<div class="e(?: q)?" data-id="([^"]+)")', lambda m: m.group(1) + ('' if m.group(2) in KERN1 or m.group(2) in KERN2 else ' data-detail'), src)
+src = src.replace('.e[data-detail]{display:none}.alle .e[data-detail]{display:block}\n', '')
 if '.e[data-detail]' not in src:
-    src = src.replace('</style>', '.e[data-detail]{display:none}.alle .e[data-detail]{display:block}\n</style>', 1)
+    src = src.replace('</style>', '.e[data-detail]{display:none}.alle .e[data-detail],.e[data-detail].gewaehlt{display:block}\n</style>', 1)
 open(SRC, 'w', encoding='utf-8').write(src)
 
 # --- 2. Karten einsammeln ------------------------------------------------
@@ -232,13 +233,16 @@ function filtern(){{
     const c=byId[el.dataset.id]||{{}};
     el.classList.toggle('weg',(!!ids&&!ids.has(el.dataset.id))||(!!teil&&!(c.teile||[]).includes(teil))||(nurFrei&&wahlVon(el.dataset.id).length>0));
     el.classList.toggle('sternkarte',sterne.has(el.dataset.id));
+    el.classList.toggle('gewaehlt',wahlVon(el.dataset.id).length>0);
   }});
   root.style.height='auto';
   H2=root.offsetHeight;
   apply();
 }}
 window.nachSternen=filtern;
-window.nachWahl=()=>{{if(nurFrei)filtern();}};
+// gewählte Karten bleiben auch im Überblick sichtbar; neu zeichnen nur, wenn sich die Wahl geändert hat
+let wahlStand='';
+window.nachWahl=()=>{{const s=CARDS.map(c=>c.id).filter(id=>wahlVon(id).length).join(',');if(nurFrei||s!==wahlStand){{wahlStand=s;filtern();}}}};
 const fb=document.getElementById('frei');
 if(fb)fb.onclick=()=>{{nurFrei=!nurFrei;fb.classList.toggle('an',nurFrei);fb.textContent=nurFrei?'alle Karten zeigen':'nur freie Karten';filtern();}};
 const nb=document.getElementById('nurmeine');
