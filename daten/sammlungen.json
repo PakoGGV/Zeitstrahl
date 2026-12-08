@@ -256,7 +256,7 @@
       "key": "unterricht",
       "titel": "Blick in den Unterricht",
       "symbol": "unterricht",
-      "einleitung": "Im 18. Jahrhundert verteidigten Schüler öffentlich lateinische Thesen, 1972 sprachen sie im Sprachlabor nach, in den 1980er Jahren kam der erste Computer. Hier sammeln wir, wie am Georgianum gelernt und gelehrt wurde: Fächer, Methoden, Medien, Prüfungen und Räume. Haben Sie noch alte Hefte, Zeugnisse, Klassenarbeiten oder Schulbücher? Erinnern Sie sich an eine besondere Stunde? Erzählen Sie uns davon.",
+      "einleitung": "Im 18. Jahrhundert verteidigten Schüler öffentlich lateinische Thesen, 1972 sprachen sie im Sprachlabor nach, 1984 kamen die ersten Computer. Hier sammeln wir, wie am Georgianum gelernt und gelehrt wurde: Fächer, Methoden, Medien, Prüfungen und Räume. Haben Sie noch alte Hefte, Zeugnisse, Klassenarbeiten oder Schulbücher? Erinnern Sie sich an eine besondere Stunde? Erzählen Sie uns davon.",
       "eintraege": [
         {
           "zeit": "1767",
@@ -398,17 +398,29 @@
           "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 4"
         },
         {
-          "zeit": "1980er",
-          "titel": "der erste Computer",
-          "text": "Ein Apple IIe mit Diskettenlaufwerk aus dem Schulbesitz.",
+          "zeit": "1984/85",
+          "titel": "Informatik mit sechs Apple IIe",
+          "text": "Die Stadt gibt das Geld, im Mai 1984 bestellt die Schule sechs Apple IIe mit Monitor und Doppel-Diskettenlaufwerk und einen Drucker Epson FX-80. Im Schuljahr 1984/85 wählen 73 von 93 Schülerinnen und Schülern der Stufe 11 das neue Fach Informatik; programmiert wird in Basic und Pascal, und jeder bekommt eine eigene Diskette. 1987 wird Informatik erstmals im Abitur geprüft. Ein Apple IIe aus dieser Zeit ist erhalten.",
           "bild": "img/apple-iie.jpg",
-          "quelle": "Exponat im Schulbesitz"
+          "quelle": "Ruhr-Nachrichten, Januar 1985; Fachschaft Informatik, Bericht vom 26.10.1985; Ruhr-Nachrichten, 30.12.1987; Exponat im Schulbesitz"
+        },
+        {
+          "zeit": "4.–6.9.1985",
+          "titel": "Projekttage: Lernen einmal anders",
+          "text": "Unter dem Leitthema „Umwelt und Umweltschutz“ lösen sich ab Klasse 8 die Klassenverbände auf, mehr als 30 Projekte stehen zur Wahl – für das Gymnasium eine neue Form des Lernens. Gruppen messen den Nitratwert der Berkel, bauen Windrad und Sonnenkollektor, schöpfen Papier, sammeln Müll im Stadtpark und malen im Foyer zwei Wandbilder im Stil Henri Rousseaus. Zum Abschluss spielt die 6b das „Umweltdrama in drei Akten“ „Pauker, Panscher und Vampire“.",
+          "quelle": "Ruhr-Nachrichten, 31.8.1985; Vredener Anzeiger, September 1985 (Pressemappe Schuljahr 1985/86)"
         },
         {
           "zeit": "1988 · 1990",
           "titel": "deutschlandpolitische Seminare",
           "text": "Nach 1988 lädt die Schule im August 1990 zum zweiten deutschlandpolitischen Seminar ein: 115 Schülerinnen und Schüler der Stufe 13 diskutieren in sieben Arbeitsgruppen über die Vereinigung der beiden deutschen Staaten – von der Stasi bis zur Währungsunion. Dabei sind der neue Direktor und ein Lehrer der Erweiterten Oberschule aus Elsterwerda.",
           "quelle": "Ruhr Nachrichten, 27.8.1990"
+        },
+        {
+          "zeit": "Mai 1988",
+          "titel": "per „Minitel“ nach Frankreich",
+          "text": "Drei Gruppen aus zwei Französisch-Leistungskursen nehmen an einem Wettbewerb des Institut Français teil, zu dem nur zehn Schulen in Nordrhein-Westfalen zugelassen sind. Über eine eigens verlegte Telefonleitung wählt ein „Minitel“ die Universität Dortmund an; dann gilt es, 30 Fragen zur Region Champagne-Ardenne zu beantworten. Eine Vredener Gruppe liegt zwischenzeitlich auf Platz 1.",
+          "quelle": "Ruhr-Nachrichten Nr. 123, 28.5.1988"
         },
         {
           "zeit": "seit 1989",
@@ -547,6 +559,24 @@
           "text": "Zum Auftakt der Festwoche verwandeln Schülerinnen und Schüler die Schule in einen Rummelplatz: Wurfbuden, Ponyreiten, Karussell, Mäuserennen, Kino und Disco – eine Unterstufenklasse baut sogar eine Geisterbahn. Abends lädt die SMV zum Tanz ins Foyer.",
           "quelle": "Vredener Anzeiger, 29.9.1977",
           "bild": "img/schulkirmes1977.jpg"
+        },
+        {
+          "zeit": "1985 · 1987",
+          "titel": "5,5 Kilo Entschuldigungen und der 1000. Abiturient",
+          "text": "Bei der Entlassfeier der Abiturientia 1985 rechnet der Stufenleiter vor, die Entschuldigungszettel der letzten zwei Jahre wögen 5,5 Kilogramm. Der Schulleiter berichtet, nur rund die Hälfte wolle studieren; eine „Null-Bock-Stimmung“ stelle er nicht fest. Am 30. Mai 1987 erhalten zum 20. Mal Abiturientinnen und Abiturienten in der Aula ihr Zeugnis – unter den 84 ist der 1000. des Georgianums.",
+          "quelle": "Ruhr-Nachrichten Nr. 126, 3.6.1985; Ruhr-Nachrichten, 31.12.1987"
+        },
+        {
+          "zeit": "1985 · 1987",
+          "titel": "mit dem Sonderzug auf Wandertag",
+          "text": "Zum Schuljahresende chartert die Schule Sonderzüge der Bundesbahn: Am 12. Juni 1985 geht es ins Hochsauerland bis Winterberg, im Juni 1987 gemeinsam mit der Owweringschule Stadtlohn ins Rheinland – mehr als 1000 Schülerinnen und Schüler in 15 Wagen, der höchstzulässigen Zahl. Ziele sind Düsseldorf, Köln, Bonn und der Drachenfels.",
+          "quelle": "Ruhr-Nachrichten, Juni 1985; Ruhr-Nachrichten, 3.6.1987"
+        },
+        {
+          "zeit": "11.7.1987",
+          "titel": "Sommerfest „Zeitreise“",
+          "text": "Vom Steinzeitcafé über römische und germanische Spiele bis zu einem Mittelalterfest: Klassen und Oberstufenkurse gestalten das Sommerfest unter dem Motto „Zeitreise“. Eröffnet wird mit Erbsensuppe und Big Band, der Erlös ist für die Kinderkrebshilfe bestimmt.",
+          "quelle": "Ruhr-Nachrichten, 7.7.1987"
         },
         {
           "zeit": "6.7.2002",
@@ -750,11 +780,23 @@
           "quelle": "„LOOK-IN“ Nr. 5 (Exponat im Schulbesitz)"
         },
         {
+          "zeit": "1984 · 1986 · 1987",
+          "titel": "Matinee auf Schallplatte",
+          "text": "Die Matinee 1984 erscheint als Schallplatte mit Live-Aufnahmen – nach Angaben der Zeitung die erste Matinee auf Platte. 1986 segelt die Matinee am dritten Advent „im Fahrwasser der Unterhaltungsmusik“, unter anderem mit der Pop-Kantate „Käpt’n Noahs schwimmender Zoo“. 1987 führen Schulchor und Bläserkreis Schuberts „Deutsche Messe“ auf, erstmals singt ein Spiritual-Kreis mit.",
+          "quelle": "Zeitungsbericht vom 13.11.1985 („Matinee 84 erstmals auf Schallplatte“); Ruhr-Nachrichten, 16.12.1986; Ruhr-Nachrichten, Dezember 1987 (Pressespiegel des Schuljahres 1987/88)"
+        },
+        {
           "zeit": "1988 · 1989",
           "titel": "„TUBA – das Sprachrohr“",
           "text": "Ende November 1988 gründen sieben Schülerinnen und Schüler die „TUBA“. Nr. 1 (Sommer 1989) bringt eine Reportage über das Brennelement-Zwischenlager Ahaus und über Waffenexporte; Machwerk 2 (Weihnachten 1989) „Vierzig Jahre DDR“, die Projekttage und den Lambada-Kurs.",
           "bild": "img/tuba1989.jpg",
           "quelle": "„TUBA“, Machwerk 2 (Exponat im Schulbesitz)"
+        },
+        {
+          "zeit": "Februar 1988",
+          "titel": "das Publikum auf der Bühne",
+          "text": "Die Theater-AG spielt Kishons Satiren „Kein Applaus für Podmanitzki“ als „Ausgeblendete Lichter oder Theater intim“. Zum ersten Mal sitzen die Zuschauer mit auf der Bühne der Aula – deshalb gibt es nur 150 Plätze.",
+          "quelle": "Ruhr-Nachrichten, 22.1.1988 und 5.2.1988"
         },
         {
           "zeit": "1989–1991",
@@ -828,6 +870,12 @@
           "titel": "die „Jungregisseure“",
           "text": "Ein neues, junges Ensemble aus den Klassen 6 und 7 spielt mit vier Schülerinnen und Schülern als Regie Horváths „Himmelwärts“, vor rund 280 Zuschauern.",
           "quelle": "Münsterland Zeitung, 13.6.1995; Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994)"
+        },
+        {
+          "zeit": "November 1997",
+          "titel": "die Big Band in Krefeld",
+          "text": "Beim Landesorchesterwettbewerb in Krefeld belegt die Big Band mit Glenn Miller, Count Basie und einem Blues den 5. Platz. Sie ist das beste Schulensemble und vertritt als einzige den Regierungsbezirk Münster; die höchste Leistungsklasse verfehlt sie knapp.",
+          "quelle": "Ruhr-Nachrichten Nr. 274, November 1997"
         },
         {
           "zeit": "Juli 2002",
@@ -1020,6 +1068,36 @@
           "titel": "Volleyball mit Groenlo und Winterswijk",
           "text": "Zur 300-Jahr-Feier spielen die Gymnasien aus Groenlo und Winterswijk mit den Gymnasien des Kreises Borken ein Volleyballturnier in der Hamaland-Sporthalle.",
           "quelle": "Vredener Anzeiger, 22.9.1977"
+        },
+        {
+          "zeit": "1984–1987",
+          "titel": "Groenlo: 24 Stunden als „leerling“",
+          "text": "Im September 1984 kommen 184 Schülerinnen und Schüler des Marianum aus Groenlo zum ersten deutsch-niederländischen Schülertreffen nach Vreden. In gemischten Gruppen arbeiten sie zur Nachbarschaft, im Stadtpark entsteht ein Flussgott, der auf die verschmutzte Berkel hinweisen soll. Eine Schülerin bilanziert, man sei sich nähergekommen, aber nur „ganz gering“. 1985 radeln mehr als 100 Vredener nach Groenlo und verbringen 24 Stunden als „leerling“ oder „leraar“; auch die Eltern beider Schulen treffen sich. 1986 kommen rund 200 zum Gegenbesuch – das Modell habe sich voll bewährt, sagt ein Lehrer aus Groenlo.",
+          "quelle": "Ruhr-Nachrichten, 20.9.1984, 26.9.1985 und 12.11.1985; niederländischer Zeitungsbericht „Schooljeugd pakt samen projecten aan“ (1985); Zeitungsbericht vom 27.9.1986"
+        },
+        {
+          "zeit": "1984–1987",
+          "titel": "Alsemberg: an der Sprachgrenze",
+          "text": "Im November 1984 besuchen erstmals 20 belgische Schülerinnen und Schüler des Sint-Victorinstituut in Alsemberg bei Brüssel das Georgianum; die Schule hatte über das Schulkollegium Münster eine deutsche Partnerschule gesucht. Am Abend lädt die Oberstufe zur Pizzeria. Die Vredener Niederländischkurse fahren zum Gegenbesuch nach Alsemberg, das unmittelbar an der Grenze zwischen Flandern und Wallonien liegt. Die Begegnung wird zur festen Einrichtung.",
+          "quelle": "Ruhr-Nachrichten, November 1984 und 17.1.1985; Ruhr-Nachrichten, 5.1.1988"
+        },
+        {
+          "zeit": "1984–1987",
+          "titel": "Gouzeaucourt bei Cambrai",
+          "text": "1984 fahren 32 Schülerinnen und Schüler nach Le Cateau in Nordostfrankreich, danach entsteht der Austausch mit dem Collège Pharamond Savary in Gouzeaucourt bei Cambrai. 1986 empfängt der Stadtdirektor 44 französische Gäste im Rathaus, begrüßt sie in ihrer Sprache und überreicht einen Wachsabdruck des Vredener Stadtsiegels von 1255. 1987 verbringen 37 Vredener eine Woche in Gouzeaucourt.",
+          "quelle": "Ruhr-Nachrichten, 17.1.1985, 7.6.1986 und 5.1.1988"
+        },
+        {
+          "zeit": "1984–1987",
+          "titel": "England bleibt schwierig",
+          "text": "Am größten sei das Interesse am Austausch mit England, berichtet die Zeitung, doch dort lasse das Interesse an Deutsch nach: 1984 können von 36 Interessierten nur drei am Westfalen-Yorkshire-Austausch teilnehmen, 1987 sind es zehn. Erst 1993 gelingt ein Schulaustausch mit Plymouth.",
+          "quelle": "Ruhr-Nachrichten, 17.1.1985 und 5.1.1988"
+        },
+        {
+          "zeit": "1986/87",
+          "titel": "die erste Amerikanerin im Unterricht",
+          "text": "Über den American Field Service kommt eine 18-Jährige aus Kansas für ein Jahr nach Vreden. Es sei das erste Mal in der Geschichte des Gymnasiums, dass eine Amerikanerin am Unterricht teilnehme, schreibt die Zeitung. 1987/88 sind umgekehrt Georgianer in den USA, und über den Rotary Club verbringen fünf ihre Ferien in Texas.",
+          "quelle": "Ruhr-Nachrichten Nr. 298, Weihnachten 1986; Ruhr-Nachrichten, 5.1.1988"
         },
         {
           "zeit": "28.–30.8.1989",
@@ -1293,7 +1371,7 @@
         {
           "zeit": "1994",
           "titel": "Pizzeria und Suppenautomat",
-          "text": "Die Oberstufen-Pizzeria ist Treffpunkt; die SV wünscht sich auch eine für die Mittelstufe und einen Automaten für heiße Getränke und Suppen.",
+          "text": "Die „traditionelle“ Oberstufen-Pizzeria findet wieder statt, in kleinem, gemütlichem Rahmen ohne Rockband; die SV wünscht sich auch eine für die Mittelstufe und einen Automaten für heiße Getränke und Suppen.",
           "quelle": "Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994)"
         },
         {

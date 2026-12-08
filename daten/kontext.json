@@ -1262,8 +1262,20 @@
       ]
     },
     "S-1980": {
-      "text": "H. Hövel blickt 2005 auf die Entwicklung der Schulcomputer zurück: Erste Apple-Computer seien in den 1980er-Jahren für den Informatikunterricht der Oberstufe angeschafft worden. Es seien 286er und 486er PCs gefolgt; im August 1998 seien Pentium-II-PCs im neuen Informatikraum R219 hinzugekommen, mit denen sich erstmals Multimediaanwendungen hätten realisieren lassen [1].",
+      "text": "Die Ruhr-Nachrichten berichten im Januar 1985, die Fachschaft Mathematik habe sich lange um die Einführung der Informatik bemüht; im vergangenen Jahr habe die Stadt Vreden als Schulträger die Mittel bereitgestellt, sodass die Anlage im Mai 1984 habe bestellt werden können. Von 93 Schülern der Jahrgangsstufe 11 hätten 73 das neue Fach gewählt, vier dreistündige Kurse seien eingerichtet worden; nachmittags habe jeder Gelegenheit, an den Geräten zu arbeiten [1]. Ein Bericht der Fachschaft Informatik vom 26.10.1985 listet die Anlage auf: sechs Apple IIe mit 64 kB, sechs Monitore, sechs Doppel-Diskettenlaufwerke und einen Drucker Epson FX-80. Programmiert werde in Applesoft-Basic und UCSD-Pascal; der Drucker lasse sich nur von einem Rechner ansprechen, eine Datenübertragung zwischen den Rechnern sei nicht möglich. Wegen des Andrangs habe man nachmittags Übungsstunden einrichten müssen, jeder bekomme eine eigene Diskette, und interessierte Schüler nutzten Freistunden gern zum Programmieren [2]. Im Pressespiegel des Schuljahres 1987/88 heißt es, erstmals seien im Fach Informatik auch Abiturprüfungen abgelegt worden [3]. Rückblickend schreibt H. Hövel 2005, auf die ersten Apple-Computer seien 286er und 486er PCs gefolgt; im August 1998 seien Pentium-II-PCs im neuen Informatikraum R219 hinzugekommen, mit denen sich erstmals Multimediaanwendungen hätten realisieren lassen [4].",
       "belege": [
+        {
+          "zitat": "Ruhr-Nachrichten, Januar 1985: „73 Schüler wählten das Fach Informatik“",
+          "seite": "Ausschnitt, handschriftlich datiert 16.1.1985"
+        },
+        {
+          "zitat": "Fachschaft Informatik am Gymnasium Vreden: Bericht vom 26.10.1985 (Typoskript)",
+          "seite": "S. 1–3"
+        },
+        {
+          "zitat": "Ruhr-Nachrichten, 30.12.1987: „Großes Interesse an Rechtskundekursen“ (Pressespiegel des Schuljahres 1987/88)",
+          "seite": "S. 1"
+        },
         {
           "zitat": "H. Hövel: Jeder Klassenraum mit Anschluss ans WWW. Multimediaentwicklung am Gymnasium Georgianum",
           "seite": "S. 1 des Scans"
@@ -1400,6 +1412,31 @@
         {
           "zitat": "Jubiläumsschrift 2002",
           "seite": "„Abschiede“"
+        }
+      ]
+    },
+    "S-1984": {
+      "text": "Der älteste bisher gefundene Beleg stammt vom November 1984: Zwanzig belgische Gymnasiasten aus Alsemberg seien ein Wochenende lang Gäste von Oberprimanern gewesen, die Niederländisch lernen; nach dem Samstagsunterricht der Stufe 13 seien sie am Abend zu einer „Oberstufenpizzeria“ eingeladen worden. Die Zeitung überschreibt ihren Bericht mit „Oberstufenpizzeria war »ganz groß«“ [1]. Beim Gegenbesuch des Marianum aus Groenlo im September 1986 habe der Abend „mit einer Disco und Pizzeria“ noch viel Freude und Geselligkeit gebracht; auch Lehrkräfte und Elternvertreter beider Schulen hätten sich getroffen [2]. Im Jahresrückblick 1993 nennt Schulleiter Dr. Hermann Terhalle die Oberstufen-Pizzeria einen Treffpunkt der aktiven Oberstufenschüler, ihrer Lehrer und der Ehemaligen, der weiterhin gern besucht werde [3]. 1994 spricht er von der „traditionellen“ Oberstufen-Pizzeria, die wieder stattgefunden habe – wie in früheren Jahren erprobt in kleinerem, gemütlicherem Rahmen ohne Rockband; die SV wünsche sich eine solche Pizzeria auch für die Mittelstufe [4]. Nach Auskunft der Schulleitung gibt es die Oberstufen-Pizzeria bis heute, inzwischen auch unter dem Namen „italienischer Abend“ [5].",
+      "belege": [
+        {
+          "zitat": "Ruhr-Nachrichten, November 1984: „Oberstufenpizzeria war »ganz groß«“",
+          "seite": "Ausschnitt in der Pressemappe „Europa“"
+        },
+        {
+          "zitat": "Zeitungsbericht vom 27.9.1986: „Frohes Wiedersehen mit Schülern aus Groenlo“",
+          "seite": "Ausschnitt in der Pressemappe „Europa“"
+        },
+        {
+          "zitat": "Gymnasium Georgianum: Jahresrückblick 1993 (Schulbrief von Dr. Hermann Terhalle, 10.12.1993)",
+          "seite": "Abschnitt „Schülervertretung“"
+        },
+        {
+          "zitat": "Gymnasium Georgianum: Jahresrückblick 1994 (Schulbrief von Dr. Hermann Terhalle, Dezember 1994)",
+          "seite": "Abschnitt „Schülervertretung“"
+        },
+        {
+          "zitat": "Auskunft der Schulleitung, Dezember 2026",
+          "seite": "–"
         }
       ]
     }
