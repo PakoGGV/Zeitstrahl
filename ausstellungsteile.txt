@@ -69,6 +69,7 @@ S-1978 kultur
 S-1981 schulleiter
 S-1980 unterricht spuren
 S-1982 unterricht feiern
+S-1982b haus kultur
 S-1984 sv feiern grenze
 S-1989 grenze
 S-1992 ehemalige
