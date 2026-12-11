@@ -105,7 +105,7 @@
   // Sammlungsbezogene Bildauswahl ohne Änderung der historischen Zeitstrahlkarten.
   function bilderDerKarte(c,s) {
     if(s && s.kartenBilder) return s.kartenBilder[c.id] || [];
-    return (c.imgs || (c.img?[c.img]:[])).map((bild,i)=>({bild,titel:'',quelle:i===0?(c.cap||''):''}));
+    return galerieKartenbilder(c);
   }
   function kartenDetails(box,e,s) {
     const ids=[...new Set(e.karte||[])];
@@ -118,15 +118,15 @@
     for(const c of cs) {
       const block=el('div','s-verknuepft');
       if(c.text && c.text!==e.text)block.append(el('p','',c.year+': '+c.text));
-      const extra=[]; for(const b of bilderDerKarte(c,s))if(!vorhandeneBilder.has(b.bild)){extra.push(b);vorhandeneBilder.add(b.bild);}
-      const mini=galerieMiniaturen(extra);if(mini.childElementCount)block.append(mini);
+      // Kartenlinks sind Verweise, keine pauschale Bildzuordnung.
+      // Zusätzliche Bilder werden nur über weitereBilder am Ereignis redaktionell zugeordnet.
       block.append(zeitachsenLink(c.id,s));detail.append(block);
     }
     box.append(detail);
   }
   function karteEintrag(c, s) {
     const bilder=bilderDerKarte(c,s),erstes=bilder[0];
-    const k = eintrag({ bild: erstes?.bild || '', bildquelle: erstes?[erstes.titel,erstes.quelle].filter(Boolean).join(' – '):'', weitereBilder: bilder.slice(1), titel: '', zeit: c.year, text: c.text, quelle: '' });
+    const k = eintrag({ bild: erstes?.bild || '', bildquelle: erstes?[erstes.titel,erstes.quelle].filter(Boolean).join(' – '):'', weitereBilder: bilder.slice(1), titel: '', zeit: c.year, text: c.text, quelle: '' },s);
     if(s.key==='haus')k.classList.add('s-gebaeude');
     const fc = k.querySelector('figcaption'); fc.lastChild.remove(); const b = fc.querySelector('b'); if (b && !b.textContent) b.remove();
     fc.append(zeitachsenLink(c.id, s)); return k;
@@ -150,7 +150,7 @@
     meine.forEach(e => {
       const k = eintrag({ bild: e.bilder[0] ? fotoBild(e.bilder[0].id) : '', titel: e.titel, zeit: e.zeit, text: e.text, quelle: '' });
       const c = k.querySelector('figcaption'); c.lastChild.remove(); const tx = c.querySelector('.s-text'); if (tx) tx.style.whiteSpace = 'pre-line';
-      const mini=galerieMiniaturen(e.bilder.slice(1).map(b=>({bild:fotoBild(b.id,600),gross:fotoBild(b.id,2000),titel:b.was}))); if(mini.childElementCount)c.append(mini);
+      const mini=galerieMiniaturen(e.bilder.slice(1).map(b=>({bild:fotoBild(b.id,600),gross:fotoBild(b.id,2000),titel:b.was}))); if(mini.childElementCount)c.insertBefore(mini,tx||null);
       e.bilder.forEach(b => { if (b.was) c.append(el('span', 's-quelle', 'Foto: ' + b.was)); });
       c.append(el('span', 's-von', 'erinnert von ' + (e.von || 'anonym')));
       box.append(k);
@@ -159,11 +159,13 @@
   function eintrag(e, s) {
     const k = el('figure', 's-karte');
     if(s?.key==='haus') k.classList.add('s-gebaeude');
-    if (e.bild) { const im = el('img'); im.src = e.bild; im.alt = e.titel; im.loading = 'lazy'; galerieKlick(im,{bild:e.bild,titel:e.titel,quelle:e.bildquelle}); k.append(im); }
+    if(s?.key) k.dataset.sammlung=s.key;
+    if (e.bild) { const im = el('img'); im.className='s-leitbild'; im.src = e.bild; im.alt = e.titel || e.bildquelle || ''; im.loading = 'lazy'; galerieKlick(im,{bild:e.bild,titel:e.titel,quelle:e.bildquelle}); k.append(im); }
     if (e.bild && e.bildquelle) k.append(el('span', 's-quelle', 'Bild: ' + e.bildquelle));
-    const mini=galerieMiniaturen((e.weitereBilder || []).filter(b=>b.bild!==e.bild)); if(mini.childElementCount)k.append(mini);
+    const mini=galerieMiniaturen((e.weitereBilder || []).filter(b=>b.bild!==e.bild));
     const c = el('figcaption');
     c.append(el('span', 's-zeit', e.zeit)); c.append(el('b', '', e.titel));
+    if(mini.childElementCount)c.append(mini);
     if (e.text) c.append(el('span', 's-text', e.text));
     c.append(el('span', 's-quelle', 'Quelle: ' + (e.quelle || '–')));
     if (s) kartenDetails(c,e,s);
