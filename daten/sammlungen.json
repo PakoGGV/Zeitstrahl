@@ -203,7 +203,9 @@
           "name": "Adelheid Niehues",
           "rolle": "Studiendirektorin; seit 1.4.1958 am Georgianum (Englisch, Französisch, Geschichte), mehr als 25 Jahre stellvertretende Schulleiterin. Nach Maessens Pensionierung leitet sie die Schule kommissarisch, bis Dr. Hermann Terhalle am 17.9.1981 beauftragt wird. Am 20.6.1989 in den Ruhestand verabschiedet; ihr Nachfolger als Stellvertreter wird 1990 Karl-Heinz Holling.",
           "beleg": "Elternbrief vom 15.12.1981; Ruhr-Nachrichten, 30.1.1982 und 18.5.1990; Das Gymnasium Georgianum Vreden in den Jahren 1987 bis 1989, S. 10 f.",
-          "sortierdatum": "1.8.1981"
+          "sortierdatum": "1.8.1981",
+          "bild": "img/niehues-portraet-1989.jpg",
+          "bildquelle": "Das Gymnasium Georgianum Vreden in den Jahren 1987 bis 1989, S. 9, Bildlegende „Studiendirektorin Adele Niehues“; Archiv.zip, Jahresüberblick Zeitschriften/Scan vom 2026-12-11 08_29_06 AM.pdf, PDF-S. 6. Porträtaufnahme und genauer Fotograf undatiert."
         },
         {
           "zeit": "1981–1997",
@@ -332,6 +334,15 @@
           "quelle": "Ruhr-Nachrichten Nr. 266, 14.11.1981; Ruhr-Nachrichten Nr. 235, 9.10.1982; Ruhr-Nachrichten, Oktober 1982 (Einweihung)",
           "karte": [
             "S-1982b"
+          ],
+          "bild": "img/1982-schulanbau-rohbau.jpg",
+          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/1982.pdf, S. 1; Bauarbeiten, Datierung gemäß Dateiname.",
+          "weitereBilder": [
+            {
+              "bild": "img/1982-zwillbrocker-strasse.jpg",
+              "titel": "Zwillbrocker Straße mit dem Schulgebäude 1982",
+              "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/Zwillbrocker Straße 1982.pdf, S. 1; Datierung gemäß Dateiname."
+            }
           ]
         },
         {
@@ -346,7 +357,14 @@
           "text": "Die Schuldokumentation der Jahre 1993 bis 1995 stellt ihn neben den Sekretärinnen vor: Der Hausmeister sei verantwortlich für Ordnung und Sauberkeit in einem Gebäude mit fast 40 Klassenräumen, zahlreichen Fachräumen und zwei Turnhallen. Häufig reiche sein Dienst bis in die späten Abendstunden und auf Feiertage – wenn Schulveranstaltungen stattfinden oder Vereine die Aula als Theatersaal nutzen. Nach vielen Jahren übergibt er den Schulschlüssel an Uwe Hünker, um, wie es in der Schulchronik heißt, „in den Unruhestand eines Rentners zu treten“.",
           "quelle": "Das Gymnasium Georgianum Vreden in den Jahren 1993 bis 1995, Vreden 1995, S. 9; Vorname nach: Das Gymnasium Georgianum Vreden in den Jahren 1987 bis 1989; Einblicke 2002–2005, S. 69",
           "bild": "img/hausmeister-nienhaus-1995.jpg",
-          "bildquelle": "Das Gymnasium Georgianum Vreden in den Jahren 1993 bis 1995, S. 9"
+          "bildquelle": "Das Gymnasium Georgianum Vreden in den Jahren 1993 bis 1995, S. 9",
+          "weitereBilder": [
+            {
+              "bild": "img/1995-schulgebaeude.jpg",
+              "titel": "Schulgebäude 1995",
+              "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname."
+            }
+          ]
         },
         {
           "zeit": "7.2.2025",
@@ -446,6 +464,11 @@
         ],
         "S-1972": [
           {
+            "bild": "img/1969-schulanbau.jpg",
+            "titel": "Schulanbau 1969: Bauarbeiten",
+            "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, 1969 Schulanbau/Scan vom 2026-12-11 01_57_48 PM.pdf, S. 1; Datum gemäß Archivordner."
+          },
+          {
             "bild": "img/kirchturmblick1971.jpg",
             "titel": "Blick auf das Schulgelände 1971",
             "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
@@ -487,6 +510,11 @@
             "bild": "img/atrium2015.jpg",
             "titel": "Das überdachte Atrium, 2015",
             "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+          },
+          {
+            "bild": "img/undatiert-innenhof-brunnen.jpg",
+            "titel": "Der frühere Brunnen im offenen Innenhof",
+            "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen."
           }
         ],
         "S-2025": [],
