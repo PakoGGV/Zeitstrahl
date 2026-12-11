@@ -46,10 +46,14 @@ for i, (k, a, b, t, f, fe, img) in enumerate(EPOCHEN):
 <div class="k-fuss"><span>{n} Ereignisse</span>{f'<span class="k-fenster">{esc(fe)}</span>' if fe else ''}</div></div></a>''')
 
 SAMMLUNGEN = json.load(open('daten/sammlungen.json', encoding='utf-8'))['sammlungen']
-def _n(k):
+def sammel_kachel(s):
+    k = s['key']
+    t = s['titelbild']
     n = sum(1 for c in CARDS if k in c.get('teile', []))
-    return f'<small>{n} {"Karte" if n == 1 else "Karten"} auf dem Zeitstrahl</small>' if n else ''
-SAMMEL = ''.join(f'<a class="sammel-k" href="sammlung.html#{x["key"]}"><span class="sammel-ic" data-k="{x["key"]}"></span><span class="sammel-t"><b>{esc(x["titel"])}</b>{_n(x["key"])}</span></a>' for x in SAMMLUNGEN)
+    anzahl = f'{n} {"Karte" if n == 1 else "Karten"} auf dem Zeitstrahl'
+    kontext = '<span>Kontextmotiv</span>' if t.get('ersatzmotiv') else ''
+    return f'''<a class="kachel sammlung-kachel" href="sammlung.html#{esc(k)}"><div class="k-bild"><img src="{esc(t['bild'])}" alt="{esc(t['alt'])}" loading="lazy" decoding="async" style="object-position:{esc(t.get('pos','center'))}"></div><div class="k-text"><div class="k-jahre sammlung-marke"><span class="sammel-ic klein" data-k="{esc(k)}"></span>Sammlung</div><div class="k-titel">{esc(s['titel'].replace(chr(173),''))}</div><div class="k-frage">{esc(t['frage'])}</div><div class="k-fuss"><span>{anzahl}</span>{kontext}</div></div></a>'''
+SAMMEL = ''.join(sammel_kachel(s) for s in SAMMLUNGEN)
 index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VERSION) + f'''<body class="start">
 <header class="start-kopf">
 <div><div class="s-ueber">Zeitstrahl zur Ausstellung im kult Vreden · Entwurf</div>
@@ -60,6 +64,9 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <main class="start-main">
 <h2>neun Epochen – tippe eine an</h2>
 <div class="kacheln">{''.join(kacheln)}</div>
+<h2>Sammlungen – mit einem Klick</h2>
+<p class="klein">Jede Sammlung ist zugleich ein Teil der Ausstellung im Raum. Ihr Symbol steht auch auf den Karten der Zeitachse und der großen Wand.</p>
+<div class="kacheln sammlungs-kacheln">{SAMMEL}</div>
 <section class="einleitung">
 <div class="e-text">
 <div class="e-start">
@@ -90,9 +97,6 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <div class="ebene v"><span><img src="img/ebenen/vreden.svg" alt="Wappen der Stadt Vreden"><img src="img/ebenen/kreis.svg" alt=""><img src="img/ebenen/euregio.svg" alt="Logo der EUREGIO"></span><b>Vreden · Kreis Borken · Grenze</b></div>
 <div class="ebene w"><span><img src="img/ebenen/de.svg" alt=""><img src="img/ebenen/eu.svg" alt=""></span><b>Deutschland · Europa</b></div>
 </div>
-<h2>Sammlungen – mit einem Klick</h2>
-<p class="klein">Jede Sammlung ist zugleich ein Teil der Ausstellung im Raum. Ihr Symbol steht auch auf den Karten der Zeitachse und der großen Wand.</p>
-<div class="sammel">{SAMMEL}</div>
 <h2>weitere Ansichten</h2>
 <div class="links-gross">
 <a class="btn hell" href="wand.html">große Wand (alle Karten, zum Drucken)</a>
