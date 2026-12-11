@@ -33,11 +33,11 @@
       const tl = el('ol', 's-leiter');
       chronologisch(s.personen).forEach(p => {
         const li = el('li');
-        if (p.bild) { const im = el('img'); if (p.bildformat === 'gruppe') { li.classList.add('s-leiter-gruppe'); im.alt = p.bildquelle || ('Gruppenaufnahme mit ' + p.name); } else { im.alt = p.name; } if (p.bildfallback) im.addEventListener('error', () => { if (im.getAttribute('src') === p.bildfallback) return; im.src = p.bildfallback; im.alt = p.name; li.classList.remove('s-leiter-gruppe'); const bq = li.querySelector('.s-bildquelle'); if (bq) bq.textContent = 'Bild: ' + (p.bildfallbackquelle || 'Gymnasium Georgianum'); }); im.loading = 'lazy'; im.src = p.bild; galerieKlick(im,{bild:p.bild,titel:p.name,quelle:p.bildquelle}); li.append(im); }
+        if (p.bild) { const im = el('img'); if (p.bildformat === 'gruppe') { li.classList.add('s-leiter-gruppe'); im.alt = galerieText({bild:p.bild,titel:'Gruppenaufnahme mit '+p.name,quelle:p.bildquelle}); } else { im.alt = p.name; } if (p.bildfallback) im.addEventListener('error', () => { if (im.getAttribute('src') === p.bildfallback) return; im.src = p.bildfallback; im.alt = p.name; li.classList.remove('s-leiter-gruppe'); const bq = li.querySelector('.s-bildquelle'); if (bq) bq.textContent = galerieText({bild:p.bildfallback,titel:p.name,quelle:p.bildfallbackquelle}); }); im.loading = 'lazy'; im.src = p.bild; galerieKlick(im,{bild:p.bild,titel:p.name,quelle:p.bildquelle}); li.append(im); }
         const t = el('div'); t.append(el('span', 's-zeit', p.zeit)); t.append(el('b', '', p.name));
         if (p.rolle) t.append(el('span', 's-rolle', p.rolle));
         if (p.beleg) t.append(el('span', 's-quelle', 'Beleg: ' + p.beleg));
-        if (p.bildquelle) t.append(el('span', 's-quelle s-bildquelle', 'Bild: ' + p.bildquelle));
+        if (p.bild) { const legend = galerieText({bild:p.bild,titel:p.name,quelle:p.bildquelle}); if(legend) t.append(el('span','s-quelle s-bildquelle',legend)); }
         const weitere = galerieMiniaturen((p.weitereBilder || []).filter(b=>b.bild!==p.bild)); if(weitere.childElementCount)t.append(weitere);
         kartenDetails(t, p, s); li.append(t); tl.append(li);
       });
@@ -160,14 +160,16 @@
     const k = el('figure', 's-karte');
     if(s?.key==='haus') k.classList.add('s-gebaeude');
     if(s?.key) k.dataset.sammlung=s.key;
-    if (e.bild) { const im = el('img'); im.className='s-leitbild'; im.src = e.bild; im.alt = e.titel || e.bildquelle || ''; im.loading = 'lazy'; galerieKlick(im,{bild:e.bild,titel:e.titel,quelle:e.bildquelle}); k.append(im); }
-    if (e.bild && e.bildquelle) k.append(el('span', 's-quelle', 'Bild: ' + e.bildquelle));
+    if (e.bild) { const im = el('img'); im.className='s-leitbild'; im.src = e.bild; im.alt = galerieText({bild:e.bild,titel:e.titel,quelle:e.bildquelle}); im.loading = 'lazy'; galerieKlick(im,{bild:e.bild,titel:e.titel,quelle:e.bildquelle}); k.append(im); }
+    if (e.bild) { const legend = galerieText({bild:e.bild,titel:e.titel,quelle:e.bildquelle}); if(legend) k.append(el('span','s-quelle s-bildquelle',legend)); }
     const mini=galerieMiniaturen((e.weitereBilder || []).filter(b=>b.bild!==e.bild));
     const c = el('figcaption');
     c.append(el('span', 's-zeit', e.zeit)); c.append(el('b', '', e.titel));
     if(mini.childElementCount)c.append(mini);
     if (e.text) c.append(el('span', 's-text', e.text));
-    c.append(el('span', 's-quelle', 'Quelle: ' + (e.quelle || '–')));
+    // Bildvollbelege bleiben in den Redaktionsdaten; keine doppelte Dateiquellenangabe.
+    const nurBildquelle=e.bild && e.quelle && e.quelle===e.bildquelle;
+    c.append(el('span','s-quelle',nurBildquelle?'':(e.quelle?'Quelle: '+e.quelle:'')));
     if (s) kartenDetails(c,e,s);
     k.append(c); return k;
   }
