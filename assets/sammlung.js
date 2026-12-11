@@ -33,12 +33,12 @@
       const tl = el('ol', 's-leiter');
       chronologisch(s.personen).forEach(p => {
         const li = el('li');
-        if (p.bild) { const im = el('img'); if (p.bildformat === 'gruppe') { li.classList.add('s-leiter-gruppe'); im.alt = p.bildquelle || ('Gruppenaufnahme mit ' + p.name); } else { im.alt = p.name; } if (p.bildfallback) im.addEventListener('error', () => { if (im.getAttribute('src') === p.bildfallback) return; im.src = p.bildfallback; im.alt = p.name; li.classList.remove('s-leiter-gruppe'); const bq = li.querySelector('.s-bildquelle'); if (bq) bq.textContent = 'Bild: ' + (p.bildfallbackquelle || 'Gymnasium Georgianum'); }); im.loading = 'lazy'; im.src = p.bild; li.append(im); }
+        if (p.bild) { const im = el('img'); if (p.bildformat === 'gruppe') { li.classList.add('s-leiter-gruppe'); im.alt = p.bildquelle || ('Gruppenaufnahme mit ' + p.name); } else { im.alt = p.name; } if (p.bildfallback) im.addEventListener('error', () => { if (im.getAttribute('src') === p.bildfallback) return; im.src = p.bildfallback; im.alt = p.name; li.classList.remove('s-leiter-gruppe'); const bq = li.querySelector('.s-bildquelle'); if (bq) bq.textContent = 'Bild: ' + (p.bildfallbackquelle || 'Gymnasium Georgianum'); }); im.loading = 'lazy'; im.src = p.bild; galerieKlick(im,{bild:p.bild,titel:p.name,quelle:p.bildquelle}); li.append(im); }
         const t = el('div'); t.append(el('span', 's-zeit', p.zeit)); t.append(el('b', '', p.name));
         if (p.rolle) t.append(el('span', 's-rolle', p.rolle));
         if (p.beleg) t.append(el('span', 's-quelle', 'Beleg: ' + p.beleg));
         if (p.bildquelle) t.append(el('span', 's-quelle s-bildquelle', 'Bild: ' + p.bildquelle));
-        (p.weitereBilder || []).forEach(b => { const a=el('a','s-quelle',b.titel || 'Weiteres Bild'); a.href=b.bild; a.target='_blank'; a.rel='noopener'; t.append(a); if(b.quelle) t.append(el('span','s-quelle','Bild: '+b.quelle)); });
+        const weitere = galerieMiniaturen((p.weitereBilder || []).filter(b=>b.bild!==p.bild)); if(weitere.childElementCount)t.append(weitere);
         kartenDetails(t, p, s); li.append(t); tl.append(li);
       });
       m.append(tl);
@@ -118,7 +118,8 @@
     for(const c of cs) {
       const block=el('div','s-verknuepft');
       if(c.text && c.text!==e.text)block.append(el('p','',c.year+': '+c.text));
-      for(const b of bilderDerKarte(c,s))if(!vorhandeneBilder.has(b.bild)){const im=el('img');im.src=b.bild;im.alt=b.titel||b.quelle||'';im.loading='lazy';block.append(im);vorhandeneBilder.add(b.bild);if(b.titel||b.quelle)block.append(el('span','s-quelle',[b.titel,b.quelle].filter(Boolean).join(' – ')));}
+      const extra=[]; for(const b of bilderDerKarte(c,s))if(!vorhandeneBilder.has(b.bild)){extra.push(b);vorhandeneBilder.add(b.bild);}
+      const mini=galerieMiniaturen(extra);if(mini.childElementCount)block.append(mini);
       block.append(zeitachsenLink(c.id,s));detail.append(block);
     }
     box.append(detail);
@@ -149,7 +150,7 @@
     meine.forEach(e => {
       const k = eintrag({ bild: e.bilder[0] ? fotoBild(e.bilder[0].id) : '', titel: e.titel, zeit: e.zeit, text: e.text, quelle: '' });
       const c = k.querySelector('figcaption'); c.lastChild.remove(); const tx = c.querySelector('.s-text'); if (tx) tx.style.whiteSpace = 'pre-line';
-      e.bilder.slice(1).forEach(b => { const im = el('img'); im.src = fotoBild(b.id, 600); im.alt = b.was; im.loading = 'lazy'; c.append(im); });
+      const mini=galerieMiniaturen(e.bilder.slice(1).map(b=>({bild:fotoBild(b.id,600),gross:fotoBild(b.id,2000),titel:b.was}))); if(mini.childElementCount)c.append(mini);
       e.bilder.forEach(b => { if (b.was) c.append(el('span', 's-quelle', 'Foto: ' + b.was)); });
       c.append(el('span', 's-von', 'erinnert von ' + (e.von || 'anonym')));
       box.append(k);
@@ -158,9 +159,9 @@
   function eintrag(e, s) {
     const k = el('figure', 's-karte');
     if(s?.key==='haus') k.classList.add('s-gebaeude');
-    if (e.bild) { const im = el('img'); im.src = e.bild; im.alt = e.titel; im.loading = 'lazy'; k.append(im); }
+    if (e.bild) { const im = el('img'); im.src = e.bild; im.alt = e.titel; im.loading = 'lazy'; galerieKlick(im,{bild:e.bild,titel:e.titel,quelle:e.bildquelle}); k.append(im); }
     if (e.bild && e.bildquelle) k.append(el('span', 's-quelle', 'Bild: ' + e.bildquelle));
-    (e.weitereBilder || []).forEach(b => { const im = el('img'); im.src = b.bild; im.alt = b.titel || e.titel; im.loading = 'lazy'; k.append(im); if (b.titel || b.quelle) k.append(el('span', 's-quelle', [b.titel, b.quelle].filter(Boolean).join(' – '))); });
+    const mini=galerieMiniaturen((e.weitereBilder || []).filter(b=>b.bild!==e.bild)); if(mini.childElementCount)k.append(mini);
     const c = el('figcaption');
     c.append(el('span', 's-zeit', e.zeit)); c.append(el('b', '', e.titel));
     if (e.text) c.append(el('span', 's-text', e.text));
