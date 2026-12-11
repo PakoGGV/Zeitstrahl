@@ -336,14 +336,7 @@
             "S-1982b"
           ],
           "bild": "img/1982-schulanbau-rohbau.jpg",
-          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/1982.pdf, S. 1; Bauarbeiten, Datierung gemäß Dateiname.",
-          "weitereBilder": [
-            {
-              "bild": "img/1982-zwillbrocker-strasse.jpg",
-              "titel": "Zwillbrocker Straße mit dem Schulgebäude 1982",
-              "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/Zwillbrocker Straße 1982.pdf, S. 1; Datierung gemäß Dateiname."
-            }
-          ]
+          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/1982.pdf, S. 1; Bauarbeiten, Datierung gemäß Dateiname."
         },
         {
           "zeit": "Dezember 1983",
@@ -357,14 +350,7 @@
           "text": "Die Schuldokumentation der Jahre 1993 bis 1995 stellt ihn neben den Sekretärinnen vor: Der Hausmeister sei verantwortlich für Ordnung und Sauberkeit in einem Gebäude mit fast 40 Klassenräumen, zahlreichen Fachräumen und zwei Turnhallen. Häufig reiche sein Dienst bis in die späten Abendstunden und auf Feiertage – wenn Schulveranstaltungen stattfinden oder Vereine die Aula als Theatersaal nutzen. Nach vielen Jahren übergibt er den Schulschlüssel an Uwe Hünker, um, wie es in der Schulchronik heißt, „in den Unruhestand eines Rentners zu treten“.",
           "quelle": "Das Gymnasium Georgianum Vreden in den Jahren 1993 bis 1995, Vreden 1995, S. 9; Vorname nach: Das Gymnasium Georgianum Vreden in den Jahren 1987 bis 1989; Einblicke 2002–2005, S. 69",
           "bild": "img/hausmeister-nienhaus-1995.jpg",
-          "bildquelle": "Das Gymnasium Georgianum Vreden in den Jahren 1993 bis 1995, S. 9",
-          "weitereBilder": [
-            {
-              "bild": "img/1995-schulgebaeude.jpg",
-              "titel": "Schulgebäude 1995",
-              "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname."
-            }
-          ]
+          "bildquelle": "Das Gymnasium Georgianum Vreden in den Jahren 1993 bis 1995, S. 9"
         },
         {
           "zeit": "7.2.2025",
@@ -409,6 +395,46 @@
           "quelle": "Schulhomepage gymnasium-vreden.de, „Ein neuer Kollege für Uli“, 22.5.2025",
           "bild": "img/hausmeister-verwohld-2025.jpg",
           "bildquelle": "Leon Verwohld, Mai 2025 (Schulhomepage gymnasium-vreden.de)"
+        },
+        {
+          "zeit": "1982",
+          "titel": "Zwillbrocker Straße mit dem Schulgebäude 1982",
+          "text": "Die Aufnahme dokumentiert die Zwillbrocker Straße mit dem älteren Gebäudetrakt (Lehrerzimmer), nicht den naturwissenschaftlichen Neubau. Sie zeigt die damalige Straßenansicht des Georgianums.",
+          "bild": "img/1982-zwillbrocker-strasse.jpg",
+          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/Zwillbrocker Straße 1982.pdf, S. 1; Datierung gemäß Dateiname.",
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/Zwillbrocker Straße 1982.pdf, S. 1; Datierung gemäß Dateiname."
+        },
+        {
+          "zeit": "1995",
+          "titel": "Schulgebäude 1995",
+          "text": "Eine historische Außenansicht dokumentiert das Schulgebäude im Jahr 1995.",
+          "bild": "img/1995-schulgebaeude.jpg",
+          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname.",
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname."
+        },
+        {
+          "zeit": "1971",
+          "titel": "Blick auf das Schulgelände 1971",
+          "text": "Der Blick vom Kirchturm zeigt die Schule im städtischen Umfeld.",
+          "bild": "img/kirchturmblick1971.jpg",
+          "bildquelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt.",
+          "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+        },
+        {
+          "zeit": "1977",
+          "titel": "Gymnasium vom Sportplatz aus",
+          "text": "Die Aufnahme vom Sportplatz zeigt die Schule im Jubiläumsjahr 1977.",
+          "bild": "img/gymnasium1977-sportplatz.jpg",
+          "bildquelle": "Vredener Anzeiger, 1977.",
+          "quelle": "Vredener Anzeiger, 1977."
+        },
+        {
+          "zeit": "undatiert (vor der Überdachung)",
+          "titel": "Der frühere Brunnen im offenen Innenhof",
+          "text": "Der skulptural gestaltete Brunnen im offenen Innenhof ist ein eigenständiges Motiv. Aufstellung, Urheber und Verbleib sind noch nicht belegt.",
+          "bild": "img/undatiert-innenhof-brunnen.jpg",
+          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen.",
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen."
         }
       ],
       "kartenBilder": {
@@ -467,16 +493,6 @@
             "bild": "img/1969-schulanbau.jpg",
             "titel": "Schulanbau 1969: Bauarbeiten",
             "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, 1969 Schulanbau/Scan vom 2026-12-11 01_57_48 PM.pdf, S. 1; Datum gemäß Archivordner."
-          },
-          {
-            "bild": "img/kirchturmblick1971.jpg",
-            "titel": "Blick auf das Schulgelände 1971",
-            "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
-          },
-          {
-            "bild": "img/gymnasium1977-sportplatz.jpg",
-            "titel": "Gymnasium vom Sportplatz aus",
-            "quelle": "Vredener Anzeiger, 1977."
           }
         ],
         "S-1977b": [
@@ -510,11 +526,6 @@
             "bild": "img/atrium2015.jpg",
             "titel": "Das überdachte Atrium, 2015",
             "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
-          },
-          {
-            "bild": "img/undatiert-innenhof-brunnen.jpg",
-            "titel": "Der frühere Brunnen im offenen Innenhof",
-            "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen."
           }
         ],
         "S-2025": [],
@@ -791,7 +802,29 @@
           "text": "Zum 333-jährigen Bestehen erarbeiten eine Klasse 5 und ein Grundkurs Katholische Religion der Jahrgangsstufe 13 eine Tafel, die seitdem neben dem Wandbild im Foyer hängt; alle haben unterschrieben. Sie erzählt die Legende vom Drachenkampf und fragt, was Georg heute sagen könne: Er stehe für einen Menschen, der das Böse überwindet und daraus Mut schöpft, für andere einzustehen – eine Leitfigur für Zivilcourage und Hilfsbereitschaft.",
           "quelle": "Tafel „Woher kommt der Name?“ im Foyer, Vreden, 26.11.2010"
         }
-      ]
+      ],
+      "kartenBilder": {
+        "S-1677": [],
+        "S-1962": [
+          {
+            "bild": "img/wandbild-georg-2026.jpg",
+            "titel": "Wandbild im Foyer",
+            "quelle": "Foto Dezember 2026."
+          },
+          {
+            "bild": "img/georg-wandbild1962.jpg",
+            "titel": "Historische Aufnahme",
+            "quelle": "Zeitungsausschnitt 1962, Schularchiv."
+          }
+        ],
+        "S-1905": [
+          {
+            "bild": "img/fahne1905.jpg",
+            "titel": "Schulfahne",
+            "quelle": "Exponat im Schulbesitz"
+          }
+        ]
+      }
     },
     {
       "key": "feiern",
@@ -1076,16 +1109,7 @@
           "zeit": "1992",
           "titel": "Kreissieger im Sportabzeichen",
           "text": "Im Sportabzeichen-Wettbewerb der Schulen des Kreises Borken wird das Georgianum in der Oberstufe Erster, in der Sekundarstufe I Dritter.",
-          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)",
-          "bild": "img/sport-1985-sportabzeichen.jpg",
-          "bildquelle": "Rückblick: Sportabzeichen 1985, Sekundarstufe I, 3. Platz mit 344 Abzeichen – Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1985, Borken, 21.4.1986; Aufnahme: Gymnasium Georgianum.",
-          "weitereBilder": [
-            {
-              "bild": "img/sport-1996-sportabzeichen.jpg",
-              "titel": "Ausblick: Sportabzeichen 1996, Sekundarstufe II, 1. Platz",
-              "quelle": "Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1996, Borken, 28.4.1997; Aufnahme: Gymnasium Georgianum."
-            }
-          ]
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
         },
         {
           "zeit": "März 1993",
@@ -1093,19 +1117,7 @@
           "text": "Die Handball-Schulmannschaft gewinnt beim Landessportfest in Münster das Endspiel gegen Geldern 28:25 nach Verlängerung – als erstes Team des Gymnasiums überhaupt ein NRW-Titel.",
           "quelle": "Münsterland Zeitung, 30.3.1993; Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)",
           "bild": "img/sport-1993-handball-mannschaft.jpg",
-          "bildquelle": "Signierte Mannschaftsfotografie: Landesmeister im Hallenhandball 1993, WK I – Originalbeschriftung des Fotos; Bildbestand Gymnasium Georgianum, genauer Aufnahmetag und Fotograf nicht ermittelt. Ergänzend: Münsterland Zeitung, 30.3.1993; Jahresrückblick 1993, 10.12.1993.",
-          "weitereBilder": [
-            {
-              "bild": "img/sport-1992-93-handball-ehrenpreis.jpg",
-              "titel": "Ehrenpreis: Sieger der Landesteilmeisterschaft 1992/93, WK I männliche Jugend",
-              "quelle": "Inschrift des Ehrenpreises im Schulbestand; Aufnahme: Gymnasium Georgianum. Landesteilmeisterschaft ist nicht Landesmeisterschaft; Zugehörigkeit zur Mannschaft von 1993 nicht ausdrücklich belegt."
-            },
-            {
-              "bild": "img/sport-1989-91-handball-wanderpreis.jpg",
-              "titel": "Handball-Wanderpreis: Georgianum 1989/90 und 1990/91",
-              "quelle": "Gravierte Siegerplaketten, Schulbestand; Aufnahme: Gymnasium Georgianum. Genaue Wettbewerbsebene nicht eindeutig lesbar."
-            }
-          ]
+          "bildquelle": "Signierte Mannschaftsfotografie: Landesmeister im Hallenhandball 1993, WK I – Originalbeschriftung des Fotos; Bildbestand Gymnasium Georgianum, genauer Aufnahmetag und Fotograf nicht ermittelt. Ergänzend: Münsterland Zeitung, 30.3.1993; Jahresrückblick 1993, 10.12.1993."
         },
         {
           "zeit": "2012",
@@ -1168,6 +1180,38 @@
           "quelle": "„Eine Mannschaft des Gymnasiums Georgianum Vreden …“, undatierter, unvollständig erhaltener Zeitungsausschnitt.",
           "bild": "img/fussball-schulmannschaft.jpg",
           "bildquelle": "Mannschaftsfoto, Bildbestand Gymnasium Georgianum (Zeitungsausschnitt; Fotograf nicht ermittelt)."
+        },
+        {
+          "zeit": "1985",
+          "titel": "Sportabzeichen 1985",
+          "text": "Die Urkunde dokumentiert den Wettbewerb von 1985, nicht den Kreissieg 1992.",
+          "bild": "img/sport-1985-sportabzeichen.jpg",
+          "bildquelle": "Urkunde zum Sportabzeichen-Wettbewerb 1985, Schulbestand; Aufnahme Gymnasium Georgianum.",
+          "quelle": "Urkunde zum Sportabzeichen-Wettbewerb 1985, Schulbestand; Aufnahme Gymnasium Georgianum."
+        },
+        {
+          "zeit": "1996",
+          "titel": "Ausblick: Sportabzeichen 1996, Sekundarstufe II, 1. Platz",
+          "text": "Die Urkunde belegt den ersten Platz der Sekundarstufe II im Sportabzeichen-Wettbewerb 1996.",
+          "bild": "img/sport-1996-sportabzeichen.jpg",
+          "bildquelle": "Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1996, Borken, 28.4.1997; Aufnahme: Gymnasium Georgianum.",
+          "quelle": "Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1996, Borken, 28.4.1997; Aufnahme: Gymnasium Georgianum."
+        },
+        {
+          "zeit": "1992/93",
+          "titel": "Ehrenpreis: Sieger der Landesteilmeisterschaft 1992/93, WK I männliche Jugend",
+          "text": "Der Ehrenpreis dokumentiert die Landesteilmeisterschaft; eine Gleichsetzung mit der NRW-Meisterschaft oder Zuordnung zur abgebildeten Mannschaft ist nicht belegt.",
+          "bild": "img/sport-1992-93-handball-ehrenpreis.jpg",
+          "bildquelle": "Inschrift des Ehrenpreises im Schulbestand; Aufnahme: Gymnasium Georgianum. Landesteilmeisterschaft ist nicht Landesmeisterschaft; Zugehörigkeit zur Mannschaft von 1993 nicht ausdrücklich belegt.",
+          "quelle": "Inschrift des Ehrenpreises im Schulbestand; Aufnahme: Gymnasium Georgianum. Landesteilmeisterschaft ist nicht Landesmeisterschaft; Zugehörigkeit zur Mannschaft von 1993 nicht ausdrücklich belegt."
+        },
+        {
+          "zeit": "1989/90 · 1990/91",
+          "titel": "Handball-Wanderpreis: Georgianum 1989/90 und 1990/91",
+          "text": "Der Wanderpreis trägt die beiden Siegerplaketten des Georgianums. Die Wettbewerbsebene ist nicht eindeutig belegt.",
+          "bild": "img/sport-1989-91-handball-wanderpreis.jpg",
+          "bildquelle": "Gravierte Siegerplaketten, Schulbestand; Aufnahme: Gymnasium Georgianum. Genaue Wettbewerbsebene nicht eindeutig lesbar.",
+          "quelle": "Gravierte Siegerplaketten, Schulbestand; Aufnahme: Gymnasium Georgianum. Genaue Wettbewerbsebene nicht eindeutig lesbar."
         }
       ],
       "untertitel": "vom Widukind-Stadion zur Dreifachhalle"
@@ -1176,7 +1220,7 @@
       "key": "kultur",
       "titel": "Kultur am Georgianum",
       "symbol": "kultur",
-      "einleitung": "1769 standen 51 Schüler im Stück „Martialis“ auf der Bühne, 1977 entstand die Theater-AG, 1980 die Big Band, und immer wieder gründeten Schülerinnen und Schüler eine neue Schülerzeitung. Hier sammeln wir Theater, Musik, Kunst und Schülerzeitungen. Haben Sie mitgespielt, mitgesungen oder mitgeschrieben? Besitzen Sie Programmhefte, Plakate oder alte Ausgaben? Erzählen Sie uns davon.",
+      "einleitung": "Kultur prägt das Georgianum seit Jahrhunderten: 1769 standen 51 Schüler im Stück „Martialis“ auf der Bühne. Nach dem Wiederaufbau wurde um die Kunst in der Eingangshalle gerungen, 1962 das Georgsgemälde übergeben. 1977 entstand die Theater-AG, 1980 die Big Band. Hier sammeln wir Kunstwerke im Schulhaus, Arbeiten aus dem Kunstunterricht, Theater, Musik und Schülerzeitungen. Welche Kunstwerke erinnern Sie aus Ihrer Schulzeit?",
       "eintraege": [
         {
           "zeit": "1758",
@@ -1363,9 +1407,85 @@
           "titel": "Matinee-Mottos",
           "text": "Musikalische Reise durch Europa (2011), Kino-Hits (2012), Typisch Deutsch (2013), Sing and Swing (2014), Musical Highlights (2015), Weltweit (2016), Have a nice day (2017), Klasse(n)Hits (2018), durch die 2000er (2019), Film-Musik (2020) – jeweils an einem Freitagabend und Sonntagvormittag, meist vor rund 1000 Zuschauerinnen und Zuschauern.",
           "quelle": "Münsterland Zeitung, 21.2.2011, 6.2.2012, 28.1.2013, 3.2.2014, 26.1.2015, 22.1.2016, 31.1.2017, 30.1.2018, 4.2.2019, 27.1.2020"
+        },
+        {
+          "zeit": "9.3.1959 – 8.6.1960",
+          "titel": "Neun Musen für die Eingangshalle?",
+          "text": "Die Münsteraner Bildhauerin Schürk-Frisch bietet für das Progymnasium ein Relief „Die neun Musen“ an. Sie empfiehlt hellgrauen Kunststein als Kontrast zu den warmen Farben der Halle: etwa 85 cm hoch und 4,50 m lang, als Hochrelief 6–7 cm aus der Wand hervortretend. Der Preis läge bei 4.500–4.800 DM. Ein Modell und der Kostenvoranschlag liegen 1959 dem Schulausschuss vor; noch im Juni 1960 geht es um die Modellrechnung. Ob das Relief tatsächlich ausgeführt wurde, ist bisher nicht belegt.",
+          "quelle": "Schularchiv Gymnasium Georgianum, Archiv 2.zip, georg und kunst.pdf, Scan-S. 12 und 16 (Schreiben vom 8.6.1960 und 9.3.1959)."
+        },
+        {
+          "zeit": "15.1.1960 – 2.6.1962",
+          "titel": "Vom Marmormosaik zum Georgsgemälde",
+          "text": "Im Januar 1960 bittet die Schulleitung Theo Linnemann um einen Entwurf für ein Marmormosaik: Georg zu Pferde gegen den Drachen, mit der Jahreszahl 1677. Im Oktober erklärt der in Amsterdam lebende Künstler die Fresko-secco-Technik. Schulpflegschaft und Kollegium stimmen dem Entwurf grundsätzlich zu, wollen ihn vor der Ausführung aber im Maßstab 1:1 sehen. Im März 1961 übersendet Linnemann die Skizze des Galen-Wappens; im Juli wird über die historische Bezeugung der Stiftsschule 1218 beraten. Die Georgsfeier am 2. Juni 1962 markiert die Übergabe der Wandmalerei. Das Gemälde ist bis heute im Foyer zu sehen.",
+          "bild": "img/wandbild-georg-2026.jpg",
+          "bildquelle": "Wandgemälde von Theo Linnemann, Foto Dezember 2026.",
+          "weitereBilder": [
+            {
+              "bild": "img/georg-wandbild1962.jpg",
+              "titel": "Das Wandgemälde im ursprünglichen Foyer",
+              "quelle": "Zeitungsausschnitt zur Übergabe 1962, Schularchiv, Archiv.zip, Georg, Scan vom 4.12.2026 08:14:51."
+            }
+          ],
+          "quelle": "Schularchiv Gymnasium Georgianum, Archiv 2.zip, georg und kunst.pdf, Scan-S. 3–5, 7–8 und 11; Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962.",
+          "karte": [
+            "S-1962"
+          ]
+        },
+        {
+          "zeit": "7.10.1982",
+          "titel": "Kunst am Bau: Streit um die Diskusscheibe",
+          "text": "Der Vredener Rat stimmt mit vier Gegenstimmen für die Kunst am naturwissenschaftlichen Erweiterungsbau: Der Bildhauer Wittek entwirft eine 2,30 Meter hohe Scheibe aus geschliffenem Edelstahl, mit einer Öffnung von 53 Zentimetern. Der Wind soll die auf einer Säule stehende Plastik drehen. Der Preis von 30.000 DM (städtischer Eigenanteil 7.500 DM) löst eine Debatte darüber aus, welchen Wert Kunst in Zeiten knapper Kassen hat. Der Zeitungsausschnitt zeigt das Modell; heutiger Standort und tatsächliche Ausführung sind noch zu klären.",
+          "quelle": "Ruhr-Nachrichten Nr. 235, 9.10.1982, AH 5: „Große Mehrheit für die Diskusscheibe“ (Archiv.zip, Zeitung/Kultur, Scan vom 8.12.2026 07:52:50 PM).",
+          "karte": [
+            "S-1982b"
+          ]
+        },
+        {
+          "zeit": "12.3.1989",
+          "titel": "Judy Rafat und die Big Band",
+          "text": "Das erste Jazzkonzert am Sonntagmorgen in der Schulaula ist ausverkauft: Alle 580 Sitzplätze sind belegt. Unter Leitung von Milovan Martinovic spielt die Big Band des Georgianums, unter anderem Stücke von Charlie Parker. Dazu kommen die Compagnon-Dixieland-Band und die Sängerin Judy Rafat. Oberstufenschüler Alexander Jäger moderiert das Programm. Ein Beispiel dafür, wie die Aula zum Konzertsaal für die ganze Stadt wird.",
+          "quelle": "Ruhr-Nachrichten, 3.3.1989 und 14.3.1989: „Judy Rafat swingt mit Big Band“ und „Jazzkonzert begeisterte 600 Fans im Gymnasium“ (Archiv.zip, Zeitung/Kultur, Scan vom 11.12.2026 08:32:05 AM)."
+        },
+        {
+          "zeit": "undatiert (vor der Überdachung)",
+          "titel": "Der frühere Brunnen im offenen Innenhof",
+          "text": "Die historische Farbfotografie zeigt eine hoch aufragende, skulptural gestaltete Brunnenanlage im früher offenen Innenhof. Wer sie geschaffen hat, wann sie aufgestellt wurde und wo sie geblieben ist, geht aus der Aufnahme nicht hervor.",
+          "bild": "img/undatiert-innenhof-brunnen.jpg",
+          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen.",
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen."
         }
       ],
-      "untertitel": "Bühne, Big Band, Schülerzeitung"
+      "untertitel": "Kunst im Schulhaus, Bühne, Big Band, Schülerzeitung",
+      "kartenBilder": {
+        "S-1767": [
+          {
+            "bild": "img/martialis1769.jpg",
+            "titel": "Theaterzettel „Martialis“",
+            "quelle": "25./26.9.1769, Festschrift 1977."
+          }
+        ],
+        "S-1962": [
+          {
+            "bild": "img/wandbild-georg-2026.jpg",
+            "titel": "Wandbild im Foyer",
+            "quelle": "Foto Dezember 2026."
+          },
+          {
+            "bild": "img/georg-wandbild1962.jpg",
+            "titel": "Historische Aufnahme",
+            "quelle": "Zeitungsausschnitt 1962, Schularchiv."
+          }
+        ],
+        "S-1977b": [
+          {
+            "bild": "img/logo-jubilaeum1977.jpg",
+            "titel": "Jubiläumszeichen 1977",
+            "quelle": "Festwoche zum 300-jährigen Bestehen."
+          }
+        ],
+        "S-1982b": []
+      }
     },
     {
       "key": "spuren",
