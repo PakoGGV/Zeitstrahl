@@ -152,16 +152,22 @@
         {
           "zeit": "1956–1981",
           "name": "Hermann Maessen",
-          "rolle": "Oberstudiendirektor; unter ihm wird die Schule 1965 Vollgymnasium",
-          "beleg": "Terhalle (1977), S. 36–38; Glückwunsch zum 85. Geburtstag (2002): „leitete von 1956 bis 1981“",
+          "rolle": "Oberstudiendirektor; feierlich eingeführt um die Jahreswende 1956/57 (Zeitungsbericht vom 12.1.1957); unter ihm wird die Schule 1965 Vollgymnasium und wächst von etwa 150 auf 998 Schülerinnen und Schüler (1980/81). Pensioniert zum Ende des Schuljahres 1980/81.",
+          "beleg": "Terhalle (1977), S. 36–38; Glückwunsch zum 85. Geburtstag (2002): „leitete von 1956 bis 1981“; Ahauser Kreiszeitung, 12.1.1957; Elternbrief vom 15.12.1981",
           "bild": "img/maessen.jpg",
           "bildquelle": "Foto aus dem Nachruf"
         },
         {
+          "zeit": "1.8.–16.9.1981",
+          "name": "Studiendirektorin Niehues",
+          "rolle": "stellvertretende Schulleiterin; leitet die Schule nach Maessens Pensionierung kommissarisch, bis Dr. Hermann Terhalle am 17.9.1981 beauftragt wird. Ihr Nachfolger als Stellvertreter wird nach ihrer Pensionierung 1990 Karl-Heinz Holling.",
+          "beleg": "Elternbrief vom 15.12.1981; Ruhr-Nachrichten, 30.1.1982 und 18.5.1990"
+        },
+        {
           "zeit": "1981–1997",
           "name": "Dr. Hermann Terhalle",
-          "rolle": "seit 1968 Lehrer in Vreden; Historiker der Schule und der Stadt. Geht zum Ende des Schuljahres 1996/97 nach 16 Jahren als Schulleiter auf eigenen Wunsch vorzeitig in den Ruhestand.",
-          "beleg": "Jubiläumsschrift 2002, „Abschiede“ und S. 152",
+          "rolle": "seit 1968 Lehrer in Vreden; Historiker der Schule und der Stadt. Kommissarischer Leiter ab 17.9.1981, ernannt mit Urkunde vom 23.12.1981, eingeführt am 29.1.1982. Geht zum Ende des Schuljahres 1996/97 nach 16 Jahren als Schulleiter auf eigenen Wunsch vorzeitig in den Ruhestand.",
+          "beleg": "Elternbrief vom 15.12.1981; Ruhr-Nachrichten, 16.1.1982 und 30.1.1982; Jubiläumsschrift 2002, „Abschiede“ und S. 152",
           "bild": "img/terhalle.jpg",
           "bildquelle": "Jubiläumsschrift 2002"
         },

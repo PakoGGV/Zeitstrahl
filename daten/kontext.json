@@ -1399,7 +1399,7 @@
       ]
     },
     "S-1956": {
-      "text": "Nach Terhalle sei Pennekamp mit Erreichen der Altersgrenze ausgeschieden; danach habe Studienrat Heribert Goy die Schule zwei Jahre lang interimistisch geleitet, bis Oberstudiendirektor Hermann Maessen gekommen sei [1]. Maessen leitete das Georgianum von 1956 bis 1981, also 25 Jahre lang [2]. Sein Nachfolger wurde 1981 Dr. Hermann Terhalle [3].",
+      "text": "Nach Terhalle sei Pennekamp mit Erreichen der Altersgrenze ausgeschieden; danach habe Studienrat Heribert Goy die Schule zwei Jahre lang interimistisch geleitet, bis Oberstudiendirektor Hermann Maessen gekommen sei [1]. Maessen leitete das Georgianum von 1956 bis 1981, also 25 Jahre lang [2]. Sein Nachfolger wurde 1981 Dr. Hermann Terhalle [3]. Über seine feierliche Amtseinführung berichtet die Ahauser Kreiszeitung am 12.1.1957: Ehrengäste waren unter anderem die Leiter der Gymnasien in Ahaus und Borken, Bürgermeister und Stadtdirektor von Vreden und ein Vertreter des Schulkollegiums; Schülerorchester und Gedichtvorträge umrahmten die Feierstunde [4].",
       "belege": [
         {
           "zitat": "Terhalle: 300 Jahre Gymnasium Georgianum (1977)",
@@ -1412,6 +1412,22 @@
         {
           "zitat": "Jubiläumsschrift 2002",
           "seite": "„Abschiede“"
+        },
+        {
+          "zitat": "Ahauser Kreiszeitung / Vredener Tageszeitung Nr. 10, 12.1.1957: Bildbericht zur Amtseinführung von Studiendirektor Hermann Maessen",
+          "seite": "Lokalteil; Ereignistag nicht genannt"
+        }
+      ],
+      "bilder": [
+        {
+          "bild": "img/maessen-amtseinfuehrung-1957-ehrengaeste.jpg",
+          "titel": "Ehrengäste bei der Amtseinführung, Hermann Maessen als Zweiter von rechts",
+          "quelle": "Ahauser Kreiszeitung, 12.1.1957"
+        },
+        {
+          "bild": "img/maessen-amtseinfuehrung-1957-festhalle.jpg",
+          "titel": "Blick in die Festhalle während der Ansprache des Bürgermeisters",
+          "quelle": "Ahauser Kreiszeitung, 12.1.1957"
         }
       ]
     },
@@ -1454,6 +1470,34 @@
         {
           "zitat": "Ruhr-Nachrichten, Oktober 1982: „Bürgermeister: »Erweiterung gibt Georgianum größere Ausstrahlung«“",
           "seite": "Ausschnitt in der Pressemappe „Gebäude“"
+        }
+      ]
+    },
+    "S-1981": {
+      "text": "Im Elternbrief zum Jahresende 1981 blickt Terhalle zurück: Zum Ende des Schuljahres 1980/81 sei Oberstudiendirektor Maessen pensioniert worden, der die Schule fast 25 Jahre geleitet habe; unter ihm sei aus dem alten Progymnasium mit etwa 150 Schülern ein vierzügiges Gymnasium mit 998 Schülern zu Beginn des Schuljahres 1980/81 geworden. Vom 1. August 1981 an habe Studiendirektorin Niehues die Schule kommissarisch geleitet, am 17. September sei er selbst mit der kommissarischen Schulleitung beauftragt worden. Als das Nennenswerteste des Jahres bezeichnet er, dass die Zeit des Lehrermangels endgültig vorbei sei: Zum Schuljahr 1981/82 seien zwölf neue Lehrkräfte gekommen [1]. Nach den Ruhr-Nachrichten wurde Terhalle mit Urkunde des Kultusministers vom 23.12.1981 zum Oberstudiendirektor und Leiter des Georgianums ernannt. Die Ernennung sei auf Anregung des Lehrerkollegiums und auf einen mit breiter Mehrheit beschlossenen Vorschlag des Rates zurückgegangen. Terhalle war seit dem 1.2.1968 an der Schule und hatte 1973 ein Zusatzexamen in Sozialwissenschaften abgelegt [2]. Am 29.1.1982 wurde er offiziell in sein Amt eingeführt. Er wolle die Tradition der Schule fortsetzen und zugleich offen bleiben für moderne Entwicklungen und die Anliegen der Jugend; der Vertreter des Schulkollegiums dankte Frau Niehues für ihre Arbeit in der Übergangszeit [3]. 1997 ging Terhalle nach 16 Jahren als Schulleiter auf eigenen Wunsch vorzeitig in den Ruhestand [4].",
+      "belege": [
+        {
+          "zitat": "Gymnasium Georgianum: Elternbrief vom 15.12.1981, „Rückblick auf das Jahr 1981“",
+          "seite": "S. 1, Abschnitt „Lehrkräfte“"
+        },
+        {
+          "zitat": "Ruhr-Nachrichten Nr. 13, 16.1.1982: „Dr. Hermann Terhalle wurde zum Leiter des Georgianum ernannt“",
+          "seite": "AH 3"
+        },
+        {
+          "zitat": "Ruhr-Nachrichten, 30.1.1982: „Dr. Hermann Terhalle in sein Amt eingeführt“",
+          "seite": "Lokalteil Vreden; „gestern“ = 29.1.1982"
+        },
+        {
+          "zitat": "Jubiläumsschrift 325 Jahre Gymnasium Georgianum (2002), „Abschiede“",
+          "seite": "S. 152"
+        }
+      ],
+      "bilder": [
+        {
+          "bild": "img/terhalle-amtseinfuehrung-1982.jpg",
+          "titel": "Das Kollegium gratuliert Dr. Hermann Terhalle zur Amtseinführung, 29.1.1982",
+          "quelle": "Ruhr-Nachrichten, 30.1.1982; Bild: Heisterborg"
         }
       ]
     }
