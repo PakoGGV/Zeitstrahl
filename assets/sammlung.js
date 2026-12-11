@@ -70,7 +70,7 @@
   function jahr(z) {
     z = String(z || '').toLowerCase().trim();
     // Beginn einer Datumsfolge, auch 4.–6.9.1985, 9./10.11.1938 und 12.7.–17.8.1952.
-    const y = z.match(/\b(\d{4})\b/);
+    const y = z.match(/(?<!\d)(\d{4})(?!\d)/);
     if (y) {
       const prefix = z.slice(0, y.index);
       const full = prefix.match(/(\d{1,2})\.\s*(\d{1,2})\./);

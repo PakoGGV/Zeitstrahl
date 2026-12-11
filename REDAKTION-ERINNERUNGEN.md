@@ -30,3 +30,10 @@ Stand: 4. Dezember 2026
 - Epochenbilder sind separat auf 16:9 vorbereitet; nicht nochmals automatisch beschneiden.
 - Originale im Detailbild und im Archiv erhalten. Selektive Randkorrektur via `object-view-box` nur in Vorschauen; Browser ohne Unterstützung zeigen den bisherigen Quellausschnitt mit neuer Layoutregel.
 - Neue Bildzuordnungen und Kartenänderungen weiterhin vorab mit der Redaktion abstimmen.
+
+
+## Sammlungen: Chronologie und keine doppelten Ereignisse (11.12.2026)
+- In jeder Sammlung eigene Einträge und automatisch zugeordnete Zeitstrahlkarten chronologisch nach Beginn sortieren; unbestimmte Datierungen ans Ende. Bei Jahresangaben ohne Tagesdatum keine genaueren Daten erfinden.
+- Gleiche Ereignisse nicht als zweite Karte anzeigen: vorhandene `karte`-IDs in Sammlungs- und Personeneinträgen verknüpfen; zusätzliche Texte, Bilder und Zeitachsenlinks in der aufklappbaren Vertiefung behalten.
+- Schulleitersammlung: unterschiedliche Amtszeiten derselben Person sind historische Einträge und bleiben erhalten; die automatisch zugeordneten Schulleiterkarten sind in die Personeneinträge integriert. Keine Originalkarten aus der Zeitachse löschen.
+- Schulleiterbilder dürfen nicht in ein festes Querformat gezwungen werden; vollständige Köpfe in Liste und Kartenansicht schützen.
