@@ -64,9 +64,6 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <main class="start-main">
 <h2>neun Epochen – tippe eine an</h2>
 <div class="kacheln">{''.join(kacheln)}</div>
-<h2>Sammlungen – mit einem Klick</h2>
-<p class="klein">Jede Sammlung ist zugleich ein Teil der Ausstellung im Raum. Ihr Symbol steht auch auf den Karten der Zeitachse und der großen Wand.</p>
-<div class="kacheln sammlungs-kacheln">{SAMMEL}</div>
 <section class="einleitung">
 <div class="e-text">
 <div class="e-start">
@@ -91,6 +88,10 @@ index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VER
 <div class="e-knoepfe"><a class="btn gross" href="erinnern.html">Erinnerung oder Foto einsenden</a><a class="btn hell" href="sammlung.html#toiletten">zur Sammlung „Toiletten“</a></div>
 </div>
 </section>
+<h2>Sammlungen – mit einem Klick</h2>
+<p class="klein">Jede Sammlung ist zugleich ein Teil der Ausstellung im Raum. Ihr Symbol steht auch auf den Karten der Zeitachse und der großen Wand.</p>
+<div class="kacheln sammlungs-kacheln">{SAMMEL}</div>
+
 <h2>drei Ebenen</h2>
 <div class="ebenen">
 <div class="ebene s"><span><img src="img/ebenen/ggv.svg" alt="Logo des Gymnasiums Georgianum"></span><b>die Schule</b></div>

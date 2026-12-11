@@ -854,13 +854,32 @@
           "titel": "1000 Bücher im Kirchturm",
           "text": "Im Herbst 1944 habe die Schule ihre alte Gymnasialbibliothek mit rund 1000 Bänden ins unterste Geschoss des Turms der Pfarrkirche gebracht, berichtet Schulleiter Pennekamp 1952. Beim Luftangriff am 21. März 1945 sei der Turm eingestürzt und das Gewölbe habe die Bücher begraben; im Frühjahr 1946 habe man sie unversehrt geborgen. Welche Bände heute noch zum Altbestand der Schule gehören, ist offen.",
           "quelle": "Pennekamp: Das Städtische Progymnasium Georgianum in Vreden im zweiten Weltkrieg und in den ersten Nachkriegsjahren, in: Vredener Festbuch (1952), S. 122 f. (mit Vorbehalt: Bericht des damaligen Schulleiters)"
+        },
+        {
+          "zeit": "1863",
+          "titel": "Die Schulglocke vom Kirchplatz",
+          "text": "Die Schulglocke wurde 1863 von Petit & Edelbrock gegossen. Bis 1945 hing sie im Dachreiter der alten Schule am Kirchplatz und läutete den Unterrichtsbeginn und das Pausenende ein. Sie überstand die Zerstörung des Schulgebäudes im März 1945 weitgehend unbeschädigt. Über das Hamaland-Museum gelangte sie in den 1970er-Jahren als Leihgabe ins Glockenmuseum Gescher; in den 1980er-Jahren kehrte sie in das Georgianum zurück. Ihr unterer Durchmesser beträgt 32,5 cm, ihr Gewicht etwa 25–30 kg. Die Inschrift „Omnia ad majorem Dei gloriam“ bedeutet „Alles zur größeren Ehre Gottes“. Ein Eichenlaubfries schmückt die Glocke.",
+          "bild": "img/glocke1863-abb83-titel.jpg",
+          "bildquelle": "Josef Lepping, Hermann Terhalle, Markus Trautmann: Studien zur neueren Kirchengeschichte Vredens, Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde, Bd. 78, S. 156–158, S. 158, Abb. 83 (Bildausschnitt aus dem vorgelegten Scan).",
+          "quelle": "Josef Lepping, Hermann Terhalle, Markus Trautmann: Studien zur neueren Kirchengeschichte Vredens, Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde, Bd. 78, S. 156–158.",
+          "karte": [
+            "S-1863"
+          ],
+          "weitereBilder": [
+            {
+              "bild": "img/glocke1863.jpg",
+              "titel": "Die Glocke im heutigen Schulbestand",
+              "quelle": "Foto Gymnasium Georgianum"
+            }
+          ]
         }
       ],
       "titelbild": {
-        "bild": "img/glocke1863.jpg",
-        "alt": "Schulglocke von 1863",
+        "bild": "img/glocke1863-abb83-titel.jpg",
+        "alt": "Schulglocke von 1863 mit vollständigem Glockenkörper, Abb. 83",
         "frage": "Fundstücke aus 350 Jahren",
-        "pos": "center 87%"
+        "pos": "center",
+        "quelle": "Josef Lepping, Hermann Terhalle, Markus Trautmann: Studien zur neueren Kirchengeschichte Vredens, Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde, Bd. 78, S. 156–158, Abb. 83"
       }
     },
     {
@@ -1580,6 +1599,21 @@
           "bild": "img/undatiert-innenhof-brunnen.jpg",
           "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen.",
           "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen."
+        },
+        {
+          "zeit": "Januar/Februar 2025",
+          "titel": "Matinee 2025",
+          "text": "Die musikalische Tradition von 1977 wird fortgesetzt: Unterstufenchor, Schulchor, Schulorchester, Schülerbands und Solistinnen und Solisten gestalten zwei Aufführungen in der Aula. Michael Röttger begleitet und leitet die Vorbereitung.",
+          "bild": "https://www.gymnasium-vreden.de/wp-content/uploads/2025/02/Unterstufenchor-scaled.jpg",
+          "bildquelle": "Gymnasium Georgianum, Schulhomepage, „Ein musikalisches Highlight am GGV!“, 4.2.2025, Unterstufenchor: https://www.gymnasium-vreden.de/ein-musikalisches-highlight-am-ggv/",
+          "weitereBilder": [
+            {
+              "bild": "https://www.gymnasium-vreden.de/wp-content/uploads/2025/02/Schulorchester-300x225.jpg",
+              "titel": "Schulorchester bei der Matinee 2025",
+              "quelle": "Gymnasium Georgianum, Schulhomepage, 4.2.2025: https://www.gymnasium-vreden.de/ein-musikalisches-highlight-am-ggv/"
+            }
+          ],
+          "quelle": "Gymnasium Georgianum, „Ein musikalisches Highlight am GGV!“, 4.2.2025: https://www.gymnasium-vreden.de/ein-musikalisches-highlight-am-ggv/"
         }
       ],
       "untertitel": "Kunst im Schulhaus, Bühne, Big Band, Schülerzeitung",
@@ -1987,7 +2021,9 @@
           "zeit": "seit 2009",
           "titel": "Hengelo: Englisch als Brücke",
           "text": "Die bilingualen siebten Klassen arbeiten jedes Jahr mit einer Partnerschule in Hengelo an einem Biologie-Erdkunde-Projekt. Weil die Vredener noch kein Niederländisch und die Niederländer noch kein Deutsch können, reden alle Englisch – vorher lernt man sich per WhatsApp kennen.",
-          "quelle": "Website Gymnasium Georgianum, Berichte vom 10.6.2023, 6.6.2025, 15.6.2026; Seite „Bilingualer Bildungsgang“"
+          "quelle": "Website Gymnasium Georgianum, Berichte vom 10.6.2023, 6.6.2025, 15.6.2026; Seite „Bilingualer Bildungsgang“",
+          "bild": "https://www.gymnasium-vreden.de/wp-content/uploads/2025/06/bili-Austausch-2025-Pizza-300x300.jpg",
+          "bildquelle": "Gymnasium Georgianum, Foto vom bilingualen Austausch mit Hengelo 2025, Bericht „Getting to know each other across borders“, 6.6.2025 (Schulhomepage, Monatsarchiv): https://www.gymnasium-vreden.de/2025/06/"
         },
         {
           "zeit": "26.11.2010",
@@ -2106,7 +2142,9 @@
           "zeit": "2024 · 2025",
           "titel": "Nieuwegein: zwei zu eins",
           "text": "Die bilingualen Klassen tauschen sich mit dem Anna van Rijn College in Nieuwegein aus. 2024 sind es 44 Vredener und nur 23 Gäste – also teilen sich je zwei einen Austauschpartner.",
-          "quelle": "Website Gymnasium Georgianum, Berichte vom 24.6.2024 und 8.6.2025; Seite „Austausche“"
+          "quelle": "Website Gymnasium Georgianum, Berichte vom 24.6.2024 und 8.6.2025; Seite „Austausche“",
+          "bild": "https://www.gymnasium-vreden.de/wp-content/uploads/2025/06/IMG_1004-225x300.jpg",
+          "bildquelle": "Gymnasium Georgianum, Foto aus dem Bericht „Exchange GGV – AvR Nieuwegein“, 8.6.2025: https://www.gymnasium-vreden.de/exchange-ggv-avr-nieuwegein/"
         },
         {
           "zeit": "Okt. 2024",
