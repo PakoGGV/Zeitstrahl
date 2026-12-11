@@ -44,8 +44,10 @@
     }
     // Einträge der Sammlung und Karten des Zeitstrahls: eine gemeinsame, chronologische Folge
     const karten = kartenVon(s);
-    const alle = (s.eintraege || []).map(e => ({ j: jahr(e.zeit), n: eintrag(e) }))
-      .concat(karten.map(c => ({ j: c.x, n: karteEintrag(c, s) })));
+    // Ein Eintrag mit „karte“ erzählt dieselbe Geschichte wie eine Zeitstrahlkarte: Dann steht nur der Eintrag da, mit Link zur Karte.
+    const verbunden = new Set((s.eintraege || []).flatMap(e => e.karte || []));
+    const alle = (s.eintraege || []).map(e => ({ j: jahr(e.zeit), n: eintrag(e, s) }))
+      .concat(karten.filter(c => !verbunden.has(c.id)).map(c => ({ j: c.x, n: karteEintrag(c, s) })));
     if (alle.length) {
       const g = el('div', 's-raster');
       alle.map((a, i) => (a.i = i, a)).sort((a, b) => a.j - b.j || a.i - b.i).forEach(a => g.append(a.n));
@@ -76,9 +78,12 @@
   function karteEintrag(c, s) {
     const k = eintrag({ bild: c.img || '', bildquelle: c.cap || '', titel: '', zeit: c.year, text: c.text, quelle: '' });
     const fc = k.querySelector('figcaption'); fc.lastChild.remove(); const b = fc.querySelector('b'); if (b && !b.textContent) b.remove();
+    fc.append(zeitachsenLink(c.id, s)); return k;
+  }
+  function zeitachsenLink(id, s) {
     const a = el('a', 's-zs-link', 'auf der Zeitachse zeigen');
-    a.href = 'zeitachse.html#zeige=' + encodeURIComponent(c.id) + '&titel=' + encodeURIComponent(s.titel.replace(/­/g, ''));
-    fc.append(a); return k;
+    a.href = 'zeitachse.html#zeige=' + encodeURIComponent(id) + '&titel=' + encodeURIComponent(s.titel.replace(/­/g, ''));
+    return a;
   }
   function einladung(s) {
     const b = el('div', 's-erinnern');
@@ -100,7 +105,7 @@
       box.append(k);
     });
   }
-  function eintrag(e) {
+  function eintrag(e, s) {
     const k = el('figure', 's-karte');
     if (e.bild) { const im = el('img'); im.src = e.bild; im.alt = e.titel; im.loading = 'lazy'; k.append(im); }
     if (e.bild && e.bildquelle) k.append(el('span', 's-quelle', 'Bild: ' + e.bildquelle));
@@ -109,6 +114,7 @@
     c.append(el('span', 's-zeit', e.zeit)); c.append(el('b', '', e.titel));
     if (e.text) c.append(el('span', 's-text', e.text));
     c.append(el('span', 's-quelle', 'Quelle: ' + (e.quelle || '–')));
+    if (s && e.karte && e.karte.length && typeof CARDS !== 'undefined' && CARDS.some(x => x.id === e.karte[0])) c.append(zeitachsenLink(e.karte[0], s));
     k.append(c); return k;
   }
   function fotosZeigen(key) {

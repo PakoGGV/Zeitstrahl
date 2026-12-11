@@ -253,7 +253,10 @@
           "zeit": "Oktober 1982",
           "titel": "der naturwissenschaftliche Trakt",
           "text": "In anderthalb Jahren entsteht ein Erweiterungsbau mit je drei Räumen für Biologie, Chemie und Physik und sechs Klassenräumen; er kostet rund 4,1 Millionen DM, drei Viertel davon zahlt das Land. Bei der Einweihung sagt der Bürgermeister, die Erweiterung gebe dem Georgianum größere Ausstrahlung. Als Kunst am Bau beschließt der Rat eine 2,30 Meter hohe Diskusscheibe aus Edelstahl, die sich im Wind drehen soll – nach heftigem Streit um die 30 000 DM.",
-          "quelle": "Ruhr-Nachrichten Nr. 266, 14.11.1981; Ruhr-Nachrichten Nr. 235, 9.10.1982; Ruhr-Nachrichten, Oktober 1982 (Einweihung)"
+          "quelle": "Ruhr-Nachrichten Nr. 266, 14.11.1981; Ruhr-Nachrichten Nr. 235, 9.10.1982; Ruhr-Nachrichten, Oktober 1982 (Einweihung)",
+          "karte": [
+            "S-1982b"
+          ]
         },
         {
           "zeit": "Dezember 1983",
@@ -290,6 +293,12 @@
           "text": "Der Haupteingang des Gebäudes, das die Schule 1952 bezogen hat, mit dem Schriftzug „Gymnasium Georgianum“. Rechts neben der Tür hängt die Bronzetafel von 1977.",
           "quelle": "Foto Dezember 2026",
           "bild": "img/eingang-2026.jpg"
+        },
+        {
+          "zeit": "2008 · 2009",
+          "titel": "Strom vom Schuldach",
+          "text": "Der Rat beschließt 2008, Dachflächen des Georgianums an Investoren für eine Photovoltaikanlage zu verpachten. Im Oktober 2008 schließt ein Unternehmen aus Heek den Vertrag: 520 Quadratmeter auf dem Flachdach und zwei Steildächer mit je rund 300 Quadratmetern, zusammen mehr als 1100 Quadratmeter. Als „Multiplikatorenanlage“ mit Schautafeln soll sie Schülerinnen und Schülern die Technik zeigen. Weil der Versorger erst eine Trafostation umbauen muss, verschiebt sich der Bau ins Jahr 2009.",
+          "quelle": "Münsterland Zeitung, 25.4.2008 („Energie vom Schuldach?“) und 28.10.2008 („Strom aus Sonne auf mehr als 1100 Quadratmetern“), Pressespiegel des Georgianums 2007/08 und 2008/09"
         }
       ]
     },
@@ -304,7 +313,10 @@
           "titel": "Disputation: gelehrter Streit auf Latein",
           "text": "Ein Schüler verteidigte öffentlich eine These, ein anderer griff sie an. Erhalten ist das Titelblatt einer Disputationsschrift.",
           "bild": "img/disputation1767.jpg",
-          "quelle": "Disputationsschrift vom 14.9.1767, Landesmuseum Münster; abgebildet in Terhalle (1977); Erläuterung: Terhalle (1977), S. 19–20"
+          "quelle": "Disputationsschrift vom 14.9.1767, Landesmuseum Münster; abgebildet in Terhalle (1977); Erläuterung: Terhalle (1977), S. 19–20",
+          "karte": [
+            "S-1767"
+          ]
         },
         {
           "zeit": "1769",
@@ -329,7 +341,10 @@
           "zeit": "1825",
           "titel": "Preise für die Besten",
           "text": "Die „Vertheilung der Prämien“ von 1825 nennt die Fächer der preußischen Reform: Deutsch, Geschichte der Griechen und Römer, Geographie, Naturlehre, Schönschreiben …",
-          "quelle": "Handschrift im Schulbesitz"
+          "quelle": "Handschrift im Schulbesitz",
+          "karte": [
+            "S-1825"
+          ]
         },
         {
           "zeit": "1862",
@@ -350,7 +365,10 @@
           "titel": "Klassenfoto der Rektoratschule",
           "text": "Nur Jungen, alle mit Schülermütze – Vorbild für das Klassenzimmer um 1900.",
           "bild": "img/klassenfoto1898.jpg",
-          "quelle": "Terhalle (1977), Abb. 10"
+          "quelle": "Terhalle (1977), Abb. 10",
+          "karte": [
+            "S-1898"
+          ]
         },
         {
           "zeit": "um 1900",
@@ -364,7 +382,10 @@
           "titel": "Schulbank und Stehpult",
           "text": "Möbel aus dem Schulbesitz für das Klassenzimmer um 1900.",
           "bild": "img/schulbank.jpg",
-          "quelle": "Exponate im Schulbesitz"
+          "quelle": "Exponate im Schulbesitz",
+          "karte": [
+            "S-1900"
+          ]
         },
         {
           "zeit": "1920er/30er",
@@ -384,7 +405,10 @@
           "text": "Am 13.3.1936 schrieb der jüdische Obertertianer Fritz Mogendorff seinen Prüfungsaufsatz: Wie lässt Schiller seinen Tell nicht als Meuchelmörder erscheinen? Sein Deutschlehrer Heinrich Sutor gab ihm „gut“. Terhechte liest den Aufsatz auch als Hinweis auf die Lage seiner eigenen Familie.",
           "quelle": "Terhechte (2008), S. 696–698, Abb. 4; Kopie im Archiv des Gymnasiums Georgianum",
           "bild": "img/tellarbeit1936.jpg",
-          "bildquelle": "Kopie im Archiv des Gymnasiums Georgianum"
+          "bildquelle": "Kopie im Archiv des Gymnasiums Georgianum",
+          "karte": [
+            "S-1936b"
+          ]
         },
         {
           "zeit": "1937–1939",
@@ -443,7 +467,10 @@
           "titel": "Informatik mit sechs Apple IIe",
           "text": "Die Stadt gibt das Geld, im Mai 1984 bestellt die Schule sechs Apple IIe mit Monitor und Doppel-Diskettenlaufwerk und einen Drucker Epson FX-80. Im Schuljahr 1984/85 wählen 73 von 93 Schülerinnen und Schülern der Stufe 11 das neue Fach Informatik; programmiert wird in Basic und Pascal, und jeder bekommt eine eigene Diskette. 1987 wird Informatik erstmals im Abitur geprüft. Ein Apple IIe aus dieser Zeit ist erhalten.",
           "bild": "img/apple-iie.jpg",
-          "quelle": "Ruhr-Nachrichten, Januar 1985; Fachschaft Informatik, Bericht vom 26.10.1985; Ruhr-Nachrichten, 30.12.1987; Exponat im Schulbesitz"
+          "quelle": "Ruhr-Nachrichten, Januar 1985; Fachschaft Informatik, Bericht vom 26.10.1985; Ruhr-Nachrichten, 30.12.1987; Exponat im Schulbesitz",
+          "karte": [
+            "S-1980"
+          ]
         },
         {
           "zeit": "Januar 1984",
@@ -541,7 +568,10 @@
           "zeit": "1799",
           "titel": "„goldene Bücher“ für die Besten",
           "text": "„Goldene Bücher“ als Prämien, gestiftet von der Stadt; bei Gleichstand entschied das Los.",
-          "quelle": "Groeteken (1922), S. 17–27; Terhalle (1977), S. 20–21"
+          "quelle": "Groeteken (1922), S. 17–27; Terhalle (1977), S. 20–21",
+          "karte": [
+            "S-1799"
+          ]
         },
         {
           "zeit": "1824",
@@ -585,33 +615,49 @@
           "zeit": "2.6.1962",
           "titel": "ein Drachentöter fürs Foyer",
           "text": "Mit Schulchor, Schulorchester und einer Festansprache von Schulleiter Maessen übergibt das Progymnasium das neue Wandgemälde des heiligen Georg im Foyer.",
-          "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962"
+          "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962",
+          "karte": [
+            "S-1962"
+          ]
         },
         {
           "zeit": "8.9.1965",
           "titel": "endlich Vollgymnasium",
           "text": "Schule und Stadt feiern den Ausbau zum Vollgymnasium.",
-          "quelle": "Terhalle (1977), S. 40; Zeitungsartikel in der Zeller-Chronik"
+          "quelle": "Terhalle (1977), S. 40; Zeitungsartikel in der Zeller-Chronik",
+          "karte": [
+            "S-1965"
+          ]
         },
         {
           "zeit": "1968–1970",
           "titel": "Abitur mit Kutsche",
           "text": "1968 legen vier Oberprimaner das erste Abitur in Vreden ab, 1969 dreizehn – darunter acht junge Frauen, die ersten Abiturientinnen der Schule. Nach der Feierstunde geht es mit der Kutsche durch die Stadt zum Rathaus, wo sich alle ins Goldene Buch eintragen. 1970 wählt die Abiturientia Fausts „Da steh’ ich nun, ich armer Tor“ zum Wahlspruch, 1971 tragen 27 Primanerinnen und Primaner Abiturmützen.",
           "bild": "img/zeller-chronik.jpg",
-          "quelle": "Zeller-Chronik 1961–1970, Bd. I; Ahauser Kreiszeitung, Juni 1969, 19.6.1970 und 15.5.1971"
+          "quelle": "Zeller-Chronik 1961–1970, Bd. I; Ahauser Kreiszeitung, Juni 1969, 19.6.1970 und 15.5.1971",
+          "karte": [
+            "S-1968",
+            "S-1969"
+          ]
         },
         {
           "zeit": "25.9.–2.10.1977",
           "titel": "Schulkirmes zum 300. Geburtstag",
           "text": "Zum Auftakt der Festwoche verwandeln Schülerinnen und Schüler die Schule in einen Rummelplatz: Wurfbuden, Ponyreiten, Karussell, Mäuserennen, Kino und Disco – eine Unterstufenklasse baut sogar eine Geisterbahn. Abends lädt die SMV zum Tanz ins Foyer.",
           "quelle": "Vredener Anzeiger, 29.9.1977",
-          "bild": "img/schulkirmes1977.jpg"
+          "bild": "img/schulkirmes1977.jpg",
+          "karte": [
+            "S-1977b"
+          ]
         },
         {
           "zeit": "1982 · 1985 · 1987",
           "titel": "mit dem Sonderzug auf Wandertag",
           "text": "Zum Schulausflug chartert die Schule Sonderzüge der Bundesbahn. Am 13. Mai 1982 fährt ein Zug mit 14 Wagen ab Vreden nach Winterberg ins Sauerland – vermutlich der längste Personenzug in der 80-jährigen Geschichte der Westfälischen Nordbahn; die Fahrt kostet für Schülerinnen und Schüler 19 DM. Am 12. Juni 1985 geht es wieder bis Winterberg, im Juni 1987 gemeinsam mit der Owweringschule Stadtlohn ins Rheinland – mehr als 1000 Schülerinnen und Schüler in 15 Wagen, der höchstzulässigen Zahl.",
-          "quelle": "Ruhr-Nachrichten, 24.4.1982 und 15.5.1982; Ruhr-Nachrichten, Juni 1985; Ruhr-Nachrichten, 3.6.1987"
+          "quelle": "Ruhr-Nachrichten, 24.4.1982 und 15.5.1982; Ruhr-Nachrichten, Juni 1985; Ruhr-Nachrichten, 3.6.1987",
+          "karte": [
+            "S-1982"
+          ]
         },
         {
           "zeit": "Juni 1983",
@@ -635,13 +681,19 @@
           "zeit": "6.7.2002",
           "titel": "Festakademie zum 325-jährigen Bestehen",
           "text": "Festakademie in der Aula mit Streicherquintett und Tanztheater, danach Kunstausstellung der Ehemaligen, Schulführungen und ein Festabend im Innenhof. Zum Abschluss der Jubiläumsfeiern gibt es ein Schulfest; der Erlös geht an Schulen für afghanische Flüchtlingskinder.",
-          "quelle": "Münsterland Zeitung, 5.7.2002; Borkener Zeitung, 8.7.2002"
+          "quelle": "Münsterland Zeitung, 5.7.2002; Borkener Zeitung, 8.7.2002",
+          "karte": [
+            "S-2002"
+          ]
         },
         {
           "zeit": "26.–27.11.2010",
           "titel": "Europa-Schulfest zum 333. Geburtstag",
           "text": "Feierstunde zur Auszeichnung als Europaschule, ein Nachmittag für Grundschulkinder, ein Partnerschaftsabend mit den Partnern der Schule und am Samstag ein Tag der offenen Tür.",
-          "quelle": "Programm „333 Jahre Georgianum Vreden – Europa-Schulfest“"
+          "quelle": "Programm „333 Jahre Georgianum Vreden – Europa-Schulfest“",
+          "karte": [
+            "S-2010"
+          ]
         }
       ],
       "untertitel": "Prämien, Kommers und Schulkirmes"
@@ -752,7 +804,10 @@
           "zeit": "2025 · 2026",
           "titel": "die neue Dreifachsporthalle",
           "text": "Grundstein mit Zeitkapsel im Februar 2025, Eröffnung im September 2026: mehr Platz für den Sportunterricht.",
-          "quelle": "Münsterland Zeitung, 6.2.2025, 14.9.2026 und 17.10.2026"
+          "quelle": "Münsterland Zeitung, 6.2.2025, 14.9.2026 und 17.10.2026",
+          "karte": [
+            "S-2025"
+          ]
         },
         {
           "zeit": "Undatiert",
@@ -797,7 +852,10 @@
           "titel": "Schultheater „Martialis“",
           "text": "51 Schüler spielen mit, 15 davon aus Holland; eingeübt vom Musik- und Tanzmeister Balthasar Soentgen.",
           "bild": "img/martialis1769.jpg",
-          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Groeteken (1922), S. 27"
+          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Groeteken (1922), S. 27",
+          "karte": [
+            "S-1767"
+          ]
         },
         {
           "zeit": "16.–19.6.1965",
@@ -822,7 +880,10 @@
           "zeit": "2.10.1977",
           "titel": "die erste Matinee",
           "text": "Am Sonntagvormittag zum Abschluss der Festwoche zum 300-jährigen Bestehen lädt die Schule in die Aula. Laut Bericht hätten Schulorchester, Schulchor, Solistinnen und Solisten, der Madrigalchor und die Sängervereinigung Borken musiziert – 120 Stimmen in Mozarts Kantate „Dir, Seele des Weltalls“ –, und bei „Oh happy day“ habe der Saal mitgeklatscht. Der Bericht wünscht sich eine Wiederholung; 2017 zählt die Zeitung die 40. Matinee.",
-          "quelle": "Festprogramm 1977 (Sonntag, 2.10.1977, 11 Uhr); „Eine festliche musikalische Matinee“, Typoskript eines Presseberichts (1977); Münsterland Zeitung, 31.1.2017"
+          "quelle": "Festprogramm 1977 (Sonntag, 2.10.1977, 11 Uhr); „Eine festliche musikalische Matinee“, Typoskript eines Presseberichts (1977); Münsterland Zeitung, 31.1.2017",
+          "karte": [
+            "S-1978"
+          ]
         },
         {
           "zeit": "29.9.1977",
@@ -1053,7 +1114,10 @@
           "zeit": "1640 · 17. Jh.",
           "titel": "ein Kloster für die Mission über der Grenze",
           "text": "Die Äbtissin des Vredener Damenstifts habe schon länger daran gedacht, von Vreden aus katholische Priester nach Holland zu senden, wo der katholische Gottesdienst verboten war, schreibt Groeteken; dafür habe sie Franziskaner nach Vreden holen wollen – den Orden, der später das Gymnasium führt. Die Vredener Patres hätten die Katholiken in der Twente und in Overijssel betreut, oft in weltlicher Kleidung und in wechselnden Häusern. Ein Blatt im erzbischöflichen Archiv Utrecht nenne Enschede, Delden, Goor, Borne, Hengelo und Rijssen.",
-          "quelle": "Groeteken (1922), Abschnitt Franziskanerkloster"
+          "quelle": "Groeteken (1922), Abschnitt Franziskanerkloster",
+          "karte": [
+            "V-1640"
+          ]
         },
         {
           "zeit": "1647",
@@ -1065,7 +1129,10 @@
           "zeit": "31.10.1677",
           "titel": "eine Schule für „die näheren Nachbarn“",
           "text": "Fürstbischof Christoph Bernhard von Galen erlaubt in der Gründungsurkunde eine Schule nicht nur für die Vredener, sondern auch für „die näheren Nachbarn“ und alle, die die Liebe zum Studium nach Vreden ziehe. Er nennt sich darin „Herr in Borculo“, nach einer Herrschaft gleich hinter der Grenze, um die er zweimal gegen die Niederländische Republik Krieg geführt hatte. Vreden habe ein „Missionszentrum“ werden sollen, von dem aus die niederländischen Grenzgebiete für den katholischen Glauben zurückgewonnen werden sollten, schreibt Terhalle; nach Groeteken habe der Fürstbischof bei der Gründung erwartet, dass Schüler aus Holland kämen.",
-          "quelle": "Gründungsurkunde vom 31.10.1677 (lateinischer Text in Groeteken 1922, Anhang Nr. 9, S. 55); Terhalle (1977), S. 16–17; Groeteken (1922), S. 20"
+          "quelle": "Gründungsurkunde vom 31.10.1677 (lateinischer Text in Groeteken 1922, Anhang Nr. 9, S. 55); Terhalle (1977), S. 16–17; Groeteken (1922), S. 20",
+          "karte": [
+            "S-1677"
+          ]
         },
         {
           "zeit": "18. Jahrhundert",
@@ -1084,7 +1151,10 @@
           "titel": "15 Holländer auf der Bühne",
           "text": "Beim Schultheater „Martialis“ spielen 51 Schüler mit, 15 davon aus Holland.",
           "bild": "img/martialis1769.jpg",
-          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Zahlen nach Groeteken (1922), S. 27"
+          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Zahlen nach Groeteken (1922), S. 27",
+          "karte": [
+            "S-1767"
+          ]
         },
         {
           "zeit": "1794–1796",
@@ -1102,31 +1172,48 @@
           "zeit": "1811–1815",
           "titel": "„sogar aus Amsterdam, Rotterdam und dem Haag“",
           "text": "In einem Bericht vom 23. Januar 1815 schreibt die Stadtverwaltung, das Gymnasium sei früher eines der berühmtesten im Münsterland gewesen und vor allem von Holländern besucht worden, „sogar aus Amsterdam, Rotterdam und dem Haag“; zeitweise hätten bis zu 100 Studenten hier gelernt. Die Besetzung Hollands durch die Franzosen und deren Wehrpflicht hätten die Zahl schrumpfen lassen, nun seien nur noch elf Schüler da. Den ehemaligen Franziskanern sei zum Teil die Pension verweigert worden, weil man sie als Ausländer betrachtet habe, so Groeteken. Einer der letzten Lehrer, P. Theodebert Georgi, wurde 1814 Kaplan im niederländischen Raalte.",
-          "quelle": "Groeteken (1922), S. 33–34"
+          "quelle": "Groeteken (1922), S. 33–34",
+          "karte": [
+            "S-1811c"
+          ]
         },
         {
           "zeit": "1825 · 1833",
           "titel": "die Holländer gehen – und kommen wieder",
           "text": "Die „Vertheilung der Prämien“ von 1825 nennt unter den Preisträgern Jungen aus Groenlo, Eibergen und Haaksbergen. Im selben Jahr habe ein niederländisches Gesetz alle künftigen Priester ausgeschlossen, die im Ausland zur Schule gingen, schreibt Terhalle – die niederländischen Schüler hätten Vreden daraufhin verlassen. Ab dem 29.3.1833 dürfen sie zurück; elf melden sich sofort, danach stellen Niederländer oft mehr als die Hälfte der Schüler.",
-          "quelle": "Handschrift im Schulbesitz; Terhalle (1977), S. 29; Groeteken (1922), S. 35–40"
+          "quelle": "Handschrift im Schulbesitz; Terhalle (1977), S. 29; Groeteken (1922), S. 35–40",
+          "karte": [
+            "V-1825",
+            "S-1833",
+            "V-1833"
+          ]
         },
         {
           "zeit": "1944/45",
           "titel": "Schanzarbeiter im Schulhaus",
           "text": "In der Endphase des Krieges sind zwangsverpflichtete Niederländer auch in der Oberschule untergebracht. Sie müssen am „Westfalenwall“ schanzen.",
-          "quelle": "Höting/Sodmann (Hg.): Tausend Jahre. Vreden 1933–1945 (2008), S. 945–947"
+          "quelle": "Höting/Sodmann (Hg.): Tausend Jahre. Vreden 1933–1945 (2008), S. 945–947",
+          "karte": [
+            "V-1944"
+          ]
         },
         {
           "zeit": "1962 · 1967",
           "titel": "Kollegiumsausflüge in die Niederlande",
           "text": "Das Kollegium fährt 1962 nach Urk und 1967 nach Harderwijk.",
-          "quelle": "Fotochronik von Karl Zeller, Bd. I (Schulbesitz)"
+          "quelle": "Fotochronik von Karl Zeller, Bd. I (Schulbesitz)",
+          "karte": [
+            "S-1961b"
+          ]
         },
         {
           "zeit": "2.6.1962",
           "titel": "ein Georg aus Amsterdam",
           "text": "Das neue Wandgemälde des heiligen Georg im Foyer stammt von Theo Linnemann, einem gebürtigen Alstätter, der in Amsterdam lebt. In seiner Festansprache erinnert Schulleiter Maessen laut Zeitungsbericht daran, dass die Schule früher einen guten Ruf gehabt habe: Nicht nur Kinder aus dem Kreisgebiet, sondern auch Schüler aus Holland und sogar aus Amsterdam hätten hier die Grundlage für ihre Ausbildung bekommen.",
-          "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962"
+          "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962",
+          "karte": [
+            "S-1962"
+          ]
         },
         {
           "zeit": "1973/74",
@@ -1186,7 +1273,10 @@
           "zeit": "28.–30.8.1989",
           "titel": "Projekttage „Grenzen“",
           "text": "Projekttage unter den Leitthemen „Grenzen“ und „Schule und Umfeld“: Die Fotos im Schulalbum zeigen ein Kartenstudium für eine Fahrradtour und eine Gruppe zum Thema „Rassenschranken in Südafrika“.",
-          "quelle": "Fotoalbum im Schularchiv (Beschriftung der Seite)"
+          "quelle": "Fotoalbum im Schularchiv (Beschriftung der Seite)",
+          "karte": [
+            "S-1989"
+          ]
         },
         {
           "zeit": "1990",
@@ -1282,7 +1372,10 @@
           "zeit": "26.11.2010",
           "titel": "Europaschule",
           "text": "Das Georgianum wird im Düsseldorfer Landtag als Europaschule ausgezeichnet. Zur Begründung zählen Mehrsprachigkeit, bilinguales Lernen und Austauschprogramme. 2016 wird die Auszeichnung um fünf Jahre verlängert; seit 2022 ist das Georgianum auch Erasmus+-Schule.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 16.11.2010, S. 23; 27.11.2010, S. 26; Website Gymnasium Georgianum, Seiten „Europaschule“ und „Erasmus+“, Bericht vom 12.1.2016"
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 16.11.2010, S. 23; 27.11.2010, S. 26; Website Gymnasium Georgianum, Seiten „Europaschule“ und „Erasmus+“, Bericht vom 12.1.2016",
+          "karte": [
+            "S-2010"
+          ]
         },
         {
           "zeit": "2011",
@@ -1338,7 +1431,10 @@
           "text": "Für neu zugewanderte Kinder richtet das Georgianum eine Internationale Klasse ein: Dort sitzt der Junge aus Syrien neben dem Schüler aus Brasilien, die Schülerin aus dem Kosovo neben dem Mädchen aus Afghanistan. Mindestens zwölf Stunden Deutsch pro Woche, Patinnen und Paten aus allen Stufen helfen. Im selben Monat feiern Vredenerinnen und Vredener auf dem Schulhof ein Begegnungsfest mit Geflüchteten.",
           "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 24.11.2015, S. 25; 26.11.2015, S. 26; Website Gymnasium Georgianum, Bericht vom 29.11.2015, Seite „Deutsch als Zielsprache“",
           "bild": "img/internationale-klasse-2020.jpg",
-          "bildquelle": "Gymnasium Georgianum, Internationale Klasse 2020 (nicht 2015)"
+          "bildquelle": "Gymnasium Georgianum, Internationale Klasse 2020 (nicht 2015)",
+          "karte": [
+            "S-2015"
+          ]
         },
         {
           "zeit": "13.12.2015",
@@ -1374,7 +1470,10 @@
           "zeit": "Okt. 2023",
           "titel": "Euregioprofilschule",
           "text": "Regierungspräsident Andreas Bothe überreicht in Winterswijk die Zertifikate: Das Georgianum ist jetzt Euregioprofilschule. Ein Niederländischkurs der Q1 hat dafür einen zweisprachigen Film über seine Kontakte in die Niederlande gedreht.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 7.10.2023, S. 26; Website Gymnasium Georgianum, Bericht vom 13.10.2023"
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 7.10.2023, S. 26; Website Gymnasium Georgianum, Bericht vom 13.10.2023",
+          "karte": [
+            "V-2023"
+          ]
         },
         {
           "zeit": "2024",
@@ -1500,7 +1599,10 @@
           "zeit": "1926",
           "titel": "der Heimatverein",
           "text": "Aus einem Ehemaligentreffen der Schule geht der Heimatverein Vreden hervor.",
-          "quelle": "Zeitstrahl-Karte V-1926; Protokollbuch des Heimatvereins (noch einzusehen)"
+          "quelle": "Zeitstrahl-Karte V-1926; Protokollbuch des Heimatvereins (noch einzusehen)",
+          "karte": [
+            "V-1926"
+          ]
         },
         {
           "zeit": "1968",

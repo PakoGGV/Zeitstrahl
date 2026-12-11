@@ -30,7 +30,7 @@ S-1893 schulleiter
 S-1898 unterricht
 S-1900 unterricht vitrine
 S-1905 vitrine georg
-S-x unterricht spuren
+S-x spuren vitrine
 S-1921 fenster feiern ehemalige
 S-1923 schulleiter fenster
 S-1924 fenster
@@ -41,22 +41,22 @@ S-1937 unterricht
 S-1938c fenster unterricht
 S-1938 fenster
 S-1938b fenster
-S-1940 haus unterricht
-S-1944 unterricht vitrine
+S-1940 unterricht
+S-1944 unterricht
 S-1945 fenster haus
 S-1945b fenster haus
-S-1946 schulleiter fenster haus
+S-1946 schulleiter fenster
 S-1948 schulleiter
 S-1947 fenster ehemalige
 S-1951 haus
 S-1952 haus
 S-1956 schulleiter
 S-1961 unterricht spuren
-S-1961b grenze ehemalige
-S-1962 haus georg feiern grenze
+S-1961b grenze ehemalige vitrine
+S-1962 georg feiern grenze
 S-1963 unterricht
-S-1965 feiern
-S-1968 feiern ehemalige
+S-1965 feiern vitrine
+S-1968 feiern ehemalige vitrine
 S-1969b unterricht
 S-1970b unterricht vitrine
 S-1969 feiern ehemalige
@@ -67,14 +67,14 @@ S-1977 ehemalige
 S-1977b haus feiern kultur
 S-1978 kultur
 S-1981 schulleiter
-S-1980 unterricht spuren
-S-1982 unterricht feiern
-S-1982b haus kultur
-S-1984 sv feiern grenze
+S-1980 unterricht
+S-1982 feiern
+S-1982b haus
+S-1984 sv feiern
 S-1989 grenze
 S-1992 ehemalige
 S-xb unterricht
-S-1997 schulleiter haus
+S-1997 schulleiter
 S-2002 feiern
 S-2002b haus
 S-2010 feiern grenze
@@ -93,7 +93,7 @@ V-1749 grenze
 V-1765 grenze
 V-1804 grenze
 V-1810 fenster grenze
-V-1810b fenster haus
+V-1810b fenster
 V-1825 grenze
 V-1833 grenze
 V-1857 haus
@@ -105,8 +105,8 @@ V-1930 grenze
 V-1938 fenster
 V-1940 grenze
 V-1942 grenze
-V-1944 haus grenze
-V-1945 fenster haus
+V-1944 grenze
+V-1945 fenster
 V-1945b fenster grenze
 V-1952 feiern
 V-1958 grenze
@@ -121,3 +121,6 @@ W-1810b unterricht
 W-1945 fenster
 W-1972 unterricht
 W-1992 grenze
+S-1911 vitrine
+W-1937 unterricht
+W-2005 unterricht
