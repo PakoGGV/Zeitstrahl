@@ -47,8 +47,9 @@
     const karten = kartenVon(s);
     // Ein Eintrag mit „karte“ erzählt dieselbe Geschichte wie eine Zeitstrahlkarte: Dann steht nur der Eintrag da, mit Link zur Karte.
     const verbunden = new Set([...(s.eintraege || []), ...(s.personen || [])].flatMap(e => e.karte || []));
-    const alle = eindeutigeEintraege(s.eintraege || []).map(e => ({ j: jahr(e.sortierdatum || e.zeit), n: eintrag(e, s) }))
-      .concat([...new Map(karten.filter(c => !verbunden.has(c.id)).map(c => [c.id, c])).values()].map(c => ({ j: jahr(c.year), n: karteEintrag(c, s) })));
+    const verwendeteMotive = new Set();
+    const alle = eindeutigeEintraege(s.eintraege || []).map(e => ({ j: jahr(e.sortierdatum || e.zeit), n: eintrag(eintragMitEinmaligenBildern(e, verwendeteMotive), s) }))
+      .concat([...new Map(karten.filter(c => !verbunden.has(c.id)).map(c => [c.id, c])).values()].map(c => ({ j: c.id === 'S-1811c' ? c.x : jahr(c.year), n: karteEintrag(c, s, verwendeteMotive) })));
     if (alle.length) {
       const g = el('div', 's-raster');
       alle.map((a, i) => (a.i = i, a)).sort((a, b) => a.j - b.j || a.i - b.i).forEach(a => g.append(a.n));
@@ -124,8 +125,38 @@
     }
     box.append(detail);
   }
-  function karteEintrag(c, s) {
-    const bilder=bilderDerKarte(c,s),erstes=bilder[0];
+  // Identische Fotos und Bearbeitungsvarianten nicht mehrfach in derselben Sammlung zeigen.
+  const motivAliasse = {
+    'schulbank-holz-freigestellt.svg':'schulbank-holz-original.svg',
+    'schulpult-stahlrohr-freigestellt.svg':'schulpult-stahlrohr-original.svg',
+    'schulfahne-vorderseite.svg':'fahne1905.jpg',
+    'schulfahne-rueckseite-ausschnitt.svg':'schulfahne-rueckseite.svg',
+    'apple-iie-freigestellt.svg':'apple-iie.jpg',
+    'siemens-projektor-ausschnitt.svg':'projektor-siemens.jpg',
+    'glocke-freigestellt.svg':'glocke1863.jpg',
+    'georg-wandbild-ausschnitt.svg':'wandbild-georg-2026.jpg'
+  };
+  function motivSchluessel(bild) {
+    const u = new URL(bild, document.baseURI);
+    if(u.origin !== location.origin) return u.origin + u.pathname;
+    const name = u.pathname.split('/').pop();
+    return motivAliasse[name] || name;
+  }
+  function einmaligeBilder(bilder, benutzt) {
+    return bilder.filter(b => {
+      if(!b || !b.bild) return false;
+      const key = motivSchluessel(b.bild);
+      if(benutzt.has(key)) return false;
+      benutzt.add(key); return true;
+    });
+  }
+  function eintragMitEinmaligenBildern(e, benutzt) {
+    const bilder = einmaligeBilder([...(e.bild?[{bild:e.bild,quelle:e.bildquelle}]:[]),...(e.weitereBilder||[])], benutzt);
+    const erstes = bilder[0];
+    return {...e,bild:erstes?.bild||'',bildquelle:erstes?[erstes.titel,erstes.quelle].filter(Boolean).join(' – '):'',weitereBilder:bilder.slice(1)};
+  }
+  function karteEintrag(c, s, benutzt) {
+    const bilder=einmaligeBilder(bilderDerKarte(c,s),benutzt),erstes=bilder[0];
     const k = eintrag({ bild: erstes?.bild || '', bildquelle: erstes?[erstes.titel,erstes.quelle].filter(Boolean).join(' – '):'', weitereBilder: bilder.slice(1), titel: '', zeit: c.year, text: c.text, quelle: '' },s);
     if(s.key==='haus')k.classList.add('s-gebaeude');
     const fc = k.querySelector('figcaption'); fc.lastChild.remove(); const b = fc.querySelector('b'); if (b && !b.textContent) b.remove();

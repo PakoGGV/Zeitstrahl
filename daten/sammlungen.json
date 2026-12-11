@@ -161,8 +161,6 @@
           "name": "Dr. Heinrich Pennekamp",
           "rolle": "wieder Schulleiter nach Ratsbeschluss vom 11.10.1948, ab Ostern 1949 des Progymnasiums. Er scheidet mit Erreichen der Altersgrenze aus; geboren am 12.10.1889, also wohl um 1954.",
           "beleg": "Terhechte (2008), S. 720; Terhalle (1977), S. 36",
-          "bild": "img/pennekamp.jpg",
-          "bildquelle": "Stadtarchiv Vreden (abgebildet bei Terhechte 2008, S. 689)",
           "karte": [
             "S-1948"
           ]
@@ -1059,11 +1057,12 @@
           "zeit": "um 1900",
           "titel": "Schulbank und Stehpult",
           "text": "Möbel aus dem Schulbesitz für das Klassenzimmer um 1900.",
-          "bild": "img/schulbank.jpg",
+          "bild": "img/exponate/schulbank-holz-original.svg",
           "quelle": "Exponate im Schulbesitz",
           "karte": [
             "S-1900"
-          ]
+          ],
+          "bildquelle": "Originalaufnahme aus dem Exponatbestand; Bauart um 1900, genaues Einsatzjahr unbekannt."
         },
         {
           "zeit": "1920er/30er",
@@ -1154,6 +1153,13 @@
           "quelle": "Ruhr-Nachrichten, Januar 1985; Fachschaft Informatik, Bericht vom 26.10.1985; Ruhr-Nachrichten, 30.12.1987; Exponat im Schulbesitz",
           "karte": [
             "S-1980"
+          ],
+          "weitereBilder": [
+            {
+              "bild": "img/exponate/commodore-pc10-freigestellt.svg",
+              "titel": "Commodore PC 10-III, späteres Gerät im Schulbestand",
+              "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+            }
           ]
         },
         {
@@ -1205,6 +1211,119 @@
         "alt": "Klassenfoto 1898/99",
         "frage": "vom Lateinunterricht zum Computer",
         "pos": "center"
+      },
+      "kartenBilder": {
+        "S-1759": [],
+        "S-1767": [
+          {
+            "bild": "img/martialis1769.jpg",
+            "quelle": "Theaterzettel „Martialis“, 25./26.9.1769 (Festschrift 1977)"
+          }
+        ],
+        "S-1799": [],
+        "S-1820b": [
+          {
+            "bild": "img/amtsblatt1820.jpg",
+            "quelle": "Amtsblatt der Regierung Münster, 6.12.1820"
+          }
+        ],
+        "S-1825": [
+          {
+            "bild": "img/1825-08-31-praemienverzeichnis-titelblatt.jpg",
+            "quelle": "Titelblatt: „Vertheilung der Prämien am Progymnasium zu Vreden“, 31. August 1825. Handschrift im Schulbesitz; Aufnahme: Gymnasium Georgianum."
+          }
+        ],
+        "S-1842": [],
+        "S-1869": [
+          {
+            "bild": "img/jahresbericht1870-festschrift1977.jpg",
+            "quelle": "Jahresbericht 1870/71: Unterrichtsverteilung und Schülerstatistik. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 30, Abb. 9; Bildnachweis: Archiv des Gymnasiums."
+          }
+        ],
+        "S-1873": [],
+        "S-1898": [
+          {
+            "bild": "img/klassenfoto1898.jpg",
+            "quelle": "Rektoratschule 1898/99 (Festschrift 1977)"
+          }
+        ],
+        "S-1900": [
+          {
+            "bild": "img/exponate/schulbank-holz-original.svg",
+            "quelle": "Hölzernes Schulpult mit Sitzbank, Originalaufnahme aus dem Schulbestand; Bauart um 1900, genaues Einsatzjahr unbekannt"
+          },
+          {
+            "bild": "img/exponate/stehpult.svg",
+            "quelle": "Stehpult aus dem Schulbestand"
+          }
+        ],
+        "S-1936b": [
+          {
+            "bild": "img/zeugnis-mogendorff1936.jpg",
+            "quelle": "Abgangszeugnis vom 26.3.1936 und Prüfungsarbeit vom 13.3.1936 (Kopien: Archiv Gymnasium Georgianum)"
+          },
+          {
+            "bild": "img/tellarbeit1936.jpg",
+            "quelle": ""
+          }
+        ],
+        "S-1937": [
+          {
+            "bild": "img/schulbank.jpg",
+            "titel": "Historische Holzschulbank aus dem Schulbestand, Vorkriegsbauart; genauer Einsatzzeitraum unbekannt",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          }
+        ],
+        "S-1938c": [
+          {
+            "bild": "img/pruefungsaufsatz1937-a.jpg",
+            "titel": "Prüfungsaufsatz über Geländespiele, 8.3.1937",
+            "quelle": "Kopie im Schularchiv."
+          }
+        ],
+        "S-1940": [],
+        "S-1944": [],
+        "S-1961": [],
+        "S-1963": [],
+        "S-1969b": [],
+        "S-1970b": [
+          {
+            "bild": "img/projektor-siemens.jpg",
+            "quelle": "Siemens-Filmprojektor aus dem Schulbestand; Originalaufnahme"
+          }
+        ],
+        "S-1980": [
+          {
+            "bild": "img/exponate/apple-iie-freigestellt.svg",
+            "quelle": "Apple IIe aus dem Schulbestand, Hintergrund beruhigt"
+          },
+          {
+            "bild": "img/exponate/commodore-pc10-freigestellt.svg",
+            "quelle": "Commodore PC 10-III, Hintergrund beruhigt"
+          },
+          {
+            "bild": "img/tisch1980er.jpg",
+            "quelle": "Schülerkritzeleien auf einem Schultisch der 1980er-Jahre"
+          },
+          {
+            "bild": "img/tisch1980er-stuehle.jpg",
+            "quelle": "Schultisch und Stühle"
+          }
+        ],
+        "S-xb": [],
+        "S-2013": [],
+        "S-xc": [],
+        "S-xe": [],
+        "W-1776": [
+          {
+            "bild": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Fuerstenberg%2C_Franz_von.jpg",
+            "quelle": "Franz von Fürstenberg, Johann Christoph Rincklake (gemeinfrei)"
+          }
+        ],
+        "W-1810b": [],
+        "W-1937": [],
+        "W-1972": [],
+        "W-2005": []
       }
     },
     {
@@ -1244,6 +1363,139 @@
         "frage": "Fundstücke aus 350 Jahren",
         "pos": "center",
         "quelle": "Josef Lepping, Hermann Terhalle, Markus Trautmann: Studien zur neueren Kirchengeschichte Vredens, Beiträge des Heimatvereins Vreden zur Landes- und Volkskunde, Bd. 78, S. 156–158, Abb. 83"
+      },
+      "kartenBilder": {
+        "S-1677": [
+          {
+            "bild": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg/500px-Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg",
+            "quelle": "Christoph Bernhard von Galen, Wolfgang Heimbach 1670 (gemeinfrei)"
+          }
+        ],
+        "S-1759": [],
+        "S-1767": [
+          {
+            "bild": "img/martialis1769.jpg",
+            "quelle": "Theaterzettel „Martialis“, 25./26.9.1769 (Festschrift 1977)"
+          }
+        ],
+        "S-1817": [
+          {
+            "bild": "img/exponate/algebra-1817.svg",
+            "titel": "Algebralehrbuch von 1817",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          },
+          {
+            "bild": "img/exponate/lateinwoerterbuch-1824.svg",
+            "titel": "Lateinwörterbuch von 1824",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          },
+          {
+            "bild": "img/vallauri-progymnasium.jpg",
+            "titel": "Lateinische Literaturgeschichte von Vallauri, 1862",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          }
+        ],
+        "S-1825": [
+          {
+            "bild": "img/1825-08-31-praemienverzeichnis-titelblatt.jpg",
+            "quelle": "Titelblatt: „Vertheilung der Prämien am Progymnasium zu Vreden“, 31. August 1825. Handschrift im Schulbesitz; Aufnahme: Gymnasium Georgianum."
+          }
+        ],
+        "S-x": [
+          {
+            "bild": "img/exponate/vergil-federzeichnungen.svg",
+            "titel": "Geometrische Federzeichnungen in der Vergil-Ausgabe",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          }
+        ],
+        "S-1863": [
+          {
+            "bild": "img/exponate/glocke-freigestellt.svg",
+            "quelle": "Schulglocke von 1863, Hintergrund beruhigt"
+          },
+          {
+            "bild": "img/exponate/glocke-inschrift.svg",
+            "quelle": "Inschrift der Glocke"
+          },
+          {
+            "bild": "img/exponate/glocke-inschrift-zweite-ansicht.svg",
+            "quelle": "Weitere Ansicht der Inschrift"
+          },
+          {
+            "bild": "img/glocke1863-abb83-titel.jpg",
+            "quelle": "Abbildung der Glocke in der Vredener Kirchengeschichte"
+          }
+        ],
+        "S-1869": [
+          {
+            "bild": "img/jahresbericht1870-festschrift1977.jpg",
+            "quelle": "Jahresbericht 1870/71: Unterrichtsverteilung und Schülerstatistik. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 30, Abb. 9; Bildnachweis: Archiv des Gymnasiums."
+          }
+        ],
+        "S-1873": [],
+        "S-1569": [
+          {
+            "bild": "img/exponate/buch-16jh-geoeffnet.svg",
+            "quelle": "Ältestes erhaltenes Buch im Schulbestand, Bleistiftdatierung 1569"
+          },
+          {
+            "bild": "img/exponate/buch-holzdeckel.svg",
+            "quelle": "Holzdeckel mit handschriftlichen Vermerken"
+          },
+          {
+            "bild": "img/exponate/buch-federproben.svg",
+            "quelle": "Federproben im historischen Buch"
+          }
+        ],
+        "S-1900": [
+          {
+            "bild": "img/exponate/stehpult.svg",
+            "titel": "Historisches Stehpult aus Holz; genaues Alter unbekannt",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          }
+        ],
+        "S-1905": [
+          {
+            "bild": "img/exponate/schulfahne-rueckseite-ausschnitt.svg",
+            "titel": "Rückseite der Schulfahne von 1905",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          },
+          {
+            "bild": "img/exponate/schulfahne-detail.svg",
+            "titel": "Detail der Schulfahne",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          }
+        ],
+        "S-1911": [],
+        "S-1961b": [
+          {
+            "bild": "img/zeller-chronik.jpg",
+            "quelle": "Exponat: Zeller-Chronik Band I"
+          }
+        ],
+        "S-1965": [
+          {
+            "bild": "img/1965-09-08-vollgymnasium-blank.jpg",
+            "quelle": "Theo Blank und Bernhard Rosing nach der Feierstunde am 8.9.1965. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 121, Abb. 66; Bildnachweis: Karl Zeller."
+          }
+        ],
+        "S-1968": [
+          {
+            "bild": "img/1968-erstes-abitur.jpg",
+            "quelle": "Erster Abiturjahrgang 1968 mit Gästen und Klassenlehrer. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 43, Abb. 20; Bildnachweis: Dr. Käthe Maessen."
+          },
+          {
+            "bild": "img/1968-abitur-kutschfahrt.jpg",
+            "quelle": "Kutschfahrt der Abiturienten 1968. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 43, Abb. 21; Bildnachweis: Dr. Käthe Maessen."
+          }
+        ],
+        "S-1970b": [
+          {
+            "bild": "img/projektor-siemens.jpg",
+            "titel": "Siemens-Filmprojektor, um 1955",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          }
+        ]
       }
     },
     {
@@ -2061,6 +2313,35 @@
         "alt": "Beschriftete Tischplatte, um 1980",
         "frage": "Kritzeleien aus 350 Jahren",
         "pos": "center"
+      },
+      "kartenBilder": {
+        "S-1817": [
+          {
+            "bild": "img/exponate/cicero-1837.svg",
+            "titel": "Cicero-Ausgabe von 1837 mit Spuren früherer Nutzung",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          },
+          {
+            "bild": "img/exponate/vergil-namenszug.svg",
+            "titel": "Handschriftlicher Namenszug im Vergil-Band",
+            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
+          }
+        ],
+        "S-x": [
+          {
+            "bild": "img/exponate/vergil-federzeichnungen.svg",
+            "quelle": "Federzeichnungen in der Vergil-Ausgabe"
+          },
+          {
+            "bild": "img/matthisson-kritzeleien.jpg",
+            "quelle": "Gesichter und Federproben im Matthisson-Band"
+          },
+          {
+            "bild": "img/exponate/vergil-namenszug.svg",
+            "quelle": "Handschriftlicher Namenszug im Vergil-Band"
+          }
+        ],
+        "S-1961": []
       }
     },
     {
@@ -2316,6 +2597,97 @@
         "alt": "Das Kollegium 1947",
         "frage": "fünf Momente zum Genauer-Hinsehen",
         "pos": "center"
+      },
+      "kartenBilder": {
+        "S-1677b": [],
+        "S-1677c": [],
+        "S-1677": [
+          {
+            "bild": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg/500px-Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg",
+            "quelle": "Christoph Bernhard von Galen, Wolfgang Heimbach 1670 (gemeinfrei)"
+          }
+        ],
+        "S-1811": [
+          {
+            "bild": "img/stadtbrand1811.jpg",
+            "quelle": "Historische Darstellung zum Stadtbrand 1811"
+          }
+        ],
+        "S-1811b": [],
+        "S-1811c": [],
+        "S-1921": [
+          {
+            "bild": "img/heimatfest1921.jpg",
+            "quelle": "„Heimatfest der früheren Vredener Progymnasiasten und Rektoratschüler 1921“ (Foto A. Kleyboldt, Ahaus)"
+          }
+        ],
+        "S-1923": [],
+        "S-1924": [],
+        "S-1936b": [
+          {
+            "bild": "img/zeugnis-mogendorff1936.jpg",
+            "quelle": "Abgangszeugnis vom 26.3.1936 und Prüfungsarbeit vom 13.3.1936 (Kopien: Archiv Gymnasium Georgianum)"
+          },
+          {
+            "bild": "img/tellarbeit1936.jpg",
+            "quelle": ""
+          }
+        ],
+        "S-1936c": [],
+        "S-1938c": [
+          {
+            "bild": "img/pruefungsaufsatz1937-a.jpg",
+            "quelle": "Prüfungsaufsatz vom 8.3.1937: Das Gutachten endet mit „sehr gut“ – gestrichen, darunter „genügend“ (Kopie: Archiv Gymnasium Georgianum)"
+          },
+          {
+            "bild": "img/pruefungsaufsatz1937-b.jpg",
+            "quelle": ""
+          }
+        ],
+        "S-1938": [],
+        "S-1938b": [],
+        "S-1945": [
+          {
+            "bild": "img/1822-progymnasium-kirchplatz.jpg",
+            "titel": "Das alte Schulhaus am Kirchplatz vor seiner Zerstörung",
+            "quelle": "Festschrift 1977, S. 27, Abb. 8; Bildnachweis Dr. Hermann Terhalle."
+          }
+        ],
+        "S-1945b": [
+          {
+            "bild": "img/hj-heim1946.jpg",
+            "quelle": "Das HJ-Heim: Schulgebäude 1946–1952 (Festschrift 1977) und rechts am Widukindstadion (Foto: Walterbusch)"
+          },
+          {
+            "bild": "img/hjheim-stadion.jpg",
+            "quelle": ""
+          }
+        ],
+        "S-1946": [],
+        "S-1947": [
+          {
+            "bild": "img/1947-kollegium.jpg",
+            "quelle": "Das Lehrerkollegium im Jahr 1947. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 60, Abb. 33; Bildnachweis nicht einzeln zugeordnet."
+          }
+        ],
+        "V-1810b": [],
+        "V-1810": [],
+        "V-1920": [],
+        "V-1938": [],
+        "V-1945": [
+          {
+            "bild": "img/schadensplan1945.jpg",
+            "quelle": "Schadensplan des Vredener Ortskerns (Vredener Festbuch 1952): Je dunkler ein Haus, desto schwerer ist es beschädigt."
+          }
+        ],
+        "V-1945b": [],
+        "W-1810": [
+          {
+            "bild": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Painting_of_Napoleon_Bonaparte_by_Jacques-Louis_David%2C_1813.jpg",
+            "quelle": "Napoleon, Jacques-Louis David 1813 (gemeinfrei)"
+          }
+        ],
+        "W-1945": []
       }
     },
     {

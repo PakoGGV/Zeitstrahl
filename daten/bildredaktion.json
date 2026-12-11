@@ -270,12 +270,11 @@
       "img": "img/exponate/glocke-freigestellt.svg",
       "imgs": [
         "img/exponate/glocke-freigestellt.svg",
-        "img/glocke1863.jpg",
         "img/exponate/glocke-inschrift.svg",
         "img/exponate/glocke-inschrift-zweite-ansicht.svg",
         "img/glocke1863-abb83-titel.jpg"
       ],
-      "cap": "Glockenkörper von 1863, Originalaufnahme aus dem Schulbestand, Hintergrund beruhigt | Glocke mit Aufhängung | Detail der Inschrift | Inschrift, zweite Ansicht | Historische Aufnahme: Lepping/Terhalle/Trautmann, S. 158, Abb. 83"
+      "cap": "Schulglocke von 1863, Hintergrund beruhigt | Inschrift der Glocke | Weitere Ansicht der Inschrift | Abbildung der Glocke in der Vredener Kirchengeschichte"
     },
     "S-1569": {
       "text": "Ein Buch, das älter ist als die Schule selbst: Die deutschsprachige Streitschrift wendet sich gegen die „Ketzerey“ und ist dem Passauer Fürstbischof Urban gewidmet. Auf der Seite steht in Bleistift „1569“, im Holzdeckel ein Hinweis auf die Rektoratschule. Wer das Buch schenkte und wann es nach Vreden kam, bleibt offen.",
@@ -299,14 +298,12 @@
     },
     "S-1900": {
       "text": "Auf einer hölzernen Zweierbank sitzen die Schüler dicht nebeneinander. In den Vertiefungen der Schreibplatte stehen Tintenfässer, vorn hat der Lehrer sein Stehpult. Solche Möbel sind im Schulbestand erhalten – ihre Kratzer und Tintenflecken erzählen vom Unterrichtsalltag vieler Jahre.",
-      "img": "img/exponate/schulbank-holz-freigestellt.svg",
+      "img": "img/exponate/schulbank-holz-original.svg",
       "imgs": [
-        "img/exponate/schulbank-holz-freigestellt.svg",
-        "img/schulbank.jpg",
-        "img/exponate/stehpult.svg",
-        "img/exponate/schulbank-holz-original.svg"
+        "img/exponate/schulbank-holz-original.svg",
+        "img/exponate/stehpult.svg"
       ],
-      "cap": "Holzschulpult und Bank aus dem Schulbestand, Hintergrund beruhigt; Bauart um 1900, genaues Einsatzjahr unbekannt | Historische Schulbank mit Tintenfassöffnungen | Stehpult aus dem Schulbestand | Originalaufnahme des Schulpults"
+      "cap": "Hölzernes Schulpult mit Sitzbank, Originalaufnahme aus dem Schulbestand; Bauart um 1900, genaues Einsatzjahr unbekannt | Stehpult aus dem Schulbestand"
     },
     "S-1905": {
       "text": "Auf der Fahne der Vredener Lateinschule kämpft der heilige Georg gegen den Drachen. Die Rückseite trägt Wappen und die Worte „Deo – Patriae – Musis 1905“: Gott, Vaterland und den Musen gewidmet. Noch heute ist die Fahne als Zeugnis der damaligen Schultradition erhalten.",
@@ -314,19 +311,15 @@
       "imgs": [
         "img/exponate/schulfahne-vorderseite.svg",
         "img/exponate/schulfahne-rueckseite-ausschnitt.svg",
-        "img/exponate/schulfahne-detail.svg",
-        "img/fahne1905.jpg"
+        "img/exponate/schulfahne-detail.svg"
       ],
-      "cap": "Vorderseite der Schulfahne von 1905, Hintergrund beruhigt | Rückseite mit Wappen und Schriftzug | Detail der Schulfahne | Originalaufnahme"
+      "cap": "Vorderseite der Schulfahne von 1905, Hintergrund beruhigt | Rückseite mit Wappen und Schriftzug | Detail der Schulfahne"
     },
     "S-1961": {
-      "text": "1961 beginnen die Schülerinnen mit Englisch, die Jungen können zwischen Englisch und Latein wählen. Die erhaltenen Schulmöbel mit Holz und Stahlrohr erinnern an die Ausstattung der Nachkriegsjahrzehnte und an eine Zeit, in der Schüler noch mit Feder und Tinte schrieben.",
-      "img": "img/exponate/schulpult-stahlrohr-freigestellt.svg",
-      "imgs": [
-        "img/exponate/schulpult-stahlrohr-freigestellt.svg",
-        "img/exponate/schulpult-stahlrohr-original.svg"
-      ],
-      "cap": "Schulpult mit Stahlrohrgestell, typische Bauform der Nachkriegsjahrzehnte; genaues Einsatzjahr unbekannt | Originalaufnahme des Stahlrohrpults"
+      "text": "1961 beginnen die Schülerinnen mit Englisch, die Jungen können zwischen Englisch und Latein wählen.",
+      "img": null,
+      "imgs": null,
+      "cap": null
     },
     "S-1980": {
       "text": "1984 bestellt das Georgianum sechs Apple IIe samt Monitoren, Doppel-Diskettenlaufwerken und Drucker. Informatik kommt bei den Jugendlichen an: 73 von 93 Schülerinnen und Schülern der Stufe 11 wählen das Fach. 1987 wird es erstmals im Abitur geprüft. Später kommt ein Commodore PC 10-III hinzu; auch eine Sony HVC-300P gehört zur Medientechnik. Auf einer Tischplatte aus den Achtzigern bleiben gleichzeitig die ganz analogen Spuren dieser Generation zurück: „AKW NEE“, S04, Bee Gees und Mike Oldfield.",
@@ -335,38 +328,29 @@
         "img/exponate/apple-iie-freigestellt.svg",
         "img/exponate/commodore-pc10-freigestellt.svg",
         "img/tisch1980er.jpg",
-        "img/tisch1980er-stuehle.jpg",
-        "img/apple-iie.jpg"
+        "img/tisch1980er-stuehle.jpg"
       ],
-      "cap": "Apple IIe aus dem Schulbestand, Hintergrund beruhigt | Commodore PC 10-III, Hintergrund beruhigt | Schülerkritzeleien auf einem Schultisch der 1980er-Jahre | Schultisch und Stühle | Originalaufnahme des Apple IIe"
+      "cap": "Apple IIe aus dem Schulbestand, Hintergrund beruhigt | Commodore PC 10-III, Hintergrund beruhigt | Schülerkritzeleien auf einem Schultisch der 1980er-Jahre | Schultisch und Stühle"
     },
     "S-1970b": {
       "text": "Licht aus, Film ab: Mit dem Siemens-Filmprojektor aus der Zeit um 1955 kommen bewegte Bilder ins Klassenzimmer. Später ermöglicht der in den Niederlanden entwickelte Philips-Videorecorder Aufnahmen auf Schwarz-Weiß-Bändern. Wer erinnert sich noch an die Filme im Unterricht?",
-      "img": "img/exponate/siemens-projektor-ausschnitt.svg",
-      "imgs": [
-        "img/exponate/siemens-projektor-ausschnitt.svg",
-        "img/projektor-siemens.jpg"
-      ],
-      "cap": "Siemens-Filmprojektor aus dem Schulbestand, Bildausschnitt | Originalaufnahme des Projektors"
+      "img": "img/projektor-siemens.jpg",
+      "imgs": null,
+      "cap": "Siemens-Filmprojektor aus dem Schulbestand; Originalaufnahme"
     },
     "S-1992": {
       "text": "Zwei Kollegiumsfotos, zehn Jahre Abstand: Im September 1982 und im September 1992 stellen sich die Lehrkräfte für die Kamera auf. 1947 passten noch fünf Lehrkräfte aufs Bild; 1977 waren es bereits gut 50. Welche vertrauten Gesichter entdecken Sie auf diesen Bildern?",
       "x": 1982.667
     },
     "S-1937": {
-      "img": "img/exponate/schulbank-holz-freigestellt.svg",
-      "imgs": [
-        "img/exponate/schulbank-holz-freigestellt.svg"
-      ],
-      "cap": "Historischer Schulpulttyp aus dem Schulbestand; die Verwendung im Jahr 1937 ist nicht belegt"
+      "img": "img/schulbank.jpg",
+      "imgs": null,
+      "cap": "Historische Holzschulbank aus dem Schulbestand, Vorkriegsbauart; genauer Einsatzzeitraum unbekannt"
     },
     "S-1940": {
-      "img": "img/schulbank.jpg",
-      "imgs": [
-        "img/schulbank.jpg",
-        "img/exponate/schulbank-holz-original.svg"
-      ],
-      "cap": "Historische Schulbank aus dem Schulbestand, typologisch erste Hälfte des 20. Jahrhunderts; genauer Einsatzzeitraum unbekannt | Weiteres Holzschulpult aus dem Schulbestand"
+      "img": null,
+      "imgs": null,
+      "cap": null
     },
     "S-1820": {
       "img": "img/vreden-vor-1811.jpg",
@@ -389,9 +373,11 @@
       "imgs": [
         "img/luftbild1960.jpg",
         "img/progymnasium1961.jpg",
-        "img/einsegnung1958.jpg"
+        "img/einsegnung1958.jpg",
+        "img/exponate/schulpult-stahlrohr-original.svg"
       ],
-      "cap": "Luftbild des Schulstandorts um 1960 | Das Progymnasium 1961 | Einsegnung 1958"
+      "cap": "Luftbild des Schulstandorts um 1960 | Das Progymnasium 1961 | Einsegnung 1958 | Stahlrohr-Schultisch aus dem Schulbestand, Nachkriegszeit; Anschaffungsjahr unbekannt",
+      "text": "Musterschulbau von Ganteführer und Hannes, geplant schon 1941: 1952 bezogen, 1958 eingesegnet. Bauwettbewerb 1949; 1950 wird der Entwurf in Düsseldorf als „mustergültig“ ausgestellt, später gilt er als Musterbeispiel für die Fredeburger Richtlinien (1954). Erster Spatenstich 19.1.1951. An die Klassenzimmer der Nachkriegszeit erinnern erhaltene Schultische aus Holz mit Stahlrohrgestell. Wann genau diese Exemplare angeschafft wurden, ist nicht bekannt."
     },
     "S-2002b": {
       "img": "img/2005-computerraum-r222.jpg",
