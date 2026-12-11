@@ -18,7 +18,7 @@ const TEILE_DEF = {
   sv: { name: 'Schülervertretung', svg: '<path d="M4 8h26v16H14l-7 6v-6H4z" fill="#2c5f8e"/><path d="M18 22h26v16h-3v6l-7-6H18z" fill="#e8964f"/><path d="M10 14h14M10 18h10" stroke="#fff" stroke-width="2"/>' },
   ehemalige: { name: 'Ehemalige', svg: '<circle cx="16" cy="15" r="7" fill="#2c5f8e"/><path d="M3 40c1-9 6-14 13-14s12 5 13 14z" fill="#2c5f8e"/><circle cx="33" cy="17" r="6" fill="#e8964f"/><path d="M22 40c1-8 5-12 11-12s10 4 11 12z" fill="#e8964f"/><path d="M9 8l7-4 7 4-7 3z" fill="#1d2433"/>' },
 };
-const TEILE_REIHE = Object.keys(TEILE_DEF);
+const TEILE_REIHE = Object.keys(TEILE_DEF).filter(k => k !== 'toiletten').concat('toiletten');
 
 function teilIcon(k, gr) {
   const d = TEILE_DEF[k]; if (!d) return null;

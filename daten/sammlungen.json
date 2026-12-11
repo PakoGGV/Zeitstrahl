@@ -1700,52 +1700,6 @@
       }
     },
     {
-      "key": "toiletten",
-      "titel": "Toiletten",
-      "symbol": "klo",
-      "einleitung": "Um 1810 hatte die Schule im Kloster nach einem Bericht keine Toiletten, 1948 gab es im Behelfsgebäude zwei Plumpsklos, 2020 wurde das große Jungen-WC erneuert. Hier sammeln wir Schultoiletten aus verschiedenen Zeiten – vom Georgianum und ausdrücklich auch von anderen Schulen, besonders aus dem Grenzgebiet in Deutschland und den Niederlanden. Kennen Sie eine besonders alte, schöne oder schreckliche Schultoilette? Schicken Sie uns ein Foto mit Schule, Ort, Jahr und Fotografin oder Fotograf – bitte ohne Menschen.",
-      "eintraege": [
-        {
-          "zeit": "um 1810",
-          "titel": "„die Abtritte mangeln noch immer“",
-          "text": "Ein Bericht aus der Zeit um 1810 hält fest, die Schule im Kloster habe drei Klassenzimmer – und keine Toiletten.",
-          "quelle": "Terhalle (1977), S. 23"
-        },
-        {
-          "zeit": "um 1948",
-          "titel": "zwei Plumpsklos und ein Rohrstock",
-          "text": "Ein Ehemaliger, der 1948 die Aufnahmeprüfung bestand, erinnerte sich beim Schuljubiläum 2002: Im früheren HJ-Heim habe es „für Lehrer und Schüler, nach Geschlecht getrennt, zwei Plumpsklos“ gegeben. Wer als Junge versucht habe, einen Blick über die Trennwand zu werfen, und erwischt worden sei, habe Hiebe mit dem Rohrstock bekommen.",
-          "quelle": "Münsterland Zeitung: „Erster Abi-Jahrgang hatte vier Schüler“, Juli 2002"
-        },
-        {
-          "zeit": "1991",
-          "titel": "Sanitärräume der Turnhallen",
-          "text": "Nach seinem Rundgang befindet der Schulausschuss, die Schule sei in gutem Zustand – nur die Waschräume der Mädchenturnhalle bräuchten eine grundlegende Erneuerung, die der Jungenturnhalle eine Reparatur.",
-          "quelle": "Ruhr Nachrichten, Ostern 1991"
-        },
-        {
-          "zeit": "2013",
-          "titel": "Klos weichen dem Glasdach",
-          "text": "Für die Überdachung des Innenhofs werden die angrenzenden Toilettenanlagen abgerissen; zum Schulhof hin ist ein neues Toilettengebäude geplant.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 7.2.2013, S. 28; 22.2.2013, S. 25"
-        },
-        {
-          "zeit": "2017–2020",
-          "titel": "neue Toiletten",
-          "text": "Mit dem Förderprogramm „Gute Schule 2020“ nimmt die Stadt die Sanierung der Toiletten ins Programm; 2018 stehen dafür und für neue Fenster 125.000 Euro bereit. Im Sommer 2019 werden die Mädchentoiletten neu gestrichen, im Sommer 2020 wird das große Jungen-WC erneuert.",
-          "quelle": "Münsterland Zeitung, 5.10.2017 und 7.3.2020; Münsterland Zeitung (Ausgabe Ahaus), 9.4.2018, S. 19; 19.8.2019, S. 22"
-        }
-      ],
-      "untertitel": "ein stilles Örtchen mit Geschichte",
-      "titelbild": {
-        "bild": "img/hj-heim1946.jpg",
-        "alt": "Schulhaus 1946–1952, in dem sich die überlieferten Plumpsklos befanden",
-        "frage": "ein stilles Örtchen mit Geschichte",
-        "pos": "center",
-        "ersatzmotiv": true
-      }
-    },
-    {
       "key": "grenze",
       "titel": "Grenz­geschichten",
       "symbol": "grenze",
@@ -2360,6 +2314,52 @@
         "alt": "Abiturientia 1968 auf der Kutschfahrt",
         "frage": "erzählen, treffen sich, fördern",
         "pos": "center"
+      }
+    },
+    {
+      "key": "toiletten",
+      "titel": "Toiletten",
+      "symbol": "klo",
+      "einleitung": "Um 1810 hatte die Schule im Kloster nach einem Bericht keine Toiletten, 1948 gab es im Behelfsgebäude zwei Plumpsklos, 2020 wurde das große Jungen-WC erneuert. Hier sammeln wir Schultoiletten aus verschiedenen Zeiten – vom Georgianum und ausdrücklich auch von anderen Schulen, besonders aus dem Grenzgebiet in Deutschland und den Niederlanden. Kennen Sie eine besonders alte, schöne oder schreckliche Schultoilette? Schicken Sie uns ein Foto mit Schule, Ort, Jahr und Fotografin oder Fotograf – bitte ohne Menschen.",
+      "eintraege": [
+        {
+          "zeit": "um 1810",
+          "titel": "„die Abtritte mangeln noch immer“",
+          "text": "Ein Bericht aus der Zeit um 1810 hält fest, die Schule im Kloster habe drei Klassenzimmer – und keine Toiletten.",
+          "quelle": "Terhalle (1977), S. 23"
+        },
+        {
+          "zeit": "um 1948",
+          "titel": "zwei Plumpsklos und ein Rohrstock",
+          "text": "Ein Ehemaliger, der 1948 die Aufnahmeprüfung bestand, erinnerte sich beim Schuljubiläum 2002: Im früheren HJ-Heim habe es „für Lehrer und Schüler, nach Geschlecht getrennt, zwei Plumpsklos“ gegeben. Wer als Junge versucht habe, einen Blick über die Trennwand zu werfen, und erwischt worden sei, habe Hiebe mit dem Rohrstock bekommen.",
+          "quelle": "Münsterland Zeitung: „Erster Abi-Jahrgang hatte vier Schüler“, Juli 2002"
+        },
+        {
+          "zeit": "1991",
+          "titel": "Sanitärräume der Turnhallen",
+          "text": "Nach seinem Rundgang befindet der Schulausschuss, die Schule sei in gutem Zustand – nur die Waschräume der Mädchenturnhalle bräuchten eine grundlegende Erneuerung, die der Jungenturnhalle eine Reparatur.",
+          "quelle": "Ruhr Nachrichten, Ostern 1991"
+        },
+        {
+          "zeit": "2013",
+          "titel": "Klos weichen dem Glasdach",
+          "text": "Für die Überdachung des Innenhofs werden die angrenzenden Toilettenanlagen abgerissen; zum Schulhof hin ist ein neues Toilettengebäude geplant.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 7.2.2013, S. 28; 22.2.2013, S. 25"
+        },
+        {
+          "zeit": "2017–2020",
+          "titel": "neue Toiletten",
+          "text": "Mit dem Förderprogramm „Gute Schule 2020“ nimmt die Stadt die Sanierung der Toiletten ins Programm; 2018 stehen dafür und für neue Fenster 125.000 Euro bereit. Im Sommer 2019 werden die Mädchentoiletten neu gestrichen, im Sommer 2020 wird das große Jungen-WC erneuert.",
+          "quelle": "Münsterland Zeitung, 5.10.2017 und 7.3.2020; Münsterland Zeitung (Ausgabe Ahaus), 9.4.2018, S. 19; 19.8.2019, S. 22"
+        }
+      ],
+      "untertitel": "ein stilles Örtchen mit Geschichte",
+      "titelbild": {
+        "bild": "img/hj-heim1946.jpg",
+        "alt": "Schulhaus 1946–1952, in dem sich die überlieferten Plumpsklos befanden",
+        "frage": "ein stilles Örtchen mit Geschichte",
+        "pos": "center",
+        "ersatzmotiv": true
       }
     }
   ]
