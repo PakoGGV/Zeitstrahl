@@ -257,7 +257,13 @@
           "bildquelle": "Gymnasium Georgianum, 2025"
         }
       ],
-      "untertitel": "Präfekten, Rektoren, Direktoren"
+      "untertitel": "Präfekten, Rektoren, Direktoren",
+      "titelbild": {
+        "bild": "img/terhalle.jpg",
+        "alt": "Hermann Terhalle am Schreibtisch",
+        "frage": "Präfekten, Rektoren und Direktoren",
+        "pos": "50% 30%"
+      }
     },
     {
       "key": "fenster",
@@ -317,7 +323,13 @@
           "bild": "img/hj-heim1946.jpg",
           "bildquelle": "Schulgebäude 1946–1952, Festschrift 1977."
         }
-      ]
+      ],
+      "titelbild": {
+        "bild": "img/1947-kollegium.jpg",
+        "alt": "Das Kollegium 1947",
+        "frage": "Fünf Momente zum Genauer-Hinsehen",
+        "pos": "center"
+      }
     },
     {
       "key": "haus",
@@ -587,6 +599,12 @@
             "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, 1969 Schulanbau/Scan vom 2026-12-11 01_57_48 PM.pdf, S. 1; Datum gemäß Archivordner."
           }
         ]
+      },
+      "titelbild": {
+        "bild": "img/1995-schulgebaeude.jpg",
+        "alt": "Schulgebäude 1995",
+        "frage": "Vom Kloster zum Glasdach",
+        "pos": "center"
       }
     },
     {
@@ -817,7 +835,13 @@
           "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Münsterland Zeitung, 30.12.1993"
         }
       ],
-      "untertitel": "von der Disputation zum Computer"
+      "untertitel": "von der Disputation zum Computer",
+      "titelbild": {
+        "bild": "img/klassenfoto1898.jpg",
+        "alt": "Klassenfoto 1898/99",
+        "frage": "Vom Lateinunterricht zum Computer",
+        "pos": "center"
+      }
     },
     {
       "key": "vitrine",
@@ -831,7 +855,13 @@
           "text": "Im Herbst 1944 habe die Schule ihre alte Gymnasialbibliothek mit rund 1000 Bänden ins unterste Geschoss des Turms der Pfarrkirche gebracht, berichtet Schulleiter Pennekamp 1952. Beim Luftangriff am 21. März 1945 sei der Turm eingestürzt und das Gewölbe habe die Bücher begraben; im Frühjahr 1946 habe man sie unversehrt geborgen. Welche Bände heute noch zum Altbestand der Schule gehören, ist offen.",
           "quelle": "Pennekamp: Das Städtische Progymnasium Georgianum in Vreden im zweiten Weltkrieg und in den ersten Nachkriegsjahren, in: Vredener Festbuch (1952), S. 122 f. (mit Vorbehalt: Bericht des damaligen Schulleiters)"
         }
-      ]
+      ],
+      "titelbild": {
+        "bild": "img/glocke1863.jpg",
+        "alt": "Schulglocke von 1863",
+        "frage": "Fundstücke aus 350 Jahren",
+        "pos": "center"
+      }
     },
     {
       "key": "georg",
@@ -880,6 +910,12 @@
             "quelle": "Exponat im Schulbesitz"
           }
         ]
+      },
+      "titelbild": {
+        "bild": "img/wandbild-georg-2026.jpg",
+        "alt": "Georgsgemälde von Theo Linnemann",
+        "frage": "Schutzpatron seit 1677",
+        "pos": "center"
       }
     },
     {
@@ -1037,7 +1073,13 @@
           ]
         }
       ],
-      "untertitel": "Prämien, Kommers und Schulkirmes"
+      "untertitel": "Prämien, Kommers und Schulkirmes",
+      "titelbild": {
+        "bild": "img/schulkirmes1977.jpg",
+        "alt": "Schulkirmes 1977",
+        "frage": "Prämien, Kommers und Jubiläen",
+        "pos": "center"
+      }
     },
     {
       "key": "sport",
@@ -1286,7 +1328,13 @@
           ]
         }
       ],
-      "untertitel": "vom Widukind-Stadion zur Dreifachhalle"
+      "untertitel": "vom Widukind-Stadion zur Dreifachhalle",
+      "titelbild": {
+        "bild": "img/1969-bundesjugendspiele-lauf.jpg",
+        "alt": "Bundesjugendspiele 1969",
+        "frage": "Vom Widukindstadion zur Dreifachhalle",
+        "pos": "center"
+      }
     },
     {
       "key": "kultur",
@@ -1565,6 +1613,12 @@
         "S-1959-musen": [],
         "S-1982-kunst": [],
         "S-1989-jazz": []
+      },
+      "titelbild": {
+        "bild": "img/biedermann1977.jpg",
+        "alt": "Schultheater 1977",
+        "frage": "Kunst, Theater, Musik und Schülerzeitungen",
+        "pos": "center"
       }
     },
     {
@@ -1603,7 +1657,13 @@
           "quelle": "Exponat im Schulbesitz"
         }
       ],
-      "untertitel": "Kritzeleien aus 350 Jahren"
+      "untertitel": "Kritzeleien aus 350 Jahren",
+      "titelbild": {
+        "bild": "img/tisch1980er.jpg",
+        "alt": "Beschriftete Tischplatte, um 1980",
+        "frage": "Kritzeleien aus 350 Jahren",
+        "pos": "center"
+      }
     },
     {
       "key": "toiletten",
@@ -1642,7 +1702,14 @@
           "quelle": "Münsterland Zeitung, 5.10.2017 und 7.3.2020; Münsterland Zeitung (Ausgabe Ahaus), 9.4.2018, S. 19; 19.8.2019, S. 22"
         }
       ],
-      "untertitel": "ein stilles Örtchen mit Geschichte"
+      "untertitel": "ein stilles Örtchen mit Geschichte",
+      "titelbild": {
+        "bild": "img/hj-heim1946.jpg",
+        "alt": "Schulhaus 1946–1952, in dem sich die überlieferten Plumpsklos befanden",
+        "frage": "Ein stilles Örtchen mit Geschichte",
+        "pos": "center",
+        "ersatzmotiv": true
+      }
     },
     {
       "key": "grenze",
@@ -2051,7 +2118,13 @@
           "quelle": "Website Gymnasium Georgianum, Berichte vom 9.12.2019, 6.12.2022, 6.12.2023, 5.12.2024"
         }
       ],
-      "untertitel": "Georgianum international"
+      "untertitel": "Georgianum international",
+      "titelbild": {
+        "bild": "img/internationale-klasse-2020.jpg",
+        "alt": "Internationale Klasse 2020",
+        "frage": "Georgianum international",
+        "pos": "center"
+      }
     },
     {
       "key": "sv",
@@ -2114,7 +2187,14 @@
           "quelle": "Münsterland Zeitung, 26.6.2026; Münsterland Zeitung (Ausgabe Ahaus), 26.6.2026 S. 23; Auskunft der Schulleitung des Gymnasiums Georgianum 2.12.2026"
         }
       ],
-      "untertitel": "mitreden, mitmachen, mitbestimmen"
+      "untertitel": "mitreden, mitmachen, mitbestimmen",
+      "titelbild": {
+        "bild": "img/antenne1982.jpg",
+        "alt": "Schülerzeitung Antenne 1982 – Schülerstimmen, kein SV-Foto",
+        "frage": "Mitreden, mitmachen, mitbestimmen",
+        "pos": "center",
+        "ersatzmotiv": true
+      }
     },
     {
       "key": "ehemalige",
@@ -2227,7 +2307,13 @@
           "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 24.7.2025, S. 23; Münsterland Zeitung, 30.6.2026"
         }
       ],
-      "untertitel": "erzählen, treffen sich, fördern"
+      "untertitel": "erzählen, treffen sich, fördern",
+      "titelbild": {
+        "bild": "img/1968-abitur-kutschfahrt.jpg",
+        "alt": "Abiturientia 1968 auf der Kutschfahrt",
+        "frage": "Erzählen, treffen sich, fördern",
+        "pos": "center"
+      }
     }
   ]
 }
