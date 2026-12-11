@@ -35,3 +35,66 @@ function teilSymbole(c, gr) {
 function teilNamen(c) { return (c && c.teile || []).map(k => TEILE_DEF[k] && TEILE_DEF[k].name).filter(Boolean); }
 const sammlungIcon = teilIcon;
 document.addEventListener('DOMContentLoaded', () => document.querySelectorAll('.sammel-ic[data-k]').forEach(s => { const i = sammlungIcon(s.dataset.k, s.classList.contains('klein') ? 24 : 44); if (i) s.append(i); }));
+
+/* Ein Leitbild pro Ereignis, weitere Bilder als anklickbare Miniaturen. */
+function galerieEindeutig(bs) {
+  const seen=new Set();
+  return bs.filter(b=>{if(!b||!b.bild)return false;const k=new URL(b.bild,document.baseURI).href;if(seen.has(k))return false;seen.add(k);return true;});
+}
+function galerieText(b){return [b.titel,b.quelle].filter(Boolean).join(' – ');}
+function galerieKlick(im,b){
+  im.classList.add('galerie-klick'); im.tabIndex=0; im.setAttribute('role','button');
+  im.setAttribute('aria-label','Bild vergrößern: '+(b.titel||b.quelle||im.alt||'historische Aufnahme'));im.title='Bild vergrößern';
+  const open=()=>{
+    let dlg=document.getElementById('bild-grossansicht');
+    if(!dlg){
+      dlg=document.createElement('dialog');dlg.id='bild-grossansicht';dlg.setAttribute('aria-label','Bild in Großansicht');
+      const inner=document.createElement('div');inner.className='galerie-gross-innen';
+      const close=document.createElement('button');close.type='button';close.className='galerie-zu';close.textContent='× Schließen';close.onclick=()=>dlg.close();
+      inner.append(close,document.createElement('img'),document.createElement('p'));dlg.append(inner);document.body.append(dlg);
+      dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
+    }
+    const gross=dlg.querySelector('img');gross.src=b.gross||im.src;gross.alt=b.titel||im.alt||'Historische Aufnahme';dlg.querySelector('p').textContent=galerieText(b);
+    if(!dlg.open)dlg.showModal();
+  };
+  im.addEventListener('click',open);im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
+}
+function galerieMiniaturen(bs){
+  const wrap=document.createElement('div');wrap.className='galerie-miniaturen';
+  for(const b of galerieEindeutig(bs)){
+    const fig=document.createElement('div');fig.className='galerie-mini';
+    const im=document.createElement('img');im.src=b.bild;im.alt=b.titel||b.quelle||'Weiteres Bild';im.loading='lazy';galerieKlick(im,b);fig.append(im);
+    const cap=document.createElement('span');cap.className='s-quelle';cap.textContent=galerieText(b);if(cap.textContent)fig.append(cap);wrap.append(fig);
+  }
+  if(wrap.childElementCount){const label=document.createElement('span');label.className='galerie-hinweis';label.textContent='Weitere Bilder · zum Vergrößern antippen';wrap.prepend(label);}return wrap;
+}
+function galerieKartenbilder(c){
+  if(!c)return [];
+  const urls=[...new Set([c.img,...(c.imgs||[])].filter(Boolean))],caps=String(c.cap||'').split(' | ');
+  return urls.map((bild,i)=>({bild,quelle:caps[i]||''}));
+}
+function galerieKarte(fig,bilder){
+  fig.replaceChildren();const bs=galerieEindeutig(bilder);fig.hidden=!bs.length;if(!bs.length)return;
+  const b=bs[0],im=document.createElement('img');im.src=b.bild;im.alt=b.titel||b.quelle||'Historische Aufnahme';im.className='galerie-leitbild';galerieKlick(im,b);fig.append(im);
+  const cap=document.createElement('figcaption');cap.textContent=galerieText(b);if(cap.textContent)fig.append(cap);
+  if(bs.length>1)fig.append(galerieMiniaturen(bs.slice(1)));
+}
+(function(){
+ const css=document.createElement('style');css.textContent=`
+.galerie-klick{cursor:zoom-in}
+.galerie-klick:focus-visible{outline:3px solid #2c5f8e;outline-offset:3px}
+.galerie-miniaturen{display:flex;flex-wrap:wrap;gap:10px;clear:both;width:100%;box-sizing:border-box;padding:8px 0;align-items:flex-start}
+.s-karte>.galerie-miniaturen{padding:8px 12px}
+.galerie-hinweis{flex-basis:100%;font-size:12px;color:#596475;font-weight:600}
+.galerie-mini{width:min(136px,44%);min-width:0;display:flex;flex-direction:column;gap:4px}
+.galerie-miniaturen .galerie-mini img{display:block!important;float:none!important;width:100%!important;height:88px!important;max-width:100%!important;max-height:88px!important;object-fit:contain!important;object-position:center!important;object-view-box:none!important;border-radius:6px;background:#f1eee8;margin:0!important}
+.galerie-mini .s-quelle{font-size:10px;line-height:1.3;overflow-wrap:anywhere}
+#d-bild>.galerie-leitbild{display:block;max-height:420px;width:auto;height:auto;max-width:100%;object-fit:contain}
+#bild-grossansicht{width:min(94vw,1250px);max-width:94vw;max-height:94dvh;padding:14px;box-sizing:border-box;border:0;border-radius:12px;background:#fffdf8;color:#1c2433;overflow:auto}
+#bild-grossansicht::backdrop{background:rgba(15,20,30,.88)}
+.galerie-gross-innen{display:flex;flex-direction:column;align-items:center;gap:10px}
+.galerie-gross-innen .galerie-zu{align-self:flex-end}
+.galerie-gross-innen img{display:block;width:auto;height:auto;max-width:100%;max-height:76dvh;object-fit:contain;object-view-box:none}
+.galerie-gross-innen p{font-size:14px;margin:0;overflow-wrap:anywhere}
+`;document.head.append(css);
+})();
