@@ -156,6 +156,7 @@ const BILDLEGENDEN = {
 };
 function galerieText(b){
   const u=String(b.bild||''); const key=u.split('/').pop().split('?')[0];
+  if(u.includes('img/ki-rekonstruktionen/'))return [String(b.titel||'').trim(),String(b.quelle||'').trim()||'KI-Rekonstruktion nach Bildvorlage – kein historisches Originalfoto'].filter(Boolean).join(' · ');
   if(BILDLEGENDEN[key])return BILDLEGENDEN[key];
   const q=String(b.quelle||'').trim();
   const t=String(b.titel||'').trim();
