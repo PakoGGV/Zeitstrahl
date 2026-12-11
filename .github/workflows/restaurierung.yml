@@ -1,0 +1,113 @@
+name: Restaurierung der historischen Fotoabzüge
+on:
+  push:
+    branches: [restaurierung-druckraster-20261211]
+    paths: ['.github/workflows/restaurierung.yml']
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          python -m pip install 'opencv-contrib-python-headless==4.11.0.86' 'numpy==1.26.4' 'Pillow==11.3.0'
+          curl -fL --retry 2 -o /tmp/FSRCNN_x2.pb https://raw.githubusercontent.com/Saafke/FSRCNN_Tensorflow/master/models/FSRCNN_x2.pb
+      - name: Druckraster und Papierstruktur reduzieren
+        run: |
+          python - <<'PY'
+          import base64, io, re, pathlib, subprocess
+          import cv2, numpy as np
+          from PIL import Image, ImageOps
+          cv2.setNumThreads(2)
+          sr=cv2.dnn_superres.DnnSuperResImpl_create()
+          sr.readModel('/tmp/FSRCNN_x2.pb')
+          sr.setModel('fsrcnn',2)
+          original='ca59b3c877c7a93054045153fa9d16e83046614d'
+          # Only photographs from identified printed sources, not document facsimiles.
+          names=set('maessen maessen-amtseinfuehrung-1957-ehrengaeste maessen-amtseinfuehrung-1957-festhalle pennekamp terhalle terhalle-amtseinfuehrung-1982 niehues-portraet-1989 heribert-goy-portraet 1947-kollegium georg-wandbild1962 hj-heim1946 luftbild1960 luftbild1977 klassenfoto1898 1965-09-08-vollgymnasium-blank 1968-erstes-abitur 1968-abitur-kutschfahrt 1966-fussball-pokal-vredener-schulen 1969-bundesjugendspiele-lauf 1973-bundesjugendspiele-fussball turnhalle-einweihung turnhalle-turnvorfuehrung fussball-schulmannschaft 1822-progymnasium-kirchplatz'.split())
+          strong={'maessen-amtseinfuehrung-1957-ehrengaeste','maessen-amtseinfuehrung-1957-festhalle','terhalle-amtseinfuehrung-1982','turnhalle-einweihung','turnhalle-turnvorfuehrung','fussball-schulmannschaft','georg-wandbild1962'}
+          def restore(data,name):
+              im=ImageOps.exif_transpose(Image.open(io.BytesIO(data))).convert('RGB')
+              a=np.asarray(im)
+              # Do not silently convert genuine colour photographs.
+              if np.mean(np.max(a,axis=2).astype(float)-np.min(a,axis=2))>18 and name not in strong: return None
+              g=cv2.cvtColor(a,cv2.COLOR_RGB2GRAY)
+              h,w=g.shape
+              # Locate concentrated periodic halftone frequencies, then attenuate
+              # narrow symmetric frequency neighbourhoods without erasing contours.
+              f=np.fft.fftshift(np.fft.fft2(g.astype(np.float32)))
+              mag=np.log1p(np.abs(f)).astype(np.float32)
+              bg=cv2.GaussianBlur(mag,(0,0),4)
+              score=mag-bg
+              yy,xx=np.ogrid[:h,:w]
+              rad=np.sqrt(((yy-h//2)/h)**2+((xx-w//2)/w)**2)
+              peak=(score==cv2.dilate(score,np.ones((9,9),np.uint8)))&(rad>.11)&(rad<.66)&(score>2.8)
+              coords=np.argwhere(peak)
+              if len(coords):
+                  coords=sorted(coords,key=lambda p:float(score[tuple(p)]),reverse=True)[:22]
+                  mask=np.ones((h,w),np.float32)
+                  for y,x in coords:
+                      if score[y,x]<3.0: continue
+                      for cy,cx in [(y,x),((2*(h//2)-y)%h,(2*(w//2)-x)%w)]:
+                          sig=max(2.0,min(h,w)*.004)
+                          mask*=1-.88*np.exp(-((yy-cy)**2+(xx-cx)**2)/(2*sig**2))
+                  g=np.uint8(np.clip(np.real(np.fft.ifft2(np.fft.ifftshift(f*mask))),0,255))
+              # Nonlocal filtering removes irregular paper fibre / print noise.
+              severe=name in strong
+              g=cv2.fastNlMeansDenoising(g,None,13 if severe else 8,7,21)
+              g=cv2.bilateralFilter(g,7,22 if severe else 14,3)
+              # Local background equalisation reduces faint uneven show-through
+              # without claiming to reconstruct obscured historical features.
+              g0=g.astype(np.float32)
+              low=cv2.GaussianBlur(g0,(0,0),max(9,min(h,w)*.045))
+              g=np.uint8(np.clip(g0+(np.median(low)-low)*(.20 if severe else .10),0,255))
+              lo,hi=np.percentile(g,[.8,99.2])
+              if hi-lo>30:
+                  stretch=np.clip((g.astype(np.float32)-lo)*255/(hi-lo),0,255)
+                  g=np.uint8(.45*g+.55*stretch)
+              local=cv2.createCLAHE(clipLimit=1.5,tileGridSize=(8,8)).apply(g)
+              g=cv2.addWeighted(g,.75,local,.25,0)
+              if max(w,h)<=1500 and min(w,h)>=64:
+                  b=cv2.cvtColor(g,cv2.COLOR_GRAY2BGR)
+                  up=cv2.cvtColor(sr.upsample(b),cv2.COLOR_BGR2GRAY)
+                  ref=cv2.resize(g,(w*2,h*2),interpolation=cv2.INTER_CUBIC)
+                  g=cv2.addWeighted(ref,.40,up,.60,0)
+              blur=cv2.GaussianBlur(g,(0,0),1.2)
+              g=cv2.addWeighted(g,1.30,blur,-.30,0)
+              out=io.BytesIO()
+              Image.fromarray(g).save(out,format='JPEG',quality=91,optimize=True)
+              return out.getvalue()
+          root=pathlib.Path('img')
+          done=[]
+          for p in sorted(root.rglob('*')):
+              if p.stem not in names or p.suffix.lower() not in ('.jpg','.svg'): continue
+              if p.suffix=='.svg' and 'zuschnitt' not in p.parts: continue
+              raw=subprocess.check_output(['git','show',original+':'+str(p)])
+              if p.suffix=='.jpg':
+                  result=restore(raw,p.stem)
+                  if not result: continue
+              else:
+                  s=raw.decode('utf-8')
+                  changed=[False]
+                  def sub(m):
+                      v=restore(base64.b64decode(m.group(2)),p.stem)
+                      if v is None: return m.group(0)
+                      changed[0]=True
+                      return m.group(1)+base64.b64encode(v).decode('ascii')
+                  result=re.sub(r'(data:image/jpeg;base64,)([A-Za-z0-9+/=]+)',sub,s).encode()
+                  if not changed[0]: continue
+              p.write_bytes(result)
+              done.append(str(p))
+          print('Restauriert:',len(done),*done,sep='\n')
+          assert len(done)>=10
+          PY
+      - name: Restaurierte Dateien sichern
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img/
+          git diff --cached --stat
+          git commit -m "Gedruckte historische Fotos entrauschen und Druckraster reduzieren"
+          git push origin HEAD:restaurierung-druckraster-20261211
