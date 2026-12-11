@@ -545,3 +545,17 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 /* Neue historische Gebäudeaufnahmen: Hochformate erhalten, breite Aufnahmen nicht beschneiden. */
 .s-karte.s-gebaeude img:is([src$="/1982-schulanbau-rohbau.jpg"],[src$="/undatiert-innenhof-brunnen.jpg"]){width:auto;max-width:100%;height:auto;max-height:420px;object-fit:contain;object-view-box:none}
 .s-leiter li>img[src$="/niehues-portraet-1989.jpg"]{object-fit:contain;object-position:top center;object-view-box:none}
+
+/* Bildredaktion für alle Sammlungen: ein Leitbild, Zusatzmotive rechts im Fließtext. */
+.s-karte figcaption{display:flow-root;text-align:left}
+.s-karte figcaption>.s-zeit,.s-karte figcaption>b,.s-karte figcaption>.s-text,.s-karte figcaption>.s-quelle{display:block;margin:0 0 5px}
+.s-karte figcaption>.s-text{line-height:1.45}
+.s-karte figcaption>.s-quelle,.s-karte figcaption>.s-kontext-karte,.s-karte figcaption>.s-zs-link{clear:both}
+.s-karte figcaption>.galerie-miniaturen,.s-leiter li>div>.galerie-miniaturen{float:right;clear:none;width:clamp(100px,36%,160px);max-width:42%;margin:0 0 10px 12px;padding:0;display:block}
+.s-karte figcaption>.galerie-miniaturen .galerie-hinweis,.s-leiter li>div>.galerie-miniaturen .galerie-hinweis{display:block;margin-bottom:5px;font-size:10px;line-height:1.2}
+.s-karte figcaption>.galerie-miniaturen .galerie-mini,.s-leiter li>div>.galerie-miniaturen .galerie-mini{width:100%;margin-bottom:8px}
+.s-karte figcaption .galerie-miniaturen .galerie-mini img,.s-leiter li>div .galerie-miniaturen .galerie-mini img{height:80px!important;max-height:80px!important}
+.s-karte>img.s-leitbild{display:block;width:100%;height:auto;max-height:420px;object-fit:contain;object-position:center;object-view-box:none;background:#f1eee8}
+.s-karte[data-sammlung="kultur"]>img.s-leitbild{max-height:440px}
+.zk.mitbild img{object-fit:contain;object-view-box:none;background:#f1eee8}
+@media(max-width:360px){.s-karte figcaption>.galerie-miniaturen,.s-leiter li>div>.galerie-miniaturen{width:100px;margin-left:8px}}
