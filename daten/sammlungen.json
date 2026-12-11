@@ -252,17 +252,10 @@
           "name": "Dr. Jürgen Klomfaß",
           "rolle": "Abiturient des Georgianums 1991; kommissarisch ab Februar 2017, ernannt im August 2017; wechselt am 1.8.2022 zur Bezirksregierung",
           "beleg": "",
-          "bild": "img/ki-rekonstruktionen/juergen-klomfass.jpg",
-          "bildquelle": "KI-Rekonstruktion nach Bildvorlage – Schularchiv, Porträtfoto; Aufnahmejahr offen. Gesichtszüge und Bilddetails teilweise synthetisch ergänzt; kein historisches Originalfoto.",
+          "bild": "img/klomfass.jpg",
+          "bildquelle": "Gymnasium Georgianum; Aufnahmejahr offen",
           "karte": [
             "S-xd"
-          ],
-          "weitereBilder": [
-            {
-              "bild": "img/klomfass.jpg",
-              "titel": "Archivaufnahme (bisherige Darstellung)",
-              "quelle": "Gymnasium Georgianum; Aufnahmejahr offen"
-            }
           ]
         },
         {
