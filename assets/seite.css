@@ -494,3 +494,8 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 :is(.zk,.s-karte,.s-leiter) img[src$="/projektor-siemens.jpg"]{object-view-box:inset(13% 0 3% 0)}
 :is(.zk,.s-karte,.s-leiter) img[src$="/wandkarte-asien.jpg"]{object-view-box:inset(0 13% 0 0)}
 }
+
+/* Freigegebene Bildzuordnung: Praemien und Sportexponate */
+.s-karte img:is([src$="/1825-08-31-praemienverzeichnis-titelblatt.jpg"],[src$="/sport-1983-12-15-handball-urkunde.jpg"],[src$="/sport-1985-sportabzeichen.jpg"],[src$="/sport-1989-91-handball-wanderpreis.jpg"],[src$="/sport-1992-93-handball-ehrenpreis.jpg"],[src$="/sport-1996-sportabzeichen.jpg"]){width:auto;height:auto;max-width:100%;max-height:420px;align-self:center;object-fit:contain}
+.zk.mitbild img:is([src$="/1825-08-31-praemienverzeichnis-titelblatt.jpg"],[src$="/sport-1983-12-15-handball-urkunde.jpg"],[src$="/sport-1985-sportabzeichen.jpg"],[src$="/sport-1989-91-handball-wanderpreis.jpg"],[src$="/sport-1992-93-handball-ehrenpreis.jpg"],[src$="/sport-1996-sportabzeichen.jpg"]){object-fit:contain;object-position:center;background:#f1eee8}
+.s-karte img[src$="/sport-1993-handball-mannschaft.jpg"]{width:100%;height:auto;max-height:none;object-fit:cover;object-position:center}

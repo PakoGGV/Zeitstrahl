@@ -379,7 +379,9 @@
           "quelle": "Handschrift im Schulbesitz",
           "karte": [
             "S-1825"
-          ]
+          ],
+          "bild": "img/1825-08-31-praemienverzeichnis-titelblatt.jpg",
+          "bildquelle": "Titelblatt vom 31. August 1825 – Handschrift im Schulbesitz; Aufnahme: Gymnasium Georgianum."
         },
         {
           "zeit": "1862",
@@ -779,7 +781,9 @@
           "zeit": "1983",
           "titel": "drei Kreistitel im Handball",
           "text": "Bei den Kreismeisterschaften der Schulen gewinnt das Georgianum mit der männlichen A-Jugend – zum dritten Mal in Folge –, der weiblichen A- und der weiblichen B-Jugend drei Titel. Schon 1981/82 holen Schulmannschaften Kreistitel in Basketball und Volleyball.",
-          "quelle": "Ruhr-Nachrichten, 18.12.1981 und 23.11.1983"
+          "quelle": "Ruhr-Nachrichten, 18.12.1981 und 23.11.1983",
+          "bild": "img/sport-1983-12-15-handball-urkunde.jpg",
+          "bildquelle": "1. Platz, Hallenhandball WK II, weibliche Jugend B – Ausschuss für den Schulsport beim Kreis Borken, Landessportfest der Schulen – Kreissportfest Borken, Urkunde, Ahaus, 15.12.1983; Aufnahme: Gymnasium Georgianum."
         },
         {
           "zeit": "1990 · 1991",
@@ -797,13 +801,36 @@
           "zeit": "1992",
           "titel": "Kreissieger im Sportabzeichen",
           "text": "Im Sportabzeichen-Wettbewerb der Schulen des Kreises Borken wird das Georgianum in der Oberstufe Erster, in der Sekundarstufe I Dritter.",
-          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)",
+          "bild": "img/sport-1985-sportabzeichen.jpg",
+          "bildquelle": "Rückblick: Sportabzeichen 1985, Sekundarstufe I, 3. Platz mit 344 Abzeichen – Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1985, Borken, 21.4.1986; Aufnahme: Gymnasium Georgianum.",
+          "weitereBilder": [
+            {
+              "bild": "img/sport-1996-sportabzeichen.jpg",
+              "titel": "Ausblick: Sportabzeichen 1996, Sekundarstufe II, 1. Platz",
+              "quelle": "Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1996, Borken, 28.4.1997; Aufnahme: Gymnasium Georgianum."
+            }
+          ]
         },
         {
           "zeit": "März 1993",
           "titel": "Nordrhein-Westfalen-Meister im Handball",
           "text": "Die Handball-Schulmannschaft gewinnt beim Landessportfest in Münster das Endspiel gegen Geldern 28:25 nach Verlängerung – als erstes Team des Gymnasiums überhaupt ein NRW-Titel.",
-          "quelle": "Münsterland Zeitung, 30.3.1993; Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+          "quelle": "Münsterland Zeitung, 30.3.1993; Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)",
+          "bild": "img/sport-1993-handball-mannschaft.jpg",
+          "bildquelle": "Signierte Mannschaftsfotografie: Landesmeister im Hallenhandball 1993, WK I – Originalbeschriftung des Fotos; Bildbestand Gymnasium Georgianum, genauer Aufnahmetag und Fotograf nicht ermittelt. Ergänzend: Münsterland Zeitung, 30.3.1993; Jahresrückblick 1993, 10.12.1993.",
+          "weitereBilder": [
+            {
+              "bild": "img/sport-1992-93-handball-ehrenpreis.jpg",
+              "titel": "Ehrenpreis: Sieger der Landesteilmeisterschaft 1992/93, WK I männliche Jugend",
+              "quelle": "Inschrift des Ehrenpreises im Schulbestand; Aufnahme: Gymnasium Georgianum. Landesteilmeisterschaft ist nicht Landesmeisterschaft; Zugehörigkeit zur Mannschaft von 1993 nicht ausdrücklich belegt."
+            },
+            {
+              "bild": "img/sport-1989-91-handball-wanderpreis.jpg",
+              "titel": "Handball-Wanderpreis: Georgianum 1989/90 und 1990/91",
+              "quelle": "Gravierte Siegerplaketten, Schulbestand; Aufnahme: Gymnasium Georgianum. Genaue Wettbewerbsebene nicht eindeutig lesbar."
+            }
+          ]
         },
         {
           "zeit": "2012",
