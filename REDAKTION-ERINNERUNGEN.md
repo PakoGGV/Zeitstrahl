@@ -23,3 +23,10 @@ Stand: 4. Dezember 2026
 - [ ] Weitere Motive (Hausmeister Uwe, Jubiläumslogo 2002, Unterricht 2005) nach konkreter Zuordnung freigeben; beim Einzelporträt Hausmeister ggf. Einwilligung prüfen.
 - [ ] Weitere Bilder der Schulhomepage recherchieren und eindeutigen bestehenden Karten zuordnen. Noch keine neuen Homepage-Bilddateien übernommen.
 - Originale verbleiben im ursprünglichen Repository-Archiv (ZIP, Stand 75430a0) und bei der Redaktion. Keine generative Rekonstruktion historischer Quellen.
+
+
+## Bilddarstellung – 11.12.2026
+- Motivbezogene Vorschauregeln in `assets/seite.css` erhalten: Gruppenbilder im Querformat, Porträts mit Blick auf die Gesichter, Schriftquellen und Gegenstände ohne Verlust relevanter Inhalte. Kein pauschales `object-fit: contain` oder `cover` für alle Bilder.
+- Epochenbilder sind separat auf 16:9 vorbereitet; nicht nochmals automatisch beschneiden.
+- Originale im Detailbild und im Archiv erhalten. Selektive Randkorrektur via `object-view-box` nur in Vorschauen; Browser ohne Unterstützung zeigen den bisherigen Quellausschnitt mit neuer Layoutregel.
+- Neue Bildzuordnungen und Kartenänderungen weiterhin vorab mit der Redaktion abstimmen.

@@ -459,3 +459,38 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 
 .s-zs-link{align-self:flex-start;margin-top:6px;color:#1d2433;font-weight:600;text-decoration:underline;font-size:15px;padding:6px 0}
 .s-zs-alle{display:inline-block;margin:14px 0 6px}
+
+/* Bildredaktion 2026-12-11: motivbezogene Vorschaubilder, keine pauschale Rücknahme der Zuschnitte. */
+
+/* Epochenbilder sind bereits im 16:9-Format bearbeitet: keine zusätzliche Beschneidung. */
+.k-bild{aspect-ratio:16/9;background-position:center;background-size:cover}
+.s-karte img:is([src$="/klassenfoto1898.jpg"],[src$="/heimatfest1921.jpg"],[src$="/kollegium1982.jpg"],[src$="/kollegium1992.jpg"],[src$="/festakt2002.jpg"],[src$="/fussball-schulmannschaft.jpg"],[src$="/turnhalle-einweihung.jpg"],[src$="/turnhalle-turnvorfuehrung.jpg"],[src$="/einsegnung1958-gaeste.jpg"],[src$="/maessen-amtseinfuehrung-1957-ehrengaeste.jpg"],[src$="/maessen-amtseinfuehrung-1957-festhalle.jpg"],[src$="/terhalle-amtseinfuehrung-1982.jpg"],[src$="/2005-schuelerlernzentrum.jpg"]){height:auto;max-height:none;object-fit:cover;object-position:center}
+.s-karte img:is([src$="/amtsblatt1820.jpg"],[src$="/disputation1767.jpg"],[src$="/martialis1769.jpg"],[src$="/vallauri-progymnasium.jpg"],[src$="/jahresbericht1870.jpg"],[src$="/bronzetafel-1977.jpg"],[src$="/tellarbeit1936.jpg"],[src$="/pruefungsaufsatz1937-a.jpg"],[src$="/pruefungsaufsatz1937-b.jpg"],[src$="/zeugnis-mogendorff1936.jpg"],[src$="/terhalle1995-doku.jpg"],[src$="/antenne1982.jpg"],[src$="/lookin1980.jpg"],[src$="/tuba1989.jpg"],[src$="/pogo1994.jpg"],[src$="/zeller-chronik.jpg"],[src$="/glocke1863.jpg"],[src$="/fahne1905.jpg"],[src$="/schulbank.jpg"],[src$="/projektor-siemens.jpg"],[src$="/wandkarte-asien.jpg"],[src$="/plakette1977.jpg"],[src$="/tisch1980er.jpg"],[src$="/tisch1980er-stuehle.jpg"],[src$="/apple-iie.jpg"],[src$="/matthisson-kritzeleien.jpg"],[src$="/schadensplan1945.jpg"]){width:auto;height:auto;max-width:100%;max-height:420px;align-self:center;object-fit:contain}
+.s-karte img:is([src$="/pennekamp.jpg"],[src$="/maessen.jpg"],[src$="/telgmann.jpg"],[src$="/klomfass.jpg"],[src$="/kottemoelle.jpg"]){height:clamp(210px,25vw,320px);max-height:none;object-fit:cover;object-position:center 20%}
+.s-karte img[src$="/hausmeister-nienhaus-1995.jpg"]{height:300px;max-height:none;object-position:center 12%}
+.s-karte img[src$="/hausmeister-huenker.jpg"]{height:clamp(210px,25vw,310px);max-height:none;object-position:85% 12%}
+.s-karte img[src$="/terhalle.jpg"]{height:260px;max-height:none;object-position:42% 0}
+.s-karte img[src$="/internationale-klasse-2020.jpg"]{height:auto;max-height:none;aspect-ratio:2/1;object-fit:cover;object-position:center}
+.s-leiter img:is([src$="/pennekamp.jpg"],[src$="/maessen.jpg"],[src$="/telgmann.jpg"],[src$="/klomfass.jpg"],[src$="/kottemoelle.jpg"]){object-position:center 18%}
+.s-leiter img[src$="/terhalle.jpg"]{object-position:43% 0}
+.zk.mitbild img:is([src$="/klassenfoto1898.jpg"],[src$="/heimatfest1921.jpg"],[src$="/kollegium1982.jpg"],[src$="/kollegium1992.jpg"],[src$="/festakt2002.jpg"],[src$="/fussball-schulmannschaft.jpg"],[src$="/turnhalle-einweihung.jpg"],[src$="/turnhalle-turnvorfuehrung.jpg"],[src$="/einsegnung1958-gaeste.jpg"],[src$="/maessen-amtseinfuehrung-1957-ehrengaeste.jpg"],[src$="/maessen-amtseinfuehrung-1957-festhalle.jpg"],[src$="/terhalle-amtseinfuehrung-1982.jpg"],[src$="/2005-schuelerlernzentrum.jpg"]){width:94px;height:64px;object-fit:contain;object-position:center;background:#f1eee8}
+.zk.mitbild:has(img:is([src$="/klassenfoto1898.jpg"],[src$="/heimatfest1921.jpg"],[src$="/kollegium1982.jpg"],[src$="/kollegium1992.jpg"],[src$="/festakt2002.jpg"],[src$="/fussball-schulmannschaft.jpg"],[src$="/turnhalle-einweihung.jpg"],[src$="/turnhalle-turnvorfuehrung.jpg"],[src$="/einsegnung1958-gaeste.jpg"],[src$="/maessen-amtseinfuehrung-1957-ehrengaeste.jpg"],[src$="/maessen-amtseinfuehrung-1957-festhalle.jpg"],[src$="/terhalle-amtseinfuehrung-1982.jpg"],[src$="/2005-schuelerlernzentrum.jpg"])) .zk-text{margin-right:100px}
+.zk.mitbild img[src$="/internationale-klasse-2020.jpg"]{width:104px;height:52px;object-fit:cover;object-position:center;top:32px}
+.zk.mitbild:has(img[src$="/internationale-klasse-2020.jpg"]) .zk-text{margin-right:110px}
+.zk.mitbild img:is([src$="/pennekamp.jpg"],[src$="/maessen.jpg"],[src$="/telgmann.jpg"],[src$="/klomfass.jpg"],[src$="/kottemoelle.jpg"]){object-position:center 16%}
+.zk.mitbild img[src$="/terhalle.jpg"]{object-position:43% 0}
+.zk.mitbild img:is([src$="/amtsblatt1820.jpg"],[src$="/disputation1767.jpg"],[src$="/martialis1769.jpg"],[src$="/vallauri-progymnasium.jpg"],[src$="/jahresbericht1870.jpg"],[src$="/bronzetafel-1977.jpg"],[src$="/tellarbeit1936.jpg"],[src$="/pruefungsaufsatz1937-a.jpg"],[src$="/pruefungsaufsatz1937-b.jpg"],[src$="/zeugnis-mogendorff1936.jpg"],[src$="/terhalle1995-doku.jpg"],[src$="/antenne1982.jpg"],[src$="/lookin1980.jpg"],[src$="/tuba1989.jpg"],[src$="/pogo1994.jpg"],[src$="/zeller-chronik.jpg"],[src$="/glocke1863.jpg"],[src$="/fahne1905.jpg"],[src$="/schulbank.jpg"],[src$="/projektor-siemens.jpg"],[src$="/wandkarte-asien.jpg"],[src$="/plakette1977.jpg"],[src$="/tisch1980er.jpg"],[src$="/tisch1980er-stuehle.jpg"],[src$="/apple-iie.jpg"],[src$="/matthisson-kritzeleien.jpg"],[src$="/schadensplan1945.jpg"]){object-fit:contain;object-position:center;background:#f1eee8}
+/* Vorschaubilder der Schulfotos: Scanränder, nicht den historischen Inhalt entfernen. */
+@supports(object-view-box:inset(1%)){
+:is(.zk,.s-karte,.s-leiter) img[src$="/maessen.jpg"]{object-view-box:inset(3% 3.5% 1% 1%)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/pennekamp.jpg"]{object-view-box:inset(0 1% 1.5% 1%)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/terhalle.jpg"]{object-view-box:inset(2% 35% 29% 15%)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/klassenfoto1898.jpg"]{object-view-box:inset(3% 1.5% 2% 3.5%)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/heimatfest1921.jpg"]{object-view-box:inset(1.5% 13.5% 24% 1%)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/glocke1863.jpg"]{object-view-box:inset(24% 14% 18% 28%)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/fahne1905.jpg"]{object-view-box:inset(8% 0 9% 0)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/zeller-chronik.jpg"]{object-view-box:inset(25% 0 10% 12%)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/schulbank.jpg"]{object-view-box:inset(0 3% 26% 24%)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/projektor-siemens.jpg"]{object-view-box:inset(13% 0 3% 0)}
+:is(.zk,.s-karte,.s-leiter) img[src$="/wandkarte-asien.jpg"]{object-view-box:inset(0 13% 0 0)}
+}
