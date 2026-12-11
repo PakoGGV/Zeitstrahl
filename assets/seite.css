@@ -456,3 +456,6 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 .n-art label:has(input:checked){border-color:#2f6b3a;background:#e4f1e4;font-weight:600}
 #w-box .n-art input,.n-art input{display:inline-block;width:auto;margin:0;padding:0}
 .n-hinweis{font-size:14px;color:#5c574d;margin:0 0 8px}
+
+.s-zs-link{align-self:flex-start;margin-top:6px;color:#1d2433;font-weight:600;text-decoration:underline;font-size:15px;padding:6px 0}
+.s-zs-alle{display:inline-block;margin:14px 0 6px}

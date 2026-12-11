@@ -42,12 +42,18 @@
       });
       m.append(tl);
     }
-    if (s.eintraege && s.eintraege.length) {
+    // Einträge der Sammlung und Karten des Zeitstrahls: eine gemeinsame, chronologische Folge
+    const karten = kartenVon(s);
+    const alle = (s.eintraege || []).map(e => ({ j: jahr(e.zeit), n: eintrag(e) }))
+      .concat(karten.map(c => ({ j: c.x, n: karteEintrag(c, s) })));
+    if (alle.length) {
       const g = el('div', 's-raster');
-      s.eintraege.forEach(e => g.append(eintrag(e)));
+      alle.map((a, i) => (a.i = i, a)).sort((a, b) => a.j - b.j || a.i - b.i).forEach(a => g.append(a.n));
       m.append(g);
     }
-    m.append(zeitstrahlKarten(s));
+    if (karten.length) {
+      const z = el('a', 'btn hell s-zs-alle', 'alle ' + karten.length + ' Karten dieser Sammlung auf der Zeitachse zeigen'); z.href = 'zeitachse.html#teil=' + s.key; m.append(z);
+    }
     const eh = el('h2', 's-h2', 'Erinnerungen'); eh.id = 's-eh'; m.append(eh);
     const er = el('div', 's-raster'); er.id = 's-erinnerungen'; m.append(er); erinnerungenZeigen(s.key);
     const fh = el('h2', 's-h2', 'Fotos aus der Sammlung'); fh.id = 's-fh'; m.append(fh);
@@ -55,20 +61,24 @@
     m.append(einladung(s));
   }
   // Karten des Zeitstrahls mit dem Symbol dieser Sammlung
-  function zeitstrahlKarten(s) {
-    const box = el('section', 's-zs');
-    const karten = (typeof CARDS !== 'undefined' ? CARDS : []).filter(c => (c.teile || []).includes(s.key)).sort((a, b) => a.x - b.x);
-    if (!karten.length) return box;
-    const h = el('h2', 's-h2'); const i = symbol(s.key, 26); if (i) h.append(i); h.append(' auf dem Zeitstrahl'); box.append(h);
-    box.append(el('p', 's-zs-hinweis', karten.length + (karten.length === 1 ? ' Karte trägt' : ' Karten tragen') + ' das Symbol dieser Sammlung. Antippen öffnet die Karte auf der Zeitachse.'));
-    const ul = el('ul', 's-zs-liste');
-    karten.forEach(c => {
-      const li = el('li'); const a = el('a'); a.href = 'zeitachse.html#zeige=' + encodeURIComponent(c.id) + '&titel=' + encodeURIComponent(s.titel.replace(/\u00ad/g, ''));
-      a.append(el('span', 's-zeit', c.year)); a.append(el('span', 's-zs-text', c.text)); li.append(a); ul.append(li);
-    });
-    box.append(ul);
-    const alle = el('a', 'btn hell', 'alle ' + karten.length + ' auf der Zeitachse zeigen'); alle.href = 'zeitachse.html#teil=' + s.key; box.append(alle);
-    return box;
+  const kartenVon = s => (typeof CARDS !== 'undefined' ? CARDS : []).filter(c => (c.teile || []).includes(s.key));
+  // Jahreszahl zum Sortieren aus Angaben wie „7.2.2025“, „Oktober 1982“, „um 1900“, „18. Jahrhundert“
+  const MONATE = [/\bjan/, /\bfeb/, /\bmär/, /\bapr|\bostern|\bfrühjahr|\bfrühling/, /\bmai\b|\bpfingst/, /\bjun/, /\bjul|\bsommer/, /\baug/, /\bsep/, /\bokt|\bherbst/, /\bnov/, /\bdez|\badvent|\bwinter/];
+  function jahr(z) {
+    z = String(z || '').toLowerCase();
+    let m = z.match(/(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/); if (m) return +m[3] + (m[2] - 1) / 12 + (m[1] - 1) / 365;
+    m = z.match(/(\d{1,2})\.\s*(\d{1,2})\.?\s*[–-]\s*\d{1,2}\.\s*\d{1,2}\.\s*(\d{4})/); if (m) return +m[3] + (m[2] - 1) / 12 + (m[1] - 1) / 365;
+    m = z.match(/(\d{4})/);
+    if (m) { const mo = MONATE.findIndex(x => x.test(z.slice(0, z.indexOf(m[1]) + 4))); return +m[1] + (mo >= 0 ? mo / 12 + 0.01 : 0.3); }
+    m = z.match(/(\d{1,2})\.\s*(jahrhundert|jh)/); if (m) return (m[1] - 1) * 100 + 50;
+    return 9999;
+  }
+  function karteEintrag(c, s) {
+    const k = eintrag({ bild: c.img || '', bildquelle: c.cap || '', titel: '', zeit: c.year, text: c.text, quelle: '' });
+    const fc = k.querySelector('figcaption'); fc.lastChild.remove(); const b = fc.querySelector('b'); if (b && !b.textContent) b.remove();
+    const a = el('a', 's-zs-link', 'auf der Zeitachse zeigen');
+    a.href = 'zeitachse.html#zeige=' + encodeURIComponent(c.id) + '&titel=' + encodeURIComponent(s.titel.replace(/­/g, ''));
+    fc.append(a); return k;
   }
   function einladung(s) {
     const b = el('div', 's-erinnern');
