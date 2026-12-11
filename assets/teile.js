@@ -172,6 +172,7 @@ document.addEventListener('DOMContentLoaded',()=>{
   });
 });
 function galerieKlick(im,b){
+  if(b.bild && BILD_ZUSCHNITTE[b.bild]) im.src=bildZuschnitt(b.bild);
   im.classList.add('galerie-klick'); im.tabIndex=0; im.setAttribute('role','button');
   im.setAttribute('aria-label','Bild vergrößern: '+(galerieText(b)||im.alt||'historische Aufnahme'));im.title='Bild vergrößern';
   const open=()=>{
@@ -203,10 +204,19 @@ function galerieKartenbilder(c){
   return urls.map((bild,i)=>({bild,quelle:caps[i]||''}));
 }
 function galerieKarte(fig,bilder){
-  fig.replaceChildren();const bs=galerieEindeutig(bilder);fig.hidden=!bs.length;if(!bs.length)return;
-  const b=bs[0],im=document.createElement('img');im.src=b.bild;im.alt=galerieText(b)||'Historische Aufnahme';im.className='galerie-leitbild';galerieKlick(im,b);fig.append(im);
+  fig.replaceChildren();const bs=galerieEindeutig(bilder);fig.hidden=!bs.length;
+  fig.classList.remove('bild-schmal');
+  let zusatz=null;
+  if(fig.id==='d-bild' && fig.parentElement?.id==='d-text'){
+    zusatz=document.getElementById('d-zusatzbilder');
+    if(!zusatz){zusatz=document.createElement('div');zusatz.id='d-zusatzbilder';fig.parentElement.after(zusatz);}
+    zusatz.replaceChildren();
+  }
+  if(!bs.length)return;
+  const b=bs[0],im=document.createElement('img');im.src=bildZuschnitt(b.bild);im.alt=galerieText(b)||'Historische Aufnahme';im.className='galerie-leitbild';galerieKlick(im,b);fig.append(im);
   const cap=document.createElement('figcaption');cap.textContent=galerieText(b);if(cap.textContent)fig.append(cap);
-  if(bs.length>1)fig.append(galerieMiniaturen(bs.slice(1)));
+  bildFormat(im,(schmal,r)=>{if(im.parentElement!==fig)return;fig.classList.toggle('bild-schmal',schmal);fig.style.setProperty('--bild-ratio',r);});
+  if(bs.length>1)(zusatz||fig).append(galerieMiniaturen(bs.slice(1)));
 }
 (function(){
  const css=document.createElement('style');css.textContent=`
@@ -227,3 +237,55 @@ function galerieKarte(fig,bilder){
 .galerie-gross-innen p{font-size:14px;margin:0;overflow-wrap:anywhere}
 `;document.head.append(css);
 })();
+
+// Nichtdestruktive, individuell geprüfte Bildausschnitte; Originale und Belege bleiben unverändert.
+const BILD_ZUSCHNITTE = {
+  "img/heimatfest1921.jpg": "img/zuschnitt/heimatfest1921.svg",
+  "img/klassenfoto1898.jpg": "img/zuschnitt/klassenfoto1898.svg",
+  "img/maessen.jpg": "img/zuschnitt/maessen.svg",
+  "img/pennekamp.jpg": "img/zuschnitt/pennekamp.svg",
+  "img/terhalle.jpg": "img/zuschnitt/terhalle.svg",
+  "img/stadtbrand1811.jpg": "img/zuschnitt/stadtbrand1811.svg",
+  "img/georg-wandbild1962.jpg": "img/zuschnitt/georg-wandbild1962.svg",
+  "img/hj-heim1946.jpg": "img/zuschnitt/hj-heim1946.svg",
+  "img/einsegnung1958.jpg": "img/zuschnitt/einsegnung1958.svg",
+  "img/maessen-amtseinfuehrung-1957-ehrengaeste.jpg": "img/zuschnitt/maessen-amtseinfuehrung-1957-ehrengaeste.svg",
+  "img/maessen-amtseinfuehrung-1957-festhalle.jpg": "img/zuschnitt/maessen-amtseinfuehrung-1957-festhalle.svg",
+  "img/kirchturmblick1971.jpg": "img/zuschnitt/kirchturmblick1971.svg",
+  "img/gymnasium1977-sportplatz.jpg": "img/zuschnitt/gymnasium1977-sportplatz.svg",
+  "img/luftbild1977.jpg": "img/zuschnitt/luftbild1977.svg",
+  "img/biedermann1977.jpg": "img/zuschnitt/biedermann1977.svg",
+  "img/luftbild1960.jpg": "img/zuschnitt/luftbild1960.svg",
+  "img/terhalle-amtseinfuehrung-1982.jpg": "img/zuschnitt/terhalle-amtseinfuehrung-1982.svg",
+  "img/festakt2002.jpg": "img/zuschnitt/festakt2002.svg",
+  "img/2005-schuelerlernzentrum.jpg": "img/zuschnitt/2005-schuelerlernzentrum.svg",
+  "img/2005-computerraum-r222.jpg": "img/zuschnitt/2005-computerraum-r222.svg",
+  "img/atrium2015.jpg": "img/zuschnitt/atrium2015.svg",
+  "img/hausmeister-nienhaus-1995.jpg": "img/zuschnitt/hausmeister-nienhaus-1995.svg",
+  "img/heribert-goy-portraet.jpg": "img/zuschnitt/heribert-goy-portraet.svg",
+  "img/niehues-portraet-1989.jpg": "img/zuschnitt/niehues-portraet-1989.svg",
+  "img/rektoratschule1822.jpg": "img/zuschnitt/rektoratschule1822.svg",
+  "img/sport-1992-93-handball-ehrenpreis.jpg": "img/zuschnitt/sport-1992-93-handball-ehrenpreis.svg",
+  "img/sport-1996-sportabzeichen.jpg": "img/zuschnitt/sport-1996-sportabzeichen.svg",
+  "img/projektor-siemens.jpg": "img/zuschnitt/projektor-siemens.svg",
+  "img/zeller-chronik.jpg": "img/zuschnitt/zeller-chronik.svg"
+};
+function bildZuschnitt(src) { return BILD_ZUSCHNITTE[src] || src; }
+function bildFormat(im, callback) {
+  function aktualisieren() {
+    if(!im.naturalWidth || !im.naturalHeight) return;
+    const ratio=im.naturalWidth/im.naturalHeight;
+    callback(ratio<1.10,ratio);
+  }
+  im.addEventListener('load',aktualisieren);
+  if(im.complete) aktualisieren();
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  document.querySelectorAll('.wand .e img.ph').forEach(im=>{
+    const pc=im.nextElementSibling?.classList.contains('pc')?im.nextElementSibling:null;
+    const box=document.createElement('div');box.className='wand-bildblock';
+    im.before(box);box.append(im);if(pc)box.append(pc);
+    im.src=bildZuschnitt(im.getAttribute('src'));
+    bildFormat(im,(schmal,r)=>{box.classList.toggle('bild-schmal',schmal);box.style.setProperty('--bild-ratio',r);});
+  });
+});

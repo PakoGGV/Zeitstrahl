@@ -188,21 +188,34 @@
     });
   }
   function eintrag(e, s) {
-    const k = el('figure', 's-karte');
-    if(s?.key==='haus') k.classList.add('s-gebaeude');
-    if(s?.key) k.dataset.sammlung=s.key;
-    if (e.bild) { const im = el('img'); im.className='s-leitbild'; im.src = e.bild; im.alt = galerieText({bild:e.bild,titel:e.titel,quelle:e.bildquelle}); im.loading = 'lazy'; galerieKlick(im,{bild:e.bild,titel:e.titel,quelle:e.bildquelle}); k.append(im); }
-    if (e.bild) { const legend = galerieText({bild:e.bild,titel:e.titel,quelle:e.bildquelle}); if(legend) k.append(el('span','s-quelle s-bildquelle',legend)); }
-    const mini=galerieMiniaturen((e.weitereBilder || []).filter(b=>b.bild!==e.bild));
-    const c = el('figcaption');
-    c.append(el('span', 's-zeit', e.zeit)); c.append(el('b', '', e.titel));
+    const k=el('figure','s-karte');
+    if(s?.key==='haus')k.classList.add('s-gebaeude');
+    if(s?.key)k.dataset.sammlung=s.key;
+    const c=el('figcaption');
+    c.append(el('span','s-zeit',e.zeit));c.append(el('b','',e.titel));
+    const text=el('span','s-text',e.text||'');if(e.text)c.append(text);
+    const mini=galerieMiniaturen((e.weitereBilder||[]).filter(b=>b.bild!==e.bild));
     if(mini.childElementCount)c.append(mini);
-    if (e.text) c.append(el('span', 's-text', e.text));
-    // Bildvollbelege bleiben in den Redaktionsdaten; keine doppelte Dateiquellenangabe.
-    const nurBildquelle=e.bild && e.quelle && e.quelle===e.bildquelle;
+    const nurBildquelle=e.bild&&e.quelle&&e.quelle===e.bildquelle;
     c.append(el('span','s-quelle',nurBildquelle?'':(e.quelle?'Quelle: '+e.quelle:'')));
-    if (s) kartenDetails(c,e,s);
-    k.append(c); return k;
+    if(s)kartenDetails(c,e,s);
+    k.append(c);
+    if(e.bild){
+      const box=el('div','s-bildblock'),im=el('img','s-leitbild');
+      const b={bild:e.bild,titel:e.titel,quelle:e.bildquelle};
+      im.alt=galerieText(b);im.loading='lazy';im.src=bildZuschnitt(e.bild);
+      galerieKlick(im,b);box.append(im);
+      const legend=galerieText(b);if(legend)box.append(el('span','s-quelle s-bildquelle',legend));
+      k.prepend(box);
+      bildFormat(im,(schmal,r)=>{
+        // Erst nach Laden des tatsächlichen Motivs entscheiden. Schmale Bilder
+        // liegen im selben Fließtextcontainer; breite Bilder über der Karte.
+        box.classList.toggle('bild-schmal',schmal);
+        box.style.setProperty('--bild-ratio',r);
+        if(schmal&&e.text)c.insertBefore(box,text);else if(schmal)c.insertBefore(box,c.children[2]||null);else k.prepend(box);
+      });
+    }
+    return k;
   }
   function fotosZeigen(key) {
     const fl = $('s-fotos'); if (!fl) return; fl.textContent = '';

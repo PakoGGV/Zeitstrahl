@@ -21,8 +21,9 @@
     const j = document.createElement('b'); j.textContent = c.year; kopf.append(j);
     const ts = teilSymbole(c, 18); if (ts) kopf.append(ts);
     d.append(kopf);
-    if (c.img) { const im = document.createElement('img'); im.src = c.img; im.alt = c.cap || ''; im.loading = 'lazy'; im.draggable = false; d.append(im); }
-    const t = document.createElement('div'); t.className = 'zk-text'; t.textContent = c.text; d.append(t);
+    const t=document.createElement('div');t.className='zk-text';
+    if(c.img){const im=document.createElement('img');im.src=bildZuschnitt(c.img);im.alt=c.cap||'';im.loading='lazy';im.draggable=false;t.append(im);}
+    t.append(document.createTextNode(c.text));d.append(t);
     const ab = document.createElement('div'); ab.className = 'zk-ab';
     ab.append(wahlAbzeichen(c.id), fotoAbzeichen(c.id)); d.append(ab);
     d.addEventListener('click', e => { if (!bewegt) oeffne(c.id); });
@@ -59,7 +60,7 @@
         const j = document.createElement('b'); j.textContent = c.year; kopf.append(j);
         const ts = teilSymbole(c, 18); if (ts) kopf.append(ts); el.append(kopf);
         const t = document.createElement('div'); t.className = 'zk-text'; t.textContent = c.text; el.append(t);
-        if(zeitstrahlBild){const im=document.createElement('img');im.src=zeitstrahlBild;im.alt=e.titel||'';im.loading='lazy';im.draggable=false;el.append(im);}
+        if(zeitstrahlBild){const im=document.createElement('img');im.src=bildZuschnitt(zeitstrahlBild);im.alt=e.titel||'';im.loading='lazy';im.draggable=false;t.prepend(im);}
         el.title = 'Eintrag der Sammlung „' + sm.titel.replace(/\u00ad/g, '') + '“ – antippen öffnet die Sammlung';
         el.addEventListener('click', () => { if (!bewegt) oeffne(c.id); });
         el.hidden = true; L.karten.append(el); els.set(c.id, el);

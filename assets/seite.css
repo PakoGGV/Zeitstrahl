@@ -599,3 +599,31 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 @media(max-width:600px){
   .sammlung .s-karte.s-karte > img.s-leitbild{height:180px;max-height:180px}
 }
+
+/* Karten: weisse Flächen und echter Textumlauf; keine künstlichen Bildbalken. */
+.s-karte,.s-karte figcaption,.s-bildblock,.s-karte .s-bildquelle,.s-leiter li,.s-leiter li.unsicher,.zk,.zk.sammeleintrag,.wand .e,#dlg,#dlg .in,#dlg .karte,#dlg .meta,#dlg #d-bild,#dlg #d-zusatzbilder,.s-verknuepft{background:#fff!important}
+:is(.s-karte,.s-leiter,.zk,.wand .e,#dlg) img{background:#fff!important;object-view-box:none!important}
+.s-karte .s-bildblock{display:block;width:100%;margin:0;box-sizing:border-box}
+.s-karte .s-bildblock>img.s-leitbild{display:block!important;float:none!important;width:100%!important;height:auto!important;max-width:100%!important;max-height:none!important;aspect-ratio:auto!important;object-fit:contain!important;object-position:center!important;margin:0!important;border-radius:0}
+.s-karte .s-bildblock>.s-bildquelle{display:block;padding:5px 12px 0;font-size:12px;line-height:1.3;overflow-wrap:anywhere}
+.s-karte figcaption{display:flow-root!important}
+.s-karte figcaption>.s-bildblock.bild-schmal{float:right;width:min(44%,190px,calc(235px * var(--bild-ratio,0.75)));margin:0 0 8px 12px}
+.s-karte figcaption>.s-bildblock.bild-schmal>.s-bildquelle{padding:4px 0 0}
+.s-karte figcaption>.s-text{display:block;clear:none;overflow:visible}
+.s-karte figcaption>.galerie-miniaturen{clear:both;float:none;display:flex;width:100%;max-width:100%;margin:8px 0 0;padding:0;gap:8px}
+.s-karte figcaption>.galerie-miniaturen .galerie-mini{width:min(110px,44%);margin:0}
+.s-karte figcaption>.s-quelle,.s-karte figcaption>.s-zs-link{clear:both}
+#dlg #d-text{display:flow-root;background:#fff!important}
+#dlg #d-bild{display:block;float:none;width:100%;margin:0 0 12px}
+#dlg #d-bild[hidden]{display:none}
+#dlg #d-bild.bild-schmal{float:right;width:min(43%,220px,calc(285px * var(--bild-ratio,0.75)));margin:0 0 10px 14px}
+#dlg #d-bild>img.galerie-leitbild{display:block;width:100%!important;height:auto!important;max-height:none!important;max-width:100%;object-fit:contain!important;box-shadow:none}
+#dlg #d-bild>figcaption{font-size:12px;line-height:1.3;margin-top:5px}
+#dlg #d-zusatzbilder{clear:both;padding:0 12px}
+.zk.mitbild .zk-text{display:block!important;margin-right:0!important;min-height:0;flex:1;overflow:hidden}
+.zk.mitbild .zk-text>img{position:static!important;float:right!important;width:auto!important;height:auto!important;max-width:46%!important;max-height:48px!important;object-fit:contain!important;margin:0 0 3px 6px!important}
+.wand .e{display:flow-root}
+.wand .e .wand-bildblock{display:block;width:100%;margin:6px 0 8px}
+.wand .e .wand-bildblock.bild-schmal{float:right;width:min(45%,calc(200px * var(--bild-ratio,0.75)));margin:0 0 8px 10px}
+.wand .e .wand-bildblock>img.ph{width:100%!important;height:auto!important;max-height:none!important;max-width:100%;object-fit:contain!important;margin:0}
+.wand .e .wand-bildblock>.pc{display:block;font-size:12px;line-height:1.25;margin:4px 0 0}
