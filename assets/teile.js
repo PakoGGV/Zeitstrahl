@@ -49,7 +49,7 @@ const BILDLEGENDEN = {
   "maessen.jpg": "Hermann Maessen (1917–2004)",
   "maessen-amtseinfuehrung-1957-ehrengaeste.jpg": "Ehrengäste bei Maessens Amtseinführung, 1957",
   "maessen-amtseinfuehrung-1957-festhalle.jpg": "Festhalle bei Maessens Amtseinführung, 1957",
-  "niehues-portraet-1989.jpg": "Adelheid Niehues, um 1989",
+  "niehues-portraet-1989.jpg": "Adelheid Niehues (Aufnahme undatiert)",
   "terhalle.jpg": "Hermann Terhalle am Schreibtisch",
   "terhalle-amtseinfuehrung-1982.jpg": "Amtseinführung, 29.1.1982 (Foto: Heisterborg)",
   "telgmann.jpg": "Bernd Telgmann bei seiner Verabschiedung 2017",
@@ -105,9 +105,9 @@ const BILDLEGENDEN = {
   "progymnasium1961.jpg": "Schulgebäude 1961",
   "luftbild1977.jpg": "Luftbild 1977",
   "foyer2005.jpg": "Foyer um 2005",
-  "2005-computerraum-r222.jpg": "Computerraum R222, 2005 (Foto: H. Hövel)",
-  "2005-schuelerlernzentrum.jpg": "Schülerlernzentrum, 2005 (Foto: H. Hövel)",
-  "2005-intranet-verkabelung.jpg": "Intranet-Verkabelung, 2005 (Foto: H. Hövel)",
+  "2005-computerraum-r222.jpg": "Computerraum R222, 2005",
+  "2005-schuelerlernzentrum.jpg": "Schülerlernzentrum, 2005",
+  "2005-intranet-verkabelung.jpg": "Intranet-Verkabelung, 2005",
   "atrium2015.jpg": "Überdachter Innenhof, 2015",
   "atrium-2026.jpg": "Innenhof im Dezember 2026",
   "fahne1905.jpg": "Schulfahne von 1905",
@@ -183,7 +183,7 @@ function galerieKlick(im,b){
       inner.append(close,document.createElement('img'),document.createElement('p'));dlg.append(inner);document.body.append(dlg);
       dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close();});
     }
-    const gross=dlg.querySelector('img');gross.src=b.gross||im.src;gross.alt=b.titel||im.alt||'Historische Aufnahme';dlg.querySelector('p').textContent=galerieText(b);
+    const gross=dlg.querySelector('img');gross.src=b.gross||im.src;gross.alt=galerieText(b)||im.alt||'Historische Aufnahme';dlg.querySelector('p').textContent=galerieText(b);
     if(!dlg.open)dlg.showModal();
   };
   im.addEventListener('click',open);im.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open();}});
