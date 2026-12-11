@@ -574,3 +574,7 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 .sammlung-kachel .sammlung-marke{font:400 14px/1.3 Inter,sans-serif;color:#111;gap:6px}
 .sammlung-kachel .sammlung-marke .teil-ic svg{width:18px;height:18px}
 .sammlung-kachel .k-bild img{object-fit:cover}
+
+/* Titelfotos: lesbarer Tischplattenausschnitt und vollständiger unterer Glockenrand. */
+.sammlung-kachel[href$="#spuren"] .k-bild img{transform:scale(1.48);transform-origin:42% 48%}
+.sammlung-kachel[href$="#vitrine"] .k-bild img{object-position:center 87% !important}
