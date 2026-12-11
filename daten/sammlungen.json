@@ -5,7 +5,7 @@
       "key": "schulleiter",
       "titel": "die Schulleiter",
       "symbol": "leitung",
-      "einleitung": "Erst leiteten Franziskanerpatres als Präfekten das Gymnasium, von 1820 bis 1839 gab es gar keinen Rektor; später standen Rektoren, Priester, nach dem Krieg kurz eine Lehrerin und schließlich Oberstudiendirektoren an der Spitze. Hier sammeln wir, was über die Schulleiter bekannt ist; die Liste stützt sich auf Groeteken (1922), Terhalle (1977), die Jubiläumsschrift 2002 und Terhechte (2008) und Pennekamps Bericht im Festbuch 1952. Haben Sie einen von ihnen erlebt oder besitzen Sie Fotos, Briefe oder Zeugnisse mit seiner Unterschrift? Erzählen Sie uns davon.",
+      "einleitung": "Erst leiteten Franziskanerpatres als Präfekten das Gymnasium, von 1820 bis 1839 gab es gar keinen Rektor; später standen Rektoren, Priester, nach dem Krieg kurz eine Lehrerin und schließlich Oberstudiendirektoren an der Spitze. Hier sammeln wir, was über die Schulleiter bekannt ist; die Liste stützt sich auf Groeteken (1922), Terhalle (1977), die Jubiläumsschrift 2002 und Terhechte (2008) und Pennekamps Bericht im Festbuch 1952. Haben Sie einen von ihnen erlebt oder besitzen Sie Fotos, Briefe oder Zeugnisse mit seiner Unterschrift? Erzählen Sie uns davon. Die als KI-Rekonstruktion gekennzeichneten Schwarz-Weiß-Porträts sind bildgestützte Neufassungen, keine historischen Originalaufnahmen; die bisherigen Archivaufnahmen bleiben ergänzend zugänglich.",
       "personen": [
         {
           "zeit": "1677–1811",
@@ -210,13 +210,23 @@
           "name": "Dr. Hermann Terhalle",
           "rolle": "seit 1968 Lehrer in Vreden; Historiker der Schule und der Stadt. Kommissarischer Leiter ab 17.9.1981, ernannt mit Urkunde vom 23.12.1981, eingeführt am 29.1.1982. Geht zum Ende des Schuljahres 1996/97 nach 16 Jahren als Schulleiter auf eigenen Wunsch vorzeitig in den Ruhestand.",
           "beleg": "Elternbrief vom 15.12.1981; Ruhr-Nachrichten, 16.1.1982 und 30.1.1982; Jubiläumsschrift 2002, „Abschiede“ und S. 152",
-          "bild": "img/terhalle.jpg",
-          "bildquelle": "Jubiläumsschrift 2002",
+          "bild": "img/ki-rekonstruktionen/hermann-terhalle.jpg",
+          "bildquelle": "KI-Rekonstruktion nach Bildvorlage – Ruhr-Nachrichten, 16.1.1982, Porträt zur Ernennung; Archiv des Gymnasiums Georgianum. Gesichtszüge und Bilddetails teilweise synthetisch ergänzt; kein historisches Originalfoto.",
           "weitereBilder": [
+            {
+              "bild": "img/terhalle.jpg",
+              "titel": "Archivaufnahme (bisherige Darstellung)",
+              "quelle": "Jubiläumsschrift 2002"
+            },
             {
               "bild": "img/terhalle-amtseinfuehrung-1982.jpg",
               "titel": "Amtseinführung Terhalles am 29. Januar 1982",
               "quelle": "Ruhr-Nachrichten, 30.1.1982, Foto: Heisterborg (Amtseinführung 29.1.1982)"
+            },
+            {
+              "bild": "img/ki-rekonstruktionen/karl-heinz-holling.jpg",
+              "titel": "Karl-Heinz Holling – stellvertretender Schulleiter (1990)",
+              "quelle": "KI-Rekonstruktion nach Ruhr-Nachrichten, 18.5.1990, Schularchiv; kein historisches Originalfoto."
             }
           ],
           "karte": [
@@ -229,10 +239,17 @@
           "name": "Bernd Telgmann",
           "rolle": "Oberstudiendirektor; Verabschiedung am 20. Januar 2017, Dienstzeit endet zum Februar 2017.",
           "beleg": "Jubiläumsschrift 2002, S. 152 (Beginn); Gymnasium Georgianum, „Daumen hoch für den Ruhestand“, 21.1.2017.",
-          "bild": "img/telgmann.jpg",
-          "bildquelle": "Verabschiedung im Januar 2017, Ausschnitt (Gymnasium Georgianum)",
+          "bild": "img/ki-rekonstruktionen/bernd-telgmann.jpg",
+          "bildquelle": "KI-Rekonstruktion nach Bildvorlage – Schularchiv: Foto mit den Sekretärinnen Wessels und Röring sowie Aufnahme einer Zeugnisübergabe. Gesichtszüge und Bilddetails teilweise synthetisch ergänzt; kein historisches Originalfoto.",
           "karte": [
             "S-1997"
+          ],
+          "weitereBilder": [
+            {
+              "bild": "img/telgmann.jpg",
+              "titel": "Archivaufnahme (bisherige Darstellung)",
+              "quelle": "Verabschiedung im Januar 2017, Ausschnitt (Gymnasium Georgianum)"
+            }
           ]
         },
         {
@@ -240,10 +257,17 @@
           "name": "Dr. Jürgen Klomfaß",
           "rolle": "Abiturient des Georgianums 1991; kommissarisch ab Februar 2017, ernannt im August 2017; wechselt am 1.8.2022 zur Bezirksregierung",
           "beleg": "",
-          "bild": "img/klomfass.jpg",
-          "bildquelle": "Gymnasium Georgianum; Aufnahmejahr offen",
+          "bild": "img/ki-rekonstruktionen/juergen-klomfass.jpg",
+          "bildquelle": "KI-Rekonstruktion nach Bildvorlage – Schularchiv, Porträtfoto; Aufnahmejahr offen. Gesichtszüge und Bilddetails teilweise synthetisch ergänzt; kein historisches Originalfoto.",
           "karte": [
             "S-xd"
+          ],
+          "weitereBilder": [
+            {
+              "bild": "img/klomfass.jpg",
+              "titel": "Archivaufnahme (bisherige Darstellung)",
+              "quelle": "Gymnasium Georgianum; Aufnahmejahr offen"
+            }
           ]
         },
         {
