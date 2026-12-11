@@ -168,7 +168,9 @@
           "zeit": "1954–1956?",
           "name": "Heribert Goy",
           "rolle": "Studienrat; leitet die Schule nach Pennekamps Ausscheiden zwei Jahre lang interimistisch, bis Hermann Maessen kommt. Er stirbt am 5.5.1966 als Oberstudienrat im Dienst.",
-          "beleg": "Terhalle (1977), S. 36; Mitteilungen an die Ehemaligen (um 1970)"
+          "beleg": "Terhalle (1977), S. 36; Mitteilungen an die Ehemaligen (um 1970)",
+          "bild": "img/heribert-goy-portraet.jpg",
+          "bildquelle": "Heribert Goy (1907–1966). Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 61, Abb. 34; Aufnahmejahr und Fotograf nicht ermittelt."
         },
         {
           "zeit": "1956–1981",
@@ -450,11 +452,12 @@
           "zeit": "1870/71",
           "titel": "Stundenverteilung",
           "text": "Der gedruckte Jahresbericht zeigt, welches Fach wie viele Stunden hatte, und zählt die Schüler nach Konfessionen.",
-          "bild": "img/jahresbericht1870.jpg",
+          "bild": "img/jahresbericht1870-festschrift1977.jpg",
           "quelle": "Jahresbericht des Progymnasiums 1870/71 (nach Groeteken 1922, S. 41 f.)",
           "karte": [
             "S-1869"
-          ]
+          ],
+          "bildquelle": "Jahresbericht 1870/71: Unterrichtsverteilung und Schülerstatistik. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 30, Abb. 9; Bildnachweis: Archiv des Gymnasiums."
         },
         {
           "zeit": "1898/99",
@@ -732,17 +735,27 @@
           "quelle": "Terhalle (1977), S. 40; Zeitungsartikel in der Zeller-Chronik",
           "karte": [
             "S-1965"
-          ]
+          ],
+          "bild": "img/1965-09-08-vollgymnasium-blank.jpg",
+          "bildquelle": "Theo Blank und Bernhard Rosing nach der Feierstunde am 8.9.1965. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 121, Abb. 66; Bildnachweis: Karl Zeller."
         },
         {
           "zeit": "1968–1970",
           "titel": "Abitur mit Kutsche",
           "text": "1968 legen vier Oberprimaner das erste Abitur in Vreden ab, 1969 dreizehn – darunter acht junge Frauen, die ersten Abiturientinnen der Schule. Nach der Feierstunde geht es mit der Kutsche durch die Stadt zum Rathaus, wo sich alle ins Goldene Buch eintragen. 1970 wählt die Abiturientia Fausts „Da steh’ ich nun, ich armer Tor“ zum Wahlspruch, 1971 tragen 27 Primanerinnen und Primaner Abiturmützen.",
-          "bild": "img/zeller-chronik.jpg",
+          "bild": "img/1968-erstes-abitur.jpg",
           "quelle": "Zeller-Chronik 1961–1970, Bd. I; Ahauser Kreiszeitung, Juni 1969, 19.6.1970 und 15.5.1971",
           "karte": [
             "S-1968",
             "S-1969"
+          ],
+          "bildquelle": "Erster Abiturjahrgang 1968 mit Gästen und Klassenlehrer. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 43, Abb. 20; Bildnachweis: Dr. Käthe Maessen.",
+          "weitereBilder": [
+            {
+              "bild": "img/1968-abitur-kutschfahrt.jpg",
+              "titel": "Kutschfahrt der Abiturienten 1968",
+              "quelle": "Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 43, Abb. 21; Bildnachweis: Dr. Käthe Maessen."
+            }
           ]
         },
         {
@@ -816,6 +829,14 @@
           "quelle": "Kreis Ahauser Nachrichten, 17.9.1963: „Untersekundaner Dietrich Plewa wurde Deutscher Meister der Springreiter in der Juniorenklasse in Berlin“; Reit- & Fahrverein Vreden, Vereinsgeschichte (https://www.reitverein-vreden.de/vereinsgeschichte/)."
         },
         {
+          "zeit": "1966",
+          "titel": "Fußball: Pokal der Vredener Schulen",
+          "text": "Die Fußballmannschaft des Georgianums gewinnt den Pokal der Vredener Schulen. Die Festschrift von 1977 dokumentiert den Erfolg mit einem Mannschaftsfoto.",
+          "quelle": "Fußballmannschaft des Georgianums, Pokalgewinn der Vredener Schulen 1966. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 122, Abb. 68; Bildnachweis: Archiv des Gymnasiums.",
+          "bild": "img/1966-fussball-pokal-vredener-schulen.jpg",
+          "bildquelle": "Fußballmannschaft des Georgianums, Pokalgewinn der Vredener Schulen 1966. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 122, Abb. 68; Bildnachweis: Archiv des Gymnasiums."
+        },
+        {
           "zeit": "April 1966",
           "titel": "Winterspiele in der Turnhalle am Stadion",
           "text": "Unter der Leitung von Frau Wissen (Mädchenturnen) und Studienassessor Riche (Jungenturnen) veranstaltet das Georgianum seine Winterspiele. 91 Jungen und 76 Mädchen nehmen teil. Wegen Platzmangels treten die Klassen nacheinander an. Die Jungen turnen an Reck, Barren, Boden und Kasten, die Mädchen an Stufenbarren, Kasten, Schwebebalken und mit dem Seil. Der Bericht nennt 68 Siegerurkunden und 20 Ehrenurkunden, die Überschrift nur 68 Urkunden.",
@@ -840,10 +861,60 @@
           "quelle": "Bekanntmachung des Schulleiters, Vreden, 11.1.1968 (Scan)."
         },
         {
+          "zeit": "1969",
+          "titel": "Bundesjugendspiele 1969",
+          "text": "Eine zeitgenössische Aufnahme zeigt die Vorbereitung eines Laufwettbewerbs.",
+          "quelle": "Bundesjugendspiele 1969, Vorbereitung eines Laufwettbewerbs. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 122, Abb. 69; Bildnachweis: Karl Zeller.",
+          "bild": "img/1969-bundesjugendspiele-lauf.jpg",
+          "bildquelle": "Bundesjugendspiele 1969, Vorbereitung eines Laufwettbewerbs. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 122, Abb. 69; Bildnachweis: Karl Zeller."
+        },
+        {
+          "zeit": "1973",
+          "titel": "Bundesjugendspiele 1973: Lehrer gegen Schüler",
+          "text": "Die Festschrift zeigt die Seitenwahl beim Fußballspiel der Lehrer gegen die Schüler während der Bundesjugendspiele.",
+          "quelle": "Bundesjugendspiele 1973, Seitenwahl beim Fußballspiel Lehrer gegen Schüler. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 123, Abb. 70; Bildnachweis: Archiv des Gymnasiums.",
+          "bild": "img/1973-bundesjugendspiele-fussball.jpg",
+          "bildquelle": "Bundesjugendspiele 1973, Seitenwahl beim Fußballspiel Lehrer gegen Schüler. Festschrift des Gymnasiums Georgianum zum 300-jährigen Bestehen (1977), S. 123, Abb. 70; Bildnachweis: Archiv des Gymnasiums."
+        },
+        {
           "zeit": "1980",
           "titel": "Bundesjugendspiele am Georgianum",
           "text": "Sieben historische Fotografien dokumentieren die Bundesjugendspiele 1980: Laufwettbewerbe, das sportliche Geschehen am Schulgebäude sowie das gemeinsame Schulleben außerhalb des Klassenraums. Das genaue Veranstaltungsdatum und der Fotograf sind noch nicht ermittelt.",
-          "quelle": "Fotoarchiv des Gymnasiums Georgianum, Ordner „Bundesjugendspiele 1980“, Scan vom 2026-12-11 01_53_52 PM.pdf, PDF-S. 1–7 (Datierung nach Archivordner)."
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum, Ordner „Bundesjugendspiele 1980“, Scan vom 2026-12-11 01_53_52 PM.pdf, PDF-S. 1–7 (Datierung nach Archivordner).",
+          "bild": "img/1980-bundesjugendspiele-01.jpg",
+          "bildquelle": "Bundesjugendspiele 1980, Aufnahme 1 von 7. Fotoarchiv Gymnasium Georgianum, Archiv3, Ordner „Bundesjugendspiele 1980“, Scan vom 11.12.2026, 01_53_52 PM, PDF-S. 1; Fotograf und genaues Veranstaltungsdatum nicht ermittelt.",
+          "weitereBilder": [
+            {
+              "bild": "img/1980-bundesjugendspiele-02.jpg",
+              "titel": "Bundesjugendspiele 1980 – Aufnahme 2",
+              "quelle": "Bundesjugendspiele 1980, Aufnahme 2 von 7. Fotoarchiv Gymnasium Georgianum, Archiv3, Ordner „Bundesjugendspiele 1980“, Scan vom 11.12.2026, 01_53_52 PM, PDF-S. 2; Fotograf und genaues Veranstaltungsdatum nicht ermittelt."
+            },
+            {
+              "bild": "img/1980-bundesjugendspiele-03.jpg",
+              "titel": "Bundesjugendspiele 1980 – Aufnahme 3",
+              "quelle": "Bundesjugendspiele 1980, Aufnahme 3 von 7. Fotoarchiv Gymnasium Georgianum, Archiv3, Ordner „Bundesjugendspiele 1980“, Scan vom 11.12.2026, 01_53_52 PM, PDF-S. 3; Fotograf und genaues Veranstaltungsdatum nicht ermittelt."
+            },
+            {
+              "bild": "img/1980-bundesjugendspiele-04.jpg",
+              "titel": "Bundesjugendspiele 1980 – Aufnahme 4",
+              "quelle": "Bundesjugendspiele 1980, Aufnahme 4 von 7. Fotoarchiv Gymnasium Georgianum, Archiv3, Ordner „Bundesjugendspiele 1980“, Scan vom 11.12.2026, 01_53_52 PM, PDF-S. 4; Fotograf und genaues Veranstaltungsdatum nicht ermittelt."
+            },
+            {
+              "bild": "img/1980-bundesjugendspiele-05.jpg",
+              "titel": "Bundesjugendspiele 1980 – Aufnahme 5",
+              "quelle": "Bundesjugendspiele 1980, Aufnahme 5 von 7. Fotoarchiv Gymnasium Georgianum, Archiv3, Ordner „Bundesjugendspiele 1980“, Scan vom 11.12.2026, 01_53_52 PM, PDF-S. 5; Fotograf und genaues Veranstaltungsdatum nicht ermittelt."
+            },
+            {
+              "bild": "img/1980-bundesjugendspiele-06.jpg",
+              "titel": "Bundesjugendspiele 1980 – Aufnahme 6",
+              "quelle": "Bundesjugendspiele 1980, Aufnahme 6 von 7. Fotoarchiv Gymnasium Georgianum, Archiv3, Ordner „Bundesjugendspiele 1980“, Scan vom 11.12.2026, 01_53_52 PM, PDF-S. 6; Fotograf und genaues Veranstaltungsdatum nicht ermittelt."
+            },
+            {
+              "bild": "img/1980-bundesjugendspiele-07.jpg",
+              "titel": "Bundesjugendspiele 1980 – Aufnahme 7",
+              "quelle": "Bundesjugendspiele 1980, Aufnahme 7 von 7. Fotoarchiv Gymnasium Georgianum, Archiv3, Ordner „Bundesjugendspiele 1980“, Scan vom 11.12.2026, 01_53_52 PM, PDF-S. 7; Fotograf und genaues Veranstaltungsdatum nicht ermittelt."
+            }
+          ]
         },
         {
           "zeit": "März 1982",
