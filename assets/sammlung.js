@@ -38,6 +38,7 @@
         if (p.rolle) t.append(el('span', 's-rolle', p.rolle));
         if (p.beleg) t.append(el('span', 's-quelle', 'Beleg: ' + p.beleg));
         if (p.bildquelle) t.append(el('span', 's-quelle s-bildquelle', 'Bild: ' + p.bildquelle));
+        (p.weitereBilder || []).forEach(b => { const a=el('a','s-quelle',b.titel || 'Weiteres Bild'); a.href=b.bild; a.target='_blank'; a.rel='noopener'; t.append(a); if(b.quelle) t.append(el('span','s-quelle','Bild: '+b.quelle)); });
         li.append(t); tl.append(li);
       });
       m.append(tl);
@@ -76,7 +77,7 @@
     return 9999;
   }
   function karteEintrag(c, s) {
-    const k = eintrag({ bild: c.img || '', bildquelle: c.cap || '', titel: '', zeit: c.year, text: c.text, quelle: '' });
+    const k = eintrag({ bild: c.img || '', bildquelle: c.cap || '', weitereBilder: (c.imgs || []).filter(u => u !== c.img).map(u => ({bild:u})), titel: '', zeit: c.year, text: c.text, quelle: '' });
     const fc = k.querySelector('figcaption'); fc.lastChild.remove(); const b = fc.querySelector('b'); if (b && !b.textContent) b.remove();
     fc.append(zeitachsenLink(c.id, s)); return k;
   }

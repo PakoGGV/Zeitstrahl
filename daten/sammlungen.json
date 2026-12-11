@@ -155,7 +155,19 @@
           "rolle": "Oberstudiendirektor; feierlich eingeführt um die Jahreswende 1956/57 (Zeitungsbericht vom 12.1.1957); unter ihm wird die Schule 1965 Vollgymnasium und wächst von etwa 150 auf 998 Schülerinnen und Schüler (1980/81). Pensioniert zum Ende des Schuljahres 1980/81.",
           "beleg": "Terhalle (1977), S. 36–38; Glückwunsch zum 85. Geburtstag (2002): „leitete von 1956 bis 1981“; Ahauser Kreiszeitung, 12.1.1957; Elternbrief vom 15.12.1981",
           "bild": "img/maessen.jpg",
-          "bildquelle": "Foto aus dem Nachruf"
+          "bildquelle": "Foto aus dem Nachruf",
+          "weitereBilder": [
+            {
+              "bild": "img/maessen-amtseinfuehrung-1957-ehrengaeste.jpg",
+              "titel": "Ehrengäste bei der Amtseinführung",
+              "quelle": "Ahauser Kreiszeitung, Nr. 10, 76. Jg., 12.1.1957 (genaues Aufnahmedatum offen)"
+            },
+            {
+              "bild": "img/maessen-amtseinfuehrung-1957-festhalle.jpg",
+              "titel": "Festhalle bei der Amtseinführung",
+              "quelle": "Ahauser Kreiszeitung, Nr. 10, 76. Jg., 12.1.1957 (genaues Aufnahmedatum offen)"
+            }
+          ]
         },
         {
           "zeit": "1.8.–16.9.1981",
@@ -169,7 +181,14 @@
           "rolle": "seit 1968 Lehrer in Vreden; Historiker der Schule und der Stadt. Kommissarischer Leiter ab 17.9.1981, ernannt mit Urkunde vom 23.12.1981, eingeführt am 29.1.1982. Geht zum Ende des Schuljahres 1996/97 nach 16 Jahren als Schulleiter auf eigenen Wunsch vorzeitig in den Ruhestand.",
           "beleg": "Elternbrief vom 15.12.1981; Ruhr-Nachrichten, 16.1.1982 und 30.1.1982; Jubiläumsschrift 2002, „Abschiede“ und S. 152",
           "bild": "img/terhalle.jpg",
-          "bildquelle": "Jubiläumsschrift 2002"
+          "bildquelle": "Jubiläumsschrift 2002",
+          "weitereBilder": [
+            {
+              "bild": "img/terhalle-amtseinfuehrung-1982.jpg",
+              "titel": "Amtseinführung Terhalles am 29. Januar 1982",
+              "quelle": "Ruhr-Nachrichten, 30.1.1982, Foto: Heisterborg (Amtseinführung 29.1.1982)"
+            }
+          ]
         },
         {
           "zeit": "1997–2017",
