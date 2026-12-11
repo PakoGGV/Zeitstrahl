@@ -33,7 +33,7 @@
       const tl = el('ol', 's-leiter');
       chronologisch(s.personen).forEach(p => {
         const li = el('li');
-        if (p.bild) { const im = el('img'); if (p.bildformat === 'gruppe') { li.classList.add('s-leiter-gruppe'); im.alt = p.name + ' mit der Schülervertretung'; } else { im.alt = p.name; } if (p.bildfallback) im.addEventListener('error', () => { if (im.getAttribute('src') === p.bildfallback) return; im.src = p.bildfallback; im.alt = p.name; li.classList.remove('s-leiter-gruppe'); const bq = li.querySelector('.s-bildquelle'); if (bq) bq.textContent = 'Bild: ' + (p.bildfallbackquelle || 'Gymnasium Georgianum'); }); im.loading = 'lazy'; im.src = p.bild; li.append(im); }
+        if (p.bild) { const im = el('img'); if (p.bildformat === 'gruppe') { li.classList.add('s-leiter-gruppe'); im.alt = p.bildquelle || ('Gruppenaufnahme mit ' + p.name); } else { im.alt = p.name; } if (p.bildfallback) im.addEventListener('error', () => { if (im.getAttribute('src') === p.bildfallback) return; im.src = p.bildfallback; im.alt = p.name; li.classList.remove('s-leiter-gruppe'); const bq = li.querySelector('.s-bildquelle'); if (bq) bq.textContent = 'Bild: ' + (p.bildfallbackquelle || 'Gymnasium Georgianum'); }); im.loading = 'lazy'; im.src = p.bild; li.append(im); }
         const t = el('div'); t.append(el('span', 's-zeit', p.zeit)); t.append(el('b', '', p.name));
         if (p.rolle) t.append(el('span', 's-rolle', p.rolle));
         if (p.beleg) t.append(el('span', 's-quelle', 'Beleg: ' + p.beleg));
@@ -102,6 +102,11 @@
     }
     return [...seen.values()];
   }
+  // Sammlungsbezogene Bildauswahl ohne Änderung der historischen Zeitstrahlkarten.
+  function bilderDerKarte(c,s) {
+    if(s && s.kartenBilder) return s.kartenBilder[c.id] || [];
+    return (c.imgs || (c.img?[c.img]:[])).map((bild,i)=>({bild,titel:'',quelle:i===0?(c.cap||''):''}));
+  }
   function kartenDetails(box,e,s) {
     const ids=[...new Set(e.karte||[])];
     if(!ids.length||typeof CARDS==='undefined')return;
@@ -113,14 +118,15 @@
     for(const c of cs) {
       const block=el('div','s-verknuepft');
       if(c.text && c.text!==e.text)block.append(el('p','',c.year+': '+c.text));
-      for(const u of (c.imgs || (c.img?[c.img]:[])))if(!vorhandeneBilder.has(u)){const im=el('img');im.src=u;im.alt=c.cap||'';im.loading='lazy';block.append(im);vorhandeneBilder.add(u);}
-      if(c.cap && c.cap!==e.bildquelle)block.append(el('span','s-quelle',c.cap));
+      for(const b of bilderDerKarte(c,s))if(!vorhandeneBilder.has(b.bild)){const im=el('img');im.src=b.bild;im.alt=b.titel||b.quelle||'';im.loading='lazy';block.append(im);vorhandeneBilder.add(b.bild);if(b.titel||b.quelle)block.append(el('span','s-quelle',[b.titel,b.quelle].filter(Boolean).join(' – ')));}
       block.append(zeitachsenLink(c.id,s));detail.append(block);
     }
     box.append(detail);
   }
   function karteEintrag(c, s) {
-    const k = eintrag({ bild: c.img || '', bildquelle: c.cap || '', weitereBilder: (c.imgs || []).filter(u => u !== c.img).map(u => ({bild:u})), titel: '', zeit: c.year, text: c.text, quelle: '' });
+    const bilder=bilderDerKarte(c,s),erstes=bilder[0];
+    const k = eintrag({ bild: erstes?.bild || '', bildquelle: erstes?[erstes.titel,erstes.quelle].filter(Boolean).join(' – '):'', weitereBilder: bilder.slice(1), titel: '', zeit: c.year, text: c.text, quelle: '' });
+    if(s.key==='haus')k.classList.add('s-gebaeude');
     const fc = k.querySelector('figcaption'); fc.lastChild.remove(); const b = fc.querySelector('b'); if (b && !b.textContent) b.remove();
     fc.append(zeitachsenLink(c.id, s)); return k;
   }
@@ -151,6 +157,7 @@
   }
   function eintrag(e, s) {
     const k = el('figure', 's-karte');
+    if(s?.key==='haus') k.classList.add('s-gebaeude');
     if (e.bild) { const im = el('img'); im.src = e.bild; im.alt = e.titel; im.loading = 'lazy'; k.append(im); }
     if (e.bild && e.bildquelle) k.append(el('span', 's-quelle', 'Bild: ' + e.bildquelle));
     (e.weitereBilder || []).forEach(b => { const im = el('img'); im.src = b.bild; im.alt = b.titel || e.titel; im.loading = 'lazy'; k.append(im); if (b.titel || b.quelle) k.append(el('span', 's-quelle', [b.titel, b.quelle].filter(Boolean).join(' – '))); });

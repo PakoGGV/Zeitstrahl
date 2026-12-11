@@ -535,3 +535,9 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
   .s-leiter > li > img{margin:0 0 8px 12px;max-width:38%}
   .s-leiter > li.s-leiter-gruppe > img{float:none;width:100%;max-width:360px;margin:0 0 10px}
 }
+
+/* Gebäudesammlung: Architektur und Hausmeister vollständig statt starrem Bildfenster. */
+.s-karte.s-gebaeude img, .s-karte.s-gebaeude .s-verknuepft img{display:block;width:100%;height:auto;max-height:none;object-fit:contain;object-position:center;object-view-box:none;align-self:center}
+.s-karte.s-gebaeude img[src*="hausmeister-"]{width:auto;max-width:100%;max-height:420px;object-fit:contain;object-view-box:none}
+.s-leiter li.s-leiter-gruppe>img[src$="/1947-kollegium.jpg"]{width:min(42%,300px);height:auto;max-height:none;object-fit:contain;object-view-box:none}
+@media(max-width:520px){.s-leiter li.s-leiter-gruppe>img[src$="/1947-kollegium.jpg"]{width:100%;max-width:360px}}

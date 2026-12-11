@@ -42,3 +42,7 @@ Stand: 4. Dezember 2026
 ## Textumfluss in den Sammlungen – 11.12.2026
 - Schulleiterporträts rechts neben linksbündigem Fliesstext; unter dem Foto wieder volle Textbreite, keine dauerhaft eingerückte Textspalte. Breite Gruppenbilder auf kleinen Displays über dem Text.
 - Alle Sammlungskarten und Bildnachweise mit einheitlicher linker Textkante. Bildzuschnitte, Chronologie und Verknüpfungen gegen Doppelungen beibehalten.
+
+
+## Gebäudesammlung – 11.12.2026
+Die Sammlung `haus` nutzt die eigene Bildauswahl `kartenBilder`. Porträts (außer Hausmeistern), Gruppenbilder ohne Gebäudebezug, Festfotos und Logos nicht aus anderen Karten übernehmen. Architekturbilder vollständig bzw. motivgerecht darstellen; historische Stadtansichten und Pläne eindeutig als solche kennzeichnen. Ursprüngliche Zeitstrahlkarten und andere Sammlungen bleiben unverändert. Melcop: Kollegiumsfoto 1947 (Festschrift 1977, S. 60, Abb. 33); Einzelposition nicht belegt.

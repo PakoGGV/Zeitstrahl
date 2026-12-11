@@ -151,7 +151,10 @@
           "beleg": "Terhechte (2008), S. 685, 719",
           "karte": [
             "S-1946"
-          ]
+          ],
+          "bild": "img/1947-kollegium.jpg",
+          "bildformat": "gruppe",
+          "bildquelle": "Lehrerkollegium 1947 mit Ehrenfriede Melcop und Anneliese Heppe, Festschrift 1977, S. 60, Abb. 33. Einzelne Positionen in der Bildlegende nicht ausgewiesen."
         },
         {
           "zeit": "1948–1954?",
@@ -320,8 +323,7 @@
           "zeit": "25.9.1977",
           "titel": "eine Tafel aus Bronze",
           "text": "Zum Auftakt der Festwoche schenkt die Stadt der Schule eine Bronzetafel. Sie hängt bis heute neben dem Haupteingang und erzählt die Geschichte in Großbuchstaben: von der Gründung am 31.10.1677 über den Stadtbrand 1811 bis zum Neubau „an dieser Stelle“ 1952. Die Schüler, heißt es dort, seien aus dem Münsterland und den benachbarten Niederlanden gekommen. Als Jahr des Vollgymnasiums nennt die Tafel 1967 – die Urkunde des Kultusministers stammt von 1965. Der letzte Satz: Im Jubiläumsjahr 1977 unterrichteten 51 Lehrer 930 Schüler.",
-          "quelle": "Bronzetafel am Haupteingang (Foto Dezember 2026); Ahauser Zeitung Nr. 224, 27.9.1977",
-          "bild": "img/bronzetafel-1977.jpg"
+          "quelle": "Bronzetafel am Haupteingang (Foto Dezember 2026); Ahauser Zeitung Nr. 224, 27.9.1977"
         },
         {
           "zeit": "Oktober 1982",
@@ -390,7 +392,107 @@
           "bild": "img/hausmeister-verwohld-2025.jpg",
           "bildquelle": "Leon Verwohld, Mai 2025 (Schulhomepage gymnasium-vreden.de)"
         }
-      ]
+      ],
+      "kartenBilder": {
+        "S-1677c": [],
+        "S-1681": [
+          {
+            "bild": "img/vreden-vor-1811.jpg",
+            "titel": "Historische Ansicht Vredens vor 1811",
+            "quelle": "Zeichnung aus dem Schularchiv; Entstehungsdatum unbekannt."
+          }
+        ],
+        "S-1811": [],
+        "S-1811c": [],
+        "S-1820": [],
+        "S-1822": [
+          {
+            "bild": "img/1822-progymnasium-kirchplatz.jpg",
+            "titel": "Das alte Progymnasium am Kirchplatz",
+            "quelle": "Festschrift 1977, S. 27, Abb. 8; Bildnachweis Dr. Hermann Terhalle."
+          }
+        ],
+        "S-1945": [
+          {
+            "bild": "img/schadensplan1945.jpg",
+            "titel": "Schadensplan des Vredener Ortskerns",
+            "quelle": "Vredener Festbuch 1952; historische Kartendarstellung, keine Fotografie."
+          }
+        ],
+        "S-1945b": [
+          {
+            "bild": "img/hj-heim1946.jpg",
+            "titel": "Das HJ-Heim als Schulgebäude 1946–1952",
+            "quelle": "Festschrift 1977."
+          },
+          {
+            "bild": "img/hjheim-stadion.jpg",
+            "titel": "Widukindstadion mit HJ-Heim",
+            "quelle": "Foto Walterbusch, Schularchiv."
+          }
+        ],
+        "S-1951": [],
+        "S-1952": [
+          {
+            "bild": "img/luftbild1960.jpg",
+            "titel": "Luftbild um 1960",
+            "quelle": "Festschrift 1977."
+          },
+          {
+            "bild": "img/progymnasium1961.jpg",
+            "titel": "Schulgebäude 1961",
+            "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+          }
+        ],
+        "S-1972": [
+          {
+            "bild": "img/kirchturmblick1971.jpg",
+            "titel": "Blick auf das Schulgelände 1971",
+            "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+          },
+          {
+            "bild": "img/gymnasium1977-sportplatz.jpg",
+            "titel": "Gymnasium vom Sportplatz aus",
+            "quelle": "Vredener Anzeiger, 1977."
+          }
+        ],
+        "S-1977b": [
+          {
+            "bild": "img/luftbild1977.jpg",
+            "titel": "Luftbild 1977",
+            "quelle": "Festschrift 1977."
+          }
+        ],
+        "S-1982b": [],
+        "S-2002b": [
+          {
+            "bild": "img/foyer2005.jpg",
+            "titel": "Foyer um 2005",
+            "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+          },
+          {
+            "bild": "img/2005-computerraum-r222.jpg",
+            "titel": "Computerraum R222",
+            "quelle": "Foto Gymnasium Georgianum; Bericht H. Hövel, 2005."
+          }
+        ],
+        "S-2012": [],
+        "S-2014": [
+          {
+            "bild": "img/atrium-2026.jpg",
+            "titel": "Der Innenhof im Dezember 2026",
+            "quelle": "Schularchiv."
+          },
+          {
+            "bild": "img/atrium2015.jpg",
+            "titel": "Das überdachte Atrium, 2015",
+            "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+          }
+        ],
+        "S-2025": [],
+        "V-1640": [],
+        "V-1857": []
+      }
     },
     {
       "key": "unterricht",
