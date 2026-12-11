@@ -50,6 +50,7 @@ const BILDLEGENDEN = {
   "maessen-amtseinfuehrung-1957-ehrengaeste.jpg": "Ehrengäste bei Maessens Amtseinführung, 1957",
   "maessen-amtseinfuehrung-1957-festhalle.jpg": "Festhalle bei Maessens Amtseinführung, 1957",
   "niehues-portraet-1989.jpg": "Adelheid Niehues (Aufnahme undatiert)",
+  "adelheid-niehues.jpg": "Adelheid Niehues – KI-Rekonstruktion",
   "terhalle.jpg": "Hermann Terhalle am Schreibtisch",
   "telgmann.jpg": "Bernd Telgmann bei seiner Verabschiedung 2017",
   "telgmann-portraet.jpg": "Bernd Telgmann",
