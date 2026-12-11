@@ -52,7 +52,7 @@ def sammel_kachel(s):
     n = sum(1 for c in CARDS if k in c.get('teile', []))
     anzahl = f'{n} {"Karte" if n == 1 else "Karten"} auf dem Zeitstrahl'
     kontext = '<span>Kontextmotiv</span>' if t.get('ersatzmotiv') else ''
-    return f'''<a class="kachel sammlung-kachel" href="sammlung.html#{esc(k)}"><div class="k-bild"><img src="{esc(t['bild'])}" alt="{esc(t['alt'])}" loading="lazy" decoding="async" style="object-position:{esc(t.get('pos','center'))}"></div><div class="k-text"><div class="k-jahre sammlung-marke"><span class="sammel-ic klein" data-k="{esc(k)}"></span>Sammlung</div><div class="k-titel">{esc(s['titel'].replace(chr(173),''))}</div><div class="k-frage">{esc(t['frage'])}</div><div class="k-fuss"><span>{anzahl}</span>{kontext}</div></div></a>'''
+    return f'''<a class="kachel sammlung-kachel" href="sammlung.html#{esc(k)}"><div class="k-bild"><img src="{esc(t['bild'])}" alt="{esc(t['alt'])}" loading="lazy" decoding="async" style="object-position:{esc(t.get('pos','center'))}"></div><div class="k-text"><div class="k-titel sammlung-titel">{esc(s['titel'].replace(chr(173),''))}</div><div class="sammlung-marke"><span class="sammel-ic klein" data-k="{esc(k)}"></span>Sammlung</div><div class="k-frage">{esc(t['frage'])}</div><div class="k-fuss"><span>{anzahl}</span>{kontext}</div></div></a>'''
 SAMMEL = ''.join(sammel_kachel(s) for s in SAMMLUNGEN)
 index = KOPF.format(titel='zeit- und grenzenlos – 350 Jahre Georgianum', v=VERSION) + f'''<body class="start">
 <header class="start-kopf">
