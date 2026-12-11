@@ -6,7 +6,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "1982",
-      "text": "Zwillbrocker Straße mit dem Schulgebäude 1982: Die Aufnahme dokumentiert die Zwillbrocker Straße mit dem älteren Gebäudetrakt (Lehrerzimmer), nicht den naturwissenschaftlichen Neubau. Sie zeigt die damalige Straßenansicht des Georgianums.",
+      "text": "An der Zwillbrocker Straße reihen sich 1982 die Autos vor dem älteren Gebäudetrakt des Georgianums, in dem das Lehrerzimmer liegt. An einem der Wagen flattern Luftballons. Wer damals hier zur Schule ging, erinnert sich vielleicht an den Anlass und an die vertraute Fensterfront.",
       "open": false,
       "x": 1982.3,
       "lvl": 3,
@@ -22,7 +22,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "1995",
-      "text": "Schulgebäude 1995: Eine historische Außenansicht dokumentiert das Schulgebäude im Jahr 1995.",
+      "text": "Der Haupteingang, die langen Fensterreihen und die Backsteinbauten prägen 1995 das Gesicht des Georgianums an der Zwillbrocker Straße. Für die Schule ist das Jahr ein Einschnitt: In Stadtlohn öffnet ein eigenes Gymnasium, und das Einzugsgebiet verändert sich.",
       "open": false,
       "x": 1995.3,
       "lvl": 3,
@@ -30,7 +30,11 @@
         "haus"
       ],
       "img": "img/1995-schulgebaeude.jpg",
-      "cap": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname."
+      "cap": "Schulgebäude 1995 | Haupteingang 2026 zum Vergleich",
+      "imgs": [
+        "img/1995-schulgebaeude.jpg",
+        "img/eingang-2026.jpg"
+      ]
     },
     {
       "id": "S-1971-kirchturmblick",
@@ -38,7 +42,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "1971",
-      "text": "Blick auf das Schulgelände 1971: Der Blick vom Kirchturm zeigt die Schule im städtischen Umfeld.",
+      "text": "Vom Turm der St.-Georg-Kirche blickt man 1971 über die Satteldächer des Georgianums bis zu den Feldern am Stadtrand. Zwischen Wohnhäusern nimmt das Schulgelände bereits viel Raum ein. Ein Jahr später kommt der große Erweiterungsbau hinzu.",
       "open": false,
       "x": 1971.3,
       "lvl": 3,
@@ -54,7 +58,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "1977",
-      "text": "Gymnasium vom Sportplatz aus: Die Aufnahme vom Sportplatz zeigt die Schule im Jubiläumsjahr 1977.",
+      "text": "Der Blick vom Sportplatz zeigt das Georgianum im Jahr seines 300. Geburtstags: lange Fensterreihen, Satteldächer und viel Platz im Freien. 930 Schülerinnen und Schüler besuchen 1977 die Schule – der Standort ist längst aus den Anfängen als Progymnasium herausgewachsen.",
       "open": false,
       "x": 1977.3,
       "lvl": 3,
@@ -70,7 +74,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "1969",
-      "text": "Schulanbau 1969: Das Archivfoto dokumentiert Bauarbeiten am Schulgebäude. Welcher Bauabschnitt im Einzelnen zu sehen ist, bleibt zu klären.",
+      "text": "Ein Baukran ragt über die Dächer des Georgianums. Seit dem ersten Abitur 1968 wächst die Schule kräftig; auch räumlich muss sie sich verändern. 1972 werden neue Klassen- und Fachräume, ein Sprachlabor und die Aula eingeweiht.",
       "open": false,
       "x": 1969.3,
       "lvl": 3,
@@ -100,7 +104,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "7.10.1982",
-      "text": "Kunst am Bau: Streit um die Diskusscheibe: Der Vredener Rat stimmt mit vier Gegenstimmen für die Kunst am naturwissenschaftlichen Erweiterungsbau: Der Bildhauer Wittek entwirft eine 2,30 Meter hohe Scheibe aus geschliffenem Edelstahl, mit einer Öffnung von 53 Zentimetern. Der Wind soll die auf einer Säule stehende Plastik drehen. Der Preis von 30.000 DM (städtischer Eigenanteil 7.500 DM) löst eine Debatte darüber aus, welchen Wert Kunst in Zeiten knapper Kassen hat. Der Zeitungsausschnitt zeigt das Modell; heutiger Standort und tatsächliche Ausführung sind noch zu klären.",
+      "text": "Was darf Kunst an einer Schule kosten? Im Oktober 1982 entscheidet der Rat mit vier Gegenstimmen über eine bewegliche, 2,30 Meter hohe Edelstahlscheibe des Bildhauers Wittek für den naturwissenschaftlichen Neubau. Der Wind soll die Scheibe mit ihrer 53 Zentimeter großen Öffnung drehen. 30.000 DM soll das Werk kosten, 7.500 DM davon die Stadt. Ob es schließlich ausgeführt wurde, ist bisher nicht geklärt.",
       "open": false,
       "x": 1982.77,
       "lvl": 3,
@@ -128,7 +132,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "1985",
-      "text": "Sportabzeichen 1985: Die Urkunde dokumentiert den Wettbewerb von 1985, nicht den Kreissieg 1992.",
+      "text": "Laufen, springen, werfen: Auch 1985 nehmen Schülerinnen und Schüler des Georgianums am Sportabzeichen-Wettbewerb teil. Die Urkunde erinnert an den Schulsport jener Jahre.",
       "open": false,
       "x": 1985.3,
       "lvl": 3,
@@ -144,7 +148,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "1996",
-      "text": "Sportabzeichen 1996, Sekundarstufe II, 1. Platz: Die Urkunde belegt den ersten Platz der Sekundarstufe II im Sportabzeichen-Wettbewerb 1996.",
+      "text": "Die Oberstufe holt im Sportabzeichen-Wettbewerb 1996 den ersten Platz. Der Kreis Borken stellt am 28. April 1997 die Urkunde aus. Ein gemeinsamer Erfolg, der im Schulbestand erhalten geblieben ist.",
       "open": false,
       "x": 1996.3,
       "lvl": 3,
@@ -160,7 +164,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "1989/90 · 1990/91",
-      "text": "Handball-Wanderpreis: Georgianum 1989/90 und 1990/91: Der Wanderpreis trägt die beiden Siegerplaketten des Georgianums. Die Wettbewerbsebene ist nicht eindeutig belegt.",
+      "text": "Gleich zweimal hintereinander erscheint der Name Georgianum auf den Siegerplaketten des Handball-Wanderpreises: 1989/90 und 1990/91. Der Wanderpreis erinnert an die Mannschaften, die für die Schule antraten.",
       "open": false,
       "x": 1989.3,
       "lvl": 3,
@@ -176,7 +180,7 @@
       "laneName": "die Schule",
       "epoch": "1965–2000",
       "year": "1992/93",
-      "text": "Ehrenpreis: Sieger der Landesteilmeisterschaft 1992/93, WK I männliche Jugend: Der Ehrenpreis dokumentiert die Landesteilmeisterschaft; eine Gleichsetzung mit der NRW-Meisterschaft oder Zuordnung zur abgebildeten Mannschaft ist nicht belegt.",
+      "text": "Sieger der Landesteilmeisterschaft 1992/93 – so lautet die Inschrift des Ehrenpreises für die männliche Jugend in der Wettkampfklasse I. Ein Stück erfolgreicher Handballgeschichte des Georgianums.",
       "open": false,
       "x": 1992.3,
       "lvl": 3,
@@ -211,17 +215,206 @@
         "img/wandbild-georg-2026.jpg",
         "img/georg-wandbild1962.jpg"
       ],
-      "cap": "Das Wandbild im Foyer, Dezember 2026 | Historische Aufnahme zur Übergabe 1962, Schularchiv"
+      "cap": "Georgswandbild im Georgianum, heutige Aufnahme | Historische Aufnahme des Georgswandbildes, 1962",
+      "img": "img/wandbild-georg-2026.jpg"
     },
     "S-1982b": {
       "text": "Der naturwissenschaftliche Trakt wird eingeweiht: je drei Räume für Biologie, Chemie und Physik und sechs Klassenräume, gebaut in anderthalb Jahren für rund 4,1 Millionen DM.",
       "img": "img/1982-schulanbau-rohbau.jpg",
-      "cap": "Fotoarchiv Gymnasium Georgianum; Archiv3.zip, Gebäude/1982.pdf, S. 1."
+      "cap": "Fotoarchiv Gymnasium Georgianum; Archiv3.zip, Gebäude/1982.pdf, S. 1.",
+      "x": 1982.75
     },
     "S-1977b": {
-      "img": "img/logo-jubilaeum1977.jpg",
-      "imgs": null,
-      "cap": "Jubiläumszeichen der Festwoche 1977"
+      "img": "img/luftbild1977.jpg",
+      "imgs": [
+        "img/luftbild1977.jpg",
+        "img/logo-jubilaeum1977.jpg",
+        "img/schulkirmes1977.jpg",
+        "img/biedermann1977.jpg"
+      ],
+      "cap": "Luftbild des Georgianums 1977 | Logo der 300-Jahrfeier | Schulkirmes 1977 | Biedermann und die Brandstifter, 1977",
+      "x": 1977.737
+    },
+    "S-1677c": {
+      "text": "Mit drei Franziskanerpatres beginnt der Unterricht in fünf Klassen. Drei Räume im Kloster reichen zunächst für die Lateinschule – einen Abtritt gibt es nicht. So bescheiden fängt die Geschichte des Georgianums an."
+    },
+    "S-1811": {
+      "text": "Am 19. August 1811 vernichtet ein Stadtbrand nach Groeteken 311 Häuser, darunter beide Klöster und das Gymnasium. Pater Michael Nolten kommt beim Versuch ums Leben, Papiere zu retten. Die Schule verliert auf einen Schlag ihr Zuhause.",
+      "img": "img/stadtbrand1811.jpg",
+      "imgs": [
+        "img/stadtbrand1811.jpg"
+      ],
+      "cap": "Historische Darstellung zum Stadtbrand 1811"
+    },
+    "S-1811c": {
+      "text": "Nach dem Brand halten Georgi und Merkel den Unterricht aufrecht. Wo früher bis zu 100 Jungen lernten, auch aus Amsterdam, Rotterdam und Den Haag, sind es im Januar 1815 nur noch elf. Ende des Jahres unterrichtet Merkel allein in einer Stube am Stift.",
+      "x": 1811.95
+    },
+    "S-1817": {
+      "text": "In den Regalen der Lehrerbibliothek lässt sich der Unterricht des 19. Jahrhunderts entdecken: Algebra von 1817, ein Lateinwörterbuch von 1824, Vergil mit Federzeichnungen und Cicero mit handschriftlichen Notizen. Die wechselnden Schulstempel erzählen nebenbei die Geschichte der Schule.",
+      "img": "img/exponate/algebra-1817.svg",
+      "imgs": [
+        "img/exponate/algebra-1817.svg",
+        "img/exponate/lateinwoerterbuch-1824.svg",
+        "img/exponate/cicero-1837.svg",
+        "img/exponate/vergil-titel.svg",
+        "img/vallauri-progymnasium.jpg"
+      ],
+      "cap": "Algebralehrbuch von 1817 | Lateinwörterbuch von 1824 | Cicero-Ausgabe von 1837 | Vergil-Ausgabe aus dem Schulbestand | Vallauri mit Schulstempel"
+    },
+    "S-1825": {
+      "text": "Am 31. August 1825 werden die besten Schüler in zehn Fächern ausgezeichnet – von Deutsch bis Schönschreiben. In der handschriftlichen Prämienliste stehen auch Jungen aus Groenlo, Eibergen und Haaksbergen. Ausgerechnet im selben Jahr verbietet die niederländische Regierung den Schulbesuch im Ausland."
+    },
+    "S-1863": {
+      "text": "1863 gießt Petit & Edelbrock in Gescher eine Glocke für die Schule am Kirchplatz. Sie läutet den Unterrichtsbeginn und das Pausenende ein. Ihre Inschrift lautet „Alles zur größeren Ehre Gottes“. Sie übersteht die Zerstörung des Schulhauses 1945 und kehrt in den 1970er-Jahren als Leihgabe an die Schule zurück.",
+      "img": "img/exponate/glocke-freigestellt.svg",
+      "imgs": [
+        "img/exponate/glocke-freigestellt.svg",
+        "img/glocke1863.jpg",
+        "img/exponate/glocke-inschrift.svg",
+        "img/exponate/glocke-inschrift-zweite-ansicht.svg",
+        "img/glocke1863-abb83-titel.jpg"
+      ],
+      "cap": "Glockenkörper von 1863, Originalaufnahme aus dem Schulbestand, Hintergrund beruhigt | Glocke mit Aufhängung | Detail der Inschrift | Inschrift, zweite Ansicht | Historische Aufnahme: Lepping/Terhalle/Trautmann, S. 158, Abb. 83"
+    },
+    "S-1569": {
+      "text": "Ein Buch, das älter ist als die Schule selbst: Die deutschsprachige Streitschrift wendet sich gegen die „Ketzerey“ und ist dem Passauer Fürstbischof Urban gewidmet. Auf der Seite steht in Bleistift „1569“, im Holzdeckel ein Hinweis auf die Rektoratschule. Wer das Buch schenkte und wann es nach Vreden kam, bleibt offen.",
+      "img": "img/exponate/buch-16jh-geoeffnet.svg",
+      "imgs": [
+        "img/exponate/buch-16jh-geoeffnet.svg",
+        "img/exponate/buch-holzdeckel.svg",
+        "img/exponate/buch-federproben.svg"
+      ],
+      "cap": "Ältestes erhaltenes Buch im Schulbestand, Bleistiftdatierung 1569 | Holzdeckel mit handschriftlichen Vermerken | Federproben im historischen Buch"
+    },
+    "S-x": {
+      "text": "Nicht nur gedruckte Texte überdauern die Jahrhunderte. Im Vergil-Band stehen der Name „Rosendahl“ und rätselhafte geometrische Federzeichnungen, im Gedichtband von Matthisson finden sich Gesichter und Federproben. Was mochten die damaligen Leser dabei im Sinn haben?",
+      "img": "img/exponate/vergil-federzeichnungen.svg",
+      "imgs": [
+        "img/exponate/vergil-federzeichnungen.svg",
+        "img/matthisson-kritzeleien.jpg",
+        "img/exponate/vergil-namenszug.svg"
+      ],
+      "cap": "Federzeichnungen in der Vergil-Ausgabe | Gesichter und Federproben im Matthisson-Band | Handschriftlicher Namenszug im Vergil-Band"
+    },
+    "S-1900": {
+      "text": "Auf einer hölzernen Zweierbank sitzen die Schüler dicht nebeneinander. In den Vertiefungen der Schreibplatte stehen Tintenfässer, vorn hat der Lehrer sein Stehpult. Solche Möbel sind im Schulbestand erhalten – ihre Kratzer und Tintenflecken erzählen vom Unterrichtsalltag vieler Jahre.",
+      "img": "img/exponate/schulbank-holz-freigestellt.svg",
+      "imgs": [
+        "img/exponate/schulbank-holz-freigestellt.svg",
+        "img/schulbank.jpg",
+        "img/exponate/stehpult.svg",
+        "img/exponate/schulbank-holz-original.svg"
+      ],
+      "cap": "Holzschulpult und Bank aus dem Schulbestand, Hintergrund beruhigt; Bauart um 1900, genaues Einsatzjahr unbekannt | Historische Schulbank mit Tintenfassöffnungen | Stehpult aus dem Schulbestand | Originalaufnahme des Schulpults"
+    },
+    "S-1905": {
+      "text": "Auf der Fahne der Vredener Lateinschule kämpft der heilige Georg gegen den Drachen. Die Rückseite trägt Wappen und die Worte „Deo – Patriae – Musis 1905“: Gott, Vaterland und den Musen gewidmet. Noch heute ist die Fahne als Zeugnis der damaligen Schultradition erhalten.",
+      "img": "img/exponate/schulfahne-vorderseite.svg",
+      "imgs": [
+        "img/exponate/schulfahne-vorderseite.svg",
+        "img/exponate/schulfahne-rueckseite-ausschnitt.svg",
+        "img/exponate/schulfahne-detail.svg",
+        "img/fahne1905.jpg"
+      ],
+      "cap": "Vorderseite der Schulfahne von 1905, Hintergrund beruhigt | Rückseite mit Wappen und Schriftzug | Detail der Schulfahne | Originalaufnahme"
+    },
+    "S-1961": {
+      "text": "1961 beginnen die Schülerinnen mit Englisch, die Jungen können zwischen Englisch und Latein wählen. Die erhaltenen Schulmöbel mit Holz und Stahlrohr erinnern an die Ausstattung der Nachkriegsjahrzehnte und an eine Zeit, in der Schüler noch mit Feder und Tinte schrieben.",
+      "img": "img/exponate/schulpult-stahlrohr-freigestellt.svg",
+      "imgs": [
+        "img/exponate/schulpult-stahlrohr-freigestellt.svg",
+        "img/exponate/schulpult-stahlrohr-original.svg"
+      ],
+      "cap": "Schulpult mit Stahlrohrgestell, typische Bauform der Nachkriegsjahrzehnte; genaues Einsatzjahr unbekannt | Originalaufnahme des Stahlrohrpults"
+    },
+    "S-1980": {
+      "text": "1984 bestellt das Georgianum sechs Apple IIe samt Monitoren, Doppel-Diskettenlaufwerken und Drucker. Informatik kommt bei den Jugendlichen an: 73 von 93 Schülerinnen und Schülern der Stufe 11 wählen das Fach. 1987 wird es erstmals im Abitur geprüft. Später kommt ein Commodore PC 10-III hinzu; auch eine Sony HVC-300P gehört zur Medientechnik. Auf einer Tischplatte aus den Achtzigern bleiben gleichzeitig die ganz analogen Spuren dieser Generation zurück: „AKW NEE“, S04, Bee Gees und Mike Oldfield.",
+      "img": "img/exponate/apple-iie-freigestellt.svg",
+      "imgs": [
+        "img/exponate/apple-iie-freigestellt.svg",
+        "img/exponate/commodore-pc10-freigestellt.svg",
+        "img/tisch1980er.jpg",
+        "img/tisch1980er-stuehle.jpg",
+        "img/apple-iie.jpg"
+      ],
+      "cap": "Apple IIe aus dem Schulbestand, Hintergrund beruhigt | Commodore PC 10-III, Hintergrund beruhigt | Schülerkritzeleien auf einem Schultisch der 1980er-Jahre | Schultisch und Stühle | Originalaufnahme des Apple IIe"
+    },
+    "S-1970b": {
+      "text": "Licht aus, Film ab: Mit dem Siemens-Filmprojektor aus der Zeit um 1955 kommen bewegte Bilder ins Klassenzimmer. Später ermöglicht der in den Niederlanden entwickelte Philips-Videorecorder Aufnahmen auf Schwarz-Weiß-Bändern. Wer erinnert sich noch an die Filme im Unterricht?",
+      "img": "img/exponate/siemens-projektor-ausschnitt.svg",
+      "imgs": [
+        "img/exponate/siemens-projektor-ausschnitt.svg",
+        "img/projektor-siemens.jpg"
+      ],
+      "cap": "Siemens-Filmprojektor aus dem Schulbestand, Bildausschnitt | Originalaufnahme des Projektors"
+    },
+    "S-1992": {
+      "text": "Zwei Kollegiumsfotos, zehn Jahre Abstand: Im September 1982 und im September 1992 stellen sich die Lehrkräfte für die Kamera auf. 1947 passten noch fünf Lehrkräfte aufs Bild; 1977 waren es bereits gut 50. Welche vertrauten Gesichter entdecken Sie auf diesen Bildern?",
+      "x": 1982.667
+    },
+    "S-1937": {
+      "img": "img/exponate/schulbank-holz-freigestellt.svg",
+      "imgs": [
+        "img/exponate/schulbank-holz-freigestellt.svg"
+      ],
+      "cap": "Historischer Schulpulttyp aus dem Schulbestand; die Verwendung im Jahr 1937 ist nicht belegt"
+    },
+    "S-1940": {
+      "img": "img/schulbank.jpg",
+      "imgs": [
+        "img/schulbank.jpg",
+        "img/exponate/schulbank-holz-original.svg"
+      ],
+      "cap": "Historische Schulbank aus dem Schulbestand, typologisch erste Hälfte des 20. Jahrhunderts; genauer Einsatzzeitraum unbekannt | Weiteres Holzschulpult aus dem Schulbestand"
+    },
+    "S-1820": {
+      "img": "img/vreden-vor-1811.jpg",
+      "imgs": [
+        "img/vreden-vor-1811.jpg"
+      ],
+      "cap": "Historische Stadtansicht Vredens vor dem Brand von 1811"
+    },
+    "S-1822": {
+      "img": "img/1822-progymnasium-kirchplatz.jpg",
+      "imgs": [
+        "img/1822-progymnasium-kirchplatz.jpg",
+        "img/rektoratschule1822.jpg",
+        "img/postkarte-kirche.jpg"
+      ],
+      "cap": "Historische Aufnahme des Schulhauses am Kirchplatz | Das frühere Schulgebäude am Kirchplatz | Historische Postkarte mit St.-Georg-Kirche"
+    },
+    "S-1952": {
+      "img": "img/luftbild1960.jpg",
+      "imgs": [
+        "img/luftbild1960.jpg",
+        "img/progymnasium1961.jpg",
+        "img/einsegnung1958.jpg"
+      ],
+      "cap": "Luftbild des Schulstandorts um 1960 | Das Progymnasium 1961 | Einsegnung 1958"
+    },
+    "S-2002b": {
+      "img": "img/2005-computerraum-r222.jpg",
+      "imgs": [
+        "img/2005-computerraum-r222.jpg",
+        "img/foyer2005.jpg",
+        "img/2005-schuelerlernzentrum.jpg"
+      ],
+      "cap": "Computerraum R222 | Foyer nach dem Umbau | Schülerlernzentrum"
+    },
+    "S-2014": {
+      "img": "img/atrium2015.jpg",
+      "imgs": [
+        "img/atrium2015.jpg",
+        "img/atrium-2026.jpg"
+      ],
+      "cap": "Atrium 2015 | Atrium 2026"
+    },
+    "S-1977": {
+      "x": 1977.583
+    },
+    "S-2025": {
+      "x": 2025.1
     }
   }
 }

@@ -85,6 +85,9 @@ for zeile in open('ausstellungsteile.txt', encoding='utf-8'):
 
 def jahr_zahl(y, cid):
     '''Ungefähre Jahreszahl (mit Monat als Bruchteil) für die Position auf der Zeitachse.'''
+    # Präzisierte Zeitpositionen bereits vorhandener Karten.
+    korrekturen = {'S-1811c': 1811.95, 'S-1982b': 1982.75, 'S-1992': 1982.667, 'S-1977': 1977.583, 'S-1977b': 1977.737, 'S-2025': 2025.10}
+    if cid in korrekturen: return korrekturen[cid]
     m = re.search(r'(\d{1,2})\.(\d{1,2})\.(\d{4})', y)
     if m: return round(int(m.group(3)) + (int(m.group(2)) - 1) / 12 + int(m.group(1)) / 366, 3)
     m = re.search(r'(\d{4})', y)

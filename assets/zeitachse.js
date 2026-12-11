@@ -53,12 +53,13 @@
         if (e.karte && e.karte.some(id => echte.some(c => c.id === id))) return;
         const c = { id: 'X-' + sm.key + '-' + i, lane: 's', year: e.zeit, text: e.titel + (e.text ? ': ' + e.text : ''), x, lvl: 2, teile: [sm.key], sammel: true };
         EXTRA[sm.key].push(c);
-        const el = document.createElement('div'); el.className = 'zk s sammeleintrag' + (e.bild ? ' mitbild' : ''); el.dataset.id = c.id;
+        const zeitstrahlBild = e.bild || (sm.key === 'ehemalige' && e.titel === 'ein Geschenk für die Bibliothek' ? 'img/exponate/lipsius-titel-1637.svg' : '');
+        const el = document.createElement('div'); el.className = 'zk s sammeleintrag' + (zeitstrahlBild ? ' mitbild' : ''); el.dataset.id = c.id;
         const kopf = document.createElement('div'); kopf.className = 'zk-kopf';
         const j = document.createElement('b'); j.textContent = c.year; kopf.append(j);
         const ts = teilSymbole(c, 18); if (ts) kopf.append(ts); el.append(kopf);
         const t = document.createElement('div'); t.className = 'zk-text'; t.textContent = c.text; el.append(t);
-        if(e.bild){const im=document.createElement('img');im.src=e.bild;im.alt=e.titel||'';im.loading='lazy';im.draggable=false;el.append(im);}
+        if(zeitstrahlBild){const im=document.createElement('img');im.src=zeitstrahlBild;im.alt=e.titel||'';im.loading='lazy';im.draggable=false;el.append(im);}
         el.title = 'Eintrag der Sammlung „' + sm.titel.replace(/\u00ad/g, '') + '“ – antippen öffnet die Sammlung';
         el.addEventListener('click', () => { if (!bewegt) oeffne(c.id); });
         el.hidden = true; L.karten.append(el); els.set(c.id, el);
