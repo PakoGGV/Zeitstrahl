@@ -579,9 +579,13 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 .sammlung-kachel[href$="#spuren"] .k-bild img{transform:scale(1.48);transform-origin:42% 48%}
 .sammlung-kachel[href$="#vitrine"] .k-bild img{object-position:center !important;object-fit:cover}
 
-/* Kartenfenster: Überschrift und Schließen-Knopf beim Scrollen sichtbar halten. */
-#dlg .d-kopf{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:-20px -22px 10px;padding:10px 22px;background:#fff;border-bottom:1px solid #e3e5ea;box-sizing:border-box}
+/* Kartenfenster: fester Kopf, nur der Inhalt scrollt. */
+#dlg{box-sizing:border-box;overflow:hidden;max-height:92vh;max-height:92dvh}
+#dlg[open]{display:flex;flex-direction:column}
+#dlg .d-kopf{flex:none;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 22px;background:#fff;border-bottom:1px solid #e3e5ea;box-sizing:border-box}
 #dlg .d-kopf h2{margin:0;min-width:0}
-#dlg #d-close-top{flex:0 0 44px;width:44px;height:44px;padding:0;display:grid;place-items:center;background:#e3e5ea;color:#1d2433;border:0;border-radius:50%;font:400 30px/1 Arial,sans-serif;cursor:pointer}
+#dlg .d-kopf form{margin:0;flex:none}
+#dlg > .in{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain}
+#dlg #d-close-top{width:44px;height:44px;padding:0;display:grid;place-items:center;background:#e3e5ea;color:#1d2433;border:0;border-radius:50%;font:400 30px/1 Arial,sans-serif;cursor:pointer}
 #dlg #d-close-top:hover{background:#d4d9e0}
 #dlg #d-close-top:focus-visible{outline:3px solid #2c5f8e;outline-offset:2px}

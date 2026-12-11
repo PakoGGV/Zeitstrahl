@@ -1,5 +1,7 @@
-<dialog id="dlg"><div class="in">
-<h2>Karte <span id="d-id"></span></h2>
+<dialog id="dlg" aria-labelledby="d-titel"><header class="d-kopf">
+<h2 id="d-titel">Karte <span id="d-id"></span></h2>
+<form method="dialog"><button type="submit" id="d-close-top" aria-label="Karte schließen" title="Karte schließen">×</button></form>
+</header><div class="in">
 <div class="meta" id="d-meta"></div>
 <div class="karte" id="d-text"></div>
 <div class="d-teile" id="d-teile" hidden></div>

@@ -42,19 +42,9 @@ function openCard(id) {
   if (window.wahlDialog) { wahlDialog(c.id); if (window.wahlLaden) wahlLaden(); }
   if (window.kontextZeigen) kontextZeigen(c.id);
   $('dlg').showModal();
-  $('dlg').scrollTop = 0;
+  $('dlg').querySelector('.in').scrollTop = 0;
 }
 
-// Zweiter, dauerhaft sichtbarer Schließen-Knopf in der Kartenüberschrift.
-const dialogKopf = $('dlg').querySelector('.in > h2');
-if (dialogKopf && !$('d-close-top')) {
-  const kopf = document.createElement('div'); kopf.className = 'd-kopf';
-  const x = document.createElement('button'); x.type = 'button'; x.id = 'd-close-top';
-  x.textContent = '×'; x.setAttribute('aria-label','Karte schließen'); x.title = 'Karte schließen';
-  dialogKopf.before(kopf); kopf.append(dialogKopf,x);
-  dialogKopf.id = 'd-titel'; $('dlg').setAttribute('aria-labelledby','d-titel');
-  x.addEventListener('click', () => $('dlg').close());
-}
 $('d-close').onclick = () => $('dlg').close();
 $('d-copy').onclick = async () => {
   const t = $('d-vorlage');
