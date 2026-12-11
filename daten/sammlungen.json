@@ -819,12 +819,13 @@
           ]
         },
         {
-          "zeit": "undatiert (vor der Überdachung)",
+          "zeit": "um 2005",
           "titel": "Der frühere Brunnen im offenen Innenhof",
           "text": "Der skulptural gestaltete Brunnen im offenen Innenhof ist ein eigenständiges Motiv. Aufstellung, Urheber und Verbleib sind noch nicht belegt.",
           "bild": "img/undatiert-innenhof-brunnen.jpg",
-          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen.",
-          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen."
+          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahme um 2005 (ungefähre Datierung nach Hinweis aus der Schule); Widmung und Verbleib des Brunnens nicht nachgewiesen.",
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahme um 2005 (ungefähre Datierung nach Hinweis aus der Schule); Widmung und Verbleib des Brunnens nicht nachgewiesen.",
+          "sortierdatum": "2005"
         },
         {
           "zeit": "1969",
@@ -913,14 +914,14 @@
         "S-2012": [],
         "S-2014": [
           {
-            "bild": "img/atrium2015.jpg",
-            "titel": "Das überdachte Atrium, 2015",
-            "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
-          },
-          {
             "bild": "img/atrium-2026.jpg",
             "titel": "Der Innenhof im Dezember 2026",
             "quelle": "Schularchiv."
+          },
+          {
+            "bild": "img/atrium2015.jpg",
+            "titel": "Das überdachte Atrium, 2015",
+            "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
           }
         ],
         "S-2025": [],
@@ -2178,12 +2179,13 @@
           ]
         },
         {
-          "zeit": "undatiert (vor der Überdachung)",
+          "zeit": "um 2005",
           "titel": "Der frühere Brunnen im offenen Innenhof",
           "text": "Die historische Farbfotografie zeigt eine hoch aufragende, skulptural gestaltete Brunnenanlage im früher offenen Innenhof. Wer sie geschaffen hat, wann sie aufgestellt wurde und wo sie geblieben ist, geht aus der Aufnahme nicht hervor.",
           "bild": "img/undatiert-innenhof-brunnen.jpg",
-          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen.",
-          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen."
+          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahme um 2005 (ungefähre Datierung nach Hinweis aus der Schule); Widmung und Verbleib des Brunnens nicht nachgewiesen.",
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahme um 2005 (ungefähre Datierung nach Hinweis aus der Schule); Widmung und Verbleib des Brunnens nicht nachgewiesen.",
+          "sortierdatum": "2005"
         },
         {
           "zeit": "Januar/Februar 2025",

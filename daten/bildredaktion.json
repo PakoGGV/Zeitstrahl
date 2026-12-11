@@ -381,12 +381,12 @@
       "cap": "Computerraum R222 | Foyer nach dem Umbau | Schülerlernzentrum"
     },
     "S-2014": {
-      "img": "img/atrium2015.jpg",
+      "img": "img/atrium-2026.jpg",
       "imgs": [
-        "img/atrium2015.jpg",
-        "img/atrium-2026.jpg"
+        "img/atrium-2026.jpg",
+        "img/atrium2015.jpg"
       ],
-      "cap": "Atrium 2015 | Atrium 2026"
+      "cap": "Innenhof im Dezember 2026 | Das überdachte Atrium 2015"
     },
     "S-1977": {
       "x": 1977.583

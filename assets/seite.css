@@ -589,3 +589,13 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 #dlg #d-close-top{width:44px;height:44px;padding:0;display:grid;place-items:center;background:#e3e5ea;color:#1d2433;border:0;border-radius:50%;font:400 30px/1 Arial,sans-serif;cursor:pointer}
 #dlg #d-close-top:hover{background:#d4d9e0}
 #dlg #d-close-top:focus-visible{outline:3px solid #2c5f8e;outline-offset:2px}
+
+/* Sammlungskarten: einheitliche Bildhöhe, ohne Beschnitt historischer Motive. */
+.sammlung .s-karte.s-karte > img.s-leitbild{
+  display:block; width:100%; max-width:100%; height:220px; max-height:220px;
+  flex:0 0 auto; align-self:stretch; object-fit:contain; object-position:center;
+  object-view-box:none; aspect-ratio:auto; background:#f1eee8;
+}
+@media(max-width:600px){
+  .sammlung .s-karte.s-karte > img.s-leitbild{height:180px;max-height:180px}
+}
