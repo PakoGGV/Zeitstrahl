@@ -266,16 +266,31 @@
       }
     },
     {
-      "key": "fenster",
-      "titel": "Zeit­fenster",
-      "untertitel": "fünf Momente zum Genauer-Hinsehen",
-      "einleitung": "1677 die Gründung, 1811 der Stadtbrand, 1921 kommen die Mädchen, 1938 der Pogrom, 1945/46 der Neubeginn im HJ-Heim: An fünf Stellen öffnet die Ausstellung ein Fenster und schaut genauer hin. Hier sammeln wir, was zu diesen Momenten gehört – Quellen, Bilder und Erinnerungen. Kennen Sie aus Ihrer Familie Geschichten zu einem dieser Jahre? Erzählen Sie uns davon.",
+      "key": "grenze",
+      "titel": "Grenz­geschichten",
+      "symbol": "grenze",
+      "einleitung": "Vreden liegt an der Grenze – und genau hier wurde die Schule 1677 gegründet: für die Vredener und ausdrücklich auch für „die näheren Nachbarn“. Im 18. Jahrhundert kamen die meisten auswärtigen Schüler aus Holland, besonders aus Amsterdam; heute pflegt das Georgianum Partnerschaften diesseits und jenseits der Grenze und weit darüber hinaus. Hier sammeln wir Geschichten von Austausch und Partnerschulen, von Gästen, Geflüchteten und Grenzgängern. Waren Sie bei einem Austausch dabei oder haben Sie Gäste aufgenommen? Erzählen Sie uns davon.",
       "eintraege": [
         {
-          "zeit": "1677",
-          "titel": "Gründung",
-          "text": "Bildung oder Mission: Wozu wurde die Schule gegründet?",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "zeit": "1640 · 17. Jh.",
+          "titel": "ein Kloster für die Mission über der Grenze",
+          "text": "Die Äbtissin des Vredener Damenstifts habe schon länger daran gedacht, von Vreden aus katholische Priester nach Holland zu senden, wo der katholische Gottesdienst verboten war, schreibt Groeteken; dafür habe sie Franziskaner nach Vreden holen wollen – den Orden, der später das Gymnasium führt. Die Vredener Patres hätten die Katholiken in der Twente und in Overijssel betreut, oft in weltlicher Kleidung und in wechselnden Häusern. Ein Blatt im erzbischöflichen Archiv Utrecht nenne Enschede, Delden, Goor, Borne, Hengelo und Rijssen.",
+          "quelle": "Groeteken (1922), Abschnitt Franziskanerkloster",
+          "karte": [
+            "V-1640"
+          ]
+        },
+        {
+          "zeit": "1647",
+          "titel": "Helfer aus Groenlo und Winterswijk",
+          "text": "Für den Bau des Franziskanerklosters, in dem später unterrichtet wird, sammelt ein Pater Spenden bei Katholiken in holländischen Städten. 1647 packen junge Leute aus Groenlo und Winterswijk mit an.",
+          "quelle": "Groeteken (1922), Abschnitt Franziskanerkloster; Terhalle (1977), S. 17"
+        },
+        {
+          "zeit": "31.10.1677",
+          "titel": "eine Schule für „die näheren Nachbarn“",
+          "text": "Fürstbischof Christoph Bernhard von Galen erlaubt in der Gründungsurkunde eine Schule nicht nur für die Vredener, sondern auch für „die näheren Nachbarn“ und alle, die die Liebe zum Studium nach Vreden ziehe. Er nennt sich darin „Herr in Borculo“, nach einer Herrschaft gleich hinter der Grenze, um die er zweimal gegen die Niederländische Republik Krieg geführt hatte. Vreden habe ein „Missionszentrum“ werden sollen, von dem aus die niederländischen Grenzgebiete für den katholischen Glauben zurückgewonnen werden sollten, schreibt Terhalle; nach Groeteken habe der Fürstbischof bei der Gründung erwartet, dass Schüler aus Holland kämen.",
+          "quelle": "Gründungsurkunde vom 31.10.1677 (lateinischer Text in Groeteken 1922, Anhang Nr. 9, S. 55); Terhalle (1977), S. 16–17; Groeteken (1922), S. 20",
           "karte": [
             "S-1677"
           ],
@@ -283,51 +298,398 @@
           "bildquelle": "Christoph Bernhard von Galen, Wolfgang Heimbach 1670 (gemeinfrei)."
         },
         {
-          "zeit": "1811",
-          "titel": "Stadtbrand",
-          "text": "Ohne Haus und ohne Orden: Wie überlebt eine Schule?",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "zeit": "18. Jahrhundert",
+          "titel": "aus Amsterdam „besonders zahlreich“",
+          "text": "Wie Fürstbischof Christoph Bernhard es bei der Gründung erwartet habe, seien viele junge Leute aus den Niederlanden nach Vreden gezogen, berichtet Groeteken: aus Amsterdam „besonders zahlreich“, aber auch aus Lichtenvoorde, Zwolle, Groenlo, Borculo, Enschede, Ootmarsum, Oldenzaal, Kampen und Hengelo. Etwa ein Drittel der Schüler sei von auswärts gekommen, die meisten davon aus Holland; der Stadt hätten sie eine nicht unbedeutende Einnahmequelle erschlossen. 1804 zählte das Gymnasium 32 Schüler, elf davon Auswärtige, darunter acht Holländer.",
+          "quelle": "Groeteken (1922), S. 20"
+        },
+        {
+          "zeit": "1765 · 1766",
+          "titel": "zwei Amsterdamer im Gelehrtenstreit",
+          "text": "Bei den öffentlichen philosophischen Disputationen treten Everhard Dieckmann und Theodor Lansing aus Amsterdam auf: im Dezember 1765 als Opponenten, im April 1766 verteidigt Dieckmann selbst zwölf Thesen. Ein gedrucktes Thesenblatt von 1765 nennt auch Lansing als Verteidiger. Am Vredener Gymnasium habe somit ein reges wissenschaftliches Streben geherrscht, folgert Groeteken.",
+          "quelle": "Groeteken (1922), S. 27–30"
+        },
+        {
+          "zeit": "1769",
+          "titel": "15 Holländer auf der Bühne",
+          "text": "Beim Schultheater „Martialis“ spielen 51 Schüler mit, 15 davon aus Holland.",
+          "bild": "img/martialis1769.jpg",
+          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Zahlen nach Groeteken (1922), S. 27",
           "karte": [
-            "S-1811",
-            "V-1810b"
+            "S-1767"
           ]
         },
         {
-          "zeit": "1921",
-          "titel": "Mädchen kommen",
-          "text": "Eine Schule für alle? Jungen und Mädchen, katholische, evangelische und jüdische Kinder.",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "zeit": "1794–1796",
+          "titel": "Zuflucht vor der Revolution",
+          "text": "Zehn französische Franziskaner seien nach Vreden gekommen, um vor den „Greueln der Revolution“ ein Obdach zu suchen, schreibt Groeteken. Er stützt sich auf eine Notiz, die die geflüchteten Franziskaner der Jahre 1794 bis 1796 verzeichne.",
+          "quelle": "Groeteken (1922), S. 30–32"
+        },
+        {
+          "zeit": "1796",
+          "titel": "150 holländische Gulden für arme Schüler",
+          "text": "Auch in Vreden gab es Stiftungen für arme Schüler: 1796 ist von einem Kapital von 150 holländischen Gulden die Rede.",
+          "quelle": "Groeteken (1922), S. 17"
+        },
+        {
+          "zeit": "1811–1815",
+          "titel": "„sogar aus Amsterdam, Rotterdam und dem Haag“",
+          "text": "In einem Bericht vom 23. Januar 1815 schreibt die Stadtverwaltung, das Gymnasium sei früher eines der berühmtesten im Münsterland gewesen und vor allem von Holländern besucht worden, „sogar aus Amsterdam, Rotterdam und dem Haag“; zeitweise hätten bis zu 100 Studenten hier gelernt. Die Besetzung Hollands durch die Franzosen und deren Wehrpflicht hätten die Zahl schrumpfen lassen, nun seien nur noch elf Schüler da. Den ehemaligen Franziskanern sei zum Teil die Pension verweigert worden, weil man sie als Ausländer betrachtet habe, so Groeteken. Einer der letzten Lehrer, P. Theodebert Georgi, wurde 1814 Kaplan im niederländischen Raalte.",
+          "quelle": "Groeteken (1922), S. 33–34",
           "karte": [
-            "S-1921"
+            "S-1811c"
           ]
         },
         {
-          "zeit": "1938",
-          "titel": "Pogrom",
-          "text": "Mitgemacht, weggesehen, widersprochen?",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "zeit": "1825 · 1833",
+          "titel": "die Holländer gehen – und kommen wieder",
+          "text": "Die „Vertheilung der Prämien“ von 1825 nennt unter den Preisträgern Jungen aus Groenlo, Eibergen und Haaksbergen. Im selben Jahr habe ein niederländisches Gesetz alle künftigen Priester ausgeschlossen, die im Ausland zur Schule gingen, schreibt Terhalle – die niederländischen Schüler hätten Vreden daraufhin verlassen. Ab dem 29.3.1833 dürfen sie zurück; elf melden sich sofort, danach stellen Niederländer oft mehr als die Hälfte der Schüler.",
+          "quelle": "Handschrift im Schulbesitz; Terhalle (1977), S. 29; Groeteken (1922), S. 35–40",
           "karte": [
-            "V-1938"
-          ]
-        },
-        {
-          "zeit": "1945/46",
-          "titel": "Neubeginn",
-          "text": "Wie fängt eine Schule nach Diktatur und Krieg neu an?",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
-          "karte": [
-            "S-1945b",
-            "S-1946",
-            "W-1945"
+            "V-1825",
+            "S-1833",
+            "V-1833",
+            "S-1825"
           ],
-          "bild": "img/hj-heim1946.jpg",
-          "bildquelle": "Schulgebäude 1946–1952, Festschrift 1977."
+          "bild": "img/1825-08-31-praemienverzeichnis-titelblatt.jpg",
+          "bildquelle": "Titelblatt des Prämienverzeichnisses vom 31. August 1825, Handschrift im Schulbesitz. Die Liste enthält Preisträger aus niederländischen Orten."
+        },
+        {
+          "zeit": "1944/45",
+          "titel": "Schanzarbeiter im Schulhaus",
+          "text": "In der Endphase des Krieges sind zwangsverpflichtete Niederländer auch in der Oberschule untergebracht. Sie müssen am „Westfalenwall“ schanzen.",
+          "quelle": "Höting/Sodmann (Hg.): Tausend Jahre. Vreden 1933–1945 (2008), S. 945–947",
+          "karte": [
+            "V-1944"
+          ]
+        },
+        {
+          "zeit": "1962 · 1967",
+          "titel": "Kollegiumsausflüge in die Niederlande",
+          "text": "Das Kollegium fährt 1962 nach Urk und 1967 nach Harderwijk.",
+          "quelle": "Fotochronik von Karl Zeller, Bd. I (Schulbesitz)",
+          "karte": [
+            "S-1961b"
+          ]
+        },
+        {
+          "zeit": "2.6.1962",
+          "titel": "ein Georg aus Amsterdam",
+          "text": "Das neue Wandgemälde des heiligen Georg im Foyer stammt von Theo Linnemann, einem gebürtigen Alstätter, der in Amsterdam lebt. In seiner Festansprache erinnert Schulleiter Maessen laut Zeitungsbericht daran, dass die Schule früher einen guten Ruf gehabt habe: Nicht nur Kinder aus dem Kreisgebiet, sondern auch Schüler aus Holland und sogar aus Amsterdam hätten hier die Grundlage für ihre Ausbildung bekommen.",
+          "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962",
+          "karte": [
+            "S-1962"
+          ],
+          "bild": "img/wandbild-georg-2026.jpg",
+          "bildquelle": "Gemälde von Theo Linnemann, Foto Dezember 2026.",
+          "weitereBilder": [
+            {
+              "bild": "img/georg-wandbild1962.jpg",
+              "titel": "Das Wandgemälde zur Zeit seiner Übergabe 1962",
+              "quelle": "Zeitungsausschnitt aus dem Schularchiv, 1962."
+            }
+          ]
+        },
+        {
+          "zeit": "1973/74",
+          "titel": "Kollegium aus aller Welt",
+          "text": "Zum Kollegium gehören zwei ausländische Austauschassistenten aus Großbritannien und Frankreich, ein Lehrer aus Neuseeland und ein Musiklehrer aus Jugoslawien.",
+          "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 2"
+        },
+        {
+          "zeit": "Sept. 1977",
+          "titel": "Volleyball mit Groenlo und Winterswijk",
+          "text": "Zur 300-Jahr-Feier spielen die Gymnasien aus Groenlo und Winterswijk mit den Gymnasien des Kreises Borken ein Volleyballturnier in der Hamaland-Sporthalle.",
+          "quelle": "Vredener Anzeiger, 22.9.1977"
+        },
+        {
+          "zeit": "Februar 1982",
+          "titel": "Torten statt Urkunden",
+          "text": "120 Schülerinnen und Schüler aus Groenlo und Haaksbergen kommen zur Sportbegegnung in die Hamaland-Sporthalle, die jedes Jahr eine andere der beteiligten Schulen ausrichtet. Gespielt werden Basketball, Handball und Volleyball. Zur Siegerehrung gibt es nach niederländischem Brauch Torten statt Pokalen – davon haben auch die Unterlegenen etwas.",
+          "quelle": "Ruhr-Nachrichten Nr. 40, 17.2.1982"
+        },
+        {
+          "zeit": "1983–1987",
+          "titel": "Le Cateau und Gouzeaucourt",
+          "text": "Den Austausch mit Le Cateau in Nordfrankreich hat ein Lehrer angestoßen, der 1970/71 als Französischassistent am Georgianum war; im März 1984 kommen 26 Gäste zur sechsten Begegnung. Der Stadtdirektor empfängt sie im Rathaus, nennt die Vredener wegen ihrer Grenzlage geborene Europäer und überreicht Wachsabdrücke des Stadtsiegels von 1255. Später entsteht der Austausch mit dem Collège Pharamond Savary in Gouzeaucourt bei Cambrai: 1986 kommen 44 Gäste nach Vreden, 1987 verbringen 37 Vredener eine Woche in Gouzeaucourt.",
+          "quelle": "Ruhr-Nachrichten Nr. 71, 23.3.1984; Ruhr-Nachrichten, 17.1.1985, 7.6.1986 und 5.1.1988"
+        },
+        {
+          "zeit": "1984–1987",
+          "titel": "Groenlo: 24 Stunden als „leerling“",
+          "text": "Im September 1984 kommen 184 Schülerinnen und Schüler des Marianum aus Groenlo zum ersten deutsch-niederländischen Schülertreffen nach Vreden. In gemischten Gruppen arbeiten sie zur Nachbarschaft, im Stadtpark entsteht ein Flussgott, der auf die verschmutzte Berkel hinweisen soll. Eine Schülerin bilanziert, man sei sich nähergekommen, aber nur „ganz gering“. 1985 radeln mehr als 100 Vredener nach Groenlo und verbringen 24 Stunden als „leerling“ oder „leraar“; auch die Eltern beider Schulen treffen sich. 1986 kommen rund 200 zum Gegenbesuch – das Modell habe sich voll bewährt, sagt ein Lehrer aus Groenlo.",
+          "quelle": "Ruhr-Nachrichten, 20.9.1984, 26.9.1985 und 12.11.1985; niederländischer Zeitungsbericht „Schooljeugd pakt samen projecten aan“ (1985); Zeitungsbericht vom 27.9.1986"
+        },
+        {
+          "zeit": "1984–1987",
+          "titel": "Alsemberg: an der Sprachgrenze",
+          "text": "Im November 1984 besuchen erstmals 20 belgische Schülerinnen und Schüler des Sint-Victorinstituut in Alsemberg bei Brüssel das Georgianum; die Schule hatte über das Schulkollegium Münster eine deutsche Partnerschule gesucht. Am Abend lädt die Oberstufe zur Pizzeria. Die Vredener Niederländischkurse fahren zum Gegenbesuch nach Alsemberg, das unmittelbar an der Grenze zwischen Flandern und Wallonien liegt. Die Begegnung wird zur festen Einrichtung.",
+          "quelle": "Ruhr-Nachrichten, November 1984 und 17.1.1985; Ruhr-Nachrichten, 5.1.1988"
+        },
+        {
+          "zeit": "1984–1987",
+          "titel": "England bleibt schwierig",
+          "text": "Am größten sei das Interesse am Austausch mit England, berichtet die Zeitung, doch dort lasse das Interesse an Deutsch nach: 1984 können von 36 Interessierten nur drei am Westfalen-Yorkshire-Austausch teilnehmen, 1987 sind es zehn. Erst 1993 gelingt ein Schulaustausch mit Plymouth.",
+          "quelle": "Ruhr-Nachrichten, 17.1.1985 und 5.1.1988"
+        },
+        {
+          "zeit": "März 1984",
+          "titel": "Platt in Winterswijk",
+          "text": "Beim ersten Mundart-Theater-Festival im Cultureel Centrum Winterswijk spielen sechs niederländische und sechs deutsche Laiengruppen vor rund 500 Zuschauern. Hervorgehoben wird die Gruppe des Gymnasiums Vreden mit einem Stück, das ein Lehrer der Schule geschrieben hat.",
+          "quelle": "Ruhr-Nachrichten, 21.3.1984"
+        },
+        {
+          "zeit": "1986/87",
+          "titel": "die erste Amerikanerin im Unterricht",
+          "text": "Über den American Field Service kommt eine 18-Jährige aus Kansas für ein Jahr nach Vreden. Es sei das erste Mal in der Geschichte des Gymnasiums, dass eine Amerikanerin am Unterricht teilnehme, schreibt die Zeitung. 1987/88 sind umgekehrt Georgianer in den USA, und über den Rotary Club verbringen fünf ihre Ferien in Texas.",
+          "quelle": "Ruhr-Nachrichten Nr. 298, Weihnachten 1986; Ruhr-Nachrichten, 5.1.1988"
+        },
+        {
+          "zeit": "28.–30.8.1989",
+          "titel": "Projekttage „Grenzen“",
+          "text": "Projekttage unter den Leitthemen „Grenzen“ und „Schule und Umfeld“: Die Fotos im Schulalbum zeigen ein Kartenstudium für eine Fahrradtour und eine Gruppe zum Thema „Rassenschranken in Südafrika“.",
+          "quelle": "Fotoalbum im Schularchiv (Beschriftung der Seite)",
+          "karte": [
+            "S-1989"
+          ]
+        },
+        {
+          "zeit": "1990",
+          "titel": "die Partnerstadt Elsterwerda",
+          "text": "Beim deutschlandpolitischen Seminar im August 1990 sind Lehrer der Erweiterten Oberschule aus Elsterwerda dabei, der Partnerstadt Vredens in Brandenburg. Im Oktober besuchen die Leistungskurse Erdkunde und Geschichte Elsterwerda, im November kommt die dortige Schülervertretung nach Vreden.",
+          "quelle": "Ruhr Nachrichten, 27.8.1990 und 22.12.1990"
+        },
+        {
+          "zeit": "1990er Jahre bis 2019",
+          "titel": "Písek: 14 Stunden Bus",
+          "text": "Der Austausch mit dem Gymnasium im tschechischen Písek gehört zu den ältesten: Vom 13. bis 19. September 2015 findet er zum 20. Mal statt, 2016 zum 21. Mal. Die Schulzeitschrift zählt ihn neben den Austauschen mit Polen (Resko, Poznań) und den Niederlanden (Haren) zu den wichtigen Bausteinen der Europaarbeit. Meist kommen die Gäste im Juni, im Herbst folgt der Gegenbesuch – nach rund 14 Stunden Busfahrt. 2016 wird die Reihenfolge getauscht, weil in Písek der Ziegenpeter umgeht. Der letzte Austausch ist 2019 belegt; heute gibt es ihn nicht mehr.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 13.10.2010, S. 21; 3.10.2012, S. 27; Website Gymnasium Georgianum, Berichte vom 23.10.2016, 4.7.2017, 11.10.2018, 24.6.2019; Schulzeitschrift „ggv.“ 2015/16, S. 4–7"
+        },
+        {
+          "zeit": "1991",
+          "titel": "Lille: drei Wochen mit dem Collège Carnot",
+          "text": "Am 25. September 1991 kommen zum ersten Mal 27 Schülerinnen und Schüler vom Collège Carnot in Lille nach Vreden, um ihre Brieffreunde aus der Jahrgangsstufe 9 zu treffen. Am 6. Oktober fahren die Vredener mit ihnen nach Lille und kehren am 16. Oktober zurück – nach dem Schulbrief mit „einer Fülle von Eindrücken“ und der Gewissheit, in Lille Freunde zu haben.",
+          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
+        },
+        {
+          "zeit": "1991",
+          "titel": "von Alsemberg nach Antwerpen, von Jakarta nach Vreden",
+          "text": "Der Austausch mit dem St.-Victor-Institut im belgischen Alsemberg bei Brüssel endet, weil dort keine Austauschschüler mehr zur Verfügung stünden; über das deutsche Generalkonsulat in Antwerpen entstehen neue Kontakte. Für England ist eine Schule in Sheffield vermittelt, mit einer Schule in Plymouth gibt es erste Briefe. Als AFS-Gastschülerin besucht eine Schülerin aus Jakarta die Klasse 11, zwei Vredener sind für ein Jahr an Schulen in den USA.",
+          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
+        },
+        {
+          "zeit": "1991",
+          "titel": "Oper in Enschede",
+          "text": "Den Schülerinnen und Schülern der Oberstufe werden Konzert- und Opernbesuche in Enschede angeboten. In der zweiten Jahreshälfte hätten sie nicht weitergeführt werden können, weil es keine verbilligten Schülerkarten mehr gebe, berichtet der Schulbrief.",
+          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
+        },
+        {
+          "zeit": "Sept. 1991",
+          "titel": "mit Groenlo an die innerdeutsche Grenze",
+          "text": "Auf Einladung des Europa- und Deutschlandpolitischen Bildungsinstituts der EUREGIO fahren Niederländischkurse der Stufe 11 mit einem Deutschkurs des Marianum in Groenlo zu einem einwöchigen Seminar nach Duderstadt im Eichsfeld. Aus dem Jugendgästehaus sehen sie Waldschneise, Betonplatten und halb zerstörte Wachtürme der früheren Grenze. Dort treffen Niederländer und Deutsche auf eine Gruppe aus Thüringen; in Diskussionen und Planspielen habe sich gezeigt, wie viele Unterschiede im Denken und Fühlen zwischen Ost und West bestünden, heißt es im Schulbrief.",
+          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
+        },
+        {
+          "zeit": "März 1992",
+          "titel": "23 junge Flamen aus Antwerpen",
+          "text": "23 Schülerinnen und Schüler des Euro van Celst Instituut in Antwerpen besuchen ihre Parallelklassen am Georgianum. Sie erwidern den Besuch der Vredener Klassen 10 in der ersten Märzwoche.",
+          "quelle": "Ruhr Nachrichten, 30.3.1992"
+        },
+        {
+          "zeit": "1993",
+          "titel": "Plymouth: endlich ein Austausch mit England",
+          "text": "Nach langer Vorbereitung und viel Briefeschreiben kommen im Juni 23 Kinder vom Sir John Kitto Community College in Plymouth nach Vreden; im September fahren die Vredener nach England. Vier Oberstufenschülerinnen nehmen am Westfalen-Yorkshire-Austausch teil.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
+        },
+        {
+          "zeit": "1993–1995",
+          "titel": "Lille wird Tradition",
+          "text": "Im April 1993 fahren 32 Fünfzehnjährige für zehn Tage nach Lille, im November kommen 30 Französinnen und Franzosen nach Vreden, Stadtlohn und Südlohn – die „dritte Runde“. Im Mai 1994 folgt die Rückrunde mit Ausflügen nach Chantilly, Douai und Brügge. Im März 1995 sind 32 Gäste aus Lille da; die Zeitung nennt den Austausch „nun schon zur Tradition geworden“.",
+          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994); Münsterland Zeitung, 4.4.1995"
+        },
+        {
+          "zeit": "19.6.1993",
+          "titel": "Nächstenliebe, Kant und Artikel 1",
+          "text": "Bei der Abiturfeier gibt Schulleiter Dr. Hermann Terhalle den 79 Abiturientinnen und Abiturienten „vor dem Hintergrund der jüngsten gewaltsamen Ausschreitungen gegen Ausländer“ drei Dinge mit auf den Weg: das Gebot der christlichen Nächstenliebe, den kategorischen Imperativ Kants und Artikel 1 des Grundgesetzes.",
+          "quelle": "Münsterland Zeitung, 21.6.1993"
+        },
+        {
+          "zeit": "1995",
+          "titel": "Partnerschulen in Lille, Plymouth und Elsterwerda",
+          "text": "Zur Mitte der 1990er Jahre hat das Georgianum Partnerschulen in Lille und Plymouth, dazu das Elsterschloß-Gymnasium in der Partnerstadt Elsterwerda und eine Patenschule in Namibia.",
+          "quelle": "Terhalle: Das Georgianum in den Jahren 1993 bis 1995 (Dokumentation, 1995)"
+        },
+        {
+          "zeit": "seit 2002",
+          "titel": "Partnerschulen in Afghanistan",
+          "text": "Das Afghanistan-Komitee unterstützt den Verein „Afghanistan-Schulen“ und dessen Schulen in Andkhoi, vor allem die Bildung von Mädchen. Das Geld kommt aus Valentinsrosen, Fruchtspießen und Stutenkerlen, die Schülerinnen und Schüler im Advent backen und verkaufen. 2015 unterstützt die Schule den Neubau eines Mädchen-Lyzeums.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 5.7.2012, S. 26; 3.12.2015, S. 25; 9.12.2015, S. 22; 3.12.2022, S. 26; Website Gymnasium Georgianum, Berichte vom 26.10.2016, 19.2.2024, 29.11.2024"
+        },
+        {
+          "zeit": "2002",
+          "titel": "mit Niederländern nach London",
+          "text": "25 Schülerinnen und Schüler der bilingualen Klasse 9c fahren gemeinsam mit 50 Schülern einer niederländischen Schule nach London.",
+          "quelle": "Münsterland Zeitung, 5.7.2002"
+        },
+        {
+          "zeit": "seit 2003",
+          "titel": "Praktikum in York",
+          "text": "Mit der Huntington Comprehensive School in York gibt es ein Auslandsbetriebspraktikum: Die englischen Gäste arbeiten in Vredener Grundschulen und Kindergärten, die Vredener in und um York. 2020 läuft das Programm zum 18. Mal in Folge – trotz Brexit.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 9.11.2010, S. 1 und 21; 19.11.2013, S. 27; Website Gymnasium Georgianum, Berichte vom 4.3.2019 und 4.3.2020"
+        },
+        {
+          "zeit": "seit 2009",
+          "titel": "Hengelo: Englisch als Brücke",
+          "text": "Die bilingualen siebten Klassen arbeiten jedes Jahr mit einer Partnerschule in Hengelo an einem Biologie-Erdkunde-Projekt. Weil die Vredener noch kein Niederländisch und die Niederländer noch kein Deutsch können, reden alle Englisch – vorher lernt man sich per WhatsApp kennen.",
+          "quelle": "Website Gymnasium Georgianum, Berichte vom 10.6.2023, 6.6.2025, 15.6.2026; Seite „Bilingualer Bildungsgang“",
+          "bild": "https://www.gymnasium-vreden.de/wp-content/uploads/2025/06/bili-Austausch-2025-Pizza-300x300.jpg",
+          "bildquelle": "Gymnasium Georgianum, Foto vom bilingualen Austausch mit Hengelo 2025, Bericht „Getting to know each other across borders“, 6.6.2025 (Schulhomepage, Monatsarchiv): https://www.gymnasium-vreden.de/2025/06/"
+        },
+        {
+          "zeit": "26.11.2010",
+          "titel": "Europaschule",
+          "text": "Das Georgianum wird im Düsseldorfer Landtag als Europaschule ausgezeichnet. Zur Begründung zählen Mehrsprachigkeit, bilinguales Lernen und Austauschprogramme. 2016 wird die Auszeichnung um fünf Jahre verlängert; seit 2022 ist das Georgianum auch Erasmus+-Schule.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 16.11.2010, S. 23; 27.11.2010, S. 26; Website Gymnasium Georgianum, Seiten „Europaschule“ und „Erasmus+“, Bericht vom 12.1.2016",
+          "karte": [
+            "S-2010"
+          ]
+        },
+        {
+          "zeit": "2011",
+          "titel": "Gäste aus Polen und den USA",
+          "text": "Kurz nacheinander begrüßt das Georgianum Austauschgruppen aus Polen und den USA. Im September fahren 29 Neuntklässlerinnen und Neuntklässler zum Gegenbesuch an das Dąbrówka-Gymnasium in Poznań, die langjährige polnische Partnerschule.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 21.6.2011, S. 25; 29.9.2011, S. 23; 15.5.2014, S. 23"
+        },
+        {
+          "zeit": "2011 · 2012",
+          "titel": "niederländische Nachbarn",
+          "text": "Schülerinnen und Schüler besuchen ihre E-Mail-Freunde am Staring College in Lochem, die bilinguale Klasse 9c tauscht sich mit dem Anna van Rijn College in Nieuwegein aus (ein Comenius-Projekt), und mit De Driemark in Winterswijk gibt es einen dreitägigen Austausch.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 14.2.2011, S. 19; 19.7.2011, S. 23; 14.10.2011, S. 16; 25.5.2012, S. 25"
+        },
+        {
+          "zeit": "2011",
+          "titel": "die Finnisch-AG auf Åland",
+          "text": "Die Finnisch-AG des Georgianums besucht bei einem Austausch die Åland-Inseln.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 6.10.2011, S. 21"
+        },
+        {
+          "zeit": "2013–2019",
+          "titel": "Kansas City",
+          "text": "2013 verbringen zwölf Schülerinnen und Schüler die ersten beiden Sommerferienwochen in Kansas City (Missouri). Später fahren Oberstufenschülerinnen und -schüler für zehn Tage an die Staley High School und wohnen in Gastfamilien; 2017 kommen sechs Gäste aus Kansas City zum Gegenbesuch nach Vreden.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 7.8.2013, S. 22; Website Gymnasium Georgianum, Berichte vom 1.6.2017 und 4.7.2019"
+        },
+        {
+          "zeit": "2014–2017",
+          "titel": "Haren: zwei Tage hier, zwei Tage dort",
+          "text": "Neuntklässlerinnen und Neuntklässler des Georgianums und des Maartenscollege in Haren bei Groningen verbringen Montag und Dienstag in Haren, Donnerstag und Freitag in Vreden.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 15.3.2014, S. 27; 18.3.2015, S. 25; 24.3.2017, S. 16 und 26"
+        },
+        {
+          "zeit": "2015",
+          "titel": "Sportfahrt nach Friesland",
+          "text": "Die Stufe EF fährt zum ersten Mal zur Sportfahrt in die Niederlande, nach Grou: Segeln, Kanufahren, Rafting und abends Sumo-Ringen in Luftanzügen. Heute geht es nach De Veenloop in Friesland.",
+          "quelle": "Website Gymnasium Georgianum, Bericht vom 17.9.2015; Seite „Sportliche Veranstaltungen“"
+        },
+        {
+          "zeit": "um 2015",
+          "titel": "auf Niederländisch durch die Synagoge",
+          "text": "Im Rahmen einer Unterrichtsreihe über die Niederlande im Zweiten Weltkrieg besucht der Niederländisch-Leistungskurs der Q1 die Synagoge in Enschede und lässt sich durch das Haus führen.",
+          "quelle": "Schulzeitschrift „ggv.“ 2015/16, S. 5"
+        },
+        {
+          "zeit": "Sept. 2015",
+          "titel": "zwei Stadträte im Innenhof",
+          "text": "Die Räte aus Vreden und Winterswijk treffen sich im Innenhof des Georgianums – es geht um ein grenzüberschreitendes Gewerbegebiet.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 22.9.2015, S. 27"
+        },
+        {
+          "zeit": "Nov. 2015",
+          "titel": "Fest der Begegnung und Internationale Klasse",
+          "text": "Für neu zugewanderte Kinder richtet das Georgianum eine Internationale Klasse ein: Dort sitzt der Junge aus Syrien neben dem Schüler aus Brasilien, die Schülerin aus dem Kosovo neben dem Mädchen aus Afghanistan. Mindestens zwölf Stunden Deutsch pro Woche, Patinnen und Paten aus allen Stufen helfen. Im selben Monat feiern Vredenerinnen und Vredener auf dem Schulhof ein Begegnungsfest mit Geflüchteten.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 24.11.2015, S. 25; 26.11.2015, S. 26; Website Gymnasium Georgianum, Bericht vom 29.11.2015, Seite „Deutsch als Zielsprache“",
+          "bild": "img/internationale-klasse-2020.jpg",
+          "bildquelle": "Gymnasium Georgianum, Internationale Klasse 2020 (nicht 2015)",
+          "karte": [
+            "S-2015"
+          ]
+        },
+        {
+          "zeit": "13.12.2015",
+          "titel": "Een dagje Amsterdam",
+          "text": "In der Vorweihnachtszeit fährt eine Gruppe mit dem Zug über Winterswijk nach Amsterdam und erkundet die Stadt auf eigene Faust. Das Fazit des Berichts: „Een dagje Amsterdam – graag weer“.",
+          "quelle": "Schulzeitschrift „ggv.“ 2015/16, S. 6"
+        },
+        {
+          "zeit": "seit Nov. 2016",
+          "titel": "Hulst an der belgischen Grenze",
+          "text": "Premiere im November 2016: 29 Gäste vom Reynaertcollege in Hulst (Zeeland) diskutieren mit den Niederländischkursen der Oberstufe über die Flüchtlingssituation in beiden Ländern und besuchen die Internationale Klasse. 2017 fahren die Vredener zum ersten Mal nach Zeeland. Erasmus+ fördert die Partnerschaft 2019 mit mehr als 11.000 Euro; 2026 läuft der Austausch zum zehnten Mal, unter dem Motto „Grenzenloos verbonden“.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 12.11.2016, S. 26; 10.10.2019, S. 26; 2.4.2026, S. 24; Website Gymnasium Georgianum, Berichte vom 13.11.2016, 23.11.2017, 1.10.2019, 17.2.2026"
+        },
+        {
+          "zeit": "2019",
+          "titel": "drei Monate Hulst",
+          "text": "Ein Schüler der EF verbringt drei Monate an der Partnerschule in Hulst und berichtet davon auf der Schulwebsite.",
+          "quelle": "Website Gymnasium Georgianum, Bericht vom 27.3.2019"
+        },
+        {
+          "zeit": "2019–2026",
+          "titel": "mit dem Rad über die Grenze",
+          "text": "Niederländischkurse radeln zu Erinnerungsorten: nach Aalten (2019), Westerbork (2024), auf den Spuren von Johanna Reiss nach Winterswijk (2025, am Befreiungstag) und nach Groenlo (2026). 2025 führt auch der Wandertag mehrerer Klassen nach Winterswijk, gefördert von der Stadt Vreden.",
+          "quelle": "Website Gymnasium Georgianum, Berichte vom 4.12.2019, 11.5.2024, 5.5.2025, 8.7.2025, 14.7.2026"
+        },
+        {
+          "zeit": "2022",
+          "titel": "Deutsch lernen nach der Flucht",
+          "text": "Nach den Osterferien 2022 lernen Kinder und Jugendliche aus der Ukraine am Georgianum 30 Stunden pro Woche Deutsch, Englisch und Mathematik, unterstützt von Ehrenamtlichen. Zum Abschied radeln sie nach Winterswijk.",
+          "quelle": "Website Gymnasium Georgianum, Bericht vom 23.6.2022"
+        },
+        {
+          "zeit": "Okt. 2023",
+          "titel": "Euregioprofilschule",
+          "text": "Regierungspräsident Andreas Bothe überreicht in Winterswijk die Zertifikate: Das Georgianum ist jetzt Euregioprofilschule. Ein Niederländischkurs der Q1 hat dafür einen zweisprachigen Film über seine Kontakte in die Niederlande gedreht.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 7.10.2023, S. 26; Website Gymnasium Georgianum, Bericht vom 13.10.2023",
+          "karte": [
+            "V-2023"
+          ]
+        },
+        {
+          "zeit": "2024",
+          "titel": "Trondheim",
+          "text": "Mit Erasmus+ fahren elf Schülerinnen und Schüler an die Katedralskole in Trondheim (Norwegen) und wohnen in Gastfamilien. Norwegen gehört heute zu den Austauschzielen der Oberstufe.",
+          "quelle": "Website Gymnasium Georgianum, Bericht vom 19.5.2024; Seite „Austausche“"
+        },
+        {
+          "zeit": "2024 · 2025",
+          "titel": "Nieuwegein: zwei zu eins",
+          "text": "Die bilingualen Klassen tauschen sich mit dem Anna van Rijn College in Nieuwegein aus. 2024 sind es 44 Vredener und nur 23 Gäste – also teilen sich je zwei einen Austauschpartner.",
+          "quelle": "Website Gymnasium Georgianum, Berichte vom 24.6.2024 und 8.6.2025; Seite „Austausche“",
+          "bild": "https://www.gymnasium-vreden.de/wp-content/uploads/2025/06/IMG_1004-225x300.jpg",
+          "bildquelle": "Gymnasium Georgianum, Foto aus dem Bericht „Exchange GGV – AvR Nieuwegein“, 8.6.2025: https://www.gymnasium-vreden.de/exchange-ggv-avr-nieuwegein/"
+        },
+        {
+          "zeit": "Okt. 2024",
+          "titel": "zwei Wochen Pittsburgh",
+          "text": "Schülerinnen und Schüler verbringen mit dem Programm „Think outside the window“ zwei Wochen in Pittsburgh (USA).",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 31.10.2024, S. 24"
+        },
+        {
+          "zeit": "Herbst 2024",
+          "titel": "Deutsch in den Ferien",
+          "text": "In den Herbstferien lernen im Gymnasium erneut Kinder und Jugendliche Deutsch, die aus der Türkei, Nordmazedonien, Afghanistan, Iran, Irak, Bulgarien, Nigeria und Polen nach Vreden gekommen sind.",
+          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 6.11.2024, S. 23"
+        },
+        {
+          "zeit": "jeden Dezember",
+          "titel": "Sinterklaas kommt vorbei",
+          "text": "Am 5. oder 6. Dezember zieht der niederländische Sinterklaas mit seinen Helfern durch die Schule und verteilt Süßigkeiten. Ob er Schülern aus dem Niederländisch-Leistungskurs ähnlich sehe, konnte „nicht zuverlässig geklärt werden“.",
+          "quelle": "Website Gymnasium Georgianum, Berichte vom 9.12.2019, 6.12.2022, 6.12.2023, 5.12.2024"
         }
       ],
+      "untertitel": "Georgianum international",
       "titelbild": {
-        "bild": "img/1947-kollegium.jpg",
-        "alt": "Das Kollegium 1947",
-        "frage": "fünf Momente zum Genauer-Hinsehen",
+        "bild": "img/internationale-klasse-2020.jpg",
+        "alt": "Internationale Klasse 2020",
+        "frage": "Georgianum international",
         "pos": "center"
       }
     },
@@ -1700,434 +2062,6 @@
       }
     },
     {
-      "key": "grenze",
-      "titel": "Grenz­geschichten",
-      "symbol": "grenze",
-      "einleitung": "Vreden liegt an der Grenze – und genau hier wurde die Schule 1677 gegründet: für die Vredener und ausdrücklich auch für „die näheren Nachbarn“. Im 18. Jahrhundert kamen die meisten auswärtigen Schüler aus Holland, besonders aus Amsterdam; heute pflegt das Georgianum Partnerschaften diesseits und jenseits der Grenze und weit darüber hinaus. Hier sammeln wir Geschichten von Austausch und Partnerschulen, von Gästen, Geflüchteten und Grenzgängern. Waren Sie bei einem Austausch dabei oder haben Sie Gäste aufgenommen? Erzählen Sie uns davon.",
-      "eintraege": [
-        {
-          "zeit": "1640 · 17. Jh.",
-          "titel": "ein Kloster für die Mission über der Grenze",
-          "text": "Die Äbtissin des Vredener Damenstifts habe schon länger daran gedacht, von Vreden aus katholische Priester nach Holland zu senden, wo der katholische Gottesdienst verboten war, schreibt Groeteken; dafür habe sie Franziskaner nach Vreden holen wollen – den Orden, der später das Gymnasium führt. Die Vredener Patres hätten die Katholiken in der Twente und in Overijssel betreut, oft in weltlicher Kleidung und in wechselnden Häusern. Ein Blatt im erzbischöflichen Archiv Utrecht nenne Enschede, Delden, Goor, Borne, Hengelo und Rijssen.",
-          "quelle": "Groeteken (1922), Abschnitt Franziskanerkloster",
-          "karte": [
-            "V-1640"
-          ]
-        },
-        {
-          "zeit": "1647",
-          "titel": "Helfer aus Groenlo und Winterswijk",
-          "text": "Für den Bau des Franziskanerklosters, in dem später unterrichtet wird, sammelt ein Pater Spenden bei Katholiken in holländischen Städten. 1647 packen junge Leute aus Groenlo und Winterswijk mit an.",
-          "quelle": "Groeteken (1922), Abschnitt Franziskanerkloster; Terhalle (1977), S. 17"
-        },
-        {
-          "zeit": "31.10.1677",
-          "titel": "eine Schule für „die näheren Nachbarn“",
-          "text": "Fürstbischof Christoph Bernhard von Galen erlaubt in der Gründungsurkunde eine Schule nicht nur für die Vredener, sondern auch für „die näheren Nachbarn“ und alle, die die Liebe zum Studium nach Vreden ziehe. Er nennt sich darin „Herr in Borculo“, nach einer Herrschaft gleich hinter der Grenze, um die er zweimal gegen die Niederländische Republik Krieg geführt hatte. Vreden habe ein „Missionszentrum“ werden sollen, von dem aus die niederländischen Grenzgebiete für den katholischen Glauben zurückgewonnen werden sollten, schreibt Terhalle; nach Groeteken habe der Fürstbischof bei der Gründung erwartet, dass Schüler aus Holland kämen.",
-          "quelle": "Gründungsurkunde vom 31.10.1677 (lateinischer Text in Groeteken 1922, Anhang Nr. 9, S. 55); Terhalle (1977), S. 16–17; Groeteken (1922), S. 20",
-          "karte": [
-            "S-1677"
-          ],
-          "bild": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg/500px-Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg",
-          "bildquelle": "Christoph Bernhard von Galen, Wolfgang Heimbach 1670 (gemeinfrei)."
-        },
-        {
-          "zeit": "18. Jahrhundert",
-          "titel": "aus Amsterdam „besonders zahlreich“",
-          "text": "Wie Fürstbischof Christoph Bernhard es bei der Gründung erwartet habe, seien viele junge Leute aus den Niederlanden nach Vreden gezogen, berichtet Groeteken: aus Amsterdam „besonders zahlreich“, aber auch aus Lichtenvoorde, Zwolle, Groenlo, Borculo, Enschede, Ootmarsum, Oldenzaal, Kampen und Hengelo. Etwa ein Drittel der Schüler sei von auswärts gekommen, die meisten davon aus Holland; der Stadt hätten sie eine nicht unbedeutende Einnahmequelle erschlossen. 1804 zählte das Gymnasium 32 Schüler, elf davon Auswärtige, darunter acht Holländer.",
-          "quelle": "Groeteken (1922), S. 20"
-        },
-        {
-          "zeit": "1765 · 1766",
-          "titel": "zwei Amsterdamer im Gelehrtenstreit",
-          "text": "Bei den öffentlichen philosophischen Disputationen treten Everhard Dieckmann und Theodor Lansing aus Amsterdam auf: im Dezember 1765 als Opponenten, im April 1766 verteidigt Dieckmann selbst zwölf Thesen. Ein gedrucktes Thesenblatt von 1765 nennt auch Lansing als Verteidiger. Am Vredener Gymnasium habe somit ein reges wissenschaftliches Streben geherrscht, folgert Groeteken.",
-          "quelle": "Groeteken (1922), S. 27–30"
-        },
-        {
-          "zeit": "1769",
-          "titel": "15 Holländer auf der Bühne",
-          "text": "Beim Schultheater „Martialis“ spielen 51 Schüler mit, 15 davon aus Holland.",
-          "bild": "img/martialis1769.jpg",
-          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Zahlen nach Groeteken (1922), S. 27",
-          "karte": [
-            "S-1767"
-          ]
-        },
-        {
-          "zeit": "1794–1796",
-          "titel": "Zuflucht vor der Revolution",
-          "text": "Zehn französische Franziskaner seien nach Vreden gekommen, um vor den „Greueln der Revolution“ ein Obdach zu suchen, schreibt Groeteken. Er stützt sich auf eine Notiz, die die geflüchteten Franziskaner der Jahre 1794 bis 1796 verzeichne.",
-          "quelle": "Groeteken (1922), S. 30–32"
-        },
-        {
-          "zeit": "1796",
-          "titel": "150 holländische Gulden für arme Schüler",
-          "text": "Auch in Vreden gab es Stiftungen für arme Schüler: 1796 ist von einem Kapital von 150 holländischen Gulden die Rede.",
-          "quelle": "Groeteken (1922), S. 17"
-        },
-        {
-          "zeit": "1811–1815",
-          "titel": "„sogar aus Amsterdam, Rotterdam und dem Haag“",
-          "text": "In einem Bericht vom 23. Januar 1815 schreibt die Stadtverwaltung, das Gymnasium sei früher eines der berühmtesten im Münsterland gewesen und vor allem von Holländern besucht worden, „sogar aus Amsterdam, Rotterdam und dem Haag“; zeitweise hätten bis zu 100 Studenten hier gelernt. Die Besetzung Hollands durch die Franzosen und deren Wehrpflicht hätten die Zahl schrumpfen lassen, nun seien nur noch elf Schüler da. Den ehemaligen Franziskanern sei zum Teil die Pension verweigert worden, weil man sie als Ausländer betrachtet habe, so Groeteken. Einer der letzten Lehrer, P. Theodebert Georgi, wurde 1814 Kaplan im niederländischen Raalte.",
-          "quelle": "Groeteken (1922), S. 33–34",
-          "karte": [
-            "S-1811c"
-          ]
-        },
-        {
-          "zeit": "1825 · 1833",
-          "titel": "die Holländer gehen – und kommen wieder",
-          "text": "Die „Vertheilung der Prämien“ von 1825 nennt unter den Preisträgern Jungen aus Groenlo, Eibergen und Haaksbergen. Im selben Jahr habe ein niederländisches Gesetz alle künftigen Priester ausgeschlossen, die im Ausland zur Schule gingen, schreibt Terhalle – die niederländischen Schüler hätten Vreden daraufhin verlassen. Ab dem 29.3.1833 dürfen sie zurück; elf melden sich sofort, danach stellen Niederländer oft mehr als die Hälfte der Schüler.",
-          "quelle": "Handschrift im Schulbesitz; Terhalle (1977), S. 29; Groeteken (1922), S. 35–40",
-          "karte": [
-            "V-1825",
-            "S-1833",
-            "V-1833",
-            "S-1825"
-          ],
-          "bild": "img/1825-08-31-praemienverzeichnis-titelblatt.jpg",
-          "bildquelle": "Titelblatt des Prämienverzeichnisses vom 31. August 1825, Handschrift im Schulbesitz. Die Liste enthält Preisträger aus niederländischen Orten."
-        },
-        {
-          "zeit": "1944/45",
-          "titel": "Schanzarbeiter im Schulhaus",
-          "text": "In der Endphase des Krieges sind zwangsverpflichtete Niederländer auch in der Oberschule untergebracht. Sie müssen am „Westfalenwall“ schanzen.",
-          "quelle": "Höting/Sodmann (Hg.): Tausend Jahre. Vreden 1933–1945 (2008), S. 945–947",
-          "karte": [
-            "V-1944"
-          ]
-        },
-        {
-          "zeit": "1962 · 1967",
-          "titel": "Kollegiumsausflüge in die Niederlande",
-          "text": "Das Kollegium fährt 1962 nach Urk und 1967 nach Harderwijk.",
-          "quelle": "Fotochronik von Karl Zeller, Bd. I (Schulbesitz)",
-          "karte": [
-            "S-1961b"
-          ]
-        },
-        {
-          "zeit": "2.6.1962",
-          "titel": "ein Georg aus Amsterdam",
-          "text": "Das neue Wandgemälde des heiligen Georg im Foyer stammt von Theo Linnemann, einem gebürtigen Alstätter, der in Amsterdam lebt. In seiner Festansprache erinnert Schulleiter Maessen laut Zeitungsbericht daran, dass die Schule früher einen guten Ruf gehabt habe: Nicht nur Kinder aus dem Kreisgebiet, sondern auch Schüler aus Holland und sogar aus Amsterdam hätten hier die Grundlage für ihre Ausbildung bekommen.",
-          "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962",
-          "karte": [
-            "S-1962"
-          ],
-          "bild": "img/wandbild-georg-2026.jpg",
-          "bildquelle": "Gemälde von Theo Linnemann, Foto Dezember 2026.",
-          "weitereBilder": [
-            {
-              "bild": "img/georg-wandbild1962.jpg",
-              "titel": "Das Wandgemälde zur Zeit seiner Übergabe 1962",
-              "quelle": "Zeitungsausschnitt aus dem Schularchiv, 1962."
-            }
-          ]
-        },
-        {
-          "zeit": "1973/74",
-          "titel": "Kollegium aus aller Welt",
-          "text": "Zum Kollegium gehören zwei ausländische Austauschassistenten aus Großbritannien und Frankreich, ein Lehrer aus Neuseeland und ein Musiklehrer aus Jugoslawien.",
-          "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 2"
-        },
-        {
-          "zeit": "Sept. 1977",
-          "titel": "Volleyball mit Groenlo und Winterswijk",
-          "text": "Zur 300-Jahr-Feier spielen die Gymnasien aus Groenlo und Winterswijk mit den Gymnasien des Kreises Borken ein Volleyballturnier in der Hamaland-Sporthalle.",
-          "quelle": "Vredener Anzeiger, 22.9.1977"
-        },
-        {
-          "zeit": "Februar 1982",
-          "titel": "Torten statt Urkunden",
-          "text": "120 Schülerinnen und Schüler aus Groenlo und Haaksbergen kommen zur Sportbegegnung in die Hamaland-Sporthalle, die jedes Jahr eine andere der beteiligten Schulen ausrichtet. Gespielt werden Basketball, Handball und Volleyball. Zur Siegerehrung gibt es nach niederländischem Brauch Torten statt Pokalen – davon haben auch die Unterlegenen etwas.",
-          "quelle": "Ruhr-Nachrichten Nr. 40, 17.2.1982"
-        },
-        {
-          "zeit": "1983–1987",
-          "titel": "Le Cateau und Gouzeaucourt",
-          "text": "Den Austausch mit Le Cateau in Nordfrankreich hat ein Lehrer angestoßen, der 1970/71 als Französischassistent am Georgianum war; im März 1984 kommen 26 Gäste zur sechsten Begegnung. Der Stadtdirektor empfängt sie im Rathaus, nennt die Vredener wegen ihrer Grenzlage geborene Europäer und überreicht Wachsabdrücke des Stadtsiegels von 1255. Später entsteht der Austausch mit dem Collège Pharamond Savary in Gouzeaucourt bei Cambrai: 1986 kommen 44 Gäste nach Vreden, 1987 verbringen 37 Vredener eine Woche in Gouzeaucourt.",
-          "quelle": "Ruhr-Nachrichten Nr. 71, 23.3.1984; Ruhr-Nachrichten, 17.1.1985, 7.6.1986 und 5.1.1988"
-        },
-        {
-          "zeit": "1984–1987",
-          "titel": "Groenlo: 24 Stunden als „leerling“",
-          "text": "Im September 1984 kommen 184 Schülerinnen und Schüler des Marianum aus Groenlo zum ersten deutsch-niederländischen Schülertreffen nach Vreden. In gemischten Gruppen arbeiten sie zur Nachbarschaft, im Stadtpark entsteht ein Flussgott, der auf die verschmutzte Berkel hinweisen soll. Eine Schülerin bilanziert, man sei sich nähergekommen, aber nur „ganz gering“. 1985 radeln mehr als 100 Vredener nach Groenlo und verbringen 24 Stunden als „leerling“ oder „leraar“; auch die Eltern beider Schulen treffen sich. 1986 kommen rund 200 zum Gegenbesuch – das Modell habe sich voll bewährt, sagt ein Lehrer aus Groenlo.",
-          "quelle": "Ruhr-Nachrichten, 20.9.1984, 26.9.1985 und 12.11.1985; niederländischer Zeitungsbericht „Schooljeugd pakt samen projecten aan“ (1985); Zeitungsbericht vom 27.9.1986"
-        },
-        {
-          "zeit": "1984–1987",
-          "titel": "Alsemberg: an der Sprachgrenze",
-          "text": "Im November 1984 besuchen erstmals 20 belgische Schülerinnen und Schüler des Sint-Victorinstituut in Alsemberg bei Brüssel das Georgianum; die Schule hatte über das Schulkollegium Münster eine deutsche Partnerschule gesucht. Am Abend lädt die Oberstufe zur Pizzeria. Die Vredener Niederländischkurse fahren zum Gegenbesuch nach Alsemberg, das unmittelbar an der Grenze zwischen Flandern und Wallonien liegt. Die Begegnung wird zur festen Einrichtung.",
-          "quelle": "Ruhr-Nachrichten, November 1984 und 17.1.1985; Ruhr-Nachrichten, 5.1.1988"
-        },
-        {
-          "zeit": "1984–1987",
-          "titel": "England bleibt schwierig",
-          "text": "Am größten sei das Interesse am Austausch mit England, berichtet die Zeitung, doch dort lasse das Interesse an Deutsch nach: 1984 können von 36 Interessierten nur drei am Westfalen-Yorkshire-Austausch teilnehmen, 1987 sind es zehn. Erst 1993 gelingt ein Schulaustausch mit Plymouth.",
-          "quelle": "Ruhr-Nachrichten, 17.1.1985 und 5.1.1988"
-        },
-        {
-          "zeit": "März 1984",
-          "titel": "Platt in Winterswijk",
-          "text": "Beim ersten Mundart-Theater-Festival im Cultureel Centrum Winterswijk spielen sechs niederländische und sechs deutsche Laiengruppen vor rund 500 Zuschauern. Hervorgehoben wird die Gruppe des Gymnasiums Vreden mit einem Stück, das ein Lehrer der Schule geschrieben hat.",
-          "quelle": "Ruhr-Nachrichten, 21.3.1984"
-        },
-        {
-          "zeit": "1986/87",
-          "titel": "die erste Amerikanerin im Unterricht",
-          "text": "Über den American Field Service kommt eine 18-Jährige aus Kansas für ein Jahr nach Vreden. Es sei das erste Mal in der Geschichte des Gymnasiums, dass eine Amerikanerin am Unterricht teilnehme, schreibt die Zeitung. 1987/88 sind umgekehrt Georgianer in den USA, und über den Rotary Club verbringen fünf ihre Ferien in Texas.",
-          "quelle": "Ruhr-Nachrichten Nr. 298, Weihnachten 1986; Ruhr-Nachrichten, 5.1.1988"
-        },
-        {
-          "zeit": "28.–30.8.1989",
-          "titel": "Projekttage „Grenzen“",
-          "text": "Projekttage unter den Leitthemen „Grenzen“ und „Schule und Umfeld“: Die Fotos im Schulalbum zeigen ein Kartenstudium für eine Fahrradtour und eine Gruppe zum Thema „Rassenschranken in Südafrika“.",
-          "quelle": "Fotoalbum im Schularchiv (Beschriftung der Seite)",
-          "karte": [
-            "S-1989"
-          ]
-        },
-        {
-          "zeit": "1990",
-          "titel": "die Partnerstadt Elsterwerda",
-          "text": "Beim deutschlandpolitischen Seminar im August 1990 sind Lehrer der Erweiterten Oberschule aus Elsterwerda dabei, der Partnerstadt Vredens in Brandenburg. Im Oktober besuchen die Leistungskurse Erdkunde und Geschichte Elsterwerda, im November kommt die dortige Schülervertretung nach Vreden.",
-          "quelle": "Ruhr Nachrichten, 27.8.1990 und 22.12.1990"
-        },
-        {
-          "zeit": "1990er Jahre bis 2019",
-          "titel": "Písek: 14 Stunden Bus",
-          "text": "Der Austausch mit dem Gymnasium im tschechischen Písek gehört zu den ältesten: Vom 13. bis 19. September 2015 findet er zum 20. Mal statt, 2016 zum 21. Mal. Die Schulzeitschrift zählt ihn neben den Austauschen mit Polen (Resko, Poznań) und den Niederlanden (Haren) zu den wichtigen Bausteinen der Europaarbeit. Meist kommen die Gäste im Juni, im Herbst folgt der Gegenbesuch – nach rund 14 Stunden Busfahrt. 2016 wird die Reihenfolge getauscht, weil in Písek der Ziegenpeter umgeht. Der letzte Austausch ist 2019 belegt; heute gibt es ihn nicht mehr.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 13.10.2010, S. 21; 3.10.2012, S. 27; Website Gymnasium Georgianum, Berichte vom 23.10.2016, 4.7.2017, 11.10.2018, 24.6.2019; Schulzeitschrift „ggv.“ 2015/16, S. 4–7"
-        },
-        {
-          "zeit": "1991",
-          "titel": "Lille: drei Wochen mit dem Collège Carnot",
-          "text": "Am 25. September 1991 kommen zum ersten Mal 27 Schülerinnen und Schüler vom Collège Carnot in Lille nach Vreden, um ihre Brieffreunde aus der Jahrgangsstufe 9 zu treffen. Am 6. Oktober fahren die Vredener mit ihnen nach Lille und kehren am 16. Oktober zurück – nach dem Schulbrief mit „einer Fülle von Eindrücken“ und der Gewissheit, in Lille Freunde zu haben.",
-          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
-        },
-        {
-          "zeit": "1991",
-          "titel": "von Alsemberg nach Antwerpen, von Jakarta nach Vreden",
-          "text": "Der Austausch mit dem St.-Victor-Institut im belgischen Alsemberg bei Brüssel endet, weil dort keine Austauschschüler mehr zur Verfügung stünden; über das deutsche Generalkonsulat in Antwerpen entstehen neue Kontakte. Für England ist eine Schule in Sheffield vermittelt, mit einer Schule in Plymouth gibt es erste Briefe. Als AFS-Gastschülerin besucht eine Schülerin aus Jakarta die Klasse 11, zwei Vredener sind für ein Jahr an Schulen in den USA.",
-          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
-        },
-        {
-          "zeit": "1991",
-          "titel": "Oper in Enschede",
-          "text": "Den Schülerinnen und Schülern der Oberstufe werden Konzert- und Opernbesuche in Enschede angeboten. In der zweiten Jahreshälfte hätten sie nicht weitergeführt werden können, weil es keine verbilligten Schülerkarten mehr gebe, berichtet der Schulbrief.",
-          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
-        },
-        {
-          "zeit": "Sept. 1991",
-          "titel": "mit Groenlo an die innerdeutsche Grenze",
-          "text": "Auf Einladung des Europa- und Deutschlandpolitischen Bildungsinstituts der EUREGIO fahren Niederländischkurse der Stufe 11 mit einem Deutschkurs des Marianum in Groenlo zu einem einwöchigen Seminar nach Duderstadt im Eichsfeld. Aus dem Jugendgästehaus sehen sie Waldschneise, Betonplatten und halb zerstörte Wachtürme der früheren Grenze. Dort treffen Niederländer und Deutsche auf eine Gruppe aus Thüringen; in Diskussionen und Planspielen habe sich gezeigt, wie viele Unterschiede im Denken und Fühlen zwischen Ost und West bestünden, heißt es im Schulbrief.",
-          "quelle": "Schulbrief „Jahresrückblick 1991“ (Dr. Hermann Terhalle, 18.12.1991)"
-        },
-        {
-          "zeit": "März 1992",
-          "titel": "23 junge Flamen aus Antwerpen",
-          "text": "23 Schülerinnen und Schüler des Euro van Celst Instituut in Antwerpen besuchen ihre Parallelklassen am Georgianum. Sie erwidern den Besuch der Vredener Klassen 10 in der ersten Märzwoche.",
-          "quelle": "Ruhr Nachrichten, 30.3.1992"
-        },
-        {
-          "zeit": "1993",
-          "titel": "Plymouth: endlich ein Austausch mit England",
-          "text": "Nach langer Vorbereitung und viel Briefeschreiben kommen im Juni 23 Kinder vom Sir John Kitto Community College in Plymouth nach Vreden; im September fahren die Vredener nach England. Vier Oberstufenschülerinnen nehmen am Westfalen-Yorkshire-Austausch teil.",
-          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993)"
-        },
-        {
-          "zeit": "1993–1995",
-          "titel": "Lille wird Tradition",
-          "text": "Im April 1993 fahren 32 Fünfzehnjährige für zehn Tage nach Lille, im November kommen 30 Französinnen und Franzosen nach Vreden, Stadtlohn und Südlohn – die „dritte Runde“. Im Mai 1994 folgt die Rückrunde mit Ausflügen nach Chantilly, Douai und Brügge. Im März 1995 sind 32 Gäste aus Lille da; die Zeitung nennt den Austausch „nun schon zur Tradition geworden“.",
-          "quelle": "Schulbrief „Jahresrückblick 1993“ (Dr. Hermann Terhalle, 10.12.1993); Schulbrief „Jahresrückblick 1994“ (Dr. Hermann Terhalle, Dezember 1994); Münsterland Zeitung, 4.4.1995"
-        },
-        {
-          "zeit": "19.6.1993",
-          "titel": "Nächstenliebe, Kant und Artikel 1",
-          "text": "Bei der Abiturfeier gibt Schulleiter Dr. Hermann Terhalle den 79 Abiturientinnen und Abiturienten „vor dem Hintergrund der jüngsten gewaltsamen Ausschreitungen gegen Ausländer“ drei Dinge mit auf den Weg: das Gebot der christlichen Nächstenliebe, den kategorischen Imperativ Kants und Artikel 1 des Grundgesetzes.",
-          "quelle": "Münsterland Zeitung, 21.6.1993"
-        },
-        {
-          "zeit": "1995",
-          "titel": "Partnerschulen in Lille, Plymouth und Elsterwerda",
-          "text": "Zur Mitte der 1990er Jahre hat das Georgianum Partnerschulen in Lille und Plymouth, dazu das Elsterschloß-Gymnasium in der Partnerstadt Elsterwerda und eine Patenschule in Namibia.",
-          "quelle": "Terhalle: Das Georgianum in den Jahren 1993 bis 1995 (Dokumentation, 1995)"
-        },
-        {
-          "zeit": "seit 2002",
-          "titel": "Partnerschulen in Afghanistan",
-          "text": "Das Afghanistan-Komitee unterstützt den Verein „Afghanistan-Schulen“ und dessen Schulen in Andkhoi, vor allem die Bildung von Mädchen. Das Geld kommt aus Valentinsrosen, Fruchtspießen und Stutenkerlen, die Schülerinnen und Schüler im Advent backen und verkaufen. 2015 unterstützt die Schule den Neubau eines Mädchen-Lyzeums.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 5.7.2012, S. 26; 3.12.2015, S. 25; 9.12.2015, S. 22; 3.12.2022, S. 26; Website Gymnasium Georgianum, Berichte vom 26.10.2016, 19.2.2024, 29.11.2024"
-        },
-        {
-          "zeit": "2002",
-          "titel": "mit Niederländern nach London",
-          "text": "25 Schülerinnen und Schüler der bilingualen Klasse 9c fahren gemeinsam mit 50 Schülern einer niederländischen Schule nach London.",
-          "quelle": "Münsterland Zeitung, 5.7.2002"
-        },
-        {
-          "zeit": "seit 2003",
-          "titel": "Praktikum in York",
-          "text": "Mit der Huntington Comprehensive School in York gibt es ein Auslandsbetriebspraktikum: Die englischen Gäste arbeiten in Vredener Grundschulen und Kindergärten, die Vredener in und um York. 2020 läuft das Programm zum 18. Mal in Folge – trotz Brexit.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 9.11.2010, S. 1 und 21; 19.11.2013, S. 27; Website Gymnasium Georgianum, Berichte vom 4.3.2019 und 4.3.2020"
-        },
-        {
-          "zeit": "seit 2009",
-          "titel": "Hengelo: Englisch als Brücke",
-          "text": "Die bilingualen siebten Klassen arbeiten jedes Jahr mit einer Partnerschule in Hengelo an einem Biologie-Erdkunde-Projekt. Weil die Vredener noch kein Niederländisch und die Niederländer noch kein Deutsch können, reden alle Englisch – vorher lernt man sich per WhatsApp kennen.",
-          "quelle": "Website Gymnasium Georgianum, Berichte vom 10.6.2023, 6.6.2025, 15.6.2026; Seite „Bilingualer Bildungsgang“",
-          "bild": "https://www.gymnasium-vreden.de/wp-content/uploads/2025/06/bili-Austausch-2025-Pizza-300x300.jpg",
-          "bildquelle": "Gymnasium Georgianum, Foto vom bilingualen Austausch mit Hengelo 2025, Bericht „Getting to know each other across borders“, 6.6.2025 (Schulhomepage, Monatsarchiv): https://www.gymnasium-vreden.de/2025/06/"
-        },
-        {
-          "zeit": "26.11.2010",
-          "titel": "Europaschule",
-          "text": "Das Georgianum wird im Düsseldorfer Landtag als Europaschule ausgezeichnet. Zur Begründung zählen Mehrsprachigkeit, bilinguales Lernen und Austauschprogramme. 2016 wird die Auszeichnung um fünf Jahre verlängert; seit 2022 ist das Georgianum auch Erasmus+-Schule.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 16.11.2010, S. 23; 27.11.2010, S. 26; Website Gymnasium Georgianum, Seiten „Europaschule“ und „Erasmus+“, Bericht vom 12.1.2016",
-          "karte": [
-            "S-2010"
-          ]
-        },
-        {
-          "zeit": "2011",
-          "titel": "Gäste aus Polen und den USA",
-          "text": "Kurz nacheinander begrüßt das Georgianum Austauschgruppen aus Polen und den USA. Im September fahren 29 Neuntklässlerinnen und Neuntklässler zum Gegenbesuch an das Dąbrówka-Gymnasium in Poznań, die langjährige polnische Partnerschule.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 21.6.2011, S. 25; 29.9.2011, S. 23; 15.5.2014, S. 23"
-        },
-        {
-          "zeit": "2011 · 2012",
-          "titel": "niederländische Nachbarn",
-          "text": "Schülerinnen und Schüler besuchen ihre E-Mail-Freunde am Staring College in Lochem, die bilinguale Klasse 9c tauscht sich mit dem Anna van Rijn College in Nieuwegein aus (ein Comenius-Projekt), und mit De Driemark in Winterswijk gibt es einen dreitägigen Austausch.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 14.2.2011, S. 19; 19.7.2011, S. 23; 14.10.2011, S. 16; 25.5.2012, S. 25"
-        },
-        {
-          "zeit": "2011",
-          "titel": "die Finnisch-AG auf Åland",
-          "text": "Die Finnisch-AG des Georgianums besucht bei einem Austausch die Åland-Inseln.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 6.10.2011, S. 21"
-        },
-        {
-          "zeit": "2013–2019",
-          "titel": "Kansas City",
-          "text": "2013 verbringen zwölf Schülerinnen und Schüler die ersten beiden Sommerferienwochen in Kansas City (Missouri). Später fahren Oberstufenschülerinnen und -schüler für zehn Tage an die Staley High School und wohnen in Gastfamilien; 2017 kommen sechs Gäste aus Kansas City zum Gegenbesuch nach Vreden.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 7.8.2013, S. 22; Website Gymnasium Georgianum, Berichte vom 1.6.2017 und 4.7.2019"
-        },
-        {
-          "zeit": "2014–2017",
-          "titel": "Haren: zwei Tage hier, zwei Tage dort",
-          "text": "Neuntklässlerinnen und Neuntklässler des Georgianums und des Maartenscollege in Haren bei Groningen verbringen Montag und Dienstag in Haren, Donnerstag und Freitag in Vreden.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 15.3.2014, S. 27; 18.3.2015, S. 25; 24.3.2017, S. 16 und 26"
-        },
-        {
-          "zeit": "2015",
-          "titel": "Sportfahrt nach Friesland",
-          "text": "Die Stufe EF fährt zum ersten Mal zur Sportfahrt in die Niederlande, nach Grou: Segeln, Kanufahren, Rafting und abends Sumo-Ringen in Luftanzügen. Heute geht es nach De Veenloop in Friesland.",
-          "quelle": "Website Gymnasium Georgianum, Bericht vom 17.9.2015; Seite „Sportliche Veranstaltungen“"
-        },
-        {
-          "zeit": "um 2015",
-          "titel": "auf Niederländisch durch die Synagoge",
-          "text": "Im Rahmen einer Unterrichtsreihe über die Niederlande im Zweiten Weltkrieg besucht der Niederländisch-Leistungskurs der Q1 die Synagoge in Enschede und lässt sich durch das Haus führen.",
-          "quelle": "Schulzeitschrift „ggv.“ 2015/16, S. 5"
-        },
-        {
-          "zeit": "Sept. 2015",
-          "titel": "zwei Stadträte im Innenhof",
-          "text": "Die Räte aus Vreden und Winterswijk treffen sich im Innenhof des Georgianums – es geht um ein grenzüberschreitendes Gewerbegebiet.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 22.9.2015, S. 27"
-        },
-        {
-          "zeit": "Nov. 2015",
-          "titel": "Fest der Begegnung und Internationale Klasse",
-          "text": "Für neu zugewanderte Kinder richtet das Georgianum eine Internationale Klasse ein: Dort sitzt der Junge aus Syrien neben dem Schüler aus Brasilien, die Schülerin aus dem Kosovo neben dem Mädchen aus Afghanistan. Mindestens zwölf Stunden Deutsch pro Woche, Patinnen und Paten aus allen Stufen helfen. Im selben Monat feiern Vredenerinnen und Vredener auf dem Schulhof ein Begegnungsfest mit Geflüchteten.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 24.11.2015, S. 25; 26.11.2015, S. 26; Website Gymnasium Georgianum, Bericht vom 29.11.2015, Seite „Deutsch als Zielsprache“",
-          "bild": "img/internationale-klasse-2020.jpg",
-          "bildquelle": "Gymnasium Georgianum, Internationale Klasse 2020 (nicht 2015)",
-          "karte": [
-            "S-2015"
-          ]
-        },
-        {
-          "zeit": "13.12.2015",
-          "titel": "Een dagje Amsterdam",
-          "text": "In der Vorweihnachtszeit fährt eine Gruppe mit dem Zug über Winterswijk nach Amsterdam und erkundet die Stadt auf eigene Faust. Das Fazit des Berichts: „Een dagje Amsterdam – graag weer“.",
-          "quelle": "Schulzeitschrift „ggv.“ 2015/16, S. 6"
-        },
-        {
-          "zeit": "seit Nov. 2016",
-          "titel": "Hulst an der belgischen Grenze",
-          "text": "Premiere im November 2016: 29 Gäste vom Reynaertcollege in Hulst (Zeeland) diskutieren mit den Niederländischkursen der Oberstufe über die Flüchtlingssituation in beiden Ländern und besuchen die Internationale Klasse. 2017 fahren die Vredener zum ersten Mal nach Zeeland. Erasmus+ fördert die Partnerschaft 2019 mit mehr als 11.000 Euro; 2026 läuft der Austausch zum zehnten Mal, unter dem Motto „Grenzenloos verbonden“.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 12.11.2016, S. 26; 10.10.2019, S. 26; 2.4.2026, S. 24; Website Gymnasium Georgianum, Berichte vom 13.11.2016, 23.11.2017, 1.10.2019, 17.2.2026"
-        },
-        {
-          "zeit": "2019",
-          "titel": "drei Monate Hulst",
-          "text": "Ein Schüler der EF verbringt drei Monate an der Partnerschule in Hulst und berichtet davon auf der Schulwebsite.",
-          "quelle": "Website Gymnasium Georgianum, Bericht vom 27.3.2019"
-        },
-        {
-          "zeit": "2019–2026",
-          "titel": "mit dem Rad über die Grenze",
-          "text": "Niederländischkurse radeln zu Erinnerungsorten: nach Aalten (2019), Westerbork (2024), auf den Spuren von Johanna Reiss nach Winterswijk (2025, am Befreiungstag) und nach Groenlo (2026). 2025 führt auch der Wandertag mehrerer Klassen nach Winterswijk, gefördert von der Stadt Vreden.",
-          "quelle": "Website Gymnasium Georgianum, Berichte vom 4.12.2019, 11.5.2024, 5.5.2025, 8.7.2025, 14.7.2026"
-        },
-        {
-          "zeit": "2022",
-          "titel": "Deutsch lernen nach der Flucht",
-          "text": "Nach den Osterferien 2022 lernen Kinder und Jugendliche aus der Ukraine am Georgianum 30 Stunden pro Woche Deutsch, Englisch und Mathematik, unterstützt von Ehrenamtlichen. Zum Abschied radeln sie nach Winterswijk.",
-          "quelle": "Website Gymnasium Georgianum, Bericht vom 23.6.2022"
-        },
-        {
-          "zeit": "Okt. 2023",
-          "titel": "Euregioprofilschule",
-          "text": "Regierungspräsident Andreas Bothe überreicht in Winterswijk die Zertifikate: Das Georgianum ist jetzt Euregioprofilschule. Ein Niederländischkurs der Q1 hat dafür einen zweisprachigen Film über seine Kontakte in die Niederlande gedreht.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 7.10.2023, S. 26; Website Gymnasium Georgianum, Bericht vom 13.10.2023",
-          "karte": [
-            "V-2023"
-          ]
-        },
-        {
-          "zeit": "2024",
-          "titel": "Trondheim",
-          "text": "Mit Erasmus+ fahren elf Schülerinnen und Schüler an die Katedralskole in Trondheim (Norwegen) und wohnen in Gastfamilien. Norwegen gehört heute zu den Austauschzielen der Oberstufe.",
-          "quelle": "Website Gymnasium Georgianum, Bericht vom 19.5.2024; Seite „Austausche“"
-        },
-        {
-          "zeit": "2024 · 2025",
-          "titel": "Nieuwegein: zwei zu eins",
-          "text": "Die bilingualen Klassen tauschen sich mit dem Anna van Rijn College in Nieuwegein aus. 2024 sind es 44 Vredener und nur 23 Gäste – also teilen sich je zwei einen Austauschpartner.",
-          "quelle": "Website Gymnasium Georgianum, Berichte vom 24.6.2024 und 8.6.2025; Seite „Austausche“",
-          "bild": "https://www.gymnasium-vreden.de/wp-content/uploads/2025/06/IMG_1004-225x300.jpg",
-          "bildquelle": "Gymnasium Georgianum, Foto aus dem Bericht „Exchange GGV – AvR Nieuwegein“, 8.6.2025: https://www.gymnasium-vreden.de/exchange-ggv-avr-nieuwegein/"
-        },
-        {
-          "zeit": "Okt. 2024",
-          "titel": "zwei Wochen Pittsburgh",
-          "text": "Schülerinnen und Schüler verbringen mit dem Programm „Think outside the window“ zwei Wochen in Pittsburgh (USA).",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 31.10.2024, S. 24"
-        },
-        {
-          "zeit": "Herbst 2024",
-          "titel": "Deutsch in den Ferien",
-          "text": "In den Herbstferien lernen im Gymnasium erneut Kinder und Jugendliche Deutsch, die aus der Türkei, Nordmazedonien, Afghanistan, Iran, Irak, Bulgarien, Nigeria und Polen nach Vreden gekommen sind.",
-          "quelle": "Münsterland Zeitung (Ausgabe Ahaus), 6.11.2024, S. 23"
-        },
-        {
-          "zeit": "jeden Dezember",
-          "titel": "Sinterklaas kommt vorbei",
-          "text": "Am 5. oder 6. Dezember zieht der niederländische Sinterklaas mit seinen Helfern durch die Schule und verteilt Süßigkeiten. Ob er Schülern aus dem Niederländisch-Leistungskurs ähnlich sehe, konnte „nicht zuverlässig geklärt werden“.",
-          "quelle": "Website Gymnasium Georgianum, Berichte vom 9.12.2019, 6.12.2022, 6.12.2023, 5.12.2024"
-        }
-      ],
-      "untertitel": "Georgianum international",
-      "titelbild": {
-        "bild": "img/internationale-klasse-2020.jpg",
-        "alt": "Internationale Klasse 2020",
-        "frage": "Georgianum international",
-        "pos": "center"
-      }
-    },
-    {
       "key": "sv",
       "titel": "Schüler­vertretung",
       "symbol": "sv",
@@ -2313,6 +2247,72 @@
         "bild": "img/1968-abitur-kutschfahrt.jpg",
         "alt": "Abiturientia 1968 auf der Kutschfahrt",
         "frage": "erzählen, treffen sich, fördern",
+        "pos": "center"
+      }
+    },
+    {
+      "key": "fenster",
+      "titel": "Zeit­fenster",
+      "untertitel": "fünf Momente zum Genauer-Hinsehen",
+      "einleitung": "1677 die Gründung, 1811 der Stadtbrand, 1921 kommen die Mädchen, 1938 der Pogrom, 1945/46 der Neubeginn im HJ-Heim: An fünf Stellen öffnet die Ausstellung ein Fenster und schaut genauer hin. Hier sammeln wir, was zu diesen Momenten gehört – Quellen, Bilder und Erinnerungen. Kennen Sie aus Ihrer Familie Geschichten zu einem dieser Jahre? Erzählen Sie uns davon.",
+      "eintraege": [
+        {
+          "zeit": "1677",
+          "titel": "Gründung",
+          "text": "Bildung oder Mission: Wozu wurde die Schule gegründet?",
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "S-1677"
+          ],
+          "bild": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg/500px-Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg",
+          "bildquelle": "Christoph Bernhard von Galen, Wolfgang Heimbach 1670 (gemeinfrei)."
+        },
+        {
+          "zeit": "1811",
+          "titel": "Stadtbrand",
+          "text": "Ohne Haus und ohne Orden: Wie überlebt eine Schule?",
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "S-1811",
+            "V-1810b"
+          ]
+        },
+        {
+          "zeit": "1921",
+          "titel": "Mädchen kommen",
+          "text": "Eine Schule für alle? Jungen und Mädchen, katholische, evangelische und jüdische Kinder.",
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "S-1921"
+          ]
+        },
+        {
+          "zeit": "1938",
+          "titel": "Pogrom",
+          "text": "Mitgemacht, weggesehen, widersprochen?",
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "V-1938"
+          ]
+        },
+        {
+          "zeit": "1945/46",
+          "titel": "Neubeginn",
+          "text": "Wie fängt eine Schule nach Diktatur und Krieg neu an?",
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "S-1945b",
+            "S-1946",
+            "W-1945"
+          ],
+          "bild": "img/hj-heim1946.jpg",
+          "bildquelle": "Schulgebäude 1946–1952, Festschrift 1977."
+        }
+      ],
+      "titelbild": {
+        "bild": "img/1947-kollegium.jpg",
+        "alt": "Das Kollegium 1947",
+        "frage": "fünf Momente zum Genauer-Hinsehen",
         "pos": "center"
       }
     },
