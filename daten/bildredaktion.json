@@ -1,0 +1,227 @@
+{
+  "karten": [
+    {
+      "id": "S-1982-strassenansicht",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "1982",
+      "text": "Zwillbrocker Straße mit dem Schulgebäude 1982: Die Aufnahme dokumentiert die Zwillbrocker Straße mit dem älteren Gebäudetrakt (Lehrerzimmer), nicht den naturwissenschaftlichen Neubau. Sie zeigt die damalige Straßenansicht des Georgianums.",
+      "open": false,
+      "x": 1982.3,
+      "lvl": 3,
+      "teile": [
+        "haus"
+      ],
+      "img": "img/1982-zwillbrocker-strasse.jpg",
+      "cap": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/Zwillbrocker Straße 1982.pdf, S. 1; Datierung gemäß Dateiname."
+    },
+    {
+      "id": "S-1995-gebaeude",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "1995",
+      "text": "Schulgebäude 1995: Eine historische Außenansicht dokumentiert das Schulgebäude im Jahr 1995.",
+      "open": false,
+      "x": 1995.3,
+      "lvl": 3,
+      "teile": [
+        "haus"
+      ],
+      "img": "img/1995-schulgebaeude.jpg",
+      "cap": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname."
+    },
+    {
+      "id": "S-1971-kirchturmblick",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "1971",
+      "text": "Blick auf das Schulgelände 1971: Der Blick vom Kirchturm zeigt die Schule im städtischen Umfeld.",
+      "open": false,
+      "x": 1971.3,
+      "lvl": 3,
+      "teile": [
+        "haus"
+      ],
+      "img": "img/kirchturmblick1971.jpg",
+      "cap": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+    },
+    {
+      "id": "S-1977-sportplatzblick",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "1977",
+      "text": "Gymnasium vom Sportplatz aus: Die Aufnahme vom Sportplatz zeigt die Schule im Jubiläumsjahr 1977.",
+      "open": false,
+      "x": 1977.3,
+      "lvl": 3,
+      "teile": [
+        "haus"
+      ],
+      "img": "img/gymnasium1977-sportplatz.jpg",
+      "cap": "Vredener Anzeiger, 1977."
+    },
+    {
+      "id": "S-1969-baustelle",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "1969",
+      "text": "Schulanbau 1969: Das Archivfoto dokumentiert Bauarbeiten am Schulgebäude. Welcher Bauabschnitt im Einzelnen zu sehen ist, bleibt zu klären.",
+      "open": false,
+      "x": 1969.3,
+      "lvl": 3,
+      "teile": [
+        "haus"
+      ],
+      "img": "img/1969-schulanbau.jpg",
+      "cap": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, 1969 Schulanbau/Scan vom 2026-12-11 01_57_48 PM.pdf, S. 1; Datum gemäß Archivordner."
+    },
+    {
+      "id": "S-1959-musen",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1945–1965",
+      "year": "9.3.1959 – 8.6.1960",
+      "text": "Neun Musen für die Eingangshalle?: Die Münsteraner Bildhauerin Schürk-Frisch bietet für das Progymnasium ein Relief „Die neun Musen“ an. Sie empfiehlt hellgrauen Kunststein als Kontrast zu den warmen Farben der Halle: etwa 85 cm hoch und 4,50 m lang, als Hochrelief 6–7 cm aus der Wand hervortretend. Der Preis läge bei 4.500–4.800 DM. Ein Modell und der Kostenvoranschlag liegen 1959 dem Schulausschuss vor; noch im Juni 1960 geht es um die Modellrechnung. Ob das Relief tatsächlich ausgeführt wurde, ist bisher nicht belegt.",
+      "open": false,
+      "x": 1959.19,
+      "lvl": 3,
+      "teile": [
+        "kultur"
+      ]
+    },
+    {
+      "id": "S-1982-kunst",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "7.10.1982",
+      "text": "Kunst am Bau: Streit um die Diskusscheibe: Der Vredener Rat stimmt mit vier Gegenstimmen für die Kunst am naturwissenschaftlichen Erweiterungsbau: Der Bildhauer Wittek entwirft eine 2,30 Meter hohe Scheibe aus geschliffenem Edelstahl, mit einer Öffnung von 53 Zentimetern. Der Wind soll die auf einer Säule stehende Plastik drehen. Der Preis von 30.000 DM (städtischer Eigenanteil 7.500 DM) löst eine Debatte darüber aus, welchen Wert Kunst in Zeiten knapper Kassen hat. Der Zeitungsausschnitt zeigt das Modell; heutiger Standort und tatsächliche Ausführung sind noch zu klären.",
+      "open": false,
+      "x": 1982.77,
+      "lvl": 3,
+      "teile": [
+        "kultur"
+      ]
+    },
+    {
+      "id": "S-1989-jazz",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "12.3.1989",
+      "text": "Judy Rafat und die Big Band: Das erste Jazzkonzert am Sonntagmorgen in der Schulaula ist ausverkauft: Alle 580 Sitzplätze sind belegt. Unter Leitung von Milovan Martinovic spielt die Big Band des Georgianums, unter anderem Stücke von Charlie Parker. Dazu kommen die Compagnon-Dixieland-Band und die Sängerin Judy Rafat. Oberstufenschüler Alexander Jäger moderiert das Programm. Ein Beispiel dafür, wie die Aula zum Konzertsaal für die ganze Stadt wird.",
+      "open": false,
+      "x": 1989.2,
+      "lvl": 3,
+      "teile": [
+        "kultur"
+      ]
+    },
+    {
+      "id": "S-1985-sportabzeichen",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "1985",
+      "text": "Sportabzeichen 1985: Die Urkunde dokumentiert den Wettbewerb von 1985, nicht den Kreissieg 1992.",
+      "open": false,
+      "x": 1985.3,
+      "lvl": 3,
+      "teile": [
+        "sport"
+      ],
+      "img": "img/sport-1985-sportabzeichen.jpg",
+      "cap": "Urkunde zum Sportabzeichen-Wettbewerb 1985, Schulbestand; Aufnahme Gymnasium Georgianum."
+    },
+    {
+      "id": "S-1996-sportabzeichen",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "1996",
+      "text": "Sportabzeichen 1996, Sekundarstufe II, 1. Platz: Die Urkunde belegt den ersten Platz der Sekundarstufe II im Sportabzeichen-Wettbewerb 1996.",
+      "open": false,
+      "x": 1996.3,
+      "lvl": 3,
+      "teile": [
+        "sport"
+      ],
+      "img": "img/sport-1996-sportabzeichen.jpg",
+      "cap": "Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1996, Borken, 28.4.1997; Aufnahme: Gymnasium Georgianum."
+    },
+    {
+      "id": "S-1989-handballpreis",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "1989/90 · 1990/91",
+      "text": "Handball-Wanderpreis: Georgianum 1989/90 und 1990/91: Der Wanderpreis trägt die beiden Siegerplaketten des Georgianums. Die Wettbewerbsebene ist nicht eindeutig belegt.",
+      "open": false,
+      "x": 1989.3,
+      "lvl": 3,
+      "teile": [
+        "sport"
+      ],
+      "img": "img/sport-1989-91-handball-wanderpreis.jpg",
+      "cap": "Gravierte Siegerplaketten, Schulbestand; Aufnahme: Gymnasium Georgianum. Genaue Wettbewerbsebene nicht eindeutig lesbar."
+    },
+    {
+      "id": "S-1992-handballpreis",
+      "lane": "s",
+      "laneName": "die Schule",
+      "epoch": "1965–2000",
+      "year": "1992/93",
+      "text": "Ehrenpreis: Sieger der Landesteilmeisterschaft 1992/93, WK I männliche Jugend: Der Ehrenpreis dokumentiert die Landesteilmeisterschaft; eine Gleichsetzung mit der NRW-Meisterschaft oder Zuordnung zur abgebildeten Mannschaft ist nicht belegt.",
+      "open": false,
+      "x": 1992.3,
+      "lvl": 3,
+      "teile": [
+        "sport"
+      ],
+      "img": "img/sport-1992-93-handball-ehrenpreis.jpg",
+      "cap": "Inschrift des Ehrenpreises im Schulbestand; Aufnahme: Gymnasium Georgianum. Landesteilmeisterschaft ist nicht Landesmeisterschaft; Zugehörigkeit zur Mannschaft von 1993 nicht ausdrücklich belegt."
+    }
+  ],
+  "korrekturen": {
+    "S-1759": {
+      "img": null,
+      "cap": null
+    },
+    "S-1827": {
+      "imgs": null,
+      "cap": "Unterrichtsverteilung im Schuljahr 1826/27. Festschrift 1977, S. 26, Abb. 7."
+    },
+    "S-1972": {
+      "imgs": null,
+      "cap": "Einweihung der neuen Aula im Oktober 1972. Festschrift 1977, S. 121, Abb. 67; Bildnachweis Karl Zeller."
+    },
+    "S-1962": {
+      "teile": [
+        "georg",
+        "feiern",
+        "grenze",
+        "kultur"
+      ],
+      "imgs": [
+        "img/wandbild-georg-2026.jpg",
+        "img/georg-wandbild1962.jpg"
+      ],
+      "cap": "Das Wandbild im Foyer, Dezember 2026 | Historische Aufnahme zur Übergabe 1962, Schularchiv"
+    },
+    "S-1982b": {
+      "text": "Der naturwissenschaftliche Trakt wird eingeweiht: je drei Räume für Biologie, Chemie und Physik und sechs Klassenräume, gebaut in anderthalb Jahren für rund 4,1 Millionen DM.",
+      "img": "img/1982-schulanbau-rohbau.jpg",
+      "cap": "Fotoarchiv Gymnasium Georgianum; Archiv3.zip, Gebäude/1982.pdf, S. 1."
+    },
+    "S-1977b": {
+      "img": "img/logo-jubilaeum1977.jpg",
+      "imgs": null,
+      "cap": "Jubiläumszeichen der Festwoche 1977"
+    }
+  }
+}
