@@ -41,10 +41,139 @@ function galerieEindeutig(bs) {
   const seen=new Set();
   return bs.filter(b=>{if(!b||!b.bild)return false;const k=new URL(b.bild,document.baseURI).href;if(seen.has(k))return false;seen.add(k);return true;});
 }
-function galerieText(b){return [b.titel,b.quelle].filter(Boolean).join(' – ');}
+// Öffentliche Bildlegenden: Motiv, Datierung und ggf. Fotograf. Vollbelege bleiben in den Redaktionsdaten.
+const BILDLEGENDEN = {
+  "pennekamp.jpg": "Heinrich Pennekamp (Stadtarchiv Vreden)",
+  "1947-kollegium.jpg": "Kollegium 1947; Einzelpositionen nicht sicher identifiziert",
+  "heribert-goy-portraet.jpg": "Heribert Goy (1907–1966)",
+  "maessen.jpg": "Hermann Maessen (1917–2004)",
+  "maessen-amtseinfuehrung-1957-ehrengaeste.jpg": "Ehrengäste bei Maessens Amtseinführung, 1957",
+  "maessen-amtseinfuehrung-1957-festhalle.jpg": "Festhalle bei Maessens Amtseinführung, 1957",
+  "niehues-portraet-1989.jpg": "Adelheid Niehues, um 1989",
+  "terhalle.jpg": "Hermann Terhalle am Schreibtisch",
+  "terhalle-amtseinfuehrung-1982.jpg": "Amtseinführung, 29.1.1982 (Foto: Heisterborg)",
+  "telgmann.jpg": "Bernd Telgmann bei seiner Verabschiedung 2017",
+  "telgmann-portraet.jpg": "Bernd Telgmann",
+  "telgmann-zeugnisuebergabe.jpg": "Bernd Telgmann bei einer Zeugnisübergabe",
+  "klomfass.jpg": "Jürgen Klomfaß",
+  "kottemoelle.jpg": "Andreas Kottemölle, 2025",
+  "hj-heim1946.jpg": "Schulgebäude 1946–1952",
+  "hjheim-stadion.jpg": "HJ-Heim am Widukindstadion (Foto: Walterbusch)",
+  "1982-schulanbau-rohbau.jpg": "Bauarbeiten am Erweiterungstrakt, 1982",
+  "hausmeister-nienhaus-1995.jpg": "Otger Nienhaus, um 1995",
+  "uwe-huenker-gasse-2026.jpg": "Uwe-Hünker-Gasse, Dezember 2026 (Foto: Nils Pakeiser)",
+  "hausmeister-huenker.jpg": "Uwe Hünker in der Hausmeisterloge",
+  "hausmeister-huenker-heister-2023.jpg": "Uwe Hünker und Ulrich Heister, Oktober 2023",
+  "hausmeister-verwohld-2025.jpg": "Leon Verwohld, Mai 2025",
+  "1982-zwillbrocker-strasse.jpg": "Zwillbrocker Straße, 1982",
+  "1995-schulgebaeude.jpg": "Schulgebäude 1995",
+  "kirchturmblick1971.jpg": "Blick vom Kirchturm auf das Georgianum, 1971",
+  "gymnasium1977-sportplatz.jpg": "Georgianum vom Sportplatz aus, 1977",
+  "undatiert-innenhof-brunnen.jpg": "Brunnen im offenen Innenhof (undatiert)",
+  "1969-schulanbau.jpg": "Schulanbau 1969",
+  "eingang-2026.jpg": "Haupteingang, Dezember 2026",
+  "1825-08-31-praemienverzeichnis-titelblatt.jpg": "Prämienverzeichnis, 31.8.1825",
+  "jahresbericht1870-festschrift1977.jpg": "Jahresbericht 1870/71: Unterrichtsverteilung",
+  "jahresbericht1870.jpg": "Jahresbericht 1870/71",
+  "tellarbeit1936.jpg": "Prüfungsaufsatz über Wilhelm Tell, 13.3.1936",
+  "pruefungsaufsatz1937-a.jpg": "Prüfungsaufsatz, 8.3.1937",
+  "pruefungsaufsatz1937-b.jpg": "Gutachten zum Prüfungsaufsatz, 9.3.1937",
+  "georg-wandbild1962.jpg": "Georgsgemälde im ursprünglichen Foyer, 1962",
+  "1965-09-08-vollgymnasium-blank.jpg": "Theo Blank und Bernhard Rosing, 8.9.1965 (Foto: Karl Zeller)",
+  "1968-erstes-abitur.jpg": "Erster Abiturjahrgang 1968 (Foto: Käthe Maessen)",
+  "1968-abitur-kutschfahrt.jpg": "Kutschfahrt der Abiturienten 1968 (Foto: Käthe Maessen)",
+  "festakt2002.jpg": "Übergabe der Jubiläumsschrift, 6.7.2002 (Foto: Wissing)",
+  "1966-fussball-pokal-vredener-schulen.jpg": "Fußballmannschaft, Pokalgewinn 1966",
+  "1969-bundesjugendspiele-lauf.jpg": "Bundesjugendspiele 1969 (Foto: Karl Zeller)",
+  "1973-bundesjugendspiele-fussball.jpg": "Fußball: Lehrer gegen Schüler, 1973",
+  "sport-1983-12-15-handball-urkunde.jpg": "Handball-Kreismeisterschaft, 15.12.1983",
+  "sport-1993-handball-mannschaft.jpg": "NRW-Meister im Hallenhandball 1993",
+  "turnhalle-einweihung.jpg": "Einweihung der Turnhalle (undatiert)",
+  "turnhalle-turnvorfuehrung.jpg": "Turnvorführung bei der Einweihung",
+  "fussball-schulmannschaft.jpg": "Fußballmannschaft der Mittelstufe (undatiert)",
+  "sport-1985-sportabzeichen.jpg": "Urkunde: Sportabzeichen 1985",
+  "sport-1996-sportabzeichen.jpg": "Sportabzeichen 1996: 1. Platz, Sekundarstufe II",
+  "sport-1992-93-handball-ehrenpreis.jpg": "Handball: Landesteilmeisterschaft 1992/93",
+  "sport-1989-91-handball-wanderpreis.jpg": "Handball-Wanderpreis 1989/90 und 1990/91",
+  "wandbild-georg-2026.jpg": "Georgsgemälde von Theo Linnemann, Foto 2026",
+  "internationale-klasse-2020.jpg": "Internationale Klasse 2020",
+  "heimatfest1921.jpg": "Heimatfest 1921 (Foto: A. Kleyboldt)",
+  "vreden-vor-1811.jpg": "Historische Ansicht Vredens vor 1811 (Zeichnung)",
+  "1822-progymnasium-kirchplatz.jpg": "Altes Progymnasium am Kirchplatz",
+  "schadensplan1945.jpg": "Schadensplan der Vredener Innenstadt, 1945",
+  "luftbild1960.jpg": "Luftbild um 1960",
+  "progymnasium1961.jpg": "Schulgebäude 1961",
+  "luftbild1977.jpg": "Luftbild 1977",
+  "foyer2005.jpg": "Foyer um 2005",
+  "2005-computerraum-r222.jpg": "Computerraum R222, 2005 (Foto: H. Hövel)",
+  "2005-schuelerlernzentrum.jpg": "Schülerlernzentrum, 2005 (Foto: H. Hövel)",
+  "2005-intranet-verkabelung.jpg": "Intranet-Verkabelung, 2005 (Foto: H. Hövel)",
+  "atrium2015.jpg": "Überdachter Innenhof, 2015",
+  "atrium-2026.jpg": "Innenhof im Dezember 2026",
+  "fahne1905.jpg": "Schulfahne von 1905",
+  "martialis1769.jpg": "Theaterzettel „Martialis“, 25./26.9.1769",
+  "logo-jubilaeum1977.jpg": "Jubiläumszeichen 1977",
+  "amtsblatt1820.jpg": "Amtsblatt der Regierung Münster, 6.12.1820",
+  "1826-27-stundenverteilung.jpg": "Unterrichtsverteilung 1826/27",
+  "matthisson-kritzeleien.jpg": "Zeichnungen im Gedichtband von 1831",
+  "glocke1863.jpg": "Schulglocke von 1863",
+  "klassenfoto1898.jpg": "Rektoratschule 1898/99",
+  "zeugnis-mogendorff1936.jpg": "Abgangszeugnis, 26.3.1936",
+  "einsegnung1958.jpg": "Weihbischof Tenhumberg im Goldenen Buch, 22.10.1958",
+  "einsegnung1958-gaeste.jpg": "Gäste bei der Einsegnung, 22.10.1958",
+  "zeller-chronik.jpg": "Fotochronik von Karl Zeller, Band I",
+  "1972-10-aula-einweihung.jpg": "Einweihung der Aula, Oktober 1972 (Foto: Karl Zeller)",
+  "1977-08-kollegium.jpg": "Kollegium im August 1977 (Foto: Anton Esseling)",
+  "kollegium1982.jpg": "Kollegium im September 1982",
+  "kollegium1992.jpg": "Kollegium im September 1992",
+  "apple-iie.jpg": "Schulcomputer Apple IIe",
+  "terhalle1995-doku.jpg": "Schuldokumentation 1993–1995",
+  "disputation1767.jpg": "Disputationsschrift, 14.9.1767",
+  "schulbank.jpg": "Historische Schulbank",
+  "wandkarte-asien.jpg": "Historische Wandkarte Asien",
+  "projektor-siemens.jpg": "Siemens-Filmprojektor, um 1955",
+  "vallauri-progymnasium.jpg": "Schulbuch mit Stempel des Progymnasiums, 1862",
+  "plakette1977.jpg": "Jubiläumsplakette 1977",
+  "schulkirmes1977.jpg": "Schulkirmes 1977",
+  "antenne1982.jpg": "Schülerzeitung „Antenne“, 1982",
+  "biedermann1977.jpg": "„Biedermann und die Brandstifter“, 1977",
+  "lookin1980.jpg": "Schülerzeitung „LOOK-IN“, 1980",
+  "tuba1989.jpg": "Schülerzeitung „TUBA“, 1989",
+  "pogo1994.jpg": "Schülerzeitung „P.O.G.O.“, um 1994",
+  "tisch1980er.jpg": "Beschriftete Tischplatte, um 1980",
+  "tisch1980er-stuehle.jpg": "Schulmöbel der 1980er-Jahre",
+  "bronzetafel-1977.jpg": "Bronzetafel von 1977",
+  "rektoratschule1822.jpg": "Historisches Schulgebäude",
+  "stadtbrand1811.jpg": "Stadtbrand 1811 (historische Darstellung)",
+  "postkarte-kirche.jpg": "Historische Postkarte von Vreden",
+  "1980-bundesjugendspiele-01.jpg": "Bundesjugendspiele 1980",
+  "1980-bundesjugendspiele-02.jpg": "Bundesjugendspiele 1980 · Bild 2",
+  "1980-bundesjugendspiele-03.jpg": "Bundesjugendspiele 1980 · Bild 3",
+  "1980-bundesjugendspiele-04.jpg": "Bundesjugendspiele 1980 · Bild 4",
+  "1980-bundesjugendspiele-05.jpg": "Bundesjugendspiele 1980 · Bild 5",
+  "1980-bundesjugendspiele-06.jpg": "Bundesjugendspiele 1980 · Bild 6",
+  "1980-bundesjugendspiele-07.jpg": "Bundesjugendspiele 1980 · Bild 7"
+};
+function galerieText(b){
+  const u=String(b.bild||''); const key=u.split('/').pop().split('?')[0];
+  if(BILDLEGENDEN[key])return BILDLEGENDEN[key];
+  const q=String(b.quelle||'').trim();
+  const t=String(b.titel||'').trim();
+  if(/wikimedia\.org/.test(u))return q||t;
+  if(t)return t;
+  return q.replace(/(?:;|\.|,)?\s*(?:Archiv\s*\d*\.zip|Scan vom|PDF-S\.|Bildbestand Gymnasium Georgianum; Datierung).*$/i,'').trim();
+}
+document.addEventListener('DOMContentLoaded',()=>{
+  document.querySelectorAll('.wand .e[data-id]').forEach(e=>{
+    const pc=e.querySelector('.pc'); if(!pc)return;
+    const bs=[...e.querySelectorAll('img.ph')].map(im=>({bild:im.getAttribute('src'),titel:im.alt,quelle:pc.textContent}));
+    const caps=[...new Set(bs.map(galerieText).filter(Boolean))];
+    if(caps.length)pc.textContent=caps.join(' · ');
+  });
+});
 function galerieKlick(im,b){
   im.classList.add('galerie-klick'); im.tabIndex=0; im.setAttribute('role','button');
-  im.setAttribute('aria-label','Bild vergrößern: '+(b.titel||b.quelle||im.alt||'historische Aufnahme'));im.title='Bild vergrößern';
+  im.setAttribute('aria-label','Bild vergrößern: '+(galerieText(b)||im.alt||'historische Aufnahme'));im.title='Bild vergrößern';
   const open=()=>{
     let dlg=document.getElementById('bild-grossansicht');
     if(!dlg){
@@ -63,7 +192,7 @@ function galerieMiniaturen(bs){
   const wrap=document.createElement('div');wrap.className='galerie-miniaturen';
   for(const b of galerieEindeutig(bs)){
     const fig=document.createElement('div');fig.className='galerie-mini';
-    const im=document.createElement('img');im.src=b.bild;im.alt=b.titel||b.quelle||'Weiteres Bild';im.loading='lazy';galerieKlick(im,b);fig.append(im);
+    const im=document.createElement('img');im.src=b.bild;im.alt=galerieText(b)||'Weiteres Bild';im.loading='lazy';galerieKlick(im,b);fig.append(im);
     const cap=document.createElement('span');cap.className='s-quelle';cap.textContent=galerieText(b);if(cap.textContent)fig.append(cap);wrap.append(fig);
   }
   if(wrap.childElementCount){const label=document.createElement('span');label.className='galerie-hinweis';label.textContent='Weitere Bilder · zum Vergrößern antippen';wrap.prepend(label);}return wrap;
@@ -75,7 +204,7 @@ function galerieKartenbilder(c){
 }
 function galerieKarte(fig,bilder){
   fig.replaceChildren();const bs=galerieEindeutig(bilder);fig.hidden=!bs.length;if(!bs.length)return;
-  const b=bs[0],im=document.createElement('img');im.src=b.bild;im.alt=b.titel||b.quelle||'Historische Aufnahme';im.className='galerie-leitbild';galerieKlick(im,b);fig.append(im);
+  const b=bs[0],im=document.createElement('img');im.src=b.bild;im.alt=galerieText(b)||'Historische Aufnahme';im.className='galerie-leitbild';galerieKlick(im,b);fig.append(im);
   const cap=document.createElement('figcaption');cap.textContent=galerieText(b);if(cap.textContent)fig.append(cap);
   if(bs.length>1)fig.append(galerieMiniaturen(bs.slice(1)));
 }
