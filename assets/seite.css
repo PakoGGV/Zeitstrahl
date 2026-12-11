@@ -559,3 +559,12 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 .s-karte[data-sammlung="kultur"]>img.s-leitbild{max-height:440px}
 .zk.mitbild img{object-fit:contain;object-view-box:none;background:#f1eee8}
 @media(max-width:360px){.s-karte figcaption>.galerie-miniaturen,.s-leiter li>div>.galerie-miniaturen{width:100px;margin-left:8px}}
+
+/* Startseite: Sammlungen und Epochen verwenden dasselbe Kachelraster. */
+.sammlungs-kacheln{margin-bottom:24px}
+.sammlung-kachel .k-bild{display:flex;align-items:center;justify-content:center;overflow:hidden;background:#e9e3d6}
+.sammlung-kachel .k-bild img{width:100%;height:100%;display:block;object-fit:contain;object-view-box:none}
+.sammlung-marke{display:flex;align-items:center;gap:7px}
+.sammlung-marke .sammel-ic{display:inline-flex;align-items:center;justify-content:center;flex:none}
+.sammlung-marke .teil-ic{margin:0}
+@media(max-width:360px){.start-main .kacheln{grid-template-columns:minmax(0,1fr)}}
