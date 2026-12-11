@@ -201,7 +201,7 @@ function galerieDialog(){
     img.style.width=w+'px';img.style.height=h+'px';
     stage.style.width=Math.max(w,viewport.clientWidth)+'px';stage.style.height=Math.max(h,viewport.clientHeight)+'px';
     status.textContent=Math.round(100*w/img.naturalWidth)+' %';
-    minus.disabled=zoom<=1;plus.disabled=zoom>=8;
+    minus.disabled=zoom<=Math.min(1,img.naturalWidth/baseW);plus.disabled=zoom>=Math.max(8,img.naturalWidth/baseW);
     viewport.classList.toggle('zoomed',zoom>1);
   }
   function change(next,x=viewport.clientWidth/2,y=viewport.clientHeight/2){
@@ -209,7 +209,8 @@ function galerieDialog(){
     const oldW=baseW*zoom,oldH=baseH*zoom;
     const fx=(viewport.scrollLeft+x-Math.max(0,(viewport.clientWidth-oldW)/2))/oldW;
     const fy=(viewport.scrollTop+y-Math.max(0,(viewport.clientHeight-oldH)/2))/oldH;
-    zoom=Math.max(1,Math.min(8,next));render();
+    const pixelScale=img.naturalWidth/baseW;
+    zoom=Math.max(Math.min(1,pixelScale),Math.min(Math.max(8,pixelScale),next));render();
     const w=baseW*zoom,h=baseH*zoom;
     viewport.scrollLeft=fx*w+Math.max(0,(viewport.clientWidth-w)/2)-x;
     viewport.scrollTop=fy*h+Math.max(0,(viewport.clientHeight-h)/2)-y;
