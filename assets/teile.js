@@ -51,7 +51,6 @@ const BILDLEGENDEN = {
   "maessen-amtseinfuehrung-1957-festhalle.jpg": "Festhalle bei Maessens Amtseinführung, 1957",
   "niehues-portraet-1989.jpg": "Adelheid Niehues (Aufnahme undatiert)",
   "terhalle.jpg": "Hermann Terhalle am Schreibtisch",
-  "terhalle-amtseinfuehrung-1982.jpg": "Amtseinführung, 29.1.1982 (Foto: Heisterborg)",
   "telgmann.jpg": "Bernd Telgmann bei seiner Verabschiedung 2017",
   "telgmann-portraet.jpg": "Bernd Telgmann",
   "telgmann-zeugnisuebergabe.jpg": "Bernd Telgmann bei einer Zeugnisübergabe",
@@ -340,7 +339,6 @@ const BILD_ZUSCHNITTE = {
   "img/luftbild1977.jpg": "img/zuschnitt/luftbild1977.svg",
   "img/biedermann1977.jpg": "img/zuschnitt/biedermann1977.svg",
   "img/luftbild1960.jpg": "img/zuschnitt/luftbild1960.svg",
-  "img/terhalle-amtseinfuehrung-1982.jpg": "img/zuschnitt/terhalle-amtseinfuehrung-1982.svg",
   "img/festakt2002.jpg": "img/zuschnitt/festakt2002.svg",
   "img/2005-schuelerlernzentrum.jpg": "img/zuschnitt/2005-schuelerlernzentrum.svg",
   "img/2005-computerraum-r222.jpg": "img/zuschnitt/2005-computerraum-r222.svg",
@@ -355,7 +353,6 @@ const BILD_ZUSCHNITTE = {
   "img/zeller-chronik.jpg": "img/zuschnitt/zeller-chronik.svg"
 };
 const OPTIMIERTE_BILDER = new Set([
-  'img/terhalle-amtseinfuehrung-1982.jpg',
   'img/maessen-amtseinfuehrung-1957-ehrengaeste.jpg',
   'img/maessen-amtseinfuehrung-1957-festhalle.jpg',
   'img/niehues-portraet-1989.jpg',
