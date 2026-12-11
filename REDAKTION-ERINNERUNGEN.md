@@ -18,7 +18,7 @@ Stand: 4. Dezember 2026
 
 ## Bildredaktion V2 (4.12.2026)
 - Freigegebene Fassung: bildfüllende, motivbezogene Zuschnitte der neun Epochenbilder; „Vreden vor 1811“ als Motiv für 1677–1811; restaurierte Karten- und Sammlungsbilder separat.
-- Neue Aufnahme des Atriums, Telgmann (Zeugnisübergabe), Klomfaß (Porträt) sowie Internationale Klasse 2020 sind von der Redaktion zur Einbindung bereitgestellt. Bildnachweis: Gymnasium Georgianum. Das Aufnahmejahr des Atriums und der Schulleiterfotos ist nicht belegt.
+- Neue Aufnahme des Innenhofs, Telgmann (Zeugnisübergabe), Klomfaß (Porträt) sowie Internationale Klasse 2020 sind von der Redaktion zur Einbindung bereitgestellt. Bildnachweis: Gymnasium Georgianum. Das Aufnahmejahr des Innenhof-Fotos und der Schulleiterfotos ist nicht belegt.
 - [ ] Brunnen: Widmung an Hermann Terhalle und Verbleib beim Umbau 2013/14 ermitteln. Bild und Zuschreibung vor einer Kartenergänzung gesondert freigeben.
 - [ ] Weitere Motive (Hausmeister Uwe, Jubiläumslogo 2002, Unterricht 2005) nach konkreter Zuordnung freigeben; beim Einzelporträt Hausmeister ggf. Einwilligung prüfen.
 - [ ] Weitere Bilder der Schulhomepage recherchieren und eindeutigen bestehenden Karten zuordnen. Noch keine neuen Homepage-Bilddateien übernommen.
