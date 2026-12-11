@@ -272,7 +272,9 @@
           "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
           "karte": [
             "S-1677"
-          ]
+          ],
+          "bild": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg/500px-Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg",
+          "bildquelle": "Christoph Bernhard von Galen, Wolfgang Heimbach 1670 (gemeinfrei)."
         },
         {
           "zeit": "1811",
@@ -311,7 +313,9 @@
             "S-1945b",
             "S-1946",
             "W-1945"
-          ]
+          ],
+          "bild": "img/hj-heim1946.jpg",
+          "bildquelle": "Schulgebäude 1946–1952, Festschrift 1977."
         }
       ]
     },
@@ -402,7 +406,10 @@
           "text": "Die Aufnahme dokumentiert die Zwillbrocker Straße mit dem älteren Gebäudetrakt (Lehrerzimmer), nicht den naturwissenschaftlichen Neubau. Sie zeigt die damalige Straßenansicht des Georgianums.",
           "bild": "img/1982-zwillbrocker-strasse.jpg",
           "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/Zwillbrocker Straße 1982.pdf, S. 1; Datierung gemäß Dateiname.",
-          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/Zwillbrocker Straße 1982.pdf, S. 1; Datierung gemäß Dateiname."
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/Zwillbrocker Straße 1982.pdf, S. 1; Datierung gemäß Dateiname.",
+          "karte": [
+            "S-1982-strassenansicht"
+          ]
         },
         {
           "zeit": "1995",
@@ -410,7 +417,10 @@
           "text": "Eine historische Außenansicht dokumentiert das Schulgebäude im Jahr 1995.",
           "bild": "img/1995-schulgebaeude.jpg",
           "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname.",
-          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname."
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname.",
+          "karte": [
+            "S-1995-gebaeude"
+          ]
         },
         {
           "zeit": "1971",
@@ -418,7 +428,10 @@
           "text": "Der Blick vom Kirchturm zeigt die Schule im städtischen Umfeld.",
           "bild": "img/kirchturmblick1971.jpg",
           "bildquelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt.",
-          "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+          "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt.",
+          "karte": [
+            "S-1971-kirchturmblick"
+          ]
         },
         {
           "zeit": "1977",
@@ -426,7 +439,10 @@
           "text": "Die Aufnahme vom Sportplatz zeigt die Schule im Jubiläumsjahr 1977.",
           "bild": "img/gymnasium1977-sportplatz.jpg",
           "bildquelle": "Vredener Anzeiger, 1977.",
-          "quelle": "Vredener Anzeiger, 1977."
+          "quelle": "Vredener Anzeiger, 1977.",
+          "karte": [
+            "S-1977-sportplatzblick"
+          ]
         },
         {
           "zeit": "undatiert (vor der Überdachung)",
@@ -435,6 +451,17 @@
           "bild": "img/undatiert-innenhof-brunnen.jpg",
           "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen.",
           "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Bilder/Brunnen im Innenhof.pdf, S. 1; Aufnahmedatum, Widmung und Verbleib des Brunnens nicht nachgewiesen."
+        },
+        {
+          "zeit": "1969",
+          "titel": "Schulanbau 1969",
+          "text": "Das Archivfoto dokumentiert Bauarbeiten am Schulgebäude. Welcher Bauabschnitt im Einzelnen zu sehen ist, bleibt zu klären.",
+          "bild": "img/1969-schulanbau.jpg",
+          "bildquelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, 1969 Schulanbau/Scan vom 2026-12-11 01_57_48 PM.pdf, S. 1; Datum gemäß Archivordner.",
+          "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, 1969 Schulanbau/Scan vom 2026-12-11 01_57_48 PM.pdf, S. 1; Datum gemäß Archivordner.",
+          "karte": [
+            "S-1969-baustelle"
+          ]
         }
       ],
       "kartenBilder": {
@@ -488,13 +515,7 @@
             "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
           }
         ],
-        "S-1972": [
-          {
-            "bild": "img/1969-schulanbau.jpg",
-            "titel": "Schulanbau 1969: Bauarbeiten",
-            "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, 1969 Schulanbau/Scan vom 2026-12-11 01_57_48 PM.pdf, S. 1; Datum gemäß Archivordner."
-          }
-        ],
+        "S-1972": [],
         "S-1977b": [
           {
             "bild": "img/luftbild1977.jpg",
@@ -518,19 +539,54 @@
         "S-2012": [],
         "S-2014": [
           {
-            "bild": "img/atrium-2026.jpg",
-            "titel": "Der Innenhof im Dezember 2026",
-            "quelle": "Schularchiv."
-          },
-          {
             "bild": "img/atrium2015.jpg",
             "titel": "Das überdachte Atrium, 2015",
             "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+          },
+          {
+            "bild": "img/atrium-2026.jpg",
+            "titel": "Der Innenhof im Dezember 2026",
+            "quelle": "Schularchiv."
           }
         ],
         "S-2025": [],
         "V-1640": [],
-        "V-1857": []
+        "V-1857": [],
+        "S-1982-strassenansicht": [
+          {
+            "bild": "img/1982-zwillbrocker-strasse.jpg",
+            "titel": "Zwillbrocker Straße mit dem Schulgebäude 1982",
+            "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, Gebäude/Zwillbrocker Straße 1982.pdf, S. 1; Datierung gemäß Dateiname."
+          }
+        ],
+        "S-1995-gebaeude": [
+          {
+            "bild": "img/1995-schulgebaeude.jpg",
+            "titel": "Schulgebäude 1995",
+            "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv.zip, Zeitung/Gebäude/schulgebäude 1995.pdf, S. 1; Datierung gemäß Dateiname."
+          }
+        ],
+        "S-1971-kirchturmblick": [
+          {
+            "bild": "img/kirchturmblick1971.jpg",
+            "titel": "Blick auf das Schulgelände 1971",
+            "quelle": "Bildbestand Gymnasium Georgianum; Datierung nach Archivbeschriftung bzw. Dateiname, Fotograf nicht ermittelt."
+          }
+        ],
+        "S-1977-sportplatzblick": [
+          {
+            "bild": "img/gymnasium1977-sportplatz.jpg",
+            "titel": "Gymnasium vom Sportplatz aus",
+            "quelle": "Vredener Anzeiger, 1977."
+          }
+        ],
+        "S-1969-baustelle": [
+          {
+            "bild": "img/1969-schulanbau.jpg",
+            "titel": "Schulanbau 1969",
+            "quelle": "Fotoarchiv des Gymnasiums Georgianum; Fotograf nicht ermittelt. Archiv3.zip, 1969 Schulanbau/Scan vom 2026-12-11 01_57_48 PM.pdf, S. 1; Datum gemäß Archivordner."
+          }
+        ]
       }
     },
     {
@@ -889,7 +945,9 @@
           "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962",
           "karte": [
             "S-1962"
-          ]
+          ],
+          "bild": "img/georg-wandbild1962.jpg",
+          "bildquelle": "Zeitungsausschnitt zur Übergabe 1962, Schularchiv."
         },
         {
           "zeit": "8.9.1965",
@@ -965,7 +1023,9 @@
           "quelle": "Münsterland Zeitung, 5.7.2002; Borkener Zeitung, 8.7.2002",
           "karte": [
             "S-2002"
-          ]
+          ],
+          "bild": "img/festakt2002.jpg",
+          "bildquelle": "Übergabe der Jubiläumsschrift, 6.7.2002 (Foto: Wissing)."
         },
         {
           "zeit": "26.–27.11.2010",
@@ -1187,15 +1247,21 @@
           "text": "Die Urkunde dokumentiert den Wettbewerb von 1985, nicht den Kreissieg 1992.",
           "bild": "img/sport-1985-sportabzeichen.jpg",
           "bildquelle": "Urkunde zum Sportabzeichen-Wettbewerb 1985, Schulbestand; Aufnahme Gymnasium Georgianum.",
-          "quelle": "Urkunde zum Sportabzeichen-Wettbewerb 1985, Schulbestand; Aufnahme Gymnasium Georgianum."
+          "quelle": "Urkunde zum Sportabzeichen-Wettbewerb 1985, Schulbestand; Aufnahme Gymnasium Georgianum.",
+          "karte": [
+            "S-1985-sportabzeichen"
+          ]
         },
         {
           "zeit": "1996",
-          "titel": "Ausblick: Sportabzeichen 1996, Sekundarstufe II, 1. Platz",
+          "titel": "Sportabzeichen 1996, Sekundarstufe II, 1. Platz",
           "text": "Die Urkunde belegt den ersten Platz der Sekundarstufe II im Sportabzeichen-Wettbewerb 1996.",
           "bild": "img/sport-1996-sportabzeichen.jpg",
           "bildquelle": "Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1996, Borken, 28.4.1997; Aufnahme: Gymnasium Georgianum.",
-          "quelle": "Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1996, Borken, 28.4.1997; Aufnahme: Gymnasium Georgianum."
+          "quelle": "Kreis Borken, Urkunde zum Sportabzeichen-Wettbewerb 1996, Borken, 28.4.1997; Aufnahme: Gymnasium Georgianum.",
+          "karte": [
+            "S-1996-sportabzeichen"
+          ]
         },
         {
           "zeit": "1992/93",
@@ -1203,7 +1269,10 @@
           "text": "Der Ehrenpreis dokumentiert die Landesteilmeisterschaft; eine Gleichsetzung mit der NRW-Meisterschaft oder Zuordnung zur abgebildeten Mannschaft ist nicht belegt.",
           "bild": "img/sport-1992-93-handball-ehrenpreis.jpg",
           "bildquelle": "Inschrift des Ehrenpreises im Schulbestand; Aufnahme: Gymnasium Georgianum. Landesteilmeisterschaft ist nicht Landesmeisterschaft; Zugehörigkeit zur Mannschaft von 1993 nicht ausdrücklich belegt.",
-          "quelle": "Inschrift des Ehrenpreises im Schulbestand; Aufnahme: Gymnasium Georgianum. Landesteilmeisterschaft ist nicht Landesmeisterschaft; Zugehörigkeit zur Mannschaft von 1993 nicht ausdrücklich belegt."
+          "quelle": "Inschrift des Ehrenpreises im Schulbestand; Aufnahme: Gymnasium Georgianum. Landesteilmeisterschaft ist nicht Landesmeisterschaft; Zugehörigkeit zur Mannschaft von 1993 nicht ausdrücklich belegt.",
+          "karte": [
+            "S-1992-handballpreis"
+          ]
         },
         {
           "zeit": "1989/90 · 1990/91",
@@ -1211,7 +1280,10 @@
           "text": "Der Wanderpreis trägt die beiden Siegerplaketten des Georgianums. Die Wettbewerbsebene ist nicht eindeutig belegt.",
           "bild": "img/sport-1989-91-handball-wanderpreis.jpg",
           "bildquelle": "Gravierte Siegerplaketten, Schulbestand; Aufnahme: Gymnasium Georgianum. Genaue Wettbewerbsebene nicht eindeutig lesbar.",
-          "quelle": "Gravierte Siegerplaketten, Schulbestand; Aufnahme: Gymnasium Georgianum. Genaue Wettbewerbsebene nicht eindeutig lesbar."
+          "quelle": "Gravierte Siegerplaketten, Schulbestand; Aufnahme: Gymnasium Georgianum. Genaue Wettbewerbsebene nicht eindeutig lesbar.",
+          "karte": [
+            "S-1989-handballpreis"
+          ]
         }
       ],
       "untertitel": "vom Widukind-Stadion zur Dreifachhalle"
@@ -1412,7 +1484,10 @@
           "zeit": "9.3.1959 – 8.6.1960",
           "titel": "Neun Musen für die Eingangshalle?",
           "text": "Die Münsteraner Bildhauerin Schürk-Frisch bietet für das Progymnasium ein Relief „Die neun Musen“ an. Sie empfiehlt hellgrauen Kunststein als Kontrast zu den warmen Farben der Halle: etwa 85 cm hoch und 4,50 m lang, als Hochrelief 6–7 cm aus der Wand hervortretend. Der Preis läge bei 4.500–4.800 DM. Ein Modell und der Kostenvoranschlag liegen 1959 dem Schulausschuss vor; noch im Juni 1960 geht es um die Modellrechnung. Ob das Relief tatsächlich ausgeführt wurde, ist bisher nicht belegt.",
-          "quelle": "Schularchiv Gymnasium Georgianum, Archiv 2.zip, georg und kunst.pdf, Scan-S. 12 und 16 (Schreiben vom 8.6.1960 und 9.3.1959)."
+          "quelle": "Schularchiv Gymnasium Georgianum, Archiv 2.zip, georg und kunst.pdf, Scan-S. 12 und 16 (Schreiben vom 8.6.1960 und 9.3.1959).",
+          "karte": [
+            "S-1959-musen"
+          ]
         },
         {
           "zeit": "15.1.1960 – 2.6.1962",
@@ -1438,14 +1513,17 @@
           "text": "Der Vredener Rat stimmt mit vier Gegenstimmen für die Kunst am naturwissenschaftlichen Erweiterungsbau: Der Bildhauer Wittek entwirft eine 2,30 Meter hohe Scheibe aus geschliffenem Edelstahl, mit einer Öffnung von 53 Zentimetern. Der Wind soll die auf einer Säule stehende Plastik drehen. Der Preis von 30.000 DM (städtischer Eigenanteil 7.500 DM) löst eine Debatte darüber aus, welchen Wert Kunst in Zeiten knapper Kassen hat. Der Zeitungsausschnitt zeigt das Modell; heutiger Standort und tatsächliche Ausführung sind noch zu klären.",
           "quelle": "Ruhr-Nachrichten Nr. 235, 9.10.1982, AH 5: „Große Mehrheit für die Diskusscheibe“ (Archiv.zip, Zeitung/Kultur, Scan vom 8.12.2026 07:52:50 PM).",
           "karte": [
-            "S-1982b"
+            "S-1982-kunst"
           ]
         },
         {
           "zeit": "12.3.1989",
           "titel": "Judy Rafat und die Big Band",
           "text": "Das erste Jazzkonzert am Sonntagmorgen in der Schulaula ist ausverkauft: Alle 580 Sitzplätze sind belegt. Unter Leitung von Milovan Martinovic spielt die Big Band des Georgianums, unter anderem Stücke von Charlie Parker. Dazu kommen die Compagnon-Dixieland-Band und die Sängerin Judy Rafat. Oberstufenschüler Alexander Jäger moderiert das Programm. Ein Beispiel dafür, wie die Aula zum Konzertsaal für die ganze Stadt wird.",
-          "quelle": "Ruhr-Nachrichten, 3.3.1989 und 14.3.1989: „Judy Rafat swingt mit Big Band“ und „Jazzkonzert begeisterte 600 Fans im Gymnasium“ (Archiv.zip, Zeitung/Kultur, Scan vom 11.12.2026 08:32:05 AM)."
+          "quelle": "Ruhr-Nachrichten, 3.3.1989 und 14.3.1989: „Judy Rafat swingt mit Big Band“ und „Jazzkonzert begeisterte 600 Fans im Gymnasium“ (Archiv.zip, Zeitung/Kultur, Scan vom 11.12.2026 08:32:05 AM).",
+          "karte": [
+            "S-1989-jazz"
+          ]
         },
         {
           "zeit": "undatiert (vor der Überdachung)",
@@ -1484,7 +1562,9 @@
             "quelle": "Festwoche zum 300-jährigen Bestehen."
           }
         ],
-        "S-1982b": []
+        "S-1959-musen": [],
+        "S-1982-kunst": [],
+        "S-1989-jazz": []
       }
     },
     {
@@ -1592,7 +1672,9 @@
           "quelle": "Gründungsurkunde vom 31.10.1677 (lateinischer Text in Groeteken 1922, Anhang Nr. 9, S. 55); Terhalle (1977), S. 16–17; Groeteken (1922), S. 20",
           "karte": [
             "S-1677"
-          ]
+          ],
+          "bild": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg/500px-Heimbach-Brustbildnis_des_F%C3%BCrstbischofs_Christoph_Bernhard_von_Galen-WUS03294.jpg",
+          "bildquelle": "Christoph Bernhard von Galen, Wolfgang Heimbach 1670 (gemeinfrei)."
         },
         {
           "zeit": "18. Jahrhundert",
@@ -1674,7 +1756,9 @@
           "quelle": "Ruhr-Nachrichten und Westfälische Nachrichten, 5.6.1962",
           "karte": [
             "S-1962"
-          ]
+          ],
+          "bild": "img/wandbild-georg-2026.jpg",
+          "bildquelle": "Gemälde von Theo Linnemann, Foto Dezember 2026."
         },
         {
           "zeit": "1973/74",
@@ -2057,7 +2141,9 @@
           "quelle": "Groeteken (1922), S. 49–50",
           "karte": [
             "S-1921"
-          ]
+          ],
+          "bild": "img/heimatfest1921.jpg",
+          "bildquelle": "Schularchiv, Heimatfest 1921."
         },
         {
           "zeit": "1926",
