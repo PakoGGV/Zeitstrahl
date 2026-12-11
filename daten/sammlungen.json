@@ -5,7 +5,7 @@
       "key": "schulleiter",
       "titel": "die Schulleiter",
       "symbol": "leitung",
-      "einleitung": "Erst leiteten Franziskanerpatres als Präfekten das Gymnasium, von 1820 bis 1839 gab es gar keinen Rektor; später standen Rektoren, Priester, nach dem Krieg kurz eine Lehrerin und schließlich Oberstudiendirektoren an der Spitze. Hier sammeln wir, was über die Schulleiter bekannt ist; die Liste stützt sich auf Groeteken (1922), Terhalle (1977), die Jubiläumsschrift 2002 und Terhechte (2008) und Pennekamps Bericht im Festbuch 1952. Haben Sie einen von ihnen erlebt oder besitzen Sie Fotos, Briefe oder Zeugnisse mit seiner Unterschrift? Erzählen Sie uns davon. Die als KI-Rekonstruktion gekennzeichneten Schwarz-Weiß-Porträts sind bildgestützte Neufassungen, keine historischen Originalaufnahmen; die bisherigen Archivaufnahmen bleiben ergänzend zugänglich.",
+      "einleitung": "Erst leiteten Franziskanerpatres als Präfekten das Gymnasium, von 1820 bis 1839 gab es gar keinen Rektor; später standen Rektoren, Priester, nach dem Krieg kurz eine Lehrerin und schließlich Oberstudiendirektoren an der Spitze. Hier sammeln wir, was über die Schulleiter bekannt ist; die Liste stützt sich auf Groeteken (1922), Terhalle (1977), die Jubiläumsschrift 2002 und Terhechte (2008) und Pennekamps Bericht im Festbuch 1952. Haben Sie einen von ihnen erlebt oder besitzen Sie Fotos, Briefe oder Zeugnisse mit seiner Unterschrift? Erzählen Sie uns davon.",
       "personen": [
         {
           "zeit": "1677–1811",
@@ -211,11 +211,11 @@
           "rolle": "seit 1968 Lehrer in Vreden; Historiker der Schule und der Stadt. Kommissarischer Leiter ab 17.9.1981, ernannt mit Urkunde vom 23.12.1981, eingeführt am 29.1.1982. Geht zum Ende des Schuljahres 1996/97 nach 16 Jahren als Schulleiter auf eigenen Wunsch vorzeitig in den Ruhestand.",
           "beleg": "Elternbrief vom 15.12.1981; Ruhr-Nachrichten, 16.1.1982 und 30.1.1982; Jubiläumsschrift 2002, „Abschiede“ und S. 152",
           "bild": "img/ki-rekonstruktionen/hermann-terhalle.jpg",
-          "bildquelle": "KI-Rekonstruktion nach Bildvorlage – Ruhr-Nachrichten, 16.1.1982, Porträt zur Ernennung; Archiv des Gymnasiums Georgianum. Gesichtszüge und Bilddetails teilweise synthetisch ergänzt; kein historisches Originalfoto.",
+          "bildquelle": "KI-Rekonstruktion (Ruhr-Nachrichten, 16.1.1982).",
           "weitereBilder": [
             {
               "bild": "img/terhalle.jpg",
-              "titel": "Archivaufnahme (bisherige Darstellung)",
+              "titel": "Archivaufnahme",
               "quelle": "Jubiläumsschrift 2002"
             }
           ],
@@ -230,14 +230,14 @@
           "rolle": "Oberstudiendirektor; Verabschiedung am 20. Januar 2017, Dienstzeit endet zum Februar 2017.",
           "beleg": "Jubiläumsschrift 2002, S. 152 (Beginn); Gymnasium Georgianum, „Daumen hoch für den Ruhestand“, 21.1.2017.",
           "bild": "img/ki-rekonstruktionen/bernd-telgmann.jpg",
-          "bildquelle": "KI-Rekonstruktion nach Bildvorlage – Schularchiv: Foto mit den Sekretärinnen Wessels und Röring sowie Aufnahme einer Zeugnisübergabe. Gesichtszüge und Bilddetails teilweise synthetisch ergänzt; kein historisches Originalfoto.",
+          "bildquelle": "KI-Rekonstruktion (Schularchiv: Sekretariat und Zeugnisübergabe).",
           "karte": [
             "S-1997"
           ],
           "weitereBilder": [
             {
               "bild": "img/telgmann.jpg",
-              "titel": "Archivaufnahme (bisherige Darstellung)",
+              "titel": "Archivaufnahme",
               "quelle": "Verabschiedung im Januar 2017, Ausschnitt (Gymnasium Georgianum)"
             }
           ]
