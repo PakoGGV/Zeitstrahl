@@ -1,0 +1,98 @@
+name: Historische Fotos behutsam optimieren
+on:
+  push:
+    branches: [bildoptimierung-20261211]
+    paths: ['.github/workflows/bildoptimierung.yml']
+permissions:
+  contents: write
+jobs:
+  restore:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install dependencies
+        run: |
+          python -m pip install 'opencv-contrib-python-headless==4.11.0.86' 'numpy==1.26.4' 'Pillow==11.3.0'
+          curl --fail --location --retry 2 -o /tmp/FSRCNN_x2.pb https://raw.githubusercontent.com/Saafke/FSRCNN_Tensorflow/master/models/FSRCNN_x2.pb
+      - name: Restore photos, preserve content and composition
+        shell: bash
+        run: |
+          python - <<'PY'
+          import base64, io, re, pathlib, json
+          import cv2, numpy as np
+          from PIL import Image, ImageOps
+          cv2.setNumThreads(2)
+          sr=cv2.dnn_superres.DnnSuperResImpl_create()
+          sr.readModel('/tmp/FSRCNN_x2.pb')
+          sr.setModel('fsrcnn',2)
+          root=pathlib.Path('img')
+          excluded=re.compile(r'logo|wappen|praemienverzeichnis|stundenverteilung|amtsblatt|jahresbericht|zeugnis-mogendorff|tellarbeit|pruefungsaufsatz|schadensplan|urkunde|disputation|martialis|matthisson|vollgymnasium-blank|glocke1863-abb83-titel',re.I)
+          def optimize(data):
+              with Image.open(io.BytesIO(data)) as original:
+                  fmt=original.format
+                  if fmt not in ('JPEG','WEBP','PNG'): return None
+                  if original.mode in ('RGBA','LA') or 'transparency' in original.info: return None
+                  im=ImageOps.exif_transpose(original).convert('RGB')
+                  w,h=im.size
+                  a=np.array(im)
+                  b=cv2.cvtColor(a,cv2.COLOR_RGB2BGR)
+                  lab=cv2.cvtColor(b,cv2.COLOR_BGR2LAB)
+                  l=lab[:,:,0]
+                  # Only modest luminance changes; keep original colors and texture.
+                  q0,q1=np.percentile(l,[1,99])
+                  if q1-q0>25:
+                      stretch=np.clip((l.astype(np.float32)-q0)*255/(q1-q0),0,255)
+                      l=np.uint8(np.clip(0.82*l+0.18*stretch,0,255))
+                  local=cv2.createCLAHE(clipLimit=1.35,tileGridSize=(8,8)).apply(l)
+                  lab[:,:,0]=cv2.addWeighted(l,0.82,local,0.18,0)
+                  b=cv2.cvtColor(lab,cv2.COLOR_LAB2BGR)
+                  # Neural super-resolution mixed with conventional interpolation,
+                  # never face replacement, recoloring or invented missing regions.
+                  neural=False
+                  if max(w,h)<=1400 and min(w,h)>=64:
+                      up=sr.upsample(b)
+                      reference=cv2.resize(b,(w*2,h*2),interpolation=cv2.INTER_CUBIC)
+                      b=cv2.addWeighted(reference,0.75,up,0.25,0)
+                      neural=True
+                  else:
+                      smooth=cv2.GaussianBlur(b,(0,0),0.8)
+                      b=cv2.addWeighted(b,1.10,smooth,-0.10,0)
+                  out=Image.fromarray(cv2.cvtColor(b,cv2.COLOR_BGR2RGB))
+                  dest=io.BytesIO()
+                  opts={'quality':94,'subsampling':0,'optimize':True} if fmt=='JPEG' else ({'quality':94} if fmt=='WEBP' else {})
+                  if original.info.get('icc_profile'): opts['icc_profile']=original.info['icc_profile']
+                  out.save(dest,format=fmt,**opts)
+                  return dest.getvalue(),neural
+          report=[]
+          for p in sorted(root.rglob('*')):
+              if not p.is_file() or excluded.search(p.name) or 'ebenen' in p.parts: continue
+              if p.suffix.lower() in ('.jpg','.jpeg','.png','.webp'):
+                  result=optimize(p.read_bytes())
+                  if result:
+                      p.write_bytes(result[0])
+                      report.append([str(p),result[1]])
+              elif p.suffix.lower()=='.svg' and ('zuschnitt' in p.parts or 'exponate' in p.parts):
+                  content=p.read_text()
+                  flags=[]
+                  def replace(m):
+                      result=optimize(base64.b64decode(m.group(2)))
+                      if not result: return m.group(0)
+                      flags.append(result[1])
+                      return m.group(1)+base64.b64encode(result[0]).decode('ascii')
+                  updated=re.sub(r'(data:image/(?:jpeg|jpg|png|webp);base64,)([A-Za-z0-9+/=]+)',replace,content)
+                  if flags:
+                      p.write_text(updated)
+                      report.append([str(p),any(flags)])
+          assert report,'No image processed'
+          print(json.dumps(report,ensure_ascii=False,indent=2))
+          print('Updated:',len(report),'Neural:',sum(x[1] for x in report))
+          PY
+      - name: Commit only image changes to preparation branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add img/
+          git diff --cached --stat
+          git commit -m "Historische Fotos quellenbewahrend optimieren"
+          git push origin HEAD:bildoptimierung-20261211
