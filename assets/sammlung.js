@@ -75,7 +75,7 @@
       const prefix = z.slice(0, y.index);
       const full = prefix.match(/(\d{1,2})\.\s*(\d{1,2})\./);
       const shared = prefix.match(/(\d{1,2})\.\s*(?:[–\-\/]\s*)+\d{1,2}\.\s*(\d{1,2})\./);
-      const d = shared || full;
+      const d = shared && (!full || shared.index < full.index) ? shared : full;
       if (d && +d[1] >= 1 && +d[1] <= 31 && +d[2] >= 1 && +d[2] <= 12) return +y[1] + (+d[2]-1)/12 + (+d[1]-1)/372;
       const mo = MONATE.findIndex(x => x.test(prefix));
       return +y[1] + (mo >= 0 ? mo/12 + 0.015 : 0);
