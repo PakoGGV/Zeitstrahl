@@ -31,7 +31,7 @@
 
     if (s.personen) {
       const tl = el('ol', 's-leiter');
-      s.personen.forEach(p => {
+      chronologisch(s.personen).forEach(p => {
         const li = el('li');
         if (p.bild) { const im = el('img'); if (p.bildformat === 'gruppe') { li.classList.add('s-leiter-gruppe'); im.alt = p.name + ' mit der Schülervertretung'; } else { im.alt = p.name; } if (p.bildfallback) im.addEventListener('error', () => { if (im.getAttribute('src') === p.bildfallback) return; im.src = p.bildfallback; im.alt = p.name; li.classList.remove('s-leiter-gruppe'); const bq = li.querySelector('.s-bildquelle'); if (bq) bq.textContent = 'Bild: ' + (p.bildfallbackquelle || 'Gymnasium Georgianum'); }); im.loading = 'lazy'; im.src = p.bild; li.append(im); }
         const t = el('div'); t.append(el('span', 's-zeit', p.zeit)); t.append(el('b', '', p.name));
@@ -39,16 +39,16 @@
         if (p.beleg) t.append(el('span', 's-quelle', 'Beleg: ' + p.beleg));
         if (p.bildquelle) t.append(el('span', 's-quelle s-bildquelle', 'Bild: ' + p.bildquelle));
         (p.weitereBilder || []).forEach(b => { const a=el('a','s-quelle',b.titel || 'Weiteres Bild'); a.href=b.bild; a.target='_blank'; a.rel='noopener'; t.append(a); if(b.quelle) t.append(el('span','s-quelle','Bild: '+b.quelle)); });
-        li.append(t); tl.append(li);
+        kartenDetails(t, p, s); li.append(t); tl.append(li);
       });
       m.append(tl);
     }
     // Einträge der Sammlung und Karten des Zeitstrahls: eine gemeinsame, chronologische Folge
     const karten = kartenVon(s);
     // Ein Eintrag mit „karte“ erzählt dieselbe Geschichte wie eine Zeitstrahlkarte: Dann steht nur der Eintrag da, mit Link zur Karte.
-    const verbunden = new Set((s.eintraege || []).flatMap(e => e.karte || []));
-    const alle = (s.eintraege || []).map(e => ({ j: jahr(e.zeit), n: eintrag(e, s) }))
-      .concat(karten.filter(c => !verbunden.has(c.id)).map(c => ({ j: c.x, n: karteEintrag(c, s) })));
+    const verbunden = new Set([...(s.eintraege || []), ...(s.personen || [])].flatMap(e => e.karte || []));
+    const alle = eindeutigeEintraege(s.eintraege || []).map(e => ({ j: jahr(e.sortierdatum || e.zeit), n: eintrag(e, s) }))
+      .concat([...new Map(karten.filter(c => !verbunden.has(c.id)).map(c => [c.id, c])).values()].map(c => ({ j: jahr(c.year), n: karteEintrag(c, s) })));
     if (alle.length) {
       const g = el('div', 's-raster');
       alle.map((a, i) => (a.i = i, a)).sort((a, b) => a.j - b.j || a.i - b.i).forEach(a => g.append(a.n));
@@ -66,15 +66,58 @@
   // Karten des Zeitstrahls mit dem Symbol dieser Sammlung
   const kartenVon = s => (typeof CARDS !== 'undefined' ? CARDS : []).filter(c => (c.teile || []).includes(s.key));
   // Jahreszahl zum Sortieren aus Angaben wie „7.2.2025“, „Oktober 1982“, „um 1900“, „18. Jahrhundert“
-  const MONATE = [/\bjan/, /\bfeb/, /\bmär/, /\bapr|\bostern|\bfrühjahr|\bfrühling/, /\bmai\b|\bpfingst/, /\bjun/, /\bjul|\bsommer/, /\baug/, /\bsep/, /\bokt|\bherbst/, /\bnov/, /\bdez|\badvent|\bwinter/];
+  const MONATE = [/jan/, /feb/, /mär|maerz/, /apr|ostern|frühjahr|frühling/, /mai|pfingst/, /jun/, /jul|sommer/, /aug/, /sep/, /okt|herbst/, /nov/, /dez|advent|winter/];
   function jahr(z) {
-    z = String(z || '').toLowerCase();
-    let m = z.match(/(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})/); if (m) return +m[3] + (m[2] - 1) / 12 + (m[1] - 1) / 365;
-    m = z.match(/(\d{1,2})\.\s*(\d{1,2})\.?\s*[–-]\s*\d{1,2}\.\s*\d{1,2}\.\s*(\d{4})/); if (m) return +m[3] + (m[2] - 1) / 12 + (m[1] - 1) / 365;
-    m = z.match(/(\d{4})/);
-    if (m) { const mo = MONATE.findIndex(x => x.test(z.slice(0, z.indexOf(m[1]) + 4))); return +m[1] + (mo >= 0 ? mo / 12 + 0.01 : 0.3); }
-    m = z.match(/(\d{1,2})\.\s*(jahrhundert|jh)/); if (m) return (m[1] - 1) * 100 + 50;
-    return 9999;
+    z = String(z || '').toLowerCase().trim();
+    // Beginn einer Datumsfolge, auch 4.–6.9.1985, 9./10.11.1938 und 12.7.–17.8.1952.
+    const y = z.match(/\b(\d{4})\b/);
+    if (y) {
+      const prefix = z.slice(0, y.index);
+      const full = prefix.match(/(\d{1,2})\.\s*(\d{1,2})\./);
+      const shared = prefix.match(/(\d{1,2})\.\s*(?:[–\-\/]\s*)+\d{1,2}\.\s*(\d{1,2})\./);
+      const d = shared || full;
+      if (d && +d[1] >= 1 && +d[1] <= 31 && +d[2] >= 1 && +d[2] <= 12) return +y[1] + (+d[2]-1)/12 + (+d[1]-1)/372;
+      const mo = MONATE.findIndex(x => x.test(prefix));
+      return +y[1] + (mo >= 0 ? mo/12 + 0.015 : 0);
+    }
+    const c = z.match(/(\d{1,2})\.\s*(jahrhundert|jh)/);
+    if (c) return (+c[1]-1)*100+50;
+    return Infinity;
+  }
+  function chronologisch(arr) {
+    return arr.map((e,i)=>({e,i,j:jahr(e.sortierdatum || e.zeit)})).sort((a,b)=>a.j-b.j||a.i-b.i).map(x=>x.e);
+  }
+  function eindeutigeEintraege(arr) {
+    const seen=new Map();
+    const norm=s=>String(s||'').toLowerCase().replace(/[\s„“"«»]+/g,' ').trim();
+    for(const e of arr) {
+      const key=norm(e.zeit)+'|'+norm(e.titel)+'|'+norm(e.text);
+      if(!seen.has(key)) { seen.set(key,{...e,karte:[...(e.karte||[])],weitereBilder:[...(e.weitereBilder||[])]}); continue; }
+      const a=seen.get(key);
+      a.karte=[...new Set([...a.karte,...(e.karte||[])])];
+      a.quelle=[...new Set([a.quelle,e.quelle].filter(Boolean))].join('; ');
+      if(e.bild && !a.bild){a.bild=e.bild;a.bildquelle=e.bildquelle;}
+      else if(e.bild && e.bild!==a.bild && !a.weitereBilder.some(b=>b.bild===e.bild))a.weitereBilder.push({bild:e.bild,quelle:e.bildquelle});
+      for(const b of e.weitereBilder||[])if(b.bild!==a.bild&&!a.weitereBilder.some(x=>x.bild===b.bild))a.weitereBilder.push(b);
+    }
+    return [...seen.values()];
+  }
+  function kartenDetails(box,e,s) {
+    const ids=[...new Set(e.karte||[])];
+    if(!ids.length||typeof CARDS==='undefined')return;
+    const cs=ids.map(id=>CARDS.find(c=>c.id===id)).filter(Boolean);
+    if(!cs.length)return;
+    const detail=el('details','s-kontext-karte');
+    detail.append(el('summary','','Vertiefung und Zeitstrahl'));
+    const vorhandeneBilder=new Set([e.bild,...(e.weitereBilder||[]).map(b=>b.bild)]);
+    for(const c of cs) {
+      const block=el('div','s-verknuepft');
+      if(c.text && c.text!==e.text)block.append(el('p','',c.year+': '+c.text));
+      for(const u of (c.imgs || (c.img?[c.img]:[])))if(!vorhandeneBilder.has(u)){const im=el('img');im.src=u;im.alt=c.cap||'';im.loading='lazy';block.append(im);vorhandeneBilder.add(u);}
+      if(c.cap && c.cap!==e.bildquelle)block.append(el('span','s-quelle',c.cap));
+      block.append(zeitachsenLink(c.id,s));detail.append(block);
+    }
+    box.append(detail);
   }
   function karteEintrag(c, s) {
     const k = eintrag({ bild: c.img || '', bildquelle: c.cap || '', weitereBilder: (c.imgs || []).filter(u => u !== c.img).map(u => ({bild:u})), titel: '', zeit: c.year, text: c.text, quelle: '' });
@@ -95,7 +138,7 @@
   }
   function erinnerungenZeigen(key) {
     const box = $('s-erinnerungen'); if (!box) return; box.textContent = '';
-    const meine = erinnerungen.filter(e => e.sammlung === key);
+    const meine = chronologisch(erinnerungen.filter(e => e.sammlung === key));
     $('s-eh').hidden = !meine.length;
     meine.forEach(e => {
       const k = eintrag({ bild: e.bilder[0] ? fotoBild(e.bilder[0].id) : '', titel: e.titel, zeit: e.zeit, text: e.text, quelle: '' });
@@ -115,7 +158,7 @@
     c.append(el('span', 's-zeit', e.zeit)); c.append(el('b', '', e.titel));
     if (e.text) c.append(el('span', 's-text', e.text));
     c.append(el('span', 's-quelle', 'Quelle: ' + (e.quelle || '–')));
-    if (s && e.karte && e.karte.length && typeof CARDS !== 'undefined' && CARDS.some(x => x.id === e.karte[0])) c.append(zeitachsenLink(e.karte[0], s));
+    if (s) kartenDetails(c,e,s);
     k.append(c); return k;
   }
   function fotosZeigen(key) {

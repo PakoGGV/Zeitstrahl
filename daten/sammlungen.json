@@ -59,13 +59,17 @@
           "zeit": "bis 1860",
           "name": "Dr. Peters",
           "rolle": "erster Lehrer und vorläufiger Rektor; wird vor Oktober 1860 an das Gymnasium in Köln versetzt",
-          "beleg": "Groeteken (1922), S. 45"
+          "beleg": "Groeteken (1922), S. 45",
+          "sortierdatum": "1859"
         },
         {
           "zeit": "1860–1872",
           "name": "Karl Faber",
           "rolle": "geboren 1827 in Soest, 1859 kurz Lehrer in Vreden; am 1.10.1860 bittet ihn das Kuratorium, die Rektorstelle zu übernehmen. Zwölf Jahre Rektor, erteilt 1869 freiwillig Englischunterricht; zum 1.4.1872 erster Oberlehrer in Bochum, † 17.7.1883 in Bochum. Auch Schriftsteller (Reiseschilderungen).",
-          "beleg": "Groeteken (1922), S. 45"
+          "beleg": "Groeteken (1922), S. 45",
+          "karte": [
+            "S-1869"
+          ]
         },
         {
           "zeit": "1872–1876",
@@ -83,13 +87,19 @@
           "zeit": "1879–1893",
           "name": "Josef Degener",
           "rolle": "Priester; beginnt im Herbst 1879 mit acht Jungen eine private kirchliche Rektoratschule; geht 1893 nach vierzehn Jahren als Lehrer nach Gaesdonk",
-          "beleg": "Groeteken (1922), S. 46–48; Terhalle (1977), S. 31"
+          "beleg": "Groeteken (1922), S. 46–48; Terhalle (1977), S. 31",
+          "karte": [
+            "S-1879"
+          ]
         },
         {
           "zeit": "1893–1903",
           "name": "Friedrich Tenhagen",
           "rolle": "Kaplan und Heimatforscher; seit 20.11.1881 Hilfslehrer, dann Konrektor; übergibt die Rektorstelle 1903 nach zehn Jahren",
-          "beleg": "Groeteken (1922), S. 47 f.; Terhalle (1977), S. 31"
+          "beleg": "Groeteken (1922), S. 47 f.; Terhalle (1977), S. 31",
+          "karte": [
+            "S-1893"
+          ]
         },
         {
           "zeit": "1903–1907",
@@ -113,7 +123,10 @@
           "zeit": "1923–1935",
           "name": "Bernhard Sonntag",
           "rolle": "Rektor der höheren Stadtschule; Priester, geboren 1874 in Borken, zuvor Vikar in Löningen und Borken; stirbt am 10.1.1935 im Amt (in Montabaur)",
-          "beleg": "Terhechte (2008), S. 679 f., 683; Pennekamp (1952), S. 117"
+          "beleg": "Terhechte (2008), S. 679 f., 683; Pennekamp (1952), S. 117",
+          "karte": [
+            "S-1923"
+          ]
         },
         {
           "zeit": "1935",
@@ -127,13 +140,19 @@
           "rolle": "Schulleiter; geboren 1889 in Selm, 1923–1934 Leiter der Rektoratschule Selm. Dienstantritt 4.9.1935 (Terhechte), die Festschrift 1977 nennt den 1.9.1935. Ab 1.5.1937 NSDAP-Mitglied. Zu seiner Rolle in der NS-Zeit siehe die Karten 1935–1948.",
           "beleg": "Terhalle (1977), S. 33; Terhechte (2008), S. 688–694",
           "bild": "img/pennekamp.jpg",
-          "bildquelle": "Stadtarchiv Vreden (abgebildet bei Terhechte 2008, S. 689)"
+          "bildquelle": "Stadtarchiv Vreden (abgebildet bei Terhechte 2008, S. 689)",
+          "karte": [
+            "S-1935"
+          ]
         },
         {
           "zeit": "1946–1948",
           "name": "Ehrenfriede Melcop",
           "rolle": "Lehrerin; leitet die Schule nach der Wiedereröffnung, weil die Briten den bisherigen Schulleiter als belastet ansehen",
-          "beleg": "Terhechte (2008), S. 685, 719"
+          "beleg": "Terhechte (2008), S. 685, 719",
+          "karte": [
+            "S-1946"
+          ]
         },
         {
           "zeit": "1948–1954?",
@@ -141,7 +160,10 @@
           "rolle": "wieder Schulleiter nach Ratsbeschluss vom 11.10.1948, ab Ostern 1949 des Progymnasiums. Er scheidet mit Erreichen der Altersgrenze aus; geboren am 12.10.1889, also wohl um 1954.",
           "beleg": "Terhechte (2008), S. 720; Terhalle (1977), S. 36",
           "bild": "img/pennekamp.jpg",
-          "bildquelle": "Stadtarchiv Vreden (abgebildet bei Terhechte 2008, S. 689)"
+          "bildquelle": "Stadtarchiv Vreden (abgebildet bei Terhechte 2008, S. 689)",
+          "karte": [
+            "S-1948"
+          ]
         },
         {
           "zeit": "1954–1956?",
@@ -167,13 +189,17 @@
               "titel": "Festhalle bei der Amtseinführung",
               "quelle": "Ahauser Kreiszeitung, Nr. 10, 76. Jg., 12.1.1957 (genaues Aufnahmedatum offen)"
             }
+          ],
+          "karte": [
+            "S-1956"
           ]
         },
         {
           "zeit": "1.8.–16.9.1981",
           "name": "Adelheid Niehues",
           "rolle": "Studiendirektorin; seit 1.4.1958 am Georgianum (Englisch, Französisch, Geschichte), mehr als 25 Jahre stellvertretende Schulleiterin. Nach Maessens Pensionierung leitet sie die Schule kommissarisch, bis Dr. Hermann Terhalle am 17.9.1981 beauftragt wird. Am 20.6.1989 in den Ruhestand verabschiedet; ihr Nachfolger als Stellvertreter wird 1990 Karl-Heinz Holling.",
-          "beleg": "Elternbrief vom 15.12.1981; Ruhr-Nachrichten, 30.1.1982 und 18.5.1990; Das Gymnasium Georgianum Vreden in den Jahren 1987 bis 1989, S. 10 f."
+          "beleg": "Elternbrief vom 15.12.1981; Ruhr-Nachrichten, 30.1.1982 und 18.5.1990; Das Gymnasium Georgianum Vreden in den Jahren 1987 bis 1989, S. 10 f.",
+          "sortierdatum": "1.8.1981"
         },
         {
           "zeit": "1981–1997",
@@ -188,7 +214,11 @@
               "titel": "Amtseinführung Terhalles am 29. Januar 1982",
               "quelle": "Ruhr-Nachrichten, 30.1.1982, Foto: Heisterborg (Amtseinführung 29.1.1982)"
             }
-          ]
+          ],
+          "karte": [
+            "S-1981"
+          ],
+          "sortierdatum": "17.9.1981"
         },
         {
           "zeit": "1997–2017",
@@ -196,7 +226,10 @@
           "rolle": "Oberstudiendirektor; Verabschiedung am 20. Januar 2017, Dienstzeit endet zum Februar 2017.",
           "beleg": "Jubiläumsschrift 2002, S. 152 (Beginn); Gymnasium Georgianum, „Daumen hoch für den Ruhestand“, 21.1.2017.",
           "bild": "img/telgmann.jpg",
-          "bildquelle": "Verabschiedung im Januar 2017, Ausschnitt (Gymnasium Georgianum)"
+          "bildquelle": "Verabschiedung im Januar 2017, Ausschnitt (Gymnasium Georgianum)",
+          "karte": [
+            "S-1997"
+          ]
         },
         {
           "zeit": "2017–2022",
@@ -204,7 +237,10 @@
           "rolle": "Abiturient des Georgianums 1991; kommissarisch ab Februar 2017, ernannt im August 2017; wechselt am 1.8.2022 zur Bezirksregierung",
           "beleg": "",
           "bild": "img/klomfass.jpg",
-          "bildquelle": "Gymnasium Georgianum; Aufnahmejahr offen"
+          "bildquelle": "Gymnasium Georgianum; Aufnahmejahr offen",
+          "karte": [
+            "S-xd"
+          ]
         },
         {
           "zeit": "seit 2022",
@@ -227,31 +263,49 @@
           "zeit": "1677",
           "titel": "Gründung",
           "text": "Bildung oder Mission: Wozu wurde die Schule gegründet?",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)"
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "S-1677"
+          ]
         },
         {
           "zeit": "1811",
           "titel": "Stadtbrand",
           "text": "Ohne Haus und ohne Orden: Wie überlebt eine Schule?",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)"
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "S-1811",
+            "V-1810b"
+          ]
         },
         {
           "zeit": "1921",
           "titel": "Mädchen kommen",
           "text": "Eine Schule für alle? Jungen und Mädchen, katholische, evangelische und jüdische Kinder.",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)"
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "S-1921"
+          ]
         },
         {
           "zeit": "1938",
           "titel": "Pogrom",
           "text": "Mitgemacht, weggesehen, widersprochen?",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)"
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "V-1938"
+          ]
         },
         {
           "zeit": "1945/46",
           "titel": "Neubeginn",
           "text": "Wie fängt eine Schule nach Diktatur und Krieg neu an?",
-          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)"
+          "quelle": "Leitfrage des Zeitfensters (Ausstellungskonzept)",
+          "karte": [
+            "S-1945b",
+            "S-1946",
+            "W-1945"
+          ]
         }
       ]
     },
@@ -358,7 +412,10 @@
           "titel": "Schultheater „Martialis“",
           "text": "51 Mitspieler, davon 15 aus Holland, eingeübt von Musik- und Tanzmeister Balthasar Soentgen.",
           "bild": "img/martialis1769.jpg",
-          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Zahlen nach Groeteken (1922), S. 27"
+          "quelle": "Theaterzettel 25./26.9.1769, abgebildet in Terhalle (1977); Zahlen nach Groeteken (1922), S. 27",
+          "karte": [
+            "S-1767"
+          ]
         },
         {
           "zeit": "1810",
@@ -395,7 +452,10 @@
           "titel": "Stundenverteilung",
           "text": "Der gedruckte Jahresbericht zeigt, welches Fach wie viele Stunden hatte, und zählt die Schüler nach Konfessionen.",
           "bild": "img/jahresbericht1870.jpg",
-          "quelle": "Jahresbericht des Progymnasiums 1870/71 (nach Groeteken 1922, S. 41 f.)"
+          "quelle": "Jahresbericht des Progymnasiums 1870/71 (nach Groeteken 1922, S. 41 f.)",
+          "karte": [
+            "S-1869"
+          ]
         },
         {
           "zeit": "1898/99",
@@ -479,7 +539,10 @@
           "titel": "Film ab: der Siemens-Projektor",
           "text": "Ein Filmprojektor von Siemens mit grünem Transportkoffer, gebaut um 1955. Bevor es Videorekorder und Beamer gab, wurden Unterrichtsfilme so gezeigt: Film einlegen, Raum verdunkeln, Projektor anwerfen.",
           "bild": "img/projektor-siemens.jpg",
-          "quelle": "Exponat im Bestand des Gymnasiums"
+          "quelle": "Exponat im Bestand des Gymnasiums",
+          "karte": [
+            "S-1970b"
+          ]
         },
         {
           "zeit": "1968–1977",
@@ -497,7 +560,10 @@
           "zeit": "seit 1972",
           "titel": "Kurse statt Klassen",
           "text": "In den Primen läuft ein Reformversuch: Der Klassenverband wird aufgelöst, die Schülerinnen und Schüler wählen Leistungskurse in Deutsch, Mathematik, Englisch, Französisch und Biologie. Ab 1973/74 beginnt die Differenzierung schon in der Obertertia, und in der Quarta darf man zwischen Latein und Französisch wählen.",
-          "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 4"
+          "quelle": "Mitteilungen des Städtischen Gymnasiums Georgianum (Mai 1974), S. 4",
+          "karte": [
+            "W-1972"
+          ]
         },
         {
           "zeit": "1984/85",
@@ -621,7 +687,10 @@
           "titel": "erstes Heimatfest der Ehemaligen",
           "text": "Über 100 beim Festessen, rund 200 beim Kommers; die Glocke der Rektoratschule rief zum Festzug.",
           "bild": "img/heimatfest1921.jpg",
-          "quelle": "Foto A. Kleyboldt, Ahaus; Bericht im „Vredener Anzeiger“ vom 1.9.1921 nach Groeteken (1922), S. 49–50"
+          "quelle": "Foto A. Kleyboldt, Ahaus; Bericht im „Vredener Anzeiger“ vom 1.9.1921 nach Groeteken (1922), S. 49–50",
+          "karte": [
+            "S-1921"
+          ]
         },
         {
           "zeit": "22.–24.8.1926",
@@ -1103,7 +1172,10 @@
           "titel": "Gesichter im Gedichtband",
           "text": "Bleistiftzeichnungen in einem Matthisson-Gedichtband aus dem Schulbesitz.",
           "bild": "img/matthisson-kritzeleien.jpg",
-          "quelle": "Exponat im Schulbesitz"
+          "quelle": "Exponat im Schulbesitz",
+          "karte": [
+            "S-x"
+          ]
         },
         {
           "zeit": "1842",
@@ -1247,7 +1319,8 @@
           "karte": [
             "V-1825",
             "S-1833",
-            "V-1833"
+            "V-1833",
+            "S-1825"
           ]
         },
         {
@@ -1655,7 +1728,10 @@
           "zeit": "1921",
           "titel": "Heimatfest der Ehemaligen",
           "text": "Ein erstes großes Treffen ehemaliger Schüler (siehe „Georgianum feiert“).",
-          "quelle": "Groeteken (1922), S. 49–50"
+          "quelle": "Groeteken (1922), S. 49–50",
+          "karte": [
+            "S-1921"
+          ]
         },
         {
           "zeit": "1926",
