@@ -322,15 +322,13 @@
       "cap": null
     },
     "S-1980": {
-      "text": "1984 bestellt das Georgianum sechs Apple IIe samt Monitoren, Doppel-Diskettenlaufwerken und Drucker. Informatik kommt bei den Jugendlichen an: 73 von 93 Schülerinnen und Schülern der Stufe 11 wählen das Fach. 1987 wird es erstmals im Abitur geprüft. Später kommt ein Commodore PC 10-III hinzu; auch eine Sony HVC-300P gehört zur Medientechnik. Auf einer Tischplatte aus den Achtzigern bleiben gleichzeitig die ganz analogen Spuren dieser Generation zurück: „AKW NEE“, S04, Bee Gees und Mike Oldfield.",
+      "text": "1984 bestellt das Georgianum sechs Apple IIe samt Monitoren, Doppel-Diskettenlaufwerken und Drucker. Informatik kommt bei den Jugendlichen an: 73 von 93 Schülerinnen und Schülern der Stufe 11 wählen das Fach. 1987 wird es erstmals im Abitur geprüft. Später kommt ein Commodore PC 10-III hinzu; auch eine Sony HVC-300P gehört zur Medientechnik.",
       "img": "img/exponate/apple-iie-freigestellt.svg",
       "imgs": [
         "img/exponate/apple-iie-freigestellt.svg",
-        "img/exponate/commodore-pc10-freigestellt.svg",
-        "img/tisch1980er.jpg",
-        "img/tisch1980er-stuehle.jpg"
+        "img/exponate/commodore-pc10-freigestellt.svg"
       ],
-      "cap": "Apple IIe aus dem Schulbestand, Hintergrund beruhigt | Commodore PC 10-III, Hintergrund beruhigt | Schülerkritzeleien auf einem Schultisch der 1980er-Jahre | Schultisch und Stühle"
+      "cap": "Apple IIe aus dem Schulbestand, Hintergrund beruhigt | Commodore PC 10-III, Hintergrund beruhigt"
     },
     "S-1970b": {
       "text": "Licht aus, Film ab: Mit dem Siemens-Filmprojektor aus der Zeit um 1955 kommen bewegte Bilder ins Klassenzimmer. Später ermöglicht der in den Niederlanden entwickelte Philips-Videorecorder Aufnahmen auf Schwarz-Weiß-Bändern. Wer erinnert sich noch an die Filme im Unterricht?",
@@ -343,41 +341,35 @@
       "x": 1982.667
     },
     "S-1937": {
-      "img": "img/schulbank.jpg",
-      "imgs": null,
-      "cap": "Historische Holzschulbank aus dem Schulbestand, Vorkriegsbauart; genauer Einsatzzeitraum unbekannt"
-    },
-    "S-1940": {
       "img": null,
       "imgs": null,
       "cap": null
     },
+    "S-1940": {
+      "img": null,
+      "imgs": null,
+      "cap": null,
+      "text": "Am 28. Januar 1940 belegt das Militär die unteren Räume der Schule am Kirchplatz. Die Klassen weichen ins Amtszimmer des Rektors und in den Sitzungssaal der Stadt aus; unterrichtet wird in zwei Schichten. 1941 wird die Schule zur Oberschule: Englisch wird erste Fremdsprache, Griechisch und Französisch entfallen."
+    },
     "S-1820": {
-      "img": "img/vreden-vor-1811.jpg",
-      "imgs": [
-        "img/vreden-vor-1811.jpg"
-      ],
-      "cap": "Historische Stadtansicht Vredens vor dem Brand von 1811"
+      "img": null,
+      "imgs": null,
+      "cap": null
     },
     "S-1822": {
-      "img": "img/1822-progymnasium-kirchplatz.jpg",
-      "imgs": [
-        "img/1822-progymnasium-kirchplatz.jpg",
-        "img/rektoratschule1822.jpg",
-        "img/postkarte-kirche.jpg"
-      ],
-      "cap": "Historische Aufnahme des Schulhauses am Kirchplatz | Das frühere Schulgebäude am Kirchplatz | Historische Postkarte mit St.-Georg-Kirche"
+      "img": "img/rektoratschule1822.jpg",
+      "imgs": null,
+      "cap": "Das ehemalige Schulhaus am Kirchplatz vor der Zerstörung 1945 (Aufnahme undatiert)."
     },
     "S-1952": {
       "img": "img/luftbild1960.jpg",
       "imgs": [
         "img/luftbild1960.jpg",
         "img/progymnasium1961.jpg",
-        "img/einsegnung1958.jpg",
-        "img/exponate/schulpult-stahlrohr-original.svg"
+        "img/einsegnung1958.jpg"
       ],
-      "cap": "Luftbild des Schulstandorts um 1960 | Das Progymnasium 1961 | Einsegnung 1958 | Stahlrohr-Schultisch aus dem Schulbestand, Nachkriegszeit; Anschaffungsjahr unbekannt",
-      "text": "Musterschulbau von Ganteführer und Hannes, geplant schon 1941: 1952 bezogen, 1958 eingesegnet. Bauwettbewerb 1949; 1950 wird der Entwurf in Düsseldorf als „mustergültig“ ausgestellt, später gilt er als Musterbeispiel für die Fredeburger Richtlinien (1954). Erster Spatenstich 19.1.1951. An die Klassenzimmer der Nachkriegszeit erinnern erhaltene Schultische aus Holz mit Stahlrohrgestell. Wann genau diese Exemplare angeschafft wurden, ist nicht bekannt."
+      "cap": "Luftbild des Schulstandorts um 1960 | Das Progymnasium 1961 | Einsegnung 1958",
+      "text": "Musterschulbau von Ganteführer und Hannes, geplant schon 1941: 1952 bezogen, 1958 eingesegnet. Bauwettbewerb 1949; 1950 wird der Entwurf in Düsseldorf als „mustergültig“ ausgestellt, später gilt er als Musterbeispiel für die Fredeburger Richtlinien (1954). Erster Spatenstich 19.1.1951."
     },
     "S-2002b": {
       "img": "img/2005-computerraum-r222.jpg",

@@ -852,9 +852,9 @@
         "S-1820": [],
         "S-1822": [
           {
-            "bild": "img/1822-progymnasium-kirchplatz.jpg",
-            "titel": "Das alte Progymnasium am Kirchplatz",
-            "quelle": "Festschrift 1977, S. 27, Abb. 8; Bildnachweis Dr. Hermann Terhalle."
+            "bild": "img/rektoratschule1822.jpg",
+            "titel": "Das ehemalige Schulhaus am Kirchplatz",
+            "quelle": "Historische Aufnahme aus dem Schularchiv; Datum unbekannt."
           }
         ],
         "S-1945": [
@@ -1062,7 +1062,8 @@
           "karte": [
             "S-1900"
           ],
-          "bildquelle": "Originalaufnahme aus dem Exponatbestand; Bauart um 1900, genaues Einsatzjahr unbekannt."
+          "bildquelle": "Originalaufnahme aus dem Exponatbestand; Bauart um 1900, genaues Einsatzjahr unbekannt.",
+          "weitereBilder": []
         },
         {
           "zeit": "1920er/30er",
@@ -1247,16 +1248,7 @@
             "quelle": "Rektoratschule 1898/99 (Festschrift 1977)"
           }
         ],
-        "S-1900": [
-          {
-            "bild": "img/exponate/schulbank-holz-original.svg",
-            "quelle": "Hölzernes Schulpult mit Sitzbank, Originalaufnahme aus dem Schulbestand; Bauart um 1900, genaues Einsatzjahr unbekannt"
-          },
-          {
-            "bild": "img/exponate/stehpult.svg",
-            "quelle": "Stehpult aus dem Schulbestand"
-          }
-        ],
+        "S-1900": [],
         "S-1936b": [
           {
             "bild": "img/zeugnis-mogendorff1936.jpg",
@@ -1267,13 +1259,7 @@
             "quelle": ""
           }
         ],
-        "S-1937": [
-          {
-            "bild": "img/schulbank.jpg",
-            "titel": "Historische Holzschulbank aus dem Schulbestand, Vorkriegsbauart; genauer Einsatzzeitraum unbekannt",
-            "quelle": "Foto / Exponatbestand des Gymnasiums Georgianum."
-          }
-        ],
+        "S-1937": [],
         "S-1938c": [
           {
             "bild": "img/pruefungsaufsatz1937-a.jpg",
@@ -1292,24 +1278,7 @@
             "quelle": "Siemens-Filmprojektor aus dem Schulbestand; Originalaufnahme"
           }
         ],
-        "S-1980": [
-          {
-            "bild": "img/exponate/apple-iie-freigestellt.svg",
-            "quelle": "Apple IIe aus dem Schulbestand, Hintergrund beruhigt"
-          },
-          {
-            "bild": "img/exponate/commodore-pc10-freigestellt.svg",
-            "quelle": "Commodore PC 10-III, Hintergrund beruhigt"
-          },
-          {
-            "bild": "img/tisch1980er.jpg",
-            "quelle": "Schülerkritzeleien auf einem Schultisch der 1980er-Jahre"
-          },
-          {
-            "bild": "img/tisch1980er-stuehle.jpg",
-            "quelle": "Schultisch und Stühle"
-          }
-        ],
+        "S-1980": [],
         "S-xb": [],
         "S-2013": [],
         "S-xc": [],
