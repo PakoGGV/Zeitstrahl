@@ -860,7 +860,7 @@
         "bild": "img/glocke1863.jpg",
         "alt": "Schulglocke von 1863",
         "frage": "Fundstücke aus 350 Jahren",
-        "pos": "center"
+        "pos": "center 87%"
       }
     },
     {
@@ -1796,7 +1796,9 @@
             "S-1833",
             "V-1833",
             "S-1825"
-          ]
+          ],
+          "bild": "img/1825-08-31-praemienverzeichnis-titelblatt.jpg",
+          "bildquelle": "Titelblatt des Prämienverzeichnisses vom 31. August 1825, Handschrift im Schulbesitz. Die Liste enthält Preisträger aus niederländischen Orten."
         },
         {
           "zeit": "1944/45",
@@ -1825,7 +1827,14 @@
             "S-1962"
           ],
           "bild": "img/wandbild-georg-2026.jpg",
-          "bildquelle": "Gemälde von Theo Linnemann, Foto Dezember 2026."
+          "bildquelle": "Gemälde von Theo Linnemann, Foto Dezember 2026.",
+          "weitereBilder": [
+            {
+              "bild": "img/georg-wandbild1962.jpg",
+              "titel": "Das Wandgemälde zur Zeit seiner Übergabe 1962",
+              "quelle": "Zeitungsausschnitt aus dem Schularchiv, 1962."
+            }
+          ]
         },
         {
           "zeit": "1973/74",
