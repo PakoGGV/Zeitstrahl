@@ -37,3 +37,8 @@ Stand: 4. Dezember 2026
 - Gleiche Ereignisse nicht als zweite Karte anzeigen: vorhandene `karte`-IDs in Sammlungs- und Personeneinträgen verknüpfen; zusätzliche Texte, Bilder und Zeitachsenlinks in der aufklappbaren Vertiefung behalten.
 - Schulleitersammlung: unterschiedliche Amtszeiten derselben Person sind historische Einträge und bleiben erhalten; die automatisch zugeordneten Schulleiterkarten sind in die Personeneinträge integriert. Keine Originalkarten aus der Zeitachse löschen.
 - Schulleiterbilder dürfen nicht in ein festes Querformat gezwungen werden; vollständige Köpfe in Liste und Kartenansicht schützen.
+
+
+## Textumfluss in den Sammlungen – 11.12.2026
+- Schulleiterporträts rechts neben linksbündigem Fliesstext; unter dem Foto wieder volle Textbreite, keine dauerhaft eingerückte Textspalte. Breite Gruppenbilder auf kleinen Displays über dem Text.
+- Alle Sammlungskarten und Bildnachweise mit einheitlicher linker Textkante. Bildzuschnitte, Chronologie und Verknüpfungen gegen Doppelungen beibehalten.
