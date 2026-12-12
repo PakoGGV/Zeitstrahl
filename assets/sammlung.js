@@ -32,13 +32,19 @@
     if (s.personen) {
       const tl = el('ol', 's-leiter');
       chronologisch(s.personen).forEach(p => {
-        const li = el('li');
-        if (p.bild) { const im = el('img'); if (p.bildformat === 'gruppe') { li.classList.add('s-leiter-gruppe'); im.alt = galerieText({bild:p.bild,titel:'Gruppenaufnahme mit '+p.name,quelle:p.bildquelle}); } else { im.alt = p.name; } if (p.bildfallback) im.addEventListener('error', () => { if (im.getAttribute('src') === p.bildfallback) return; im.src = p.bildfallback; im.alt = p.name; li.classList.remove('s-leiter-gruppe'); const bq = li.querySelector('.s-bildquelle'); if (bq) bq.textContent = galerieText({bild:p.bildfallback,titel:p.name,quelle:p.bildfallbackquelle}); }); im.loading = 'lazy'; im.src = p.bild; galerieKlick(im,{bild:p.bild,titel:p.name,quelle:p.bildquelle}); li.append(im); }
-        const t = el('div'); t.append(el('span', 's-zeit', p.zeit)); t.append(el('b', '', p.name));
-        if (p.rolle) t.append(el('span', 's-rolle', p.rolle));
-        if (p.beleg) t.append(el('span', 's-quelle', 'Beleg: ' + p.beleg));
-        if (p.bild) { const legend = galerieText({bild:p.bild,titel:p.name,quelle:p.bildquelle}); if(legend) t.append(el('span','s-quelle s-bildquelle',legend)); }
-        const weitere = galerieMiniaturen((p.weitereBilder || []).filter(b=>b.bild!==p.bild)); if(weitere.childElementCount)t.append(weitere);
+        const li = el('li','s-karte s-person');
+        li.dataset.sammlung=s.key;
+        const t=el('div','s-karteninhalt');
+        t.append(el('span','s-zeit',p.zeit),el('b','',p.name));
+        if(p.bild){
+          const titel=p.bildformat==='gruppe'?'Gruppenaufnahme mit '+p.name:p.name;
+          t.append(leitbild({bild:p.bild,titel,quelle:p.bildquelle},
+            p.bildfallback?{bild:p.bildfallback,titel:p.name,quelle:p.bildfallbackquelle}:null));
+        }
+        if(p.rolle)t.append(el('span','s-rolle',p.rolle));
+        if(p.beleg)t.append(el('span','s-quelle','Beleg: '+p.beleg));
+        const weitere=miniaturen((p.weitereBilder||[]).filter(b=>b.bild!==p.bild));
+        if(weitere.childElementCount)t.append(weitere);
         kartenDetails(t, p, s); li.append(t); tl.append(li);
       });
       m.append(tl);
@@ -181,40 +187,49 @@
     meine.forEach(e => {
       const k = eintrag({ bild: e.bilder[0] ? fotoBild(e.bilder[0].id) : '', titel: e.titel, zeit: e.zeit, text: e.text, quelle: '' });
       const c = k.querySelector('figcaption'); c.lastChild.remove(); const tx = c.querySelector('.s-text'); if (tx) tx.style.whiteSpace = 'pre-line';
-      const mini=galerieMiniaturen(e.bilder.slice(1).map(b=>({bild:fotoBild(b.id,600),gross:fotoBild(b.id,2000),titel:b.was}))); if(mini.childElementCount)c.insertBefore(mini,tx||null);
+      const mini=miniaturen(e.bilder.slice(1).map(b=>({bild:fotoBild(b.id,600),gross:fotoBild(b.id,2000),titel:b.was}))); if(mini.childElementCount)c.append(mini);
       e.bilder.forEach(b => { if (b.was) c.append(el('span', 's-quelle', 'Foto: ' + b.was)); });
       c.append(el('span', 's-von', 'erinnert von ' + (e.von || 'anonym')));
       box.append(k);
     });
   }
+  // Ein einziges Leitbild, im Fließtext verankert. Das Laden des Bildes
+  // ändert nur seine Breite, nicht seine Position im Dokument.
+  function leitbild(b, fallback=null) {
+    const box=el('div','s-bildblock'),im=el('img','s-leitbild');
+    im.alt=galerieText(b)||'Historische Aufnahme';
+    im.loading='lazy';
+    if(fallback && fallback.bild!==b.bild)im.addEventListener('error',()=>{
+      box.replaceWith(leitbild(fallback));
+    },{once:true});
+    im.src=bildZuschnitt(b.bild);
+    galerieKlick(im,b);box.append(im);
+    const legend=galerieText(b);
+    if(legend)box.append(el('span','s-quelle s-bildquelle',legend));
+    bildFormat(im,(_schmal,r)=>box.style.setProperty('--bild-ratio',r));
+    return box;
+  }
+  function miniaturen(bilder) {
+    const mini=galerieMiniaturen(bilder);
+    // Vollständiger Bildnachweis zusätzlich in der vergrößerten Ansicht.
+    mini.querySelectorAll('.galerie-mini .s-quelle').forEach(cap=>cap.title=cap.textContent);
+    return mini;
+  }
   function eintrag(e, s) {
     const k=el('figure','s-karte');
     if(s?.key==='haus')k.classList.add('s-gebaeude');
     if(s?.key)k.dataset.sammlung=s.key;
-    const c=el('figcaption');
-    c.append(el('span','s-zeit',e.zeit));c.append(el('b','',e.titel));
-    const text=el('span','s-text',e.text||'');if(e.text)c.append(text);
-    const mini=galerieMiniaturen((e.weitereBilder||[]).filter(b=>b.bild!==e.bild));
+    const c=el('figcaption','s-karteninhalt');
+    c.append(el('span','s-zeit',e.zeit));
+    if(e.titel)c.append(el('b','',e.titel));
+    if(e.bild)c.append(leitbild({bild:e.bild,titel:e.titel,quelle:e.bildquelle}));
+    if(e.text)c.append(el('span','s-text',e.text));
+    const mini=miniaturen((e.weitereBilder||[]).filter(b=>b.bild!==e.bild));
     if(mini.childElementCount)c.append(mini);
     const nurBildquelle=e.bild&&e.quelle&&e.quelle===e.bildquelle;
     c.append(el('span','s-quelle',nurBildquelle?'':(e.quelle?'Quelle: '+e.quelle:'')));
     if(s)kartenDetails(c,e,s);
     k.append(c);
-    if(e.bild){
-      const box=el('div','s-bildblock'),im=el('img','s-leitbild');
-      const b={bild:e.bild,titel:e.titel,quelle:e.bildquelle};
-      im.alt=galerieText(b);im.loading='lazy';im.src=bildZuschnitt(e.bild);
-      galerieKlick(im,b);box.append(im);
-      const legend=galerieText(b);if(legend)box.append(el('span','s-quelle s-bildquelle',legend));
-      k.prepend(box);
-      bildFormat(im,(schmal,r)=>{
-        // Erst nach Laden des tatsächlichen Motivs entscheiden. Schmale Bilder
-        // liegen im selben Fließtextcontainer; breite Bilder über der Karte.
-        box.classList.toggle('bild-schmal',schmal);
-        box.style.setProperty('--bild-ratio',r);
-        if(schmal&&e.text)c.insertBefore(box,text);else if(schmal)c.insertBefore(box,c.children[2]||null);else k.prepend(box);
-      });
-    }
     return k;
   }
   function fotosZeigen(key) {
