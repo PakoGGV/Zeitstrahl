@@ -633,7 +633,7 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
    Das Bild steht IM Textfluss, nicht in einem separaten Bildstreifen. */
 .sammlung .s-raster,
 .sammlung .s-leiter{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));
   align-items:stretch;gap:12px;
 }
 .sammlung .s-leiter{list-style:none;padding:0;border:0;margin:16px 0}
