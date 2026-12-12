@@ -627,3 +627,74 @@ body.achse .sammel-leiste a{flex:none;padding:5px 10px;font-size:14px}
 .wand .e .wand-bildblock.bild-schmal{float:right;width:min(45%,calc(200px * var(--bild-ratio,0.75)));margin:0 0 8px 10px}
 .wand .e .wand-bildblock>img.ph{width:100%!important;height:auto!important;max-height:none!important;max-width:100%;object-fit:contain!important;margin:0}
 .wand .e .wand-bildblock>.pc{display:block;font-size:12px;line-height:1.25;margin:4px 0 0}
+
+/* Sammlungskarten: ein gemeinsames, kompaktes Raster für alle 14 Sammlungen.
+   Bilder bleiben vollständig; nur das Leitmotiv wird größer dargestellt.
+   Das Bild steht IM Textfluss, nicht in einem separaten Bildstreifen. */
+.sammlung .s-raster,
+.sammlung .s-leiter{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));
+  align-items:stretch;gap:12px;
+}
+.sammlung .s-leiter{list-style:none;padding:0;border:0;margin:16px 0}
+.sammlung .s-raster>.s-karte,
+.sammlung .s-leiter>li.s-karte{
+  min-width:0;min-height:200px;box-sizing:border-box;margin:0;padding:0;
+  display:block;border-radius:12px;background:#fff;
+  box-shadow:0 1px 4px rgba(29,36,51,.15);
+}
+.sammlung .s-karte>.s-karteninhalt{
+  display:flow-root!important;box-sizing:border-box;padding:12px 14px;
+  min-width:0;text-align:left;overflow-wrap:anywhere;font-size:15px;line-height:1.45;
+}
+.sammlung .s-karte>.s-karteninhalt>:is(.s-zeit,b,.s-text,.s-rolle,.s-quelle){
+  display:block;margin:0 0 5px;text-align:left;
+}
+.sammlung .s-karte>.s-karteninhalt>b{
+  font-family:Oswald,sans-serif;font-size:19px;line-height:1.25;font-weight:600;
+}
+.sammlung .s-karte>.s-karteninhalt>.s-bildblock{
+  float:right!important;clear:none;display:block;
+  width:min(45%,210px,calc(175px * var(--bild-ratio,1.3)));
+  max-width:45%;margin:2px 0 9px 12px;padding:0;box-sizing:border-box;
+}
+.sammlung .s-karte>.s-karteninhalt>.s-bildblock>img.s-leitbild{
+  display:block!important;float:none!important;width:auto!important;height:auto!important;
+  max-width:100%!important;max-height:175px!important;object-fit:contain!important;
+  object-position:center!important;aspect-ratio:auto!important;margin:0 auto!important;
+  border-radius:4px;
+}
+.sammlung .s-karte>.s-karteninhalt>.s-bildblock>.s-bildquelle{
+  display:block;padding:4px 0 0;margin:0;font-size:11px;line-height:1.25;
+  overflow-wrap:anywhere;
+}
+.sammlung .s-karte>.s-karteninhalt>.s-text,
+.sammlung .s-karte>.s-karteninhalt>.s-rolle{clear:none;overflow:visible}
+.sammlung .s-karte>.s-karteninhalt>.galerie-miniaturen{
+  float:none;clear:both;display:flex;flex-wrap:wrap;align-items:flex-start;
+  width:100%;max-width:100%;gap:6px;margin:9px 0 7px;padding:0;
+}
+.sammlung .s-karte>.s-karteninhalt>.galerie-miniaturen>.galerie-hinweis{
+  flex:0 0 100%;width:100%;margin:0;font-size:11px;line-height:1.2;
+}
+.sammlung .s-karte>.s-karteninhalt>.galerie-miniaturen>.galerie-mini{
+  flex:0 0 76px;width:76px;max-width:22%;min-width:0;margin:0;gap:2px;
+}
+.sammlung .s-karte>.s-karteninhalt>.galerie-miniaturen>.galerie-mini>img{
+  display:block!important;float:none!important;width:100%!important;height:52px!important;
+  max-width:100%!important;max-height:52px!important;object-fit:contain!important;
+  object-position:center!important;aspect-ratio:auto!important;margin:0!important;
+}
+.sammlung .s-karte>.s-karteninhalt>.galerie-miniaturen>.galerie-mini>.s-quelle{
+  display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;
+  overflow:hidden;font-size:10px;line-height:1.2;overflow-wrap:anywhere;
+}
+.sammlung .s-karte>.s-karteninhalt>:is(.s-quelle,.s-kontext-karte,.s-zs-link,.s-von){clear:both}
+@media(max-width:520px){
+  .sammlung .s-raster>.s-karte,.sammlung .s-leiter>li.s-karte{min-height:170px}
+  .sammlung .s-karte>.s-karteninhalt>.s-bildblock{
+    width:min(43%,165px,calc(145px * var(--bild-ratio,1.3)));
+    margin-left:9px;
+  }
+  .sammlung .s-karte>.s-karteninhalt>.s-bildblock>img.s-leitbild{max-height:145px!important}
+}
