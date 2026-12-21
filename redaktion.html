@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>zeit- und grenzenlos – 350 Jahre Georgianum</title>
+<style>
+body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#f3eee3;color:#1d2433;font:18px/1.45 Inter,system-ui,sans-serif}
+main{background:#fff;border-radius:16px;box-shadow:0 2px 10px rgba(29,36,51,.15);padding:32px 28px;max-width:420px;width:calc(100% - 40px)}
+h1{font:600 28px/1.15 Oswald,system-ui,sans-serif;margin:0 0 6px}
+p{margin:0 0 18px;color:#5a6372}
+label{display:block;font-weight:600;margin-bottom:6px}
+input{box-sizing:border-box;width:100%;font-size:20px;padding:14px 16px;border:2px solid #c9c2b3;border-radius:12px;margin-bottom:16px}
+input:focus{outline:none;border-color:#2c5f8e}
+button{width:100%;font:600 22px Oswald,system-ui,sans-serif;padding:16px;border:0;border-radius:12px;background:#2c5f8e;color:#fff;cursor:pointer}
+button:disabled{opacity:.6;cursor:wait}
+#meldung{min-height:1.5em;margin:12px 0 0;color:#a01d1d}
+</style>
+</head>
+<body>
+<main>
+<h1>zeit- und grenzenlos</h1>
+<p>350 Jahre Georgianum · Entwurf des Zeitstrahls. Der Zugang ist geschützt.</p>
+<form id="f">
+<label for="pw">Passwort</label>
+<input id="pw" type="password" autocomplete="current-password" required autofocus>
+<button id="los" type="submit">Öffnen</button>
+<p id="meldung" role="alert"></p>
+</form>
+<noscript><p>Bitte JavaScript einschalten.</p></noscript>
+</main>
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+  const zeige = t => { $('meldung').style.color = '#2c5f8e'; $('meldung').textContent = t; };
+  const fehler = t => { $('meldung').style.color = '#a01d1d'; $('meldung').textContent = t; };
+  function db() {
+    return new Promise((ok, fehler) => {
+      const r = indexedDB.open('zeitstrahl-zugang', 1);
+      r.onupgradeneeded = () => r.result.createObjectStore('schluessel');
+      r.onsuccess = () => ok(r.result); r.onerror = () => fehler(r.error);
+    });
+  }
+  async function speichern(k) {
+    const d = await db();
+    await new Promise((ok, fehler) => { const t = d.transaction('schluessel', 'readwrite'); t.objectStore('schluessel').put(k, 'k'); t.oncomplete = ok; t.onerror = () => fehler(t.error); });
+  }
+  if (!('serviceWorker' in navigator) || !window.crypto || !crypto.subtle || !window.indexedDB) {
+    $('meldung').textContent = 'Dieser Browser kann den geschützten Zeitstrahl nicht öffnen. Öffne den Link bitte direkt in Safari oder Chrome (nicht in einer App wie Teams, Mail oder WhatsApp und nicht im privaten Modus).';
+    $('los').disabled = true; return;
+  }
+  // Schon angemeldet, aber der Service Worker steuert diese Seite noch nicht: einmal neu laden.
+  const frisch = Date.now() - Number(sessionStorage.getItem('zs-login') || 0) < 60000;
+  navigator.serviceWorker.getRegistration().then(r => {
+    if (!r || !r.active) return;
+    if (!navigator.serviceWorker.controller) {
+      if (!sessionStorage.getItem('zs-neu')) { sessionStorage.setItem('zs-neu', '1'); location.reload(); return; }
+      if (!frisch) return;
+      fehler('Das Passwort wurde angenommen, aber dieser Browser leitet die Seite nicht über den Entschlüsseler (kein Service Worker aktiv). Bitte Safari einmal ganz schließen und den Link neu öffnen.');
+    } else if (frisch) {
+      fehler('Das Passwort wurde angenommen, aber der Entschlüsseler findet den Schlüssel nicht. Bitte noch einmal anmelden; sonst Safari-Einstellungen prüfen (Cookies nicht blockieren, kein privater Modus).');
+      sessionStorage.removeItem('zs-login');
+    }
+  });
+  $('f').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    $('los').disabled = true; zeige('Passwort wird geprüft …');
+    let schritt = 'laden';
+    try {
+      const z = await (await fetch('zugang.json', { cache: 'no-cache' })).json();
+      const roh = await crypto.subtle.importKey('raw', new TextEncoder().encode($('pw').value), 'PBKDF2', false, ['deriveKey']);
+      const k = await crypto.subtle.deriveKey({ name: 'PBKDF2', salt: b64(z.salz), iterations: z.runden, hash: 'SHA-256' }, roh, { name: 'AES-GCM', length: 256 }, true, ['decrypt']);
+      const pruef = b64(z.pruefung);
+      try {
+        await crypto.subtle.decrypt({ name: 'AES-GCM', iv: pruef.slice(0, 12) }, k, pruef.slice(12));
+      } catch (e) {
+        fehler('Das Passwort stimmt nicht.');
+        $('los').disabled = false; $('pw').select(); return;
+      }
+      zeige('Passwort richtig. Zeitstrahl wird eingerichtet …');
+      schritt = 'speichern'; await speichern(new Uint8Array(await crypto.subtle.exportKey('raw', k)).buffer);
+      schritt = 'einrichten'; const reg = await navigator.serviceWorker.register('sw.js');
+      schritt = 'starten';
+      await Promise.race([navigator.serviceWorker.ready, new Promise((_, f) => setTimeout(() => f(new Error('Zeitüberschreitung')), 15000))]);
+      const aktiv = reg.active || (await navigator.serviceWorker.ready).active;
+      if (aktiv) aktiv.postMessage('neu-laden');
+      zeige('Zeitstrahl wird geöffnet …');
+      sessionStorage.removeItem('zs-neu');
+      sessionStorage.setItem('zs-login', String(Date.now()));
+      location.reload();
+    } catch (err) {
+      fehler('Das Passwort ist richtig, aber dieser Browser lässt den Zeitstrahl nicht zu (' + schritt + ': ' + (err && (err.name || err.message) || err) + '). Öffne den Link bitte direkt in Safari oder Chrome, nicht im privaten Modus.');
+      $('los').disabled = false;
+    }
+  });
+})();
+</script>
+</body>
+</html>
